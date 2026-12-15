@@ -2436,6 +2436,198 @@ window.PraxisCurriculum = {
         }
       ],
       "scenario": "A group leaves most balls to its strongest player. Create short-sided courts and teach a clear calling-and-spacing routine. Count first contacts by student and observe whether the new groups improve control."
+    },
+    {
+      "id": "pe-curriculum-models-and-grade-band-priorities",
+      "category": 3,
+      "title": "PE curriculum models and grade-band priorities",
+      "codes": "3.A.5, 3.A.7, 3.A.8",
+      "sources": [
+        "shape",
+        "tn"
+      ],
+      "videos": [
+        "onenote-OCSmZa1IYTc",
+        "onenote-puagJ2H0ntE",
+        "onenote-XVY55JeInhk"
+      ],
+      "reading": [
+        "A curriculum model is a sustained way to organize outcomes, content, teaching, and assessment. Fitness education asks learners to apply fitness principles, set goals, and monitor their activity. Sport Education can use seasons, persistent teams, rotating roles, and a culminating event. A tactical games approach organizes lessons around decisions players make. A model is broader than the warm-up, instructional style, or sport used in a single lesson.",
+        "Choose from the learning goal. Elementary learners benefit from a broad foundation in locomotor, stability, and object-control skills. Secondary programs can build on these foundations through more complex tactics, fitness planning, and activity choices. Use actual student readiness and the grade-band standards to plan what comes next. Adapt models so that roles and activity opportunities remain meaningful to each learner.",
+        "Design evidence for the model’s intended outcome. A fitness goal calls for evidence such as an attainable activity plan and an explanation of how progress will be monitored. A sport education role can support observable responsibility and communication. A tactics goal needs a representative situation in which each learner can make and explain a decision. Keep individual evidence visible within team activities."
+      ],
+      "questions": [
+        {
+          "prompt": "Which plan is the best fit for teaching learners to set and monitor a personal activity goal?",
+          "choices": [
+            "A fitness education unit with baseline evidence and a follow-up plan",
+            "A tournament with standings as the only evidence",
+            "A sequence of isolated throws scored for accuracy",
+            "A gymnastics unit designed around balance sequences"
+          ],
+          "explanation": "Fitness education directly develops knowledge, planning, and self-monitoring related to activity."
+        },
+        {
+          "prompt": "Which feature is characteristic of Sport Education when used across a unit?",
+          "choices": [
+            "Students participate in a season and rotate meaningful team roles",
+            "Every team is formed anew after every repetition",
+            "The teacher grades only one individual written test",
+            "Students watch a different sport video each class"
+          ],
+          "explanation": "Season structure and team roles are commonly used to develop more than sport technique."
+        },
+        {
+          "prompt": "What should drive a grade-band curriculum decision?",
+          "choices": [
+            "The applicable standards, learner readiness, and available opportunities to demonstrate learning",
+            "The adult competition calendar alone",
+            "The order in which equipment is stored",
+            "The number of activities named in a textbook"
+          ],
+          "explanation": "The curriculum should support the intended outcomes and reflect what learners need to progress."
+        },
+        {
+          "prompt": "A curriculum includes many activities but no progression or common assessment criteria. What needs attention?",
+          "choices": [
+            "Coherence among objectives, tasks, and evidence across lessons",
+            "Adding more activities to the same schedule",
+            "Replacing each skill task with free play",
+            "Using team totals as evidence for every target"
+          ],
+          "explanation": "Variety supports learning when experiences build toward observable goals."
+        }
+      ],
+      "scenario": "Compare a fitness-education unit and a tactical-games unit using the same small-sided activity. Identify what the teacher would look for in each unit and why the evidence differs."
+    },
+    {
+      "id": "educational-gymnastics-and-rhythmic-movement",
+      "category": 1,
+      "title": "Educational gymnastics and rhythmic movement",
+      "codes": "1.A.3, 1.A.7, 3.A.2",
+      "sources": [
+        "shape",
+        "tn"
+      ],
+      "videos": [
+        "onenote-xGM9YSF7uys",
+        "onenote-fBFPp78BHK4"
+      ],
+      "reading": [
+        "Educational gymnastics uses developmentally appropriate tasks involving body shapes, balance, weight transfer, travel, and controlled landings. A simple sequence might combine a low shape, a weight transfer, a controlled travel action, and a balanced finish. Keep floor space clear and choose tasks that match students’ readiness, curriculum, and local safety procedures. Begin with floor-level challenges and defer more complex work until students demonstrate prerequisites.",
+        "Rhythmic movement uses timing, effort, pathways, and relationships with a beat or with other people. A beginner can step or clap to a steady beat, then change direction or level while keeping time. Progress from a short repeatable pattern to a longer sequence, or from an individual task to mirroring a partner. Change tempo, length, or complexity one at a time.",
+        "Assess movement quality and choices rather than familiarity with a named dance or precision on the first attempt. For gymnastics, observe a stable base, control of transfer, and a balanced finish. For rhythm, observe whether students keep time during a change of direction or level. Provide visible, audible, or other accessible cues that support the same learning target."
+      ],
+      "questions": [
+        {
+          "prompt": "Which is a reasonable first assessment of balance before adding a weight transfer?",
+          "choices": [
+            "Observe a stable floor-level shape with a broad base",
+            "Time a competitive relay",
+            "Require a partner lift",
+            "Grade only the number of movements in a sequence"
+          ],
+          "explanation": "A simple stable shape gives direct prerequisite evidence for controlled weight transfer."
+        },
+        {
+          "prompt": "Which change increases rhythmic complexity while preserving the original beat?",
+          "choices": [
+            "Add a change of direction to a short learned pattern",
+            "Change tempo and movements at the same time",
+            "Remove timing cues and assess sprint speed",
+            "Replace the sequence with partner balancing"
+          ],
+          "explanation": "Changing direction while holding the beat isolates one added demand."
+        },
+        {
+          "prompt": "Which observation best measures whether a student maintains rhythm during a level change?",
+          "choices": [
+            "The student stays on the beat while moving from a high to a low shape",
+            "The student names the song correctly",
+            "The group chooses the same music",
+            "The student travels the farthest in eight counts"
+          ],
+          "explanation": "The observable target combines timing with a level change."
+        },
+        {
+          "prompt": "Which progression best prepares students to combine gymnastics actions?",
+          "choices": [
+            "Practice each low-risk component with control, then combine two and add others",
+            "Start with a difficult complete sequence at full speed",
+            "Add apparatus before students control their landings",
+            "Ask students to memorize movement names without trying them"
+          ],
+          "explanation": "Combining manageable actions after prerequisite practice supports safety and learning."
+        }
+      ],
+      "scenario": "Plan a four-action sequence with a low balance, a travel movement, a change of level, and a controlled finish. Then use the same actions in an eight-count rhythm task and compare what you assess."
+    },
+    {
+      "id": "teaching-games-for-understanding-and-small-sided-games",
+      "category": 3,
+      "title": "Teaching Games for Understanding and small-sided games",
+      "codes": "3.A.1, 3.A.2, 3.A.8",
+      "sources": [
+        "shape",
+        "tn"
+      ],
+      "videos": [
+        "onenote-L6Fejn7Nusg",
+        "onenote-pAYH2Uy2t0I",
+        "onenote-BG7U4h7qdtA",
+        "onenote-V5-YtzjO444",
+        "onenote-8yiZlXZ9rd4",
+        "onenote-IBVuZqGhDs0",
+        "onenote-syb13Rec56Y"
+      ],
+      "reading": [
+        "Teaching Games for Understanding begins with a representative modified game and a tactical problem. Students experience the problem, consider options through focused questions, practice a skill when it helps solve the problem, and return to play. The modified game should preserve the main decision. In invasion games that might mean creating and using a passing lane; in net games it might mean placing a ball away from the opponent and recovering.",
+        "Smaller teams and smaller playing areas can increase contacts and decisions, but the design should fit the goal. When defenders crowd a receiver, use a temporary numerical advantage or a wider space. Add one constraint at a time as students master the current task. A constraint that inadvertently rewards a different behavior can produce activity without the intended learning.",
+        "Observe decisions separately from execution when appropriate. A student may select a suitable receiver but lack the passing control to complete the action. Ask students to explain options and observe what they choose during play. When practice ends, return to the game and check whether the decision improved, rather than judging improvement from the isolated drill alone."
+      ],
+      "questions": [
+        {
+          "prompt": "Which first task best matches learning to identify an open receiver?",
+          "choices": [
+            "A small-sided game with a defender and more than one receiver option",
+            "A passing drill with exactly one stationary partner",
+            "A sprint race across the playing area",
+            "A written test about the dimensions of the court"
+          ],
+          "explanation": "A representative game gives each passer an actual choice."
+        },
+        {
+          "prompt": "A teacher wants to increase decision opportunities during a game. Which change is likely to help?",
+          "choices": [
+            "Use smaller teams while preserving the tactical problem",
+            "Use larger teams with one ball and equal playing time",
+            "Eliminate defenders and prescribe every pass",
+            "Remove opportunities for students to replay the situation"
+          ],
+          "explanation": "Small teams can increase individual decisions without losing the tactical purpose."
+        },
+        {
+          "prompt": "After a questioning pause, how should the teacher check transfer?",
+          "choices": [
+            "Observe students applying the idea when the modified game resumes",
+            "Ask which team won the initial game",
+            "Count completed passes in a drill with no choices",
+            "Grade students only on using the correct terminology"
+          ],
+          "explanation": "Game replay provides evidence that the tactical idea can guide decisions in context."
+        },
+        {
+          "prompt": "A learner chooses an open receiver but cannot complete the pass. What is a useful next step?",
+          "choices": [
+            "Briefly practice passing control under manageable conditions, then return to the game",
+            "Repeat the tactical lecture without changing practice",
+            "Score the decision as wrong because the ball missed",
+            "Increase defender pressure immediately"
+          ],
+          "explanation": "Execution practice addresses the gap while keeping the sound decision available for replay."
+        }
+      ],
+      "scenario": "In a three-versus-one keep-away game, ask what the off-ball player can do when a defender blocks the direct pass. Let learners compare moving wider with staying behind the defender, then look for an open passing lane on the replay."
     }
   ],
   "concepts": [
@@ -2585,14 +2777,17 @@ window.PraxisCurriculum = {
       "topic": "Movement concepts (e.g., body awareness, spatial awareness, effort, relationship)",
       "group": "1.A",
       "videoIds": [
-        "movement"
+        "movement",
+        "onenote-t5K0fAEyREY",
+        "onenote-KYcDAYFqCt0"
       ],
       "sources": [
         "fms",
         "open"
       ],
       "related": [
-        "movement-concepts-and-fundamental-skills"
+        "movement-concepts-and-fundamental-skills",
+        "educational-gymnastics-and-rhythmic-movement"
       ],
       "prompts": [
         "How do movement concepts impact students' ability to learn?"
@@ -2637,6 +2832,9 @@ window.PraxisCurriculum = {
       "context": [
         "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
         "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
+      ],
+      "supplements": [
+        "educational-gymnastics-and-rhythmic-movement"
       ]
     },
     {
@@ -2785,7 +2983,11 @@ window.PraxisCurriculum = {
       "topic": "Current and historical trends, issues, and developments in physical education (e.g., laws, teaching methods, theories, concepts, techniques)",
       "group": "1.A",
       "videoIds": [
-        "standards"
+        "standards",
+        "onenote-bJK26tIBn5w",
+        "onenote-qIS9TRs3Mgg",
+        "onenote-z5QHZxRuydo",
+        "onenote-azuBmRnRYpo"
       ],
       "sources": [
         "shape",
@@ -2879,7 +3081,9 @@ window.PraxisCurriculum = {
         "swimming-stroke-identification-and-sequencing",
         "tennis-serving-boundaries-and-opening-space",
         "track-and-field-pacing-relays-and-safe-progressions",
-        "volleyball-controlled-contacts-rotation-and-team-play"
+        "volleyball-controlled-contacts-rotation-and-team-play",
+        "educational-gymnastics-and-rhythmic-movement",
+        "teaching-games-for-understanding-and-small-sided-games"
       ],
       "prompts": [
         "How are games and activities categorized? What is the basic idea of a given sport?",
@@ -2925,6 +3129,10 @@ window.PraxisCurriculum = {
       "context": [
         "Softball is a striking-and-fielding game. On a force play, a runner loses the right to remain on a base because a following runner must advance. On a non-force play, a fielder generally must tag the runner while the runner is off base. Teach force decisions with marked bases and low-pressure scenarios before adding live play.",
         "Soccer is an invasion game. Attackers create width and depth, support the player in possession, and move into open space. Defenders apply pressure and provide cover. Under IFAB rules, offside position alone is insufficient for an offense and is judged at the relevant teammate play or touch, with involvement and exceptions considered."
+      ],
+      "supplements": [
+        "educational-gymnastics-and-rhythmic-movement",
+        "teaching-games-for-understanding-and-small-sided-games"
       ]
     },
     {
@@ -2936,7 +3144,8 @@ window.PraxisCurriculum = {
       "topic": "Liability and legal considerations pertaining to the use of equipment, class organization, supervision, and program selection",
       "group": "1.A",
       "videoIds": [
-        "eap"
+        "eap",
+        "onenote-GgNDtasvDyI"
       ],
       "sources": [
         "shape",
@@ -3069,7 +3278,8 @@ window.PraxisCurriculum = {
       "group": "1.B",
       "videoIds": [
         "motorstages",
-        "locomotor"
+        "locomotor",
+        "onenote-zMkV4iUUAKw"
       ],
       "sources": [
         "fms",
@@ -3205,7 +3415,8 @@ window.PraxisCurriculum = {
       "group": "1.B",
       "videoIds": [
         "motorstages",
-        "movement"
+        "movement",
+        "onenote-o75sUh7JDb0"
       ],
       "sources": [
         "shape",
@@ -3817,7 +4028,8 @@ window.PraxisCurriculum = {
       "videoIds": [
         "precorrection",
         "routines",
-        "praise"
+        "praise",
+        "onenote-dbInItVPjk8"
       ],
       "sources": [
         "shapeGrid",
@@ -4235,7 +4447,8 @@ window.PraxisCurriculum = {
       "videoIds": [
         "movement",
         "motorstages",
-        "forearm"
+        "forearm",
+        "onenote-0YUTrIW1eYg"
       ],
       "sources": [
         "fms",
@@ -4479,7 +4692,8 @@ window.PraxisCurriculum = {
       "related": [
         "standards-objectives-and-lesson-design",
         "inclusive-assessment-idea-and-section-504",
-        "safety-injury-prevention-and-emergency-planning"
+        "safety-injury-prevention-and-emergency-planning",
+        "pe-curriculum-models-and-grade-band-priorities"
       ],
       "prompts": [
         "What are the national content standards for physical education?",
@@ -4533,6 +4747,9 @@ window.PraxisCurriculum = {
       "context": [
         "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
         "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
+      ],
+      "supplements": [
+        "pe-curriculum-models-and-grade-band-priorities"
       ]
     },
     {
@@ -4545,7 +4762,9 @@ window.PraxisCurriculum = {
       "group": "3.A",
       "videoIds": [
         "standards",
-        "formative"
+        "formative",
+        "onenote-S22Cll-hpKI",
+        "onenote-AfozZ3fgnhY"
       ],
       "sources": [
         "shape",
@@ -4617,7 +4836,9 @@ window.PraxisCurriculum = {
       "group": "3.A",
       "videoIds": [
         "standards",
-        "formative"
+        "formative",
+        "onenote-ixLh2-22ZQ0",
+        "onenote-mxbBF3_iS2c"
       ],
       "sources": [
         "shape",
@@ -4634,7 +4855,8 @@ window.PraxisCurriculum = {
         "standards-objectives-and-lesson-design",
         "elementary-lesson-case-controlled-landing",
         "middle-school-lesson-case-invasion-game-tactics",
-        "high-school-lesson-case-personal-fitness-planning"
+        "high-school-lesson-case-personal-fitness-planning",
+        "pe-curriculum-models-and-grade-band-priorities"
       ],
       "prompts": [
         "What are the guidelines for developing standards-based unit and lesson plans?",
@@ -4688,6 +4910,9 @@ window.PraxisCurriculum = {
       "context": [
         "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
         "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
+      ],
+      "supplements": [
+        "pe-curriculum-models-and-grade-band-priorities"
       ]
     },
     {
@@ -4700,7 +4925,10 @@ window.PraxisCurriculum = {
       "group": "3.A",
       "videoIds": [
         "supervision",
-        "reciprocal"
+        "reciprocal",
+        "onenote-sz30rjZ0f9k",
+        "onenote-8kT-dHuqAO8",
+        "onenote-JNNBv8g-SVk"
       ],
       "sources": [
         "open",
@@ -4710,7 +4938,8 @@ window.PraxisCurriculum = {
       "related": [
         "teaching-strategies-cues-and-task-progressions",
         "safety-injury-prevention-and-emergency-planning",
-        "active-supervision-and-equitable-practice-time"
+        "active-supervision-and-equitable-practice-time",
+        "teaching-games-for-understanding-and-small-sided-games"
       ],
       "prompts": [
         "What are some situations that might occur in physical education that would demand modifications in a lesson plan?",
@@ -4756,6 +4985,9 @@ window.PraxisCurriculum = {
       "context": [
         "Use direct explanation and demonstration when students need a common technique or safety routine. Use guided discovery when the target is a tactical concept and there is room to compare solutions. Reciprocal tasks can support peer observation when criteria are brief and reviewers have practiced applying them.",
         "A skill progression adds complexity intentionally. Change one meaningful variable, such as distance, speed, implement size, number of decisions, or defensive pressure. Closed practice offers stable conditions for learning an initial pattern. Open practice prepares learners to adapt as cues change."
+      ],
+      "supplements": [
+        "teaching-games-for-understanding-and-small-sided-games"
       ]
     },
     {
@@ -4992,7 +5224,8 @@ window.PraxisCurriculum = {
       "group": "3.B",
       "videoIds": [
         "rubric",
-        "pacer"
+        "pacer",
+        "onenote-Xw7YruXyRAY"
       ],
       "sources": [
         "open",
@@ -5199,7 +5432,10 @@ window.PraxisCurriculum = {
       "group": "3.B",
       "videoIds": [
         "formative",
-        "rubric"
+        "rubric",
+        "onenote-ycEWQEK6w6Q",
+        "onenote-JmuRgOv5jzQ",
+        "onenote-Yk_ryY_zC0k"
       ],
       "sources": [
         "open",
@@ -5501,7 +5737,8 @@ window.PraxisCurriculum = {
       "group": "3.B",
       "videoIds": [
         "unified",
-        "standards"
+        "standards",
+        "onenote-CeroKHbVae4"
       ],
       "sources": [
         "idea",
@@ -5711,7 +5948,9 @@ window.PraxisCurriculum = {
       "group": "4.A",
       "videoIds": [
         "mathmovement",
-        "standards"
+        "standards",
+        "onenote-5pXY_1CrSZI",
+        "onenote-N8qIXDfTWOc"
       ],
       "sources": [
         "cspap",
@@ -6013,7 +6252,8 @@ window.PraxisCurriculum = {
       "group": "4.B",
       "videoIds": [
         "plc",
-        "teacherreflection"
+        "teacherreflection",
+        "onenote-E2Zfw8i_IlU"
       ],
       "sources": [
         "pecat",
@@ -6614,6 +6854,272 @@ window.PraxisCurriculum = {
       "PE with Coach Smith",
       "Vo_bQMA1WDk",
       "Identify a math action and a movement action, then suggest observable criteria for each."
+    ],
+    "onenote-dbInItVPjk8": [
+      "Management and Discipline",
+      "Jeff Knox",
+      "dbInItVPjk8",
+      "Identify one expectation to teach before activity and one corrective response that preserves practice time.",
+      0
+    ],
+    "onenote-ycEWQEK6w6Q": [
+      "Writing Rubrics",
+      "Jeff Knox",
+      "ycEWQEK6w6Q",
+      "Rewrite one vague rubric descriptor as a feature two observers could score consistently.",
+      1
+    ],
+    "onenote-sz30rjZ0f9k": [
+      "Differentiated Instruction",
+      "Jeff Knox",
+      "sz30rjZ0f9k",
+      "Choose one way to adjust space, equipment, or challenge while preserving the same objective.",
+      11
+    ],
+    "onenote-ixLh2-22ZQ0": [
+      "Creating Your First PE Lesson Plan",
+      "Jeff Knox",
+      "ixLh2-22ZQ0",
+      "Trace the learning objective through the practice task and the evidence collected at the end.",
+      113
+    ],
+    "onenote-E2Zfw8i_IlU": [
+      "National PE Institute 2013: Dr. Brian Dauenhauer",
+      "Great Activities",
+      "E2Zfw8i_IlU",
+      "Use this conference session as a professional learning example. Identify one idea to try and the evidence that would show whether it improves PE instruction.",
+      7
+    ],
+    "onenote-bJK26tIBn5w": [
+      "Purpose of PE v2",
+      "Jeff Knox",
+      "bJK26tIBn5w",
+      "Explain how learning in PE differs from simply giving students time to be active.",
+      5
+    ],
+    "onenote-qIS9TRs3Mgg": [
+      "Outdated PE vs Enhanced PE v2",
+      "Jeff Knox",
+      "qIS9TRs3Mgg",
+      "Compare two approaches and describe the effect of each on student learning or equitable practice.",
+      3
+    ],
+    "onenote-L6Fejn7Nusg": [
+      "Small Sided Games v3",
+      "Jeff Knox",
+      "L6Fejn7Nusg",
+      "Explain how reducing team size changes a learner’s chances to make a decision or touch the ball.",
+      0
+    ],
+    "onenote-mxbBF3_iS2c": [
+      "Designing a PE Lesson",
+      "Jeff Knox",
+      "mxbBF3_iS2c",
+      "Identify how a lesson task prepares students for the stated objective.",
+      2
+    ],
+    "onenote-OCSmZa1IYTc": [
+      "Curriculum Models in Physical Education v2",
+      "Jeff Knox",
+      "OCSmZa1IYTc",
+      "Compare the aims of two curriculum models and explain how evidence of success would differ.",
+      183
+    ],
+    "onenote-Xw7YruXyRAY": [
+      "Assessing Outcomes",
+      "Jeff Knox",
+      "Xw7YruXyRAY",
+      "Choose a learning outcome and identify observable evidence that fits it.",
+      81
+    ],
+    "onenote-S22Cll-hpKI": [
+      "Developing Objectives & Understanding Standards v2",
+      "Jeff Knox",
+      "S22Cll-hpKI",
+      "Identify the behavior, condition, and criterion in an objective. Use the current standards linked in the lesson for official codes.",
+      0
+    ],
+    "onenote-pAYH2Uy2t0I": [
+      "Strategies for Teaching Games",
+      "Jeff Knox",
+      "pAYH2Uy2t0I",
+      "Compare one game-teaching strategy with a technique-first task and explain when each fits.",
+      3
+    ],
+    "onenote-zMkV4iUUAKw": [
+      "1 Introduction to Elementary Physical Education v2",
+      "Jeff Knox",
+      "zMkV4iUUAKw",
+      "Identify a characteristic of elementary PE and how it changes the design of a skill task.",
+      15
+    ],
+    "onenote-8kT-dHuqAO8": [
+      "Strategies for Instruction",
+      "Jeff Knox",
+      "8kT-dHuqAO8",
+      "Choose an instructional strategy for a new skill and explain the evidence that would make you change it.",
+      3
+    ],
+    "onenote-0YUTrIW1eYg": [
+      "Teaching Motor Skills to Children",
+      "Jeff Knox",
+      "0YUTrIW1eYg",
+      "Identify a skill cue and create a progression that changes only one demand at a time.",
+      2
+    ],
+    "onenote-t5K0fAEyREY": [
+      "Manipulative Skills",
+      "Jeff Knox",
+      "t5K0fAEyREY",
+      "Sort examples into object-control skills and explain how one equipment choice changes the task.",
+      36
+    ],
+    "onenote-JmuRgOv5jzQ": [
+      "Assessment in PE V2",
+      "Jeff Knox",
+      "JmuRgOv5jzQ",
+      "Identify how a teacher could use the same observation formatively or summatively.",
+      546
+    ],
+    "onenote-KYcDAYFqCt0": [
+      "Locomotor and Nonlocomotor Skills",
+      "Jeff Knox",
+      "KYcDAYFqCt0",
+      "Distinguish traveling and nontraveling actions and design a short task combining both.",
+      288
+    ],
+    "onenote-o75sUh7JDb0": [
+      "Growth And Development Of Children In Elementary School",
+      "Jeff Knox",
+      "o75sUh7JDb0",
+      "Explain why age alone does not identify readiness for a particular activity.",
+      32
+    ],
+    "onenote-BG7U4h7qdtA": [
+      "Strategies for Teaching Games",
+      "Jeff Knox",
+      "BG7U4h7qdtA",
+      "Identify a game modification that increases practice while retaining the tactic being taught.",
+      30
+    ],
+    "onenote-5pXY_1CrSZI": [
+      "Interdisciplinary Strategies for Physical Education",
+      "Jeff Knox",
+      "5pXY_1CrSZI",
+      "Identify one PE learning goal and one goal from another subject that can be assessed separately.",
+      4
+    ],
+    "onenote-xGM9YSF7uys": [
+      "Educational Gymnastics",
+      "Jeff Knox",
+      "xGM9YSF7uys",
+      "Identify one balance or weight-transfer task and its safest prerequisite.",
+      543
+    ],
+    "onenote-fBFPp78BHK4": [
+      "Teaching Rhythmic Movement",
+      "Jeff Knox",
+      "fBFPp78BHK4",
+      "Describe how to adjust tempo or sequence length while preserving a rhythmic movement goal.",
+      3
+    ],
+    "onenote-N8qIXDfTWOc": [
+      "Disciplinary literacy in Physical Education",
+      null,
+      "N8qIXDfTWOc",
+      "Identify one way students can read, discuss, or explain a movement decision while retaining meaningful practice time.",
+      0
+    ],
+    "onenote-puagJ2H0ntE": [
+      "PE in the Secondary Schools v3",
+      "Jeff Knox",
+      "puagJ2H0ntE",
+      "Compare a secondary PE unit’s learning purposes with an elementary foundational task.",
+      1
+    ],
+    "onenote-JNNBv8g-SVk": [
+      "Teaching Styles",
+      "Jeff Knox",
+      "JNNBv8g-SVk",
+      "Distinguish a teacher-directed approach from guided discovery and choose a goal for each.",
+      14
+    ],
+    "onenote-z5QHZxRuydo": [
+      "Importance of Physical Education",
+      "Jeff Knox",
+      "z5QHZxRuydo",
+      "Identify a purpose of PE and describe how a lesson could make that purpose observable.",
+      90
+    ],
+    "onenote-V5-YtzjO444": [
+      "Introduction to Teaching Games for Understanding",
+      "Jeff Knox",
+      "V5-YtzjO444",
+      "Identify the tactical problem and explain the role of questioning before replay.",
+      107
+    ],
+    "onenote-GgNDtasvDyI": [
+      "Risk Management in Health and Physical Education",
+      "Calvin Turnbull",
+      "GgNDtasvDyI",
+      "Identify a foreseeable PE hazard and a preventive action. Use current school procedures for emergency decisions.",
+      16
+    ],
+    "onenote-azuBmRnRYpo": [
+      "Why Is Physical Education a Student’s Most Important Subject?",
+      "TEDx Talks",
+      "azuBmRnRYpo",
+      "Identify the speaker’s argument for PE and connect it to one measurable student learning outcome.",
+      812
+    ],
+    "onenote-Yk_ryY_zC0k": [
+      "Assessment For Learning In Physical Education | The #PhysEd Show",
+      "Joey Feith",
+      "Yk_ryY_zC0k",
+      "Compare assessment for learning and assessment of learning using one example from PE.",
+      1016
+    ],
+    "onenote-8yiZlXZ9rd4": [
+      "Teaching Games for Understanding - Lesson Demonstration",
+      "Joey Feith",
+      "8yiZlXZ9rd4",
+      "Identify when play pauses, what the teacher asks, and what to observe on the replay.",
+      59
+    ],
+    "onenote-AfozZ3fgnhY": [
+      "Physical Education Student Learning Targets | The #PhysEd Show",
+      "Joey Feith",
+      "AfozZ3fgnhY",
+      "Turn a student-facing learning target into an observable check for understanding.",
+      90
+    ],
+    "onenote-IBVuZqGhDs0": [
+      "How To Layer Physical Education Games",
+      "Joey Feith",
+      "IBVuZqGhDs0",
+      "Identify one added game constraint and explain how you would decide whether students are ready for it.",
+      3
+    ],
+    "onenote-XVY55JeInhk": [
+      "Curriculum Considerations in Secondary PE",
+      "Jeff Knox",
+      "XVY55JeInhk",
+      "Identify how readiness, outcomes, and school resources influence a secondary curriculum decision.",
+      21
+    ],
+    "onenote-CeroKHbVae4": [
+      "Adaptations for Individuals with Special Needs",
+      "Jeff Knox",
+      "CeroKHbVae4",
+      "Distinguish an access support from an adjustment that changes the intended assessment target.",
+      0
+    ],
+    "onenote-syb13Rec56Y": [
+      "Principles of Games Teaching and Learning",
+      "Jeff Knox",
+      "syb13Rec56Y",
+      "Identify the learning problem before selecting a game rule, cue, or practice task.",
+      0
     ]
   },
   "mock": [

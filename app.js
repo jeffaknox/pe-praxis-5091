@@ -145,10 +145,10 @@ function study() {
       html(category.short) + '</option>').join("") + '</select></label></div><div id="topic-results" aria-live="polite">' + topicRows() + '</div>';
 }
 function videoEntry(key) {
-  const [title, creator, id, prompt] = videos[key];
-  return '<div class="video"><h3>' + html(title) + '</h3><p class="meta">' + html(creator) + '</p><p>' + html(prompt) +
+  const [title, creator, id, prompt, start] = videos[key];
+  return '<div class="video"><h3>' + html(title) + '</h3>' + (creator ? '<p class="meta">' + html(creator) + '</p>' : '') + '<p>' + html(prompt) +
     '</p><details data-video="' + html(key) + '"><summary>Play video</summary><div class="video-player"></div></details>' +
-    link("https://www.youtube.com/watch?v=" + id, "Open on YouTube") + '</div>';
+    link("https://www.youtube.com/watch?v=" + id + (start ? "&t=" + start + "s" : ""), "Open on YouTube") + '</div>';
 }
 function completeButton(topic) {
   const done = Boolean(saved.plan[topic.id]?.done);
@@ -224,6 +224,8 @@ function conceptPage(concept) {
     concept.context.map(p => '<p>' + html(p) + '</p>').join("") + '</section>' +
     '<section class="subsection"><h2>Watch and apply</h2>' +
     concept.videoIds.map(videoEntry).join("") + '</section>' +
+    (concept.supplements?.length ? '<section class="subsection"><h2>Applied lessons</h2><div class="grid">' +
+      concept.supplements.map(id => topicCard(topicById.get(id))).join("") + '</div></section>' : '') +
     (["3.B.8", "4.C.1", "4.C.2"].includes(concept.codes) ?
       '<aside><h2>Assistive technology practice</h2><p>Compare supports from least to most effective for two different student needs.</p><div class="actions">' +
       button("Try the ranking exercises", "assistive-technology", true) + '</div></aside>' : '') +
@@ -581,10 +583,10 @@ main.addEventListener("toggle", event => {
   if (!details.open || !details.dataset.video) return;
   const holder = details.querySelector(".video-player");
   if (holder.firstChild) return;
-  const [title, , id] = videos[details.dataset.video];
+  const [title, , id, , start] = videos[details.dataset.video];
   const iframe = document.createElement("iframe");
   iframe.title = title;
-  iframe.src = "https://www.youtube-nocookie.com/embed/" + id;
+  iframe.src = "https://www.youtube-nocookie.com/embed/" + id + (start ? "?start=" + start : "");
   iframe.allowFullscreen = true;
   iframe.referrerPolicy = "strict-origin-when-cross-origin";
   holder.append(iframe);
