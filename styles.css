@@ -132,3 +132,11 @@ button:disabled {opacity:.5;cursor:default}
 .ranking-option {justify-content:space-between;flex-wrap:wrap}
 .ranking-option > span {flex:1 1 15rem}
 .ranking-option > select {flex:0 1 13rem}
+nav .sa-nav {display:inline-flex;align-items:center;padding:.18rem .3rem}
+.sa-mark {display:inline-grid;place-items:center;flex:none;width:2.45rem;height:2.45rem;border-radius:48% 52% 54% 46%;background:#ffdfdb;color:#5d2840;border:1px solid #e7adaf;font-weight:850;line-height:1;letter-spacing:.03em;transform:rotate(-7deg);box-shadow:2px 2px 0 #e6b6cc}
+nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#ffd0d8;transform:rotate(0deg)}
+.sa-intro {display:flex;gap:1.25rem;align-items:center}
+.sa-intro .sa-mark {width:4.25rem;height:4.25rem;font-size:1.45rem}
+.sa-intro p,.sa-feature p,.sa-topics h2 {margin-top:.55rem}
+.sa-topics .grid {margin-top:.85rem}
+.sa-feature {border-left:4px solid #ad6482}

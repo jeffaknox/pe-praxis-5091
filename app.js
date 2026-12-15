@@ -86,6 +86,42 @@ function topicCard(topic) {
     '</h3><p class="meta">ETS ' + html(topic.codes) +
     (saved.plan[topic.id]?.done ? ' · <span class="completed">Complete</span>' : '') + '</p></a>';
 }
+const saTopics = [
+  ["Planning, Instruction, and Student Assessment", [
+    ["Sequencing activities from simple to complex", "3.A.2", "Change one task demand at a time, then check for consistent performance before increasing complexity."],
+    ["Teaching progressions and skill development", "3.A.2", "Move from a predictable drill to practice that requires a decision. Return to an earlier step if the new demand causes the skill to break down."],
+    ["Formative vs. summative assessments", "3.B.4", "Ask how the teacher uses the evidence. An observation can guide the next lesson or document achievement at the end of a unit."],
+    ["Peer assessment and self-assessment", "3.B.7", "Teach one observable criterion, model how to use it, and give students time to apply the feedback."],
+    ["SHAPE America and Tennessee standards", "3.A.5", "Connect the applicable grade-band standard to a measurable objective and evidence of learning."],
+    ["Effective instructional feedback", "3.A.3", "Name an observed feature, give one actionable cue, and check what changes on the retry."],
+    ["Lesson and unit planning", "3.A.7", "Choose the final evidence first, work backward to prerequisites, and check progress along the way."],
+  ]],
+  ["Collaboration, Reflection, and Technology", [
+    ["Parent and community communication", "4.A.3", "Use private channels for individual progress. Share specific observations and invite input about access and participation."],
+    ["Integrating other subjects into PE", "4.A.2", "Keep both learning goals visible. For example, graph running splits in math and use the pattern to revise pacing in PE."],
+    ["Professional development", "4.B.2", "Choose professional learning for a specific teaching question, try a change, and check its effect."],
+    ["Reflective teaching practices", "4.B.1", "Ask a focused question, gather evidence, revise the lesson, and compare results under similar conditions."],
+    ["Using student assessment results to improve instruction", "3.B.6", "Use the pattern to decide whether to reteach the class, adjust practice for a few students, or advance the task."],
+    ["Technology for teaching and assessment", "4.C.1", "Choose a tool that helps teach or assess the intended skill. A step count cannot tell you whether a student lands with control."],
+    ["Technology for communication and record keeping", "4.C.2", "Use school-approved tools and share individual results privately, with evidence and a next step."],
+    ["Promoting physical activity outside school", "4.A.4", "Help students find enjoyable and feasible activity options, then address barriers such as cost or transportation."],
+  ]],
+];
+
+function saPage() {
+  return '<div class="narrow"><section class="lesson sa-intro"><span class="sa-mark" aria-hidden="true">SA</span>' +
+    '<div><h1>SA Study Guide</h1><p>Start with the two focus areas below. Each topic links to the full reading, videos, and end-of-page quiz.</p></div></section>' +
+    '<section class="panel subsection sa-feature"><h2>Start here: Assistive technology ranking</h2>' +
+    '<p>Practice ranking supports from least to most effective. Identify the learning goal and the barrier first, then compare how well each choice supports safe, independent participation.</p>' +
+    '<div class="actions">' + button("Try the ranking exercises", "assistive-technology", true) + '</div></section>' +
+    saTopics.map(([section, items]) => '<section class="subsection sa-topics"><h2>' + html(section) + '</h2><div class="grid">' +
+      items.map(([label, code, summary]) => {
+        const concept = concepts.find(concept => concept.codes === code);
+        return '<a class="card topic" href="#' + topicRoute(concept) + '"><span class="kicker">ETS ' + html(code) +
+          '</span><h3>' + html(label) + '</h3><p>' + html(summary) + '</p></a>';
+      }).join("") + '</div></section>').join("") + '</div>';
+}
+
 function topicRows() {
   const query = search.trim().toLowerCase();
   const matches = concepts.filter(concept => (!selectedCategory || concept.category === selectedCategory) &&
@@ -452,7 +488,7 @@ function render() {
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { home, study, practice, plan, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
+  const pages = { home, study, practice, plan, sa: saPage, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
   main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
