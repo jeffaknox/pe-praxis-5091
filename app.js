@@ -119,6 +119,55 @@ function completeButton(topic) {
   return '<button class="button" type="button" data-complete="' + topic.id + '" aria-pressed="' + done + '">' +
     (done ? "Marked complete" : "Mark complete") + '</button>';
 }
+const rankings = [
+  {
+    title: "Follow a stop signal independently",
+    scenario: "A student who is deaf or hard of hearing misses the whistle in a busy gym. The goal is for the student to stop safely and independently anywhere in the activity area. A stationary signal can be missed when the student turns away. In a trial and with the student's input, a school-approved vibrating receiver worked reliably throughout the gym. Rank the options for this goal.",
+    choices: [
+      ["Repeat the whistle louder.", "Still relies on a sound the student misses."],
+      ["Pair the whistle with one stationary visual card.", "Adds visual access when the card is in view, but turning away can block the cue."],
+      ["Use the agreed vibrating receiver with the shared class signal and rehearse the routine.", "The trial shows that the cue reaches the student across the activity area and supports independent action."],
+    ],
+  },
+  {
+    title: "Track a rolling ball during a partner drill",
+    scenario: "A student with low vision is learning to track and receive a rolling ball. In the quiet practice lane, the student followed an audible ball through the full roll. High-contrast tape helped locate the lane but did not reveal the moving ball. Rank the options for independent tracking during the roll.",
+    choices: [
+      ["Use a regular ball and tell the student to watch more closely.", "The ball is still difficult to track, and the instruction does not add accessible information."],
+      ["Mark the lane with high-contrast tape and keep the regular ball.", "The lane is easier to locate, but the moving ball is still difficult to track."],
+      ["Use the audible ball in the quiet lane and verify controlled receiving.", "The audible ball provides continuous information about the moving object under the observed conditions."],
+    ],
+  },
+];
+
+function rankingPage() {
+  return '<div class="narrow"><a class="breadcrumb" href="#study/4">Collaboration &amp; technology</a>' +
+    '<article class="lesson"><span class="kicker">ETS IV.C · Assistive technology</span><h1>Rank the supports</h1>' +
+    '<p class="subsection">Rank the options from least to most effective for the stated goal. First identify the barrier, then check which option removes it while preserving the learning target. Use evidence about the student and the setting. There is no universal low-tech-to-high-tech order.</p>' +
+    rankings.map((item, index) => '<section class="subsection concept-check"><h2>' + html(item.title) + '</h2><p>' +
+      html(item.scenario) + '</p><form data-ranking="' + index + '">' +
+      shuffled([0, 1, 2]).map(choice => '<label class="choice ranking-option"><span>' + html(item.choices[choice][0]) +
+        '</span><select name="rank-' + choice + '" required aria-label="Rank: ' + html(item.choices[choice][0]) +
+        '"><option value="">Choose rank</option><option value="0">1 — Least effective</option><option value="1">2 — Partly effective</option><option value="2">3 — Most effective</option></select></label>').join("") +
+      '<button class="button primary" type="submit">Check my ranking</button><div data-ranking-feedback aria-live="polite"></div></form></section>').join("") +
+    '<div class="actions">' + button("Read the technology lesson", "concept/concept-4-c-1") +
+    button("Read about inclusive assessment", "concept/concept-3-b-8") + '</div></article></div>';
+}
+
+function scoreRanking(form) {
+  const item = rankings[Number(form.dataset.ranking)];
+  const ranks = item.choices.map((_, index) => Number(form.elements.namedItem("rank-" + index).value));
+  const feedback = form.querySelector("[data-ranking-feedback]");
+  if (new Set(ranks).size !== item.choices.length) {
+    feedback.innerHTML = '<p class="feedback">Use each rank once before checking your answer.</p>';
+    return;
+  }
+  const correct = ranks.every((rank, index) => rank === index);
+  feedback.innerHTML = '<div class="feedback"><strong>' + (correct ? 'Correct ranking.' : 'Review the ranking below.') +
+    '</strong><ol class="refs">' + item.choices.map(([option, reason]) =>
+      '<li><strong>' + html(option) + '</strong> ' + html(reason) + '</li>').join("") + '</ol></div>';
+}
+
 function conceptPage(concept) {
   if (!concept) return notFound();
   const category = categories[concept.category - 1];
@@ -139,6 +188,9 @@ function conceptPage(concept) {
     concept.context.map(p => '<p>' + html(p) + '</p>').join("") + '</section>' +
     '<section class="subsection"><h2>Watch and apply</h2>' +
     concept.videoIds.map(videoEntry).join("") + '</section>' +
+    (["3.B.8", "4.C.1", "4.C.2"].includes(concept.codes) ?
+      '<aside><h2>Assistive technology practice</h2><p>Compare supports from least to most effective for two different student needs.</p><div class="actions">' +
+      button("Try the ranking exercises", "assistive-technology", true) + '</div></aside>' : '') +
     (concept.prompts.length ? '<section class="subsection"><h2>Workbook discussion prompts</h2><ul class="refs">' +
       concept.prompts.map(prompt => '<li>' + html(prompt) + '</li>').join("") + '</ul></section>' : '') +
     '<details class="subsection extra-reading"><summary>Sources and related applied lessons</summary><ul class="refs">' +
@@ -211,6 +263,8 @@ function practice() {
     practiceCard("Timed practice", "40 questions in 40 minutes. Check answers and explanations at the end.", "timed") +
     practiceCard("Mixed review", "16 questions with feedback after each response.", "mixed") +
     practiceCard("Missed questions", saved.missed.length + " questions in your review queue. Correct answers clear questions from the queue.", "missed", !saved.missed.length) +
+    '<section class="card practice-card"><h2>Assistive technology ranking</h2><p>Compare supports from least to most effective for two PE scenarios, then see the rationale for each choice.</p><div class="actions">' +
+    button("Try the ranking exercises", "assistive-technology") + '</div></section>' +
     '</div><section class="subsection"><h2>Practice by category</h2><div class="actions">' +
     categories.map(category => startButton(category.short, "category:" + category.id)).join("") + '</div></section>';
 }
@@ -392,13 +446,13 @@ function render() {
   clearInterval(clock);
   const route = location.hash.slice(1) || "home";
   const [page, id] = route.split("/");
-  const navPage = ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results"].includes(page) ? "practice" : page;
+  const navPage = ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { home, study, practice, plan, sources: sourcesPage, quiz: quizPage, results: resultPage };
+  const pages = { home, study, practice, plan, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
   main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
@@ -463,6 +517,11 @@ main.addEventListener("click", event => {
   }
 });
 main.addEventListener("submit", event => {
+  if (event.target.dataset.ranking !== undefined) {
+    event.preventDefault();
+    scoreRanking(event.target);
+    return;
+  }
   if (event.target.id === "concept-check") {
     event.preventDefault();
     scoreConcept(event.target);

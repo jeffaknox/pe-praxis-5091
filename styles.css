@@ -128,3 +128,7 @@ button:disabled {opacity:.5;cursor:default}
 .concept-check {margin-top:1.8rem;padding-top:1.25rem;border-top:2px solid var(--rule)}
 .concept-check fieldset {margin:1rem 0;padding:.55rem .85rem;border:1px solid var(--rule);border-radius:.6rem;min-width:0}
 .concept-check legend {font-weight:750;padding:0 .35rem}
+
+.ranking-option {justify-content:space-between;flex-wrap:wrap}
+.ranking-option > span {flex:1 1 15rem}
+.ranking-option > select {flex:0 1 13rem}

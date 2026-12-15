@@ -4266,6 +4266,14 @@ window.PraxisCurriculum = {
         [
           "Plan a bridge and a check",
           "Practice a predictable pass, then receive on a slow move to marked space, then add a defender walking in one area. Observe whether learners adjust their position and maintain the target cue. Return to an earlier task when one constraint blocks learning and then reintroduce it gradually."
+        ],
+        [
+          "Sequence by demands, not by grade or calendar",
+          "Start with the least demanding version that still contains the target skill. To teach an overhand throw, use a large close target and a stationary stance before increasing distance, shrinking the target, introducing a moving receiver, or adding a tactical decision. Change one demand at a time so you can identify why performance changed. A larger or slower ball and a closer target can let a student practice the same movement pattern at a suitable entry level."
+        ],
+        [
+          "Use quality and transfer as progression checks",
+          "In volleyball, a learner may pass consistently from a predictable self-toss but lose the platform against a moving ball. Progress through a predictable partner toss, varied toss locations, a pass after moving to a marked spot, and a small game requiring a choice. Observe both cue quality and successful outcomes. If movement breaks down when speed increases, lower speed while retaining the same task and check again. Skilled learners can progress sooner; a shared progression need not mean every student is on the same step."
         ]
       ],
       "questions": [
@@ -4333,6 +4341,14 @@ window.PraxisCurriculum = {
         [
           "Check for learning",
           "Ask the learner to perform another attempt. Look for a change in the target feature as well as the outcome. Give another opportunity later or under a changed condition before assuming learning has persisted or transferred."
+        ],
+        [
+          "Decide what the learner needs from feedback",
+          "If a pass goes left, knowledge of results describes where it went; knowledge of performance identifies the platform angle that contributed. General praise may encourage, but actionable feedback identifies the cue and a next attempt. Use a short cue such as “angle the platform toward the target,” then observe the retry. Compare change across attempts, not on the first success alone."
+        ],
+        [
+          "Adjust timing and frequency",
+          "Stop an unsafe attempt immediately. During safe skill practice, a beginner may need a quick cue and another repetition. A more experienced learner can first compare their own sensation or result with the criterion. Gradually reduce unnecessary prompts so performance does not depend on a teacher cue. If many students misunderstand the same feature, a short re-demonstration may address the cause more efficiently than repeated individual corrections."
         ]
       ],
       "questions": [
@@ -4481,6 +4497,14 @@ window.PraxisCurriculum = {
         [
           "Apply a selection check",
           "For an invasion unit in a small gym, a full game may create unsafe traffic and few decisions for some students. A small-sided version with a safe boundary can teach the same tactical concept. Observe opportunities and role participation before concluding the modification worked."
+        ],
+        [
+          "Know the national framework and the state expectation",
+          "The 2024 SHAPE America standards organize PE learning around motor skills, application of movement and fitness knowledge, social skills through movement, and personal skills and meaningful engagement in activity. Use the grade-span indicators to see what these outcomes look like at different levels. Tennessee publishes its own K–5, 6–8, and 9–12 standards. In a Tennessee plan, identify the applicable state standard and indicator, then use SHAPE’s framework and guidance to inform the learning sequence."
+        ],
+        [
+          "Work from the standard to evidence",
+          "For a grade-band indicator about applying tactics, a passing relay may develop technique, but it does not by itself show that a learner selected a useful option against opposition. Build a small-sided situation that creates an authentic choice and an observation check for it. Separate the broad standard, what students will do in today’s lesson, and how you will know they can do it."
         ]
       ],
       "questions": [
@@ -4628,6 +4652,14 @@ window.PraxisCurriculum = {
         [
           "Use one unit example",
           "A middle school unit progresses from controlled passing to support in a two-versus-one task, then to an open passing lane under slightly increased pressure. The final check observes each learner’s support decisions. A separate cue check helps distinguish tactical success from physical execution."
+        ],
+        [
+          "Use backward design across the unit",
+          "First identify the standard and the final learning task. Next decide what evidence each student must provide. Only then select lessons and activities. For a soccer unit, the final task might ask each learner to find an open passing lane in three of four opportunities during a small-sided game. A beginning lesson assesses spacing, a middle lesson builds two-versus-one decisions, and a later lesson checks application against more realistic pressure."
+        ],
+        [
+          "Plan one day inside the sequence",
+          "Write a behavior, condition, and criterion for that day. Design a brief entry check, a model with one or two cues, a sequence of practice conditions, and a check before students leave. For the two-versus-one lesson, if students can identify a lane on a diagram but do not move into it, reduce defender pressure and observe again. Use that evidence to decide whether the next lesson should increase complexity or revisit the decision."
         ]
       ],
       "questions": [
@@ -5194,6 +5226,14 @@ window.PraxisCurriculum = {
         [
           "Select a useful design",
           "An analytic rubric separates features such as form, control, and selection. A holistic rubric summarizes an integrated performance. If the teacher needs to identify a next cue, an analytic record is often more actionable. If the goal is tactical choice, use a setting where a decision is actually required."
+        ],
+        [
+          "Classify by use of evidence",
+          "A teacher has students perform five rope jumps and notes landing control. Used immediately to adjust partners’ practice levels, the observation is formative. Used at the end of a sequence to report achievement, the same observation is summative. A recorded quiz score can still be used formatively if it informs reteaching; a checklist is not automatically formative. Ask what decision the teacher makes with the result and when."
+        ],
+        [
+          "Distinguish purpose from format",
+          "Rubrics, written responses, demonstrations, and fitness protocols describe ways to gather evidence. Criterion-referenced and norm-referenced describe the basis of comparison. Authentic tasks describe how closely the task resembles meaningful use. These labels can overlap: an authentic game observation can be formative and criterion-referenced when evidence is compared to a clear standard and used to improve practice."
         ]
       ],
       "questions": [
@@ -5332,6 +5372,14 @@ window.PraxisCurriculum = {
         [
           "Recheck the change",
           "Collect comparable evidence after revising instruction. Note whether the modification changed the actual outcome or only improved initial participation. Continue, adjust, or withdraw the support based on the pattern. Use findings to revise unit sequence, task difficulty, and the distribution of lesson time."
+        ],
+        [
+          "Use a pattern to select a targeted adjustment",
+          "Suppose 18 of 22 students pass accurately in a predictable drill but only 7 select an open receiver in three-versus-two play. More isolated passes do not directly address the classwide gap. Reduce defensive pressure, pause to compare two receiving lanes, then ask each student to apply the decision in a representative task. Reassess the decision under comparable conditions and record which students need an additional entry point."
+        ],
+        [
+          "Separate class and individual decisions",
+          "If the class meets the objective and a few learners struggle, give those learners a targeted cue, modified constraint, or additional practice while others progress. If an access barrier distorted the evidence, remove it and collect more data before changing the learning target. Communicate individual progress privately using a specific strength and next action. Set a feasible goal from the baseline and schedule when to check it."
         ]
       ],
       "questions": [
@@ -5405,6 +5453,14 @@ window.PraxisCurriculum = {
         [
           "Try an example with two criteria",
           "In a landing task, the observer watches whether the knees flex and whether the performer holds balance for two seconds. The learner first predicts how the landing felt, then compares that prediction with the partner’s count. If they disagree, show a shared example, change where the observer stands, and repeat the same low jump."
+        ],
+        [
+          "Prepare students to observe fairly",
+          "Model a movement and one observable cue, then have students score the same demonstration and explain differences. In pairs, rotate performer and observer. After two attempts, the observer names one observed feature and a useful next action. Keep roles brief so observation supports movement time. A peer score is most useful as learning feedback; a consequential grade requires the teacher to verify its quality and follow course procedures."
+        ],
+        [
+          "Teach a self-assessment routine",
+          "Ask performers to predict what happened, compare with a model or checklist, choose one change, and retry. For a controlled landing, the student can estimate whether they stabilized for two seconds and compare that estimate with an agreed signal or observation. The goal is increasingly accurate self-monitoring and more purposeful practice. Confidence alone is not evidence of the skill."
         ]
       ],
       "questions": [
@@ -5451,7 +5507,8 @@ window.PraxisCurriculum = {
         "idea",
         "sec504",
         "unified",
-        "cast"
+        "cast",
+        "at"
       ],
       "related": [
         "inclusive-assessment-idea-and-section-504",
@@ -5474,6 +5531,10 @@ window.PraxisCurriculum = {
         [
           "Use a real distinction",
           "If the target is tactical reasoning, accepting an oral explanation in place of a written response can preserve the construct. If the target is a distinct overhand pattern and the alternative is pushing the ball, the expected performance changes. Document that difference when reporting progress."
+        ],
+        [
+          "Assistive technology in a PE assessment",
+          "Begin with the construct. For a task assessing movement toward open space, a reliable visual start cue can remove an auditory access barrier while preserving the decision. If the assessment instead measures response to a particular auditory stimulus, altering that stimulus changes what the result represents. Follow the applicable plan and team procedures. Compare options using relevant evidence, such as independent starts, target contacts, successful decisions, and safe participation under the actual lesson conditions."
         ]
       ],
       "questions": [
@@ -5681,6 +5742,10 @@ window.PraxisCurriculum = {
         [
           "Gather and use evidence",
           "Collect an example graph and a short explanation of a movement decision. If students can draw the graph but cannot interpret the pacing pattern, revisit the connection between the slope or split times and the effort choice. Adjust the next task around the gap."
+        ],
+        [
+          "Plan a task that serves both disciplines",
+          "A PE class records pace across four equal segments. In math, students graph the times and identify where the pace changed. Back in PE, they use the graph to justify a revised pacing strategy and try it. Assess graph accuracy separately from the movement decision. The two teachers can coordinate vocabulary, the collection procedure, and timing so each portion makes the other more useful."
         ]
       ],
       "questions": [
@@ -5753,6 +5818,10 @@ window.PraxisCurriculum = {
         [
           "Make the meeting useful",
           "A classroom teacher may notice that a learner responds well to picture cues while the PE teacher finds that verbal instructions get lost in the gym. Share these observations privately and agree to test a diagram at the equipment station. Recheck whether the learner can begin independently before adding another change."
+        ],
+        [
+          "Choose a channel that fits the message",
+          "Use a public newsletter for schedules and optional community activities, and an approved private channel for individual assessment results or supports. Begin individual conversations with a specific strength, an observed need, and a practical next step. Ask families about preferred language, timing, and accessibility. With community partners, clarify supervision, costs, access, schedules, and how success will be measured before announcing an opportunity."
         ]
       ],
       "questions": [
@@ -5824,6 +5893,10 @@ window.PraxisCurriculum = {
         [
           "Compare opportunity and sustained use",
           "A lunchtime walk can create a low-cost option for learners unable to stay after school. Measure uptake separately from return visits: first participation indicates reach; continued visits indicate use over time. Ask students who do not join about barriers, and check whether a different schedule or an accessible route makes participation easier."
+        ],
+        [
+          "Build a bridge to activity beyond school",
+          "Teach students to identify an activity they enjoy, choose a realistic frequency and effort, identify a barrier, and make a backup plan. One learner might walk on a safe route with a family member; another might choose an accessible home routine because there is no transport to after-school sport. Offer several free or low-cost options. Evaluate reach by counting unique participants and checking who faces barriers; total visits alone may mostly reflect students who were already active."
         ]
       ],
       "questions": [
@@ -5896,6 +5969,10 @@ window.PraxisCurriculum = {
         [
           "A worked reflection",
           "The teacher sees high team scores but counts only one or two meaningful touches for several players. She halves group size, keeps the same passing target, and counts each learner’s opportunities again. If touches increase while students retain control, she has evidence for preserving smaller groups; if control deteriorates, she checks space or speed before reaching a conclusion."
+        ],
+        [
+          "Reflect with a question and a comparison",
+          "Ask “Did smaller groups give the four students who rarely touched the ball more meaningful receiving attempts?” Record attempts by student and note pass quality before and after the change. If opportunities increase but quality falls, inspect whether space became too tight. Decide what to retain or revise, then collect comparable evidence again. One enjoyable lesson or a high team score cannot answer a question about individual learning."
         ]
       ],
       "questions": [
@@ -5969,6 +6046,10 @@ window.PraxisCurriculum = {
         [
           "Turn a broad interest into a growth plan",
           "Instead of pursuing “better assessment,” ask whether two teachers score the same landing criterion consistently. Each rates three sample performances, then both explain disagreements and refine one descriptor. They independently rate fresh performances to see whether the calibration improved agreement. Student outcomes and consistent scoring both inform subsequent work."
+        ],
+        [
+          "Choose professional learning with an application plan",
+          "If two teachers score the same skill differently, bring sample performances to a department meeting, score independently, identify an unclear descriptor, revise it, and score fresh examples. If the concern is access, consult an adapted PE specialist and trial a suitable change. Workshops and professional organizations can supply ideas, but evidence from application tells you whether the new practice is helping your students."
         ]
       ],
       "questions": [
@@ -6014,7 +6095,8 @@ window.PraxisCurriculum = {
       "sources": [
         "edtech",
         "cast",
-        "open"
+        "open",
+        "at"
       ],
       "related": [
         "technology-for-feedback-access-and-records",
@@ -6039,6 +6121,14 @@ window.PraxisCurriculum = {
         [
           "A two-minute replay task",
           "In volleyball, a pair records a short pass clip where permitted. The observer checks a single visible cue, such as platform stability. The performer watches once and immediately tries again. If a device is unavailable, a partner uses the same checklist live. Compare the next attempts rather than rewarding the quality of the recording."
+        ],
+        [
+          "Distinguish instructional, assessment, and assistive purposes",
+          "A slow-motion replay can support technique feedback; a digital rubric can collect reliable observations; a vibrating or visual signal may provide access to a cue a learner cannot reliably hear. One device may serve more than one purpose, but describe the specific barrier and outcome before choosing it. Technology that produces a convenient number is useful only if the number measures the intended criterion."
+        ],
+        [
+          "Use a function-first ranking",
+          "Read the stated task and identify the required learning. Then compare whether each option removes the actual barrier, preserves the target, supports safe participation and independence, and can work in the setting. The best option could be a simple adapted object, a visual signal, or an electronic tool. If choices are ranked, the weakest often leaves the barrier in place; a partial solution may help in one situation but not another; the strongest meets the stated goal most fully. Use the ranking practice below to compare two situations with different barriers."
         ]
       ],
       "questions": [
@@ -6084,7 +6174,8 @@ window.PraxisCurriculum = {
       "sources": [
         "edtech",
         "cast",
-        "open"
+        "open",
+        "at"
       ],
       "related": [
         "technology-for-feedback-access-and-records",
@@ -6110,6 +6201,14 @@ window.PraxisCurriculum = {
         [
           "Make a useful recording decision",
           "If the goal is peer observation of a landing cue, a teacher may be able to gather evidence with a short checklist instead of retaining video. When a recording adds useful detail, use authorized storage and limit access. An activity tracker’s count and a movement rubric answer separate questions, so keep them separate in student records."
+        ],
+        [
+          "Use the right information in the right place",
+          "Use a school-approved class announcement to share a unit schedule. Use an approved private channel for individual results, accommodations, or progress. Record the minimum useful data, such as the criterion, date, conditions, and result, and follow school procedures for access, retention, and sharing. If recordings are permitted, check who can view them and whether a short observation checklist would provide equally useful evidence without retaining video."
+        ],
+        [
+          "Check data before making decisions",
+          "A step count might support a question about activity volume, but it cannot establish a stable landing or a sound passing choice. Choose a measure tied to the goal, use comparable conditions, and document missing or inaccessible data instead of recording them as zero performance. Share interpretation and a next step along with the result."
         ]
       ],
       "questions": [
@@ -6257,6 +6356,10 @@ window.PraxisCurriculum = {
     "edtech": [
       "National Educational Technology Plan",
       "https://eric.ed.gov/?id=ED641164"
+    ],
+    "at": [
+      "U.S. Department of Education guidance on assistive technology under IDEA",
+      "https://sites.ed.gov/idea/idea-files/at-guidance/"
     ]
   },
   "videos": {
