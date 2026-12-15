@@ -1,0 +1,8078 @@
+window.PraxisCurriculum = {
+  "lessons": [
+    {
+      "id": "anatomy-and-body-systems",
+      "category": 1,
+      "title": "Anatomy and body systems",
+      "codes": "I.A.1, I.A.5",
+      "sources": [
+        "openstax"
+      ],
+      "videos": [
+        "muscles",
+        "systems"
+      ],
+      "reading": [
+        "Major movements are described relative to a joint. Flexion decreases a joint angle, extension increases it, abduction moves away from the midline, and adduction moves toward it. At the ankle, dorsiflexion brings the top of the foot toward the shin and plantar flexion points the foot away. Movement descriptions depend on the joint and position being analyzed.",
+        "Skeletal muscles generate tension across joints. During the upward part of a biceps curl, elbow flexors shorten under load (concentric). During controlled lowering, they lengthen under load (eccentric). Holding the load still is isometric. The nervous system recruits motor units to produce force and uses sensory information to adjust the movement.",
+        "During aerobic activity, ventilation exchanges gases in the lungs while the circulatory system transports oxygen to working tissue. Cardiac output equals heart rate times stroke volume. Acute responses include increases in ventilation and cardiac output; longer-term aerobic training can improve stroke volume and efficiency at a fixed submaximal workload."
+      ],
+      "questions": [
+        {
+          "prompt": "During controlled lowering in a biceps curl, what are the elbow flexors doing?",
+          "choices": [
+            "Lengthening under tension",
+            "Shortening under tension",
+            "Maintaining a fixed length",
+            "Relaxing completely"
+          ],
+          "explanation": "The flexors brake elbow extension while lengthening. The direction of joint motion alone does not identify the active muscles."
+        },
+        {
+          "prompt": "Which calculation gives cardiac output?",
+          "choices": [
+            "Heart rate × stroke volume",
+            "Heart rate ÷ stroke volume",
+            "Ventilation × tidal volume",
+            "Stroke volume ÷ body mass"
+          ],
+          "explanation": "Cardiac output is the volume pumped per minute, so multiply beats per minute by volume per beat."
+        },
+        {
+          "prompt": "A student holds a wall sit without changing joint angle. What contraction predominates?",
+          "choices": [
+            "Isometric",
+            "Concentric",
+            "Eccentric",
+            "Ballistic"
+          ],
+          "explanation": "Muscle tension is produced while the position stays essentially fixed."
+        },
+        {
+          "prompt": "What is responsible for carrying oxygen from the lungs to working muscles?",
+          "choices": [
+            "Circulatory system",
+            "Skeletal system",
+            "Nervous system",
+            "Integumentary system"
+          ],
+          "explanation": "Ventilation brings air to the lungs, and blood circulation transports oxygen to tissues."
+        },
+        {
+          "prompt": "Which term describes moving an arm laterally away from the trunk?",
+          "choices": [
+            "Abduction",
+            "Adduction",
+            "Extension",
+            "Pronation"
+          ],
+          "explanation": "Abduction moves a segment away from the body’s midline."
+        }
+      ],
+      "scenario": "Watch a student land from a low jump. The knees and hips flex as the student decelerates. Ask which muscles control the motion and how a quiet landing changes the time over which force is applied."
+    },
+    {
+      "id": "biomechanics-and-kinesiology",
+      "category": 1,
+      "title": "Biomechanics and kinesiology",
+      "codes": "I.A.1–2",
+      "sources": [
+        "biomech"
+      ],
+      "videos": [],
+      "reading": [
+        "A stable position generally has a wider base of support and a lower center of mass, with the line of gravity within the base. In movement, stability and mobility are traded off. A player deliberately shifts weight outside the current base to initiate a step.",
+        "Torque depends on force and the perpendicular moment arm. Holding a load farther from the joint generally increases the torque the muscles must counter. In a throw, a coordinated step and trunk rotation help transfer momentum to the arm and hand. The segments need to contribute in a coordinated sequence.",
+        "Impulse is force multiplied by time when using average force. To achieve the same change in momentum, extending the stopping time reduces average force. This explains cues such as bending at the hips and knees on landing or giving with the hands during a catch."
+      ],
+      "questions": [
+        {
+          "prompt": "Why does giving with the hands make catching easier?",
+          "choices": [
+            "It increases stopping time and reduces average force",
+            "It increases momentum at the end of the catch",
+            "It removes the need to track the ball",
+            "It makes the ball heavier during contact"
+          ],
+          "explanation": "The ball is brought to a stop in both cases. Increasing stopping time reduces the average force required."
+        },
+        {
+          "prompt": "Which stance improves stationary stability?",
+          "choices": [
+            "Feet wider apart with knees slightly flexed",
+            "Feet together while rising onto the toes",
+            "Standing on one foot with the knee locked",
+            "Leaning beyond the base with feet together"
+          ],
+          "explanation": "A wider base and lower center of mass generally improve stability."
+        },
+        {
+          "prompt": "Holding the same ball farther from the shoulder changes what first?",
+          "choices": [
+            "The external moment arm and shoulder torque",
+            "The mass of the ball",
+            "The gravitational acceleration on the ball",
+            "The student’s body mass"
+          ],
+          "explanation": "The longer perpendicular moment arm increases external torque."
+        },
+        {
+          "prompt": "A student throws using only the forearm. Which cue best applies force summation?",
+          "choices": [
+            "Step and rotate before releasing",
+            "Lock the hips and shoulders",
+            "Hold the breath through the throw",
+            "Release before stepping"
+          ],
+          "explanation": "Coordinating contributions from larger segments can improve transfer to the arm and ball."
+        },
+        {
+          "prompt": "In a jump, the floor’s upward force on the student illustrates what?",
+          "choices": [
+            "An interaction pair with the student’s downward force on the floor",
+            "The absence of external force",
+            "A force acting only after liftoff",
+            "Gravity reversing direction"
+          ],
+          "explanation": "Newton’s third-law forces act on different bodies. The student pushes down and the floor pushes up."
+        }
+      ],
+      "scenario": "Compare catching a ball with stiff arms and catching while bringing it toward the body. Ask candidates to explain the same change in momentum over different stopping times."
+    },
+    {
+      "id": "exercise-physiology-and-fitness",
+      "category": 1,
+      "title": "Exercise physiology and fitness",
+      "codes": "I.A.4",
+      "sources": [
+        "hhs",
+        "openstax"
+      ],
+      "videos": [],
+      "reading": [
+        "Health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition. Skill-related components include agility, balance, coordination, power, reaction time, and speed. A task can involve several qualities, so identify what the design primarily measures.",
+        "FITT describes frequency, intensity, time, and type. Overload means a stimulus beyond habitual demand. Progression is the gradual adjustment of that demand, specificity connects the stimulus to the target adaptation, and reversibility describes losses after training is reduced or stopped. Recovery supports adaptation.",
+        "Energy systems overlap. Immediate high-power efforts rely heavily on phosphagen availability. Intense efforts lasting longer place more demand on anaerobic glycolysis, while sustained moderate work relies more on oxidative metabolism. Carbohydrate and fat contribute in proportions that vary with intensity and duration. Adequate food and hydration support participation and recovery."
+      ],
+      "questions": [
+        {
+          "prompt": "A five-second maximal sprint relies most immediately on which system?",
+          "choices": [
+            "ATP–phosphocreatine",
+            "Aerobic fat oxidation alone",
+            "Protein metabolism alone",
+            "No metabolic pathway"
+          ],
+          "explanation": "The phosphagen system provides rapid ATP for brief, high-power efforts."
+        },
+        {
+          "prompt": "A student adds five minutes to the same activity at the same effort. Which FITT variable changed?",
+          "choices": [
+            "Time",
+            "Type",
+            "Intensity",
+            "Frequency"
+          ],
+          "explanation": "The duration changed while mode, effort, and session frequency were held constant."
+        },
+        {
+          "prompt": "Which task most directly measures muscular endurance?",
+          "choices": [
+            "Repeated curl-ups at a controlled cadence",
+            "One maximal lift",
+            "A timed reaction to a light",
+            "A sit-and-reach"
+          ],
+          "explanation": "Muscular endurance concerns repeated or sustained force production."
+        },
+        {
+          "prompt": "A student practices quick changes in direction in response to a defender. Which skill-related component is central?",
+          "choices": [
+            "Agility",
+            "Flexibility",
+            "Body composition",
+            "Cardiorespiratory endurance"
+          ],
+          "explanation": "Agility includes changing direction or speed effectively in response to demands."
+        },
+        {
+          "prompt": "A novice increases workload gradually over several weeks. What principle does this illustrate?",
+          "choices": [
+            "Progression",
+            "Reversibility",
+            "Random practice",
+            "Norm referencing"
+          ],
+          "explanation": "Progression describes a gradual increase or adjustment of training demand."
+        }
+      ],
+      "scenario": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion."
+    },
+    {
+      "id": "movement-concepts-and-fundamental-skills",
+      "category": 1,
+      "title": "Movement concepts and fundamental skills",
+      "codes": "I.A.3, I.B.1",
+      "sources": [
+        "fms",
+        "open"
+      ],
+      "videos": [],
+      "reading": [
+        "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
+        "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts.",
+        "Teach an identifiable cue and offer several opportunities to use it. Progress from a predictable setting to changing conditions: toss to self, catch a partner’s predictable toss, then receive a pass while moving. Make success criteria clear before raising complexity."
+      ],
+      "questions": [
+        {
+          "prompt": "Which instruction changes the pathway?",
+          "choices": [
+            "Move in a zigzag",
+            "Move with lighter force",
+            "Move with a partner",
+            "Move more slowly"
+          ],
+          "explanation": "A zigzag is a spatial pathway. Force and speed belong to effort."
+        },
+        {
+          "prompt": "Which is an object-control skill?",
+          "choices": [
+            "Striking a ball",
+            "Skipping",
+            "Twisting in place",
+            "Holding a one-foot balance"
+          ],
+          "explanation": "Striking sends or redirects an object; the other examples primarily involve locomotion or stability."
+        },
+        {
+          "prompt": "What is a developmentally sensible step after a successful self-toss catch?",
+          "choices": [
+            "Catch a predictable partner toss",
+            "Catch under immediate defensive pressure",
+            "Take a written test on catching rules",
+            "Increase every task demand at once"
+          ],
+          "explanation": "A partner toss adds one manageable challenge while preserving predictable timing."
+        },
+        {
+          "prompt": "Moving forward and then changing from low to high varies which category?",
+          "choices": [
+            "Space",
+            "Effort only",
+            "Relationships only",
+            "Fitness intensity only"
+          ],
+          "explanation": "Direction and level are both spatial concepts."
+        },
+        {
+          "prompt": "Which example most clearly demonstrates stability?",
+          "choices": [
+            "Holding a controlled one-foot balance",
+            "Running a shuttle",
+            "Kicking a stationary ball",
+            "Throwing at a target"
+          ],
+          "explanation": "The central demand is controlling body position over the base of support."
+        }
+      ],
+      "scenario": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant."
+    },
+    {
+      "id": "motor-learning-practice-and-perception",
+      "category": 1,
+      "title": "Motor learning, practice, and perception",
+      "codes": "I.A.1, I.B.1–4",
+      "sources": [
+        "open",
+        "motor"
+      ],
+      "videos": [],
+      "reading": [
+        "In the cognitive stage, a learner is figuring out the task and benefits from simple cues and a clear model. In the associative stage, the learner refines timing and consistency. In the autonomous stage, basic execution takes less conscious attention and the learner can devote more attention to strategy and changing conditions.",
+        "Blocked practice repeats one variation predictably. Varied or interleaved practice changes the order or conditions and can help transfer after learners understand the task. Immediate practice performance may differ from later retention. Test retention after a delay or transfer by changing conditions.",
+        "Feedback about results describes the outcome, such as where the ball landed. Feedback about performance describes the movement itself. Learners also gain intrinsic feedback from sensory information. Vision, body position sense, and anticipation help a learner judge object movement and prepare an action."
+      ],
+      "questions": [
+        {
+          "prompt": "“Your throw landed just left of the target” is what kind of feedback?",
+          "choices": [
+            "Knowledge of results",
+            "Knowledge of performance",
+            "An intrinsic sensation",
+            "A normative score"
+          ],
+          "explanation": "It describes where the throw ended. A cue about the step or release would describe performance."
+        },
+        {
+          "prompt": "Which check best measures retention?",
+          "choices": [
+            "Repeat the task a week later without extra practice immediately beforehand",
+            "Score only the final repetition of teaching",
+            "Count total repetitions during practice",
+            "Ask students if they enjoyed the activity"
+          ],
+          "explanation": "Retention is performance over time after practice has ended."
+        },
+        {
+          "prompt": "Which task most clearly measures transfer?",
+          "choices": [
+            "Apply a practiced pass in a changed game situation",
+            "Repeat the same pass from the same spot immediately",
+            "Recall the teacher’s name",
+            "Rate confidence with no performance"
+          ],
+          "explanation": "Transfer is applying the skill in a different context."
+        },
+        {
+          "prompt": "Which instruction fits a beginning learner best?",
+          "choices": [
+            "Model the skill and offer one key cue",
+            "Give several detailed corrections immediately",
+            "Begin with a complex full-sided game",
+            "Skip explanation and assess competition outcomes"
+          ],
+          "explanation": "A clear model and one cue help a novice build an initial movement representation."
+        },
+        {
+          "prompt": "Watching the flight of a ball to predict its arrival draws primarily on what?",
+          "choices": [
+            "Perception and anticipation",
+            "Body composition",
+            "Norm-referenced grading",
+            "Reversibility"
+          ],
+          "explanation": "Perceptual information helps the learner time the action."
+        }
+      ],
+      "scenario": "A learner catches well with a partner at a fixed distance. Next vary the toss height or distance and check later whether the skill still holds in a simple game."
+    },
+    {
+      "id": "development-readiness-and-the-three-domains",
+      "category": 1,
+      "title": "Development, readiness, and the three domains",
+      "codes": "I.B.1–6",
+      "sources": [
+        "shape",
+        "unified"
+      ],
+      "videos": [],
+      "reading": [
+        "Development reflects the interaction of the learner, task, and environment. Age is a starting point for planning, but experience, maturation, sensory access, confidence, and prior practice differ. Observe individuals before grouping or increasing challenge.",
+        "Psychomotor outcomes concern what students physically perform. Cognitive outcomes concern what students understand or decide. Affective outcomes concern attitudes, values, and personal or social behavior. A single PE lesson can address several domains while each assessment targets a specific observable outcome.",
+        "Use task changes that preserve the goal. A larger or slower ball can help students track and catch while keeping the same catching objective. Offer a range of entry points and consult the student, family, and appropriate support staff when planning individualized access. Draw examples from varied cultural and community movement experiences without making assumptions about individual students."
+      ],
+      "questions": [
+        {
+          "prompt": "Which evidence best matches a cognitive objective about choosing a pass?",
+          "choices": [
+            "A student explains the safer passing option in a game diagram",
+            "A student completes ten passes",
+            "A student wears athletic shoes",
+            "A partner says the student was enthusiastic"
+          ],
+          "explanation": "The explanation reveals tactical understanding directly."
+        },
+        {
+          "prompt": "Which assessment fits an affective objective about responsible partnering?",
+          "choices": [
+            "An observation checklist for respectful feedback and turn taking",
+            "A timed sprint",
+            "A sit-and-reach score",
+            "A diagram labeling muscles"
+          ],
+          "explanation": "The checklist gathers evidence of the social behavior named in the objective."
+        },
+        {
+          "prompt": "A student tracks a large foam ball but struggles with a small fast ball. What is a useful first adaptation?",
+          "choices": [
+            "Keep the catching goal and use a slower, larger ball",
+            "Exclude the student from catching tasks",
+            "Require regulation equipment immediately",
+            "Score effort alone without observing catching"
+          ],
+          "explanation": "Changing the task constraint supports access while retaining the learning target."
+        },
+        {
+          "prompt": "Which objective is psychomotor?",
+          "choices": [
+            "Perform a controlled two-foot landing on four of five attempts",
+            "Explain why soft landings reduce average force",
+            "Identify an example of cooperation",
+            "Value fair play"
+          ],
+          "explanation": "The objective requires an observable physical performance."
+        },
+        {
+          "prompt": "Which evidence is strongest for readiness to progress?",
+          "choices": [
+            "Repeated success with the prerequisite under current conditions",
+            "Student age alone",
+            "Grade level alone",
+            "The schedule says the class must move on"
+          ],
+          "explanation": "Direct evidence of prerequisite performance is more informative than age or pacing alone."
+        }
+      ],
+      "scenario": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective)."
+    },
+    {
+      "id": "striking-fielding-and-invasion-games",
+      "category": 1,
+      "title": "Striking, fielding, and invasion games",
+      "codes": "I.A.7",
+      "sources": [
+        "softball",
+        "ifab",
+        "open"
+      ],
+      "videos": [],
+      "reading": [
+        "Softball is a striking-and-fielding game. On a force play, a runner loses the right to remain on a base because a following runner must advance. On a non-force play, a fielder generally must tag the runner while the runner is off base. Teach force decisions with marked bases and low-pressure scenarios before adding live play.",
+        "Soccer is an invasion game. Attackers create width and depth, support the player in possession, and move into open space. Defenders apply pressure and provide cover. Under IFAB rules, offside position alone is insufficient for an offense and is judged at the relevant teammate play or touch, with involvement and exceptions considered.",
+        "Use small-sided games with adjusted space, player numbers, and equipment so more students can practice decisions. Competitive rulebooks are useful reference points. PE rules can be modified to emphasize the skill or tactic being taught."
+      ],
+      "questions": [
+        {
+          "prompt": "On a routine ground ball with a runner forced from first, which defensive action can retire the runner at second?",
+          "choices": [
+            "A fielder in possession touches second before the runner arrives",
+            "A fielder touches third without the ball",
+            "A fielder must always tag the runner at second",
+            "A fielder drops the ball beside second"
+          ],
+          "explanation": "A force can be completed by possessing the ball and touching the forced-to base in time."
+        },
+        {
+          "prompt": "What best supports the dribbler in an invasion game?",
+          "choices": [
+            "Move into an open passing lane",
+            "Stand directly behind the nearest defender",
+            "Follow the ball at arm’s length",
+            "Always retreat to the goal line"
+          ],
+          "explanation": "An open passing lane gives the ball carrier a playable option."
+        },
+        {
+          "prompt": "A soccer attacker is in an offside position but never participates in the play. What follows?",
+          "choices": [
+            "Position alone does not establish an offense",
+            "The attacker is automatically penalized",
+            "The team receives a penalty kick",
+            "Play must be stopped immediately for any offside position"
+          ],
+          "explanation": "The laws distinguish offside position from committing an offside offense."
+        },
+        {
+          "prompt": "What is a fielding team’s main tactical goal after a clean pickup?",
+          "choices": [
+            "Choose the most attainable out or limit advancement",
+            "Always throw to the farthest base",
+            "Always throw home regardless of runners",
+            "Hold the ball and avoid communication"
+          ],
+          "explanation": "Effective defensive play weighs runner position, force opportunities, and throwing time."
+        },
+        {
+          "prompt": "Why use a three-versus-three soccer game in PE?",
+          "choices": [
+            "It creates frequent decisions and touches",
+            "It guarantees equal skill mastery",
+            "It removes the need to teach spacing",
+            "It measures aerobic capacity directly"
+          ],
+          "explanation": "Fewer players can increase each learner’s involvement and opportunity to apply tactics."
+        }
+      ],
+      "scenario": "In three-versus-two soccer, pause when all attackers crowd the ball. Restart with a challenge to create a wide passing lane without adding a rule that discourages decision-making."
+    },
+    {
+      "id": "net-games-swimming-and-track-and-field",
+      "category": 1,
+      "title": "Net games, swimming, and track and field",
+      "codes": "I.A.7",
+      "sources": [
+        "usta",
+        "volley",
+        "swim",
+        "track"
+      ],
+      "videos": [
+        "forearm"
+      ],
+      "reading": [
+        "In tennis, a point begins with a diagonal serve into the proper service area. One fault normally leaves a second serve. Singles and doubles use different rally boundaries. Teach recovery position, placement into space, and controlled rallying before emphasizing power.",
+        "In indoor volleyball a side generally has up to three team contacts in addition to a block contact under USA Volleyball rules. A receiving team that wins the right to serve rotates before its serve. A pass–set–attack progression is a tactical model, with controlled contact and communication preceding full-rule play.",
+        "Know the four competitive swimming strokes and distinguish individual medley order (butterfly, backstroke, breaststroke, freestyle) from medley relay order (backstroke, breaststroke, butterfly, freestyle). In track, distinguish sprint acceleration from distance pacing and teach relays with clear visual or verbal cues. Use rulebooks for exact competitive exchange and event requirements."
+      ],
+      "questions": [
+        {
+          "prompt": "What begins a tennis point under ordinary rules?",
+          "choices": [
+            "A diagonal serve into the correct service box",
+            "A serve into either service box",
+            "A rally hit from the net",
+            "A bounce anywhere inside the court"
+          ],
+          "explanation": "The diagonal service box determines whether a serve is in, subject to the rest of the service rules."
+        },
+        {
+          "prompt": "Which is the individual medley order?",
+          "choices": [
+            "Butterfly, backstroke, breaststroke, freestyle",
+            "Backstroke, breaststroke, butterfly, freestyle",
+            "Freestyle, breaststroke, backstroke, butterfly",
+            "Butterfly, breaststroke, backstroke, freestyle"
+          ],
+          "explanation": "The first two strokes are butterfly and backstroke in the individual medley. The medley relay begins with backstroke."
+        },
+        {
+          "prompt": "When does a receiving indoor volleyball team rotate?",
+          "choices": [
+            "When it gains the right to serve",
+            "After every point regardless of who serves",
+            "Only at the first timeout",
+            "After each legal contact"
+          ],
+          "explanation": "A side-out gives the receiving team service and triggers rotation."
+        },
+        {
+          "prompt": "Which cue helps a novice distance runner most?",
+          "choices": [
+            "Set a sustainable pace early",
+            "Sprint the first segment at maximum effort",
+            "Lengthen stride as much as possible from the start",
+            "Save all breathing until the last lap"
+          ],
+          "explanation": "A sustainable early pace helps the runner maintain effort across the event."
+        },
+        {
+          "prompt": "What should novices practice first for relay exchanges?",
+          "choices": [
+            "A consistent communication cue and controlled handoff",
+            "A full-speed exchange without cues",
+            "A precision finish lean before any exchange work",
+            "A blind handoff before learning the receiving position"
+          ],
+          "explanation": "A controlled practice setting builds timing and communication before adding speed."
+        }
+      ],
+      "scenario": "Compare a beginner volleyball task with a full game. Allowing one catch can create time to learn spacing and a pass–set–send pattern, then remove the catch as control improves."
+    },
+    {
+      "id": "legal-foundations-history-and-substance-effects",
+      "category": 1,
+      "title": "Legal foundations, history, and substance effects",
+      "codes": "I.A.6, I.A.8–9",
+      "sources": [
+        "shape",
+        "idea",
+        "cdcSafety"
+      ],
+      "videos": [],
+      "reading": [
+        "PE has evolved toward standards-based instruction, meaningful participation, and assessment of student learning. Compare curricula centered mainly on sport participation with curricula that intentionally teach movement skill, fitness knowledge, and personal and social skills across developmental levels.",
+        "Professional responsibilities include planning age-appropriate activities, checking equipment and space, communicating routines, and supervising effectively. In a test scenario, distinguish foreseeable hazards that can be addressed before class from response decisions after an incident. School procedures and applicable rules guide the details.",
+        "Substances can influence reaction time, judgment, coordination, cardiovascular response, and participation. Assess the student’s immediate safety and follow school procedures for concerns. PE instruction can teach how impairment affects movement and decisions without drawing conclusions about a student based on appearance."
+      ],
+      "questions": [
+        {
+          "prompt": "What should a teacher do when a cracked bat is found before class?",
+          "choices": [
+            "Remove it from use and follow the school’s reporting procedure",
+            "Use it only with stronger students",
+            "Tape it and assume it is safe",
+            "Leave it in the rotation pending a later inspection"
+          ],
+          "explanation": "The immediate foreseeable hazard can be removed before participation."
+        },
+        {
+          "prompt": "Which instruction reflects a standards-based program?",
+          "choices": [
+            "Teach and assess a clear skill or knowledge target in each unit",
+            "Grade only by participation in games",
+            "Change units solely according to professional sport seasons",
+            "Use the same task for every grade level"
+          ],
+          "explanation": "Standards-based instruction connects intended learning to appropriate tasks and evidence."
+        },
+        {
+          "prompt": "A scenario asks why impairment can increase injury risk during game play. Which effect is most directly relevant?",
+          "choices": [
+            "Slower reactions and poorer judgment",
+            "Improved response timing",
+            "Increased rule knowledge",
+            "Increased skill transfer"
+          ],
+          "explanation": "Changes in judgment and reaction may affect safe decisions and movement."
+        },
+        {
+          "prompt": "Which step most directly reduces predictable hazards with striking implements?",
+          "choices": [
+            "Teach and enforce a clearly marked swing and waiting area",
+            "Choose teams by height",
+            "Begin competition immediately",
+            "Increase the number of bats in use without checking spacing"
+          ],
+          "explanation": "A designated swing area separates bystanders from the implement’s path."
+        },
+        {
+          "prompt": "Which is the best basis for adapting a unit to a new grade band?",
+          "choices": [
+            "Developmental readiness and the grade-band outcomes",
+            "Whether older students prefer competitive games",
+            "An unchanged district tournament schedule",
+            "The size of the storage room alone"
+          ],
+          "explanation": "Learning outcomes and readiness guide developmentally appropriate progression."
+        }
+      ],
+      "scenario": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks."
+    },
+    {
+      "id": "routines-active-supervision-and-equitable-practice",
+      "category": 2,
+      "title": "Routines, active supervision, and equitable practice",
+      "codes": "II.A.1, II.A.3, II.A.6",
+      "sources": [
+        "shapeGrid",
+        "iris"
+      ],
+      "videos": [
+        "praise"
+      ],
+      "reading": [
+        "Teach routines before they are needed. Model how to enter the space, get equipment, stop on signal, rotate, and return equipment. Rehearse, observe, give feedback, and revisit weak routines. Predictable routines free time for learning.",
+        "Active supervision combines moving, scanning, and interacting. Position yourself so students and higher-risk zones remain visible. Use brief pre-corrections before transitions and reinforce specific behaviors. If a problem recurs, review the environment and the clarity of the routine before assuming intent.",
+        "Instructional equity concerns access to meaningful practice. Stations and small groups may increase attempts, but only when tasks and space are appropriate and students can work safely. Count opportunities and successful attempts for different students. Use parallel tasks when needed so everyone can work on the same learning target at an appropriate level."
+      ],
+      "questions": [
+        {
+          "prompt": "What is active supervision?",
+          "choices": [
+            "Move, scan, and interact across the activity space",
+            "Station yourself at a desk near the door",
+            "Stay beside the strongest group for the whole class",
+            "Observe only after a problem occurs"
+          ],
+          "explanation": "Moving and scanning extend coverage, while interactions let teachers deliver timely correction and reinforcement."
+        },
+        {
+          "prompt": "Which change most directly increases individual practice opportunities?",
+          "choices": [
+            "Replace a single long line with several safe stations",
+            "Add a scoring ceremony to each attempt",
+            "Make classmates wait for a demonstration after each attempt",
+            "Assign the fastest students extra turns only"
+          ],
+          "explanation": "Parallel stations increase opportunities when resources and supervision support them."
+        },
+        {
+          "prompt": "Which is a pre-correction?",
+          "choices": [
+            "“Before we rotate, put the ball down and walk clockwise.”",
+            "“Good job today.”",
+            "“You ran last time.”",
+            "“Everyone loses points now.”"
+          ],
+          "explanation": "A pre-correction prompts the expected behavior before a predictable transition."
+        },
+        {
+          "prompt": "Several students ignore a stop signal during new stations. What should the teacher try first?",
+          "choices": [
+            "Pause and explicitly rehearse the stop routine",
+            "Assume the class will learn by repetition without instruction",
+            "Remove the signal",
+            "Extend each station to reduce transitions permanently"
+          ],
+          "explanation": "A routine needs to be explicitly taught and practiced when students cannot carry it out reliably."
+        }
+      ],
+      "scenario": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions."
+    },
+    {
+      "id": "motivation-cooperation-and-behavior-support",
+      "category": 2,
+      "title": "Motivation, cooperation, and behavior support",
+      "codes": "II.A.2, II.A.4–6",
+      "sources": [
+        "iris",
+        "psych"
+      ],
+      "videos": [
+        "praise"
+      ],
+      "reading": [
+        "Students are more likely to engage when tasks are attainable, progress is visible, they have meaningful choices, and they feel connected to others. A mastery climate emphasizes improvement, effort applied to a strategy, and learning from errors. Goals can be private, specific, and revised after feedback.",
+        "Positive behavior support starts with clearly described expectations plus opportunities to practice. Behavior-specific praise names the helpful behavior. When concerns persist, use observations of what happened before, during, and after the behavior, then teach and reinforce a useful replacement behavior.",
+        "Cooperation can be taught through structured roles, shared goals, and practice giving feedback. Rotate meaningful roles so the same students do not always lead or perform. Keep individual accountability by observing each student or collecting independent evidence."
+      ],
+      "questions": [
+        {
+          "prompt": "Which action best supports a mastery climate?",
+          "choices": [
+            "Set private goals based on each student’s baseline and show growth",
+            "Rank scores publicly every day",
+            "Reward only the best performer",
+            "Allow students to count only easiest tasks without a goal"
+          ],
+          "explanation": "A mastery climate emphasizes purposeful practice and improvement."
+        },
+        {
+          "prompt": "Which is behavior-specific praise?",
+          "choices": [
+            "“You waited behind the safety line until it was your turn.”",
+            "“Nice.”",
+            "“You are a natural athlete.”",
+            "“You are better than your partner.”"
+          ],
+          "explanation": "The statement identifies a concrete action the student can repeat."
+        },
+        {
+          "prompt": "A student repeatedly leaves a station during hard tasks. What should the teacher do before choosing an intervention?",
+          "choices": [
+            "Observe the circumstances and teach an appropriate way to request help or a break",
+            "Assume the behavior is always attention-seeking",
+            "Cancel the unit immediately",
+            "Reward other students for ignoring the student"
+          ],
+          "explanation": "Context helps identify what maintains the behavior and what replacement may work."
+        },
+        {
+          "prompt": "How can a teacher strengthen both cooperation and individual accountability?",
+          "choices": [
+            "Rotate roles and collect evidence from each student",
+            "Grade only the team’s final score",
+            "Let one student perform all demonstrations",
+            "Keep roles fixed according to initial skill"
+          ],
+          "explanation": "Structure supports cooperation while individual evidence shows learning."
+        }
+      ],
+      "scenario": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance."
+    },
+    {
+      "id": "communication-and-instructional-feedback",
+      "category": 2,
+      "title": "Communication and instructional feedback",
+      "codes": "II.B.1–4, III.A.3, III.A.10",
+      "sources": [
+        "shapeGrid",
+        "open"
+      ],
+      "videos": [
+        "praise"
+      ],
+      "reading": [
+        "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
+        "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner.",
+        "Communicating progress calls for plain language and evidence. Use confidential channels for individual updates. Invite questions, describe what the student can do and what they are practicing, and avoid assumptions about home access or experience."
+      ],
+      "questions": [
+        {
+          "prompt": "Which response gives the most useful feedback to a beginning thrower?",
+          "choices": [
+            "“Step toward the target with your opposite foot.”",
+            "“Do it better next time.”",
+            "“You’re not a thrower.”",
+            "“Try faster, higher, harder, and farther.”"
+          ],
+          "explanation": "One specific and actionable cue directs attention to the target feature."
+        },
+        {
+          "prompt": "What most directly checks whether directions were understood?",
+          "choices": [
+            "Ask a student to demonstrate the setup and first repetition",
+            "Ask the whole class if everyone understands",
+            "Repeat instructions more loudly without a check",
+            "Wait until the end of the unit"
+          ],
+          "explanation": "A demonstration gives observable evidence of interpretation."
+        },
+        {
+          "prompt": "A gym is noisy and students miss the stop signal. What adjustment supports access?",
+          "choices": [
+            "Pair the brief audible signal with a consistent visual signal and rehearse both",
+            "Use more verbal cues during play",
+            "Turn away when signaling",
+            "Change the signal every day"
+          ],
+          "explanation": "Reliable multimodal cues improve access and predictability."
+        },
+        {
+          "prompt": "Which practice is best for communicating individual assessment progress?",
+          "choices": [
+            "Share specific evidence privately and describe the next goal",
+            "Publish students’ scores by name",
+            "Compare a student to classmates in a public setting",
+            "Give only the final grade and omit what it measures"
+          ],
+          "explanation": "Private, specific feedback is respectful and helps families support progress."
+        }
+      ],
+      "scenario": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed."
+    },
+    {
+      "id": "standards-objectives-and-lesson-design",
+      "category": 3,
+      "title": "Standards, objectives, and lesson design",
+      "codes": "III.A.5–9",
+      "sources": [
+        "shape",
+        "tn",
+        "pecat"
+      ],
+      "videos": [
+        "standards"
+      ],
+      "reading": [
+        "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
+        "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time.",
+        "Use start-of-lesson evidence to pick an entry point and in-lesson evidence to adjust. Build in transitions, safe spacing, equipment access, and criteria for moving to a harder task. For policy or legal decisions, apply current applicable requirements and school procedures."
+      ],
+      "questions": [
+        {
+          "prompt": "Which objective includes behavior, condition, and criterion?",
+          "choices": [
+            "Given five partner passes, trap four within one step",
+            "Students will understand receiving",
+            "Practice trapping after warm-up",
+            "Students will appreciate soccer"
+          ],
+          "explanation": "It states the conditions, observable performance, and threshold."
+        },
+        {
+          "prompt": "An objective asks students to choose a safe passing option during play. What assessment aligns best?",
+          "choices": [
+            "Observe decisions in a small-sided game with a simple rubric",
+            "Count how many laps students run",
+            "Score only a passing technique drill",
+            "Ask students to list rules unrelated to decision-making"
+          ],
+          "explanation": "Game observation directly captures the decision the objective specifies."
+        },
+        {
+          "prompt": "What should precede an advanced task that requires a controlled landing?",
+          "choices": [
+            "Assess and teach the prerequisite landing pattern",
+            "Begin at maximum height for every learner",
+            "Remove performance criteria",
+            "Use the highest-performing student as the only evidence"
+          ],
+          "explanation": "Prerequisite control helps a teacher choose a safe and appropriate progression."
+        },
+        {
+          "prompt": "A lesson target names safe spacing while striking. What should count as assessment evidence?",
+          "choices": [
+            "Each student sets and maintains a safe striking zone",
+            "The group scores the most points",
+            "Students bring their own equipment",
+            "Students complete a fitness circuit"
+          ],
+          "explanation": "Observed spacing behavior matches the target directly."
+        }
+      ],
+      "scenario": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill."
+    },
+    {
+      "id": "teaching-strategies-cues-and-task-progressions",
+      "category": 3,
+      "title": "Teaching strategies, cues, and task progressions",
+      "codes": "III.A.1–4, III.A.8–10",
+      "sources": [
+        "open",
+        "shapeGrid"
+      ],
+      "videos": [
+        "forearm"
+      ],
+      "reading": [
+        "Use direct explanation and demonstration when students need a common technique or safety routine. Use guided discovery when the target is a tactical concept and there is room to compare solutions. Reciprocal tasks can support peer observation when criteria are brief and reviewers have practiced applying them.",
+        "A skill progression adds complexity intentionally. Change one meaningful variable, such as distance, speed, implement size, number of decisions, or defensive pressure. Closed practice offers stable conditions for learning an initial pattern. Open practice prepares learners to adapt as cues change.",
+        "Use an observable cue, a clear demonstration from a useful viewing angle, and time to practice. Focus feedback on a feature that matters for the goal. Teach with modified games when the task should include realistic decisions and optimize repetitions."
+      ],
+      "questions": [
+        {
+          "prompt": "Which strategy fits learning a mandatory safety routine?",
+          "choices": [
+            "Brief direct instruction followed by supervised rehearsal",
+            "Unstructured discovery around the equipment",
+            "Peer grading before modeling",
+            "A competitive game with no explanation"
+          ],
+          "explanation": "Safety routines require a consistent procedure that students can demonstrate."
+        },
+        {
+          "prompt": "Which approach fits discovering how to create a passing lane?",
+          "choices": [
+            "Guided questioning during a modified game",
+            "A timed run without decisions",
+            "A presentation on tournament history",
+            "A technique drill with one fixed passing option"
+          ],
+          "explanation": "Modified play provides tactical choices, and guided questions help students compare outcomes."
+        },
+        {
+          "prompt": "Which step increases complexity by one variable?",
+          "choices": [
+            "Keep the ball and target the same and move back a short distance",
+            "Change ball, distance, rules, and defenders simultaneously",
+            "Replace practice with a lecture",
+            "Move directly into a full game every time"
+          ],
+          "explanation": "Changing one constraint makes the effect easier to observe and adjust."
+        },
+        {
+          "prompt": "Which cue is usable during landing practice?",
+          "choices": [
+            "“Bend softly.”",
+            "“Apply biomechanical principles.”",
+            "“Show competency across indicators.”",
+            "“Improve all body positions.”"
+          ],
+          "explanation": "A short, actionable cue helps attention during the movement."
+        }
+      ],
+      "scenario": "When introducing volleying, progress from self-toss and tap to predictable partner exchanges. Use a small-sided game once students can control the ball and communicate."
+    },
+    {
+      "id": "assessment-design-and-instructional-decisions",
+      "category": 3,
+      "title": "Assessment design and instructional decisions",
+      "codes": "III.B.1–2, III.B.4–7",
+      "sources": [
+        "open",
+        "pecat"
+      ],
+      "videos": [],
+      "reading": [
+        "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
+        "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples.",
+        "Criterion-referenced scores compare evidence to a specified standard. Norm-referenced scores compare performance to a reference group. Use clear rubrics and distinguish process from outcome. Peer and self-assessment work best when students practice applying a small number of observable criteria."
+      ],
+      "questions": [
+        {
+          "prompt": "A teacher assesses decision-making using sprint speed. What is the main issue?",
+          "choices": [
+            "Validity for the intended interpretation",
+            "A missing norm table only",
+            "Excessive reliability",
+            "The absence of technology"
+          ],
+          "explanation": "Sprint speed is not direct evidence of the decision-making construct."
+        },
+        {
+          "prompt": "Two trained raters repeatedly assign similar ratings to the same performances. What does this support?",
+          "choices": [
+            "Inter-rater reliability",
+            "Norm referencing",
+            "The guarantee of validity for every use",
+            "Affective development"
+          ],
+          "explanation": "Agreement between raters is evidence of consistency."
+        },
+        {
+          "prompt": "Students receive feedback from an exit task and the teacher changes tomorrow’s lesson. How was it used?",
+          "choices": [
+            "Formatively",
+            "Only summatively",
+            "As a norm reference",
+            "As a fitness test"
+          ],
+          "explanation": "Feedback and instructional adjustment are formative uses of evidence."
+        },
+        {
+          "prompt": "“Demonstrates three of four cues” is what type of interpretation?",
+          "choices": [
+            "Criterion-referenced",
+            "Norm-referenced",
+            "Rank-based",
+            "Unscored"
+          ],
+          "explanation": "The score is compared with stated criteria, independent of classmates’ scores."
+        }
+      ],
+      "scenario": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement."
+    },
+    {
+      "id": "fitness-assessment-and-responsible-interpretation",
+      "category": 3,
+      "title": "Fitness assessment and responsible interpretation",
+      "codes": "III.B.1, III.B.3, III.B.5–6",
+      "sources": [
+        "pyfp",
+        "fitness"
+      ],
+      "videos": [],
+      "reading": [
+        "Select a measure based on the fitness component. The PACER is a cardiorespiratory endurance assessment. Curl-ups and push-ups can provide muscular endurance data under their specified protocols, and flexibility tests assess specific movement ranges rather than total fitness.",
+        "FitnessGram’s Healthy Fitness Zone interpretation compares results to criteria. Follow current test protocols and select appropriate alternatives when needed. Explain the purpose, teach the test procedure, record results accurately, and provide private feedback.",
+        "Scores can be influenced by experience with the protocol, growth, effort, access, and testing conditions. Pair results with ongoing learning evidence and personal goals. A fitness test is an assessment event; regular activity and instructional planning support improvement."
+      ],
+      "questions": [
+        {
+          "prompt": "Which is the primary construct assessed by the PACER?",
+          "choices": [
+            "Cardiorespiratory endurance",
+            "Reaction time",
+            "Flexibility",
+            "Static balance"
+          ],
+          "explanation": "The paced shuttle test assesses the ability to sustain progressively demanding movement."
+        },
+        {
+          "prompt": "Comparing a score to the Healthy Fitness Zone is most like what?",
+          "choices": [
+            "Criterion-referenced interpretation",
+            "Ranking students against one another",
+            "Equating effort with achievement",
+            "Peer assessment"
+          ],
+          "explanation": "The interpretation uses a fitness criterion rather than a class rank."
+        },
+        {
+          "prompt": "How should a teacher communicate individual fitness results?",
+          "choices": [
+            "Privately, with context and a realistic next step",
+            "On a public leaderboard by name",
+            "As a permanent label of ability",
+            "As the sole evidence for all PE outcomes"
+          ],
+          "explanation": "Private feedback supports appropriate interpretation and action without public comparison."
+        },
+        {
+          "prompt": "What should a teacher check first when a score changes under unusual testing conditions?",
+          "choices": [
+            "Whether procedures and conditions were comparable",
+            "Whether classmates guessed the score",
+            "Whether the student changed grade level",
+            "Whether the test can be used to infer every fitness component"
+          ],
+          "explanation": "A change in conditions can affect consistency and how results should be interpreted."
+        }
+      ],
+      "scenario": "A student’s PACER performance falls after a testing disruption. Verify procedure and conditions and look for patterns across comparable evidence before interpreting the change."
+    },
+    {
+      "id": "inclusive-assessment-idea-and-section-504",
+      "category": 3,
+      "title": "Inclusive assessment, IDEA, and Section 504",
+      "codes": "III.A.5, III.B.8–9",
+      "sources": [
+        "idea",
+        "sec504",
+        "unified",
+        "cast"
+      ],
+      "videos": [],
+      "reading": [
+        "Identify what the assessment should measure before deciding on access supports. An accommodation can change how the student accesses or responds to the task while preserving the target. A modification can change the target or expected performance. Explain and document what the resulting evidence represents.",
+        "IDEA regulations address access to PE and specially designed PE when prescribed. Section 504 addresses disability discrimination and provision of appropriate supports for eligible students. Teachers contribute observations, implement applicable plans, and collaborate through the school’s evaluation and team procedures.",
+        "Build choices into initial design where practical: contrast markings, flexible equipment, visual cues, alternative demonstrations, or different starting distances. Use student and specialist input when supports are individualized. Collect evidence of learning for every learner."
+      ],
+      "questions": [
+        {
+          "prompt": "A student uses high-contrast markers with the same target and scoring criteria. What is this most likely to be?",
+          "choices": [
+            "An accommodation preserving the assessed target",
+            "A different curriculum goal",
+            "A norm-referenced adjustment",
+            "A summative grade replacement"
+          ],
+          "explanation": "The visibility support changes access while keeping the assessed performance."
+        },
+        {
+          "prompt": "A teacher suspects a student needs more individualized support. What is the appropriate first professional approach?",
+          "choices": [
+            "Document observations and use the school’s referral and collaboration procedures",
+            "Independently decide eligibility",
+            "Remove PE access pending a personal decision",
+            "Assign the same support to every student in the grade"
+          ],
+          "explanation": "The school team and applicable procedures guide evaluation and supports."
+        },
+        {
+          "prompt": "When choosing an adaptation, what should the teacher identify first?",
+          "choices": [
+            "The learning construct the assessment is intended to measure",
+            "The equipment’s retail cost only",
+            "The class rank of the student",
+            "Whether the adaptation is easiest to grade"
+          ],
+          "explanation": "Knowing the construct lets the teacher judge whether the change preserves or alters the target."
+        },
+        {
+          "prompt": "Which example most clearly modifies the expected objective?",
+          "choices": [
+            "Replace a locomotor pattern objective with identifying pictures of the pattern",
+            "Offer a high-contrast target for the same throwing task",
+            "Repeat directions using a visual demonstration",
+            "Use an accessible scorecard with the same criteria"
+          ],
+          "explanation": "The evidence changes from performing a physical pattern to identifying it."
+        }
+      ],
+      "scenario": "If the goal is accurately sending an object toward a target, use a high-contrast target or an appropriate object to remove access barriers. If the target is a particular movement pattern, first consider whether an adaptation changes the pattern being assessed."
+    },
+    {
+      "id": "safety-injury-prevention-and-emergency-planning",
+      "category": 3,
+      "title": "Safety, injury prevention, and emergency planning",
+      "codes": "III.A.5, III.A.8, III.A.11",
+      "sources": [
+        "cdcSafety",
+        "shapeGrid"
+      ],
+      "videos": [],
+      "reading": [
+        "Design for predictable risk: inspect facilities, control collision paths, check surface and weather conditions, teach spacing, choose appropriate equipment, and plan active supervision. Adapt or stop activities when the environment or equipment no longer supports safe participation.",
+        "A school emergency action plan typically establishes staff roles, communication, access for responders, location of emergency equipment, supervision of other students, and documentation. Review local requirements and practice role assignments. Current training and school procedures guide first aid and emergency response.",
+        "When a head injury is suspected, use the school’s concussion and emergency procedures. Report and refer using the established communication chain and follow the school’s return-to-activity process. Do not use participation in a practice drill as a substitute for an appropriate evaluation."
+      ],
+      "questions": [
+        {
+          "prompt": "Where should emergency roles and facility access details be established?",
+          "choices": [
+            "In a rehearsed school emergency action plan",
+            "After every emergency has ended",
+            "Only through student suggestions",
+            "In a gradebook comment"
+          ],
+          "explanation": "An emergency action plan specifies the communication and access details needed during a response."
+        },
+        {
+          "prompt": "A wet area develops along the running path. What is the best immediate instructional decision?",
+          "choices": [
+            "Stop or redirect the task and secure the affected area",
+            "Warn students once and resume at full speed",
+            "Ignore it if only one student slipped",
+            "Put a station on the wet area"
+          ],
+          "explanation": "Changing the environment or task prevents continued exposure to the hazard."
+        },
+        {
+          "prompt": "What should a teacher do after a possible concussion during PE?",
+          "choices": [
+            "Remove the student from activity and follow school emergency and concussion procedures",
+            "Ask the student to finish the game to check coordination",
+            "Ignore it if the student did not lose consciousness",
+            "Let a classmate decide when the student can return"
+          ],
+          "explanation": "The teacher should follow established reporting, evaluation, and return procedures."
+        },
+        {
+          "prompt": "Which is the best way to prepare for an emergency in an unfamiliar gym?",
+          "choices": [
+            "Review entry routes, communications, equipment, and roles before the lesson",
+            "Assume all schools use the same plan",
+            "Ask students to memorize sport rules first",
+            "Wait for an incident to locate equipment"
+          ],
+          "explanation": "Location-specific preparation helps staff respond without avoidable delays."
+        }
+      ],
+      "scenario": "During an emergency drill, name who calls for help, who meets responders, who brings equipment, and who supervises the rest of the class."
+    },
+    {
+      "id": "collaboration-across-classrooms-and-communities",
+      "category": 4,
+      "title": "Collaboration across classrooms and communities",
+      "codes": "IV.A.1–4",
+      "sources": [
+        "cspap",
+        "recess",
+        "unified"
+      ],
+      "videos": [
+        "cspap"
+      ],
+      "reading": [
+        "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
+        "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation.",
+        "Build partnerships by sharing goals, listening to community input, clarifying responsibility, and using accessible communication. Evaluate participation and quality using evidence such as who attends, which groups face barriers, and whether the intended opportunities are used."
+      ],
+      "questions": [
+        {
+          "prompt": "What makes integration with math purposeful?",
+          "choices": [
+            "Students graph activity data and use it to make a PE-related decision",
+            "Students copy unrelated arithmetic during all practice time",
+            "The PE objective is dropped for the entire unit",
+            "Only math grades determine movement achievement"
+          ],
+          "explanation": "Authentic integration advances a shared task while preserving the PE learning goal."
+        },
+        {
+          "prompt": "Which plan best reflects collaboration in a schoolwide activity program?",
+          "choices": [
+            "Include staff, students, families, and community partners in planning and evaluation",
+            "Assign every responsibility to one PE teacher",
+            "Base all decisions on a vendor’s promotional materials",
+            "Offer opportunities only to varsity athletes"
+          ],
+          "explanation": "A program draws on multiple roles and seeks broad access to activity."
+        },
+        {
+          "prompt": "What is the strongest first response to uneven participation in an after-school program?",
+          "choices": [
+            "Collect input on barriers and review participation by group",
+            "Assume there is no interest",
+            "Count only the total registration number",
+            "Make equipment more expensive"
+          ],
+          "explanation": "Input and participation patterns help identify specific barriers."
+        },
+        {
+          "prompt": "Which option best connects school learning to community participation?",
+          "choices": [
+            "Share a range of accessible local activity options and ask students to plan around a personal interest",
+            "Require participation in a private club",
+            "Limit resources to one competitive sport",
+            "Ask only students already in organized sports"
+          ],
+          "explanation": "Choices support different interests and access circumstances."
+        }
+      ],
+      "scenario": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation."
+    },
+    {
+      "id": "reflection-and-professional-growth",
+      "category": 4,
+      "title": "Reflection and professional growth",
+      "codes": "IV.B.1–2",
+      "sources": [
+        "pecat",
+        "shapeGrid"
+      ],
+      "videos": [],
+      "reading": [
+        "A reflective cycle connects planning, teaching, assessment, and revision. Begin with a question about learning or participation. Gather evidence, look for patterns, test a feasible change, and check the result. Reflection is strongest when changes are tied to evidence.",
+        "Useful evidence includes brief observation counts, skill samples, student explanations, video of instruction when allowed, and colleague observations. Avoid drawing broad conclusions from one incident. Use comparable evidence before and after a change.",
+        "Professional learning can involve targeted peer observation, reviewing guidance with colleagues, learning from students, or attending relevant training. Choose the resource that helps answer the specific instructional question and apply it to practice."
+      ],
+      "questions": [
+        {
+          "prompt": "What best completes a reflection cycle?",
+          "choices": [
+            "Use follow-up evidence to evaluate an instructional change",
+            "Write only whether the class felt successful",
+            "Repeat the lesson indefinitely",
+            "Change the objective after seeing low scores without investigating"
+          ],
+          "explanation": "Evaluation links the revision back to evidence of student learning."
+        },
+        {
+          "prompt": "Which source best answers whether every student got enough practice?",
+          "choices": [
+            "A tally of practice attempts by student",
+            "The teacher’s impression of energy",
+            "The loudest student’s comment",
+            "The overall win–loss record"
+          ],
+          "explanation": "An individual tally directly measures the opportunity in question."
+        },
+        {
+          "prompt": "What peer observation request is most useful for a feedback goal?",
+          "choices": [
+            "Track who receives specific feedback and what type",
+            "Watch the whole class with no focus",
+            "Rate teacher personality",
+            "Count how many units are in the curriculum"
+          ],
+          "explanation": "A defined observation target yields actionable evidence."
+        },
+        {
+          "prompt": "What is an evidence-based response to confusion during station rotations?",
+          "choices": [
+            "Review which transitions break down, reteach the routine, and collect new evidence",
+            "Assume insufficient effort in all groups",
+            "Change every lesson variable immediately",
+            "Stop using stations permanently"
+          ],
+          "explanation": "A focused change and follow-up evidence support a testable improvement."
+        }
+      ],
+      "scenario": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities."
+    },
+    {
+      "id": "technology-for-feedback-access-and-records",
+      "category": 4,
+      "title": "Technology for feedback, access, and records",
+      "codes": "IV.C.1–2",
+      "sources": [
+        "edtech",
+        "cast"
+      ],
+      "videos": [],
+      "reading": [
+        "Choose technology around an instructional purpose. A short replay can help students compare one movement cue with their own performance. A digital checklist can collect observations and reveal which criterion needs reteaching. Use technology when it improves access, evidence, or feedback within the lesson.",
+        "Plan device positioning, safety, accessibility, and an equivalent option when students cannot use a device. A student who cannot view a video may use a peer cue card or teacher observation to gather comparable evidence.",
+        "Use school-approved tools and follow local practices for student records, recordings, access, and retention. Share progress privately. Interpret device-based estimates within their limits and avoid using device ownership as evidence of learning."
+      ],
+      "questions": [
+        {
+          "prompt": "Which is the strongest instructional use of video?",
+          "choices": [
+            "Compare one observable movement criterion and plan a retry",
+            "Record full class sessions without a purpose",
+            "Award points for using a device",
+            "Replace every movement task with video viewing"
+          ],
+          "explanation": "Video gives relevant feedback when tied to a cue and a new practice opportunity."
+        },
+        {
+          "prompt": "Some students lack wearable devices. What supports valid participation?",
+          "choices": [
+            "Offer a comparable effort measure available to every student",
+            "Grade only students with wearable data",
+            "Ask families to purchase the same device before participation",
+            "Treat device ownership as evidence of fitness"
+          ],
+          "explanation": "Equivalent alternatives preserve access and the intended learning construct."
+        },
+        {
+          "prompt": "What is the best way to collect student performance recordings?",
+          "choices": [
+            "Use approved tools with appropriate access and follow school procedures",
+            "Post clips publicly for convenience",
+            "Store recordings in a public folder",
+            "Allow open redistribution of clips"
+          ],
+          "explanation": "School-approved handling protects records and controls access."
+        },
+        {
+          "prompt": "Several students miss the same rubric criterion. What is the best use of the digital checklist results?",
+          "choices": [
+            "Reteach that criterion and collect new evidence",
+            "Delete lower scores",
+            "Use only the grade average without checking criteria",
+            "Switch devices before changing instruction"
+          ],
+          "explanation": "Criterion-level results point to the skill feature that needs additional teaching."
+        }
+      ],
+      "scenario": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation."
+    },
+    {
+      "id": "teach-and-reteach-gym-routines",
+      "category": 2,
+      "title": "Teach and reteach gym routines",
+      "codes": "II.A.1, II.A.3, II.A.6",
+      "sources": [
+        "shapeGrid",
+        "iris"
+      ],
+      "videos": [
+        "praise"
+      ],
+      "reading": [
+        "Write routines as observable actions. For a stop signal, specify what students do with equipment, where they look, and what they do before restarting. Demonstrate the entire sequence in the activity space, rehearse at walking speed, then practice with equipment. Check students can respond under realistic noise and movement.",
+        "Diagnose the pattern before intervening. If most students miss a new routine or need repeated reminders at one station, check modeling, signal access, and task demands. If nearly everyone follows it and one student struggles, use a discreet prompt and investigate access or other individual needs. Use a dual sound and visual signal when the whole class cannot reliably detect sound alone.",
+        "Record transition time and the proportion of students who meet the sequence. These describe different problems: a quick transition with loose balls still needs improvement. Feedback should state the behavior to repeat, for example, “You secured your ball before walking to the next station.”"
+      ],
+      "questions": [
+        {
+          "prompt": "Most groups rotate promptly, but balls repeatedly roll into other students’ routes. What should the teacher address first?",
+          "choices": [
+            "Reteach and rehearse securing equipment before walking",
+            "Increase the time allowed for every transition",
+            "Add another practice station to reduce queue length",
+            "Assign permanent captains to distribute all equipment"
+          ],
+          "explanation": "The class already moves promptly. The evidence points to a particular unsafe step, so model and rehearse that step in the transition."
+        },
+        {
+          "prompt": "A student who cannot reliably hear the whistle misses the stop signal while classmates respond. What change preserves the routine?",
+          "choices": [
+            "Pair the existing whistle with a visible signal and check sightlines",
+            "Increase the volume and duration of each whistle",
+            "Ask the student to stop whenever a nearby peer happens to stop",
+            "Pause activity every two minutes at predetermined times"
+          ],
+          "explanation": "A consistent visual cue provides access to the same expectation without making the student rely on peer timing."
+        },
+        {
+          "prompt": "What evidence shows that a newly taught retrieval routine works?",
+          "choices": [
+            "Students wait for the signal, retrieve along safe routes, and restart on cue",
+            "Students can repeat each rule without moving",
+            "The first group returns equipment faster than last week",
+            "The teacher gives reminders at every retrieval"
+          ],
+          "explanation": "Observed execution under practice conditions measures the routine’s purpose."
+        },
+        {
+          "prompt": "Most students are following a routine and a few consistently seem unsure where to go. What is the best next step?",
+          "choices": [
+            "Check their understanding and offer a targeted location cue",
+            "Reteach the entire class for the rest of the period",
+            "Reduce the number of transitions for every unit",
+            "Move all equipment to the teacher’s office"
+          ],
+          "explanation": "A targeted cue addresses the observed confusion while preserving practice for classmates."
+        }
+      ],
+      "scenario": "A class reaches the next station quickly, but balls roll across walking routes. Reteach the sequence “ball in rack, walk around cones, wait behind line.” Rehearse without time pressure, then check both transition time and the number of unsecured balls. Keep the time goal secondary until the safety steps are consistent."
+    },
+    {
+      "id": "active-supervision-and-equitable-practice-time",
+      "category": 2,
+      "title": "Active supervision and equitable practice time",
+      "codes": "II.A.1, II.A.3",
+      "sources": [
+        "shapeGrid",
+        "open"
+      ],
+      "videos": [],
+      "reading": [
+        "Map risk before starting activity. Identify blind spots, striking arcs, retrieval paths, and areas where high and low speeds intersect. Place higher-risk stations where they can be monitored, teach safe boundaries, and position equipment so students do not need to cross another activity to retrieve it.",
+        "Use a movement route that maintains an overall view. Scan during interactions and change position to reduce blind spots. Teach peer or self-check routines for independent, low-risk stations while retaining teacher oversight. More simultaneous activity is useful only when space, equipment, routines, and supervision are ready.",
+        "Equitable practice requires evidence at the student level. Count meaningful attempts and participation in decisions, including learners who spend time waiting or rarely receive passes. Change group size, task constraints, or equipment based on the cause. Compare the distribution of attempts and the quality of learning after the change."
+      ],
+      "questions": [
+        {
+          "prompt": "A teacher sees waiting at the throwing station while nearby floor space is unused. What would best increase practice under safe conditions?",
+          "choices": [
+            "Set up a second lane with matching boundaries and monitored retrieval",
+            "Add a more distant target to challenge faster throwers",
+            "Have waiting students review the score sheet",
+            "Move the existing lane closer to another active group"
+          ],
+          "explanation": "The evidence points to a bottleneck. A second clearly separated lane increases access without mixing movement paths."
+        },
+        {
+          "prompt": "One station develops a blind spot whenever the teacher provides feedback at another. What is the best redesign?",
+          "choices": [
+            "Reposition the stations and feedback point to keep both in view",
+            "Shorten feedback so the teacher can return sooner",
+            "Tell the unseen group to report problems after class",
+            "Let the unseen group begin earlier than the others"
+          ],
+          "explanation": "A change in layout addresses the structural limit on supervision."
+        },
+        {
+          "prompt": "Overall ball contacts increase after adding small courts. What evidence best shows that the change improved equity?",
+          "choices": [
+            "Attempts increased for students who previously had few touches",
+            "The most skilled student scored more points",
+            "Average rally duration declined",
+            "All courts used identical equipment"
+          ],
+          "explanation": "Equity depends on who gained opportunities, not only the overall volume."
+        },
+        {
+          "prompt": "A teacher can monitor two high-risk stations individually but cannot see both at once. What is the best design choice?",
+          "choices": [
+            "Run one high-risk station with the teacher and make the other task lower-risk and independent",
+            "Begin both and rotate quickly between them",
+            "Keep both high-risk stations active and grade their scores later",
+            "Add demonstrations at both stations without changing supervision"
+          ],
+          "explanation": "A lower-risk alternative reduces the simultaneous demand for direct supervision."
+        }
+      ],
+      "scenario": "In volleyball, two skilled students take almost every first contact in four-versus-four play. Observe who receives and where. Try two-versus-two on smaller courts with a clear first-contact focus and compare attempts and controlled contacts for each student."
+    },
+    {
+      "id": "motivation-belonging-and-individual-behavior-support",
+      "category": 2,
+      "title": "Motivation, belonging, and individual behavior support",
+      "codes": "II.A.2, II.A.4–6",
+      "sources": [
+        "iris",
+        "psych",
+        "unified"
+      ],
+      "videos": [
+        "praise"
+      ],
+      "reading": [
+        "Distinguish the barrier before selecting a support. Low perceived competence calls for an attainable entry task, specific feedback, and a chance to see improvement. Limited autonomy may respond to a meaningful choice between tasks serving the same goal. Weak belonging may respond to structured partner roles and norms for feedback.",
+        "For repeated behavior, describe what can be observed and when it occurs. An antecedent is what precedes it; a consequence follows it and may help explain why it persists. Gather a pattern before drawing a conclusion. Teach a replacement action that serves a similar need, such as a clear way to request help during an unfamiliar skill.",
+        "Apply reinforcement precisely. Praise an actionable behavior tied to the goal, avoid public comparison, and monitor whether the support changes participation. An apparent motivation problem can reflect inaccessible directions, fear of injury, or lack of prior experience."
+      ],
+      "questions": [
+        {
+          "prompt": "A student practices privately but stops as soon as classmates begin comparing scores aloud. Which intervention most directly addresses the evidence?",
+          "choices": [
+            "Use private progress goals and coach supportive peer feedback",
+            "Introduce a choice between two activities scored publicly",
+            "Increase competition frequency to normalize comparison",
+            "Use the same public scores but add more detailed technical cues"
+          ],
+          "explanation": "The observed change is tied to public comparison. Private goals and supportive feedback preserve practice while changing that condition."
+        },
+        {
+          "prompt": "A student consistently leaves only when directions on a written card are difficult to interpret. What should the teacher try first?",
+          "choices": [
+            "Model the task and check understanding before independent practice",
+            "Offer a token for staying at the station",
+            "Switch the student to a more competitive group",
+            "Lower the passing standard"
+          ],
+          "explanation": "The recurring antecedent is unclear written directions. Improving access comes before assuming disengagement."
+        },
+        {
+          "prompt": "Which replacement behavior best fits a learner who repeatedly leaves when unable to start a task?",
+          "choices": [
+            "Use an agreed signal for help and remain in the station’s safe space",
+            "Wait silently until the class finishes",
+            "Ask a classmate to complete the task instead",
+            "Switch activities without informing the teacher"
+          ],
+          "explanation": "The replacement action gives a workable way to obtain help while maintaining safety."
+        },
+        {
+          "prompt": "Which goal best supports perceived competence for a novice serving a volleyball?",
+          "choices": [
+            "Improve controlled contacts over a short distance from a personal baseline",
+            "Match the class median immediately",
+            "Win a match against a more skilled student",
+            "Increase task difficulty every day regardless of performance"
+          ],
+          "explanation": "An attainable, measurable goal makes progress visible and supports mastery."
+        }
+      ],
+      "scenario": "A student volunteers to keep score immediately before serving in front of peers, but willingly serves during partner practice. Offer a private progression, then practice serving to a partner with a choice of distance. Track willingness to attempt and controlled contact before moving toward group play."
+    },
+    {
+      "id": "specific-feedback-and-accessible-communication",
+      "category": 2,
+      "title": "Specific feedback and accessible communication",
+      "codes": "II.B.1–4, III.A.3, III.A.10",
+      "sources": [
+        "shapeGrid",
+        "cast"
+      ],
+      "videos": [
+        "forearm"
+      ],
+      "reading": [
+        "Before practice, decide what students need to see, hear, and be able to restate. Demonstrate from a useful angle, use one or two cues, and check understanding with a sample repetition. A visual card can reinforce the sequence at a station, while a paired audible and visual signal supports transitions.",
+        "During practice, diagnose whether the problem is a misunderstanding of the goal, a movement error, or a constraint the student cannot yet manage. A repeated classwide misunderstanding can warrant a brief re-demonstration. A single movement error usually calls for a specific individual cue. A task that is consistently beyond a student’s reach may require a lighter ball, shorter distance, or slower speed.",
+        "Feedback should be usable. “You released behind your shoulder; release out front on the next attempt” describes a feature and a next action. Feedback after an unsafe action should be immediate. A learner refining a stable skill can first explain what they felt and what they want to adjust."
+      ],
+      "questions": [
+        {
+          "prompt": "Most students start a partner task in the wrong location after a lengthy verbal explanation. What should the teacher do?",
+          "choices": [
+            "Re-demonstrate the setup and have a pair show the first repetition",
+            "Provide individual technique feedback while the class continues",
+            "Reduce the ball’s size for all learners",
+            "Score the activity as practice in problem solving"
+          ],
+          "explanation": "The error is shared and concerns task setup. A brief model and performance check repair the misunderstanding."
+        },
+        {
+          "prompt": "A student’s form is stable with a partner but breaks down only when incoming passes become faster. What adjustment is most useful first?",
+          "choices": [
+            "Reduce pass speed briefly and rebuild toward game speed",
+            "Repeat the entire class demonstration",
+            "Change the student’s scoring rubric",
+            "Move the student into a group with even faster passes"
+          ],
+          "explanation": "The learner shows the pattern under manageable conditions. Adjusting speed targets the constraint that causes the breakdown."
+        },
+        {
+          "prompt": "A learner performs a skill consistently and can describe what happened after each attempt. How can the teacher refine feedback?",
+          "choices": [
+            "Ask the learner to identify one adjustment, then corroborate with an observed cue",
+            "Provide every correction before each repetition",
+            "Remove all reflection and use only scores",
+            "Change the skill objective every practice"
+          ],
+          "explanation": "Self-assessment uses intrinsic feedback, and the teacher’s cue can confirm or refine the learner’s diagnosis."
+        },
+        {
+          "prompt": "A family asks why a class fitness score changed. Which response is strongest?",
+          "choices": [
+            "Share the student’s results privately, explain test conditions, and describe a realistic next step",
+            "Share class rankings so the family can interpret the score",
+            "Explain the grading scale without discussing the evidence",
+            "Send an identical answer to all families publicly"
+          ],
+          "explanation": "Private reporting with context and a next step supports interpretation and action."
+        }
+      ],
+      "scenario": "Two students miss a volleyball target. One uses a bent platform on every pass. The other has a flat platform but receives fast, erratic tosses. Give the first student a movement cue and provide the second a more predictable toss. Confirm improvement with several repetitions under comparable conditions."
+    },
+    {
+      "id": "elementary-lesson-case-controlled-landing",
+      "category": 3,
+      "title": "Elementary lesson case: controlled landing",
+      "codes": "III.A.1–10, III.B.1–2",
+      "sources": [
+        "tn",
+        "shape",
+        "fms"
+      ],
+      "videos": [
+        "standards"
+      ],
+      "reading": [
+        "Start from a movement outcome appropriate to the grade band. Candidate objective: given five low, two-foot jumps over a floor marking, the student lands with bent hips and knees and holds balance for two seconds on four attempts. Identify the two observable criteria before selecting activities.",
+        "Progress from landing shape without a jump, to a small jump in personal space, to jumping over a floor marking. Keep height low while students learn control. Use one cue for bending and one for balance. Place students where they can see the demonstration and provide quality repetitions with nearby space.",
+        "On a roster, mark bending and controlled balance separately on each attempt. Give a second demonstration if a classwide error appears. If bending is sound but balance breaks down, shorten the jump distance and practice holding the landing. Continue assessing the same criteria."
+      ],
+      "questions": [
+        {
+          "prompt": "What next lesson change best follows the exit data?",
+          "choices": [
+            "Emphasize stabilizing the landing before increasing jump distance",
+            "Replace all landing practice with higher jumps",
+            "Move on because most reached one criterion",
+            "Give every learner the same verbal reminder about knee bend"
+          ],
+          "explanation": "The classwide gap is maintaining balance, so provide practice and feedback for that criterion."
+        },
+        {
+          "prompt": "Which is the most aligned assessment?",
+          "choices": [
+            "Observe both landing features on each of five low jumps",
+            "Count all jumps in a timed circuit",
+            "Use height jumped as the grade",
+            "Ask only for a definition of balance"
+          ],
+          "explanation": "The observation measures the exact performance and conditions named in the objective."
+        },
+        {
+          "prompt": "A student holds balance well from a small jump but not from the floor marking. How can the teacher preserve the goal?",
+          "choices": [
+            "Reduce the distance and gradually return to the marking",
+            "Require a higher jump",
+            "Change the goal to naming the landing cue",
+            "Replace observation with comparison against classmates"
+          ],
+          "explanation": "Distance is a task constraint. Reducing it supports the same controlled landing goal."
+        },
+        {
+          "prompt": "Which observation gives better diagnostic feedback?",
+          "choices": [
+            "Record bending and balance separately",
+            "Record only whether each student finished the circuit",
+            "Record the fastest five students",
+            "Record whether the class enjoyed jumping"
+          ],
+          "explanation": "Separate criterion evidence shows which feature each student needs to practice."
+        }
+      ],
+      "scenario": "During an exit check, 17 students bend at the hips and knees but only nine hold balance. Keep the bending cue brief. In the next lesson, reteach landing within a marked space and hold the position before adding a new jump combination."
+    },
+    {
+      "id": "middle-school-lesson-case-invasion-game-tactics",
+      "category": 3,
+      "title": "Middle school lesson case: invasion-game tactics",
+      "codes": "III.A.2–3, III.A.6–10, III.B.1–2",
+      "sources": [
+        "tn",
+        "open",
+        "ifab"
+      ],
+      "videos": [],
+      "reading": [
+        "A tactical goal calls for a task with a choice. In a four-versus-two keep-away game, assess whether each off-ball player moves into an open lane within a few seconds of a teammate receiving possession. Define a playable lane so students and raters can distinguish useful support from simply moving.",
+        "Start with a diagram and a two-versus-one walking demonstration. Progress to a small-sided game with marked space and several manageable restarts. Freeze play briefly to compare options when a common misconception appears. Prompt students to explain how width or depth changes the defender’s choices.",
+        "Collect an observation tally by player, and use a sketch-and-explain prompt for cognitive evidence. If students can identify open space on a diagram but fail to move in games, reduce pressure or slow restarts before adding defenders. Recheck the decision under progressively more representative conditions."
+      ],
+      "questions": [
+        {
+          "prompt": "Students draw correct options but fail to use them in play. What instructional response is best?",
+          "choices": [
+            "Reduce defensive pressure temporarily and practice applying the same decision",
+            "Replace game observation with a second worksheet",
+            "Advance to a full-sided game immediately",
+            "Reteach only the sport’s restart rules"
+          ],
+          "explanation": "The discrepancy shows difficulty applying understanding under pressure. Simpler representative play creates time to use the same tactic."
+        },
+        {
+          "prompt": "Which observation aligns with an off-ball support objective?",
+          "choices": [
+            "Movement into a playable lane after a teammate gains possession",
+            "Number of goals scored by the team",
+            "Maximum passing distance in a drill",
+            "Number of verbal instructions the student remembers"
+          ],
+          "explanation": "Observe the individual off-ball decision rather than a team result or execution-only measure."
+        },
+        {
+          "prompt": "Which evidence best shows a cognitive outcome?",
+          "choices": [
+            "The student explains how moving wide creates a passing option",
+            "The team wins the game",
+            "The student moves wide once after direct prompting",
+            "The student attends every lesson"
+          ],
+          "explanation": "The explanation reveals why the decision creates a tactical advantage."
+        },
+        {
+          "prompt": "Raters disagree about what counts as open. What should the teacher do first?",
+          "choices": [
+            "Define a playable lane with examples and score the same clips together",
+            "Average the scores without discussion",
+            "Change all scores to a participation grade",
+            "Use the team’s number of successful passes instead"
+          ],
+          "explanation": "Clarifying the criterion and calibrating examples improves consistency without changing the construct."
+        }
+      ],
+      "scenario": "Several students can draw a correct passing lane but move to the ball carrier in games. Revisit a two-versus-one version with time to scan and then restore the full task. Keep the decision criterion the same."
+    },
+    {
+      "id": "high-school-lesson-case-personal-fitness-planning",
+      "category": 3,
+      "title": "High school lesson case: personal fitness planning",
+      "codes": "III.A.4, III.A.6–9, III.B.3–6",
+      "sources": [
+        "hhs",
+        "pyfp",
+        "fitness"
+      ],
+      "videos": [],
+      "reading": [
+        "Use fitness evidence to support an attainable plan. A candidate objective can require a student to design a one-week cardiorespiratory activity plan specifying all four FITT variables and justify one choice using personal baseline evidence. The assessed construct is planning and application of fitness principles.",
+        "Model two plans serving the same goal with different activities, show how perceived intensity could be monitored, and teach gradual progression. Give students alternatives that account for access, scheduling, and preferences. Review the initial plan against the same criteria before students revise.",
+        "Use a short rubric: target matches activity type, all four FITT variables are explicit, the plan is realistic, and the justification uses evidence. Assess plan quality separately from personal fitness scores. Give private feedback and recheck whether the student can revise the plan when circumstances change."
+      ],
+      "questions": [
+        {
+          "prompt": "Which evidence best assesses the planning objective?",
+          "choices": [
+            "A FITT plan and an explanation linked to the student’s baseline",
+            "The student’s most recent PACER score",
+            "A class ranking of proposed mileage",
+            "A list of sports the student enjoys"
+          ],
+          "explanation": "The plan and supporting explanation measure application of the required principles."
+        },
+        {
+          "prompt": "A student lists activity and days but gives no way to judge effort. Which variable needs attention?",
+          "choices": [
+            "Intensity",
+            "Frequency",
+            "Time",
+            "Type"
+          ],
+          "explanation": "The activity and days identify type and frequency; monitoring effort clarifies intensity."
+        },
+        {
+          "prompt": "A student can follow a plan at school but has no access to the same equipment at home. What revision is strongest?",
+          "choices": [
+            "Choose an accessible activity with a similar training purpose and specify the new plan",
+            "Require the student to purchase the same equipment",
+            "Drop the fitness goal from the assignment",
+            "Preserve the plan and assess punctuality instead"
+          ],
+          "explanation": "An accessible activity can preserve the intended fitness target and improve feasibility."
+        },
+        {
+          "prompt": "What assessment would show transfer of the planning principle?",
+          "choices": [
+            "Revise a plan for a new schedule while preserving its fitness target",
+            "Recite FITT again immediately after reading",
+            "Copy the model plan exactly",
+            "Compare raw fitness scores with a peer"
+          ],
+          "explanation": "A changed constraint shows whether the learner can apply the principle in a new situation."
+        }
+      ],
+      "scenario": "A student proposes intense daily running despite having little recent activity and limited after-school time. Ask the student to choose a feasible starting duration and frequency, explain the role of recovery, and describe a way to monitor effort."
+    },
+    {
+      "id": "three-domains-choose-evidence-that-matches-learning",
+      "category": 3,
+      "title": "Three domains: choose evidence that matches learning",
+      "codes": "I.B.2, III.B.1–2, III.B.4–7",
+      "sources": [
+        "shape",
+        "open",
+        "pecat"
+      ],
+      "videos": [],
+      "reading": [
+        "A domain is identified by the learning claim. If the claim is “performs a forearm pass,” observe the movement. If it is “explains when a forearm pass is useful,” gather an explanation or tactical decision. If it is “demonstrates respectful peer feedback,” observe behaviors that represent respectful feedback with criteria students understand.",
+        "One lesson can produce all three forms of evidence. During the same volleyball sequence, use five predictable passes for the skill, a diagram showing alternatives for the tactical explanation, and a checklist for whether partners offer specific and respectful feedback. Separate the scores so a strong motor performance cannot conceal a gap in reasoning or feedback behavior.",
+        "Interpret affective evidence carefully. Observable behavior across more than one opportunity is stronger than inferring an attitude from enthusiasm, attendance, or skill. Define what respectful feedback sounds like and provide multiple ways to communicate it, such as speech, signs, or a feedback card."
+      ],
+      "questions": [
+        {
+          "prompt": "Which evidence best shows the affective target of respectful peer feedback?",
+          "choices": [
+            "Observe each student give specific feedback using an agreed respectful routine",
+            "Rate how enthusiastic students appear from the sideline",
+            "Ask who has the best passing technique",
+            "Count how many times the team scores"
+          ],
+          "explanation": "The observed behavior matches the social target and can be scored individually."
+        },
+        {
+          "prompt": "A student can explain pass selection but rarely controls the ball. What should the assessment report show?",
+          "choices": [
+            "Separate cognitive and psychomotor results",
+            "One score based on the stronger performance",
+            "One score based on the weaker performance",
+            "Credit for successful psychomotor performance because the student understands the tactic"
+          ],
+          "explanation": "Separate evidence preserves the distinction between knowing what to do and executing it."
+        },
+        {
+          "prompt": "Which evidence best supports a psychomotor claim about forearm passing?",
+          "choices": [
+            "Observe the specified platform and contact features over several attempts",
+            "Ask for a verbal definition of a platform",
+            "Ask students to rank every teammate",
+            "Ask learners to choose a tactical option on paper"
+          ],
+          "explanation": "The claim concerns execution of a movement pattern."
+        },
+        {
+          "prompt": "Which is a strong cognitive assessment question after a modified volleyball game?",
+          "choices": [
+            "“Why would you choose a forearm pass for this low ball?”",
+            "“How many contacts did the group make?”",
+            "“Did you bring equipment today?”",
+            "“Did you feel excited about practice?”"
+          ],
+          "explanation": "A tactical explanation measures understanding and links it to a game situation."
+        }
+      ],
+      "scenario": "A team wins despite several students receiving few passes and one student giving most of the feedback. A team score cannot show which students can pass, explain a tactical option, or provide constructive feedback. Collect individual evidence for each target while students continue to work in groups."
+    },
+    {
+      "id": "rubrics-rater-calibration-and-bias",
+      "category": 3,
+      "title": "Rubrics, rater calibration, and bias",
+      "codes": "III.B.1–2, III.B.4–7",
+      "sources": [
+        "open",
+        "pecat",
+        "cast"
+      ],
+      "videos": [],
+      "reading": [
+        "Build a rubric from the evidence the objective requires. A short analytic rubric can separate control, movement form, and tactical choice. A holistic rubric can summarize integrated game performance but may hide strengths and gaps if it is the only evidence. Use descriptors that are observable and distinguish adjacent levels.",
+        "Calibrate raters using shared performances. First score independently, compare disagreements by criterion, clarify ambiguous wording, then rescore new examples. Consistent raters can still be evaluating the wrong construct. Review whether proxy criteria such as speed, fluency in written English, or prior club access distort the learning claim.",
+        "Inspect how scoring informs instruction. If many students meet the outcome target but miss the form criterion, choose a task that helps refine form without unnecessarily reducing participation. Use authentic, criterion-based evidence and document any adaptation that changes the construct."
+      ],
+      "questions": [
+        {
+          "prompt": "What change most directly improves scoring reliability?",
+          "choices": [
+            "Define observable criteria and calibrate using common sample performances",
+            "Ask raters to judge the full lesson in less time",
+            "Increase the number of points without rewriting criteria",
+            "Average scores from unlike tasks"
+          ],
+          "explanation": "Clear descriptors and calibration reduce inconsistent interpretations."
+        },
+        {
+          "prompt": "A tactical rubric includes a lengthy written explanation even though the claim is game decision-making. What should be reviewed first?",
+          "choices": [
+            "Whether language demands introduce irrelevant barriers",
+            "Whether the answer space has enough lines",
+            "Whether the task produces a wide spread of scores",
+            "Whether the rubric has the same number of rows as the previous unit"
+          ],
+          "explanation": "The written demands may distort evidence of the intended tactical construct."
+        },
+        {
+          "prompt": "Students improve team scoring but individual execution remains unclear. Which assessment change is strongest?",
+          "choices": [
+            "Add individual observations of the specified cue during representative play",
+            "Increase the win bonus",
+            "Repeat the same team score at the end of the unit",
+            "Ask the captain to give one overall team grade"
+          ],
+          "explanation": "Individual observations distinguish each student’s execution from the team outcome."
+        },
+        {
+          "prompt": "Which descriptor gives a rater the clearest evidence?",
+          "choices": [
+            "“Moves into an unobstructed passing lane on three of four opportunities.”",
+            "“Usually has good instincts.”",
+            "“Shows superior effort.”",
+            "“Looks promising for later development.”"
+          ],
+          "explanation": "The descriptor specifies an observable action, conditions, and frequency threshold."
+        }
+      ],
+      "scenario": "Two teachers rate “good throw” differently. Replace the vague phrase with “steps toward the target with the opposite foot on four of five observed trials,” share examples at the boundary, then compare scores on new cases."
+    },
+    {
+      "id": "partner-with-families-and-school-specialists",
+      "category": 4,
+      "title": "Partner with families and school specialists",
+      "codes": "IV.A.1–4, I.B.5–6, III.B.8–9",
+      "sources": [
+        "unified",
+        "idea",
+        "sec504"
+      ],
+      "videos": [],
+      "reading": [
+        "Start with observable evidence, a student strength, and a specific question. Ask the student and family about what helps the student participate and invite input through accessible channels. Share individual results privately and use understandable language about the learning goal.",
+        "Bring a focused question to the relevant school team. For PE access, describe the activity, environment, supports already tried, and what changed when those supports were used. Coordinate with general and adapted PE staff and other relevant specialists through established procedures. Implement the applicable plan and gather evidence of participation and learning.",
+        "Translate agreements into lessons. Identify who prepares equipment, teaches cues, monitors access, and checks progress. Revisit the evidence at an agreed interval. A productive partnership is evident in a clearer plan and meaningful learning opportunities."
+      ],
+      "questions": [
+        {
+          "prompt": "Which information is most actionable in an adapted PE consultation?",
+          "choices": [
+            "Participation and performance under specified conditions and supports",
+            "A single class grade with no context",
+            "Only an equipment inventory",
+            "An assumption about what the family wants"
+          ],
+          "explanation": "Specific observations help the team distinguish task barriers from learning needs."
+        },
+        {
+          "prompt": "What is the best first step when families cannot attend a school activity night?",
+          "choices": [
+            "Ask families about scheduling and access barriers and offer alternate ways to participate",
+            "Move the event earlier without seeking input",
+            "Require a parent to attend",
+            "Hold the same event and record attendance only"
+          ],
+          "explanation": "Family input can identify barriers that a scheduling guess might miss."
+        },
+        {
+          "prompt": "After a team selects an aid for use in PE, what makes the agreement useful?",
+          "choices": [
+            "Specify roles and collect evidence under the agreed conditions",
+            "Assume the aid works if it is present",
+            "Move the student out of all group activities",
+            "Wait until the term ends to discuss implementation"
+          ],
+          "explanation": "Specified roles and ongoing evidence support consistent implementation and revision."
+        },
+        {
+          "prompt": "Which update is most appropriate for an individual learner?",
+          "choices": [
+            "Describe the observed goal, current evidence, and next step in a private channel",
+            "Attach a class spreadsheet with identifiable student scores",
+            "Compare the learner publicly with the most skilled student",
+            "Send a generic statement that participation is low"
+          ],
+          "explanation": "An individualized, confidential update makes progress and next steps understandable."
+        }
+      ],
+      "scenario": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports."
+    },
+    {
+      "id": "evaluate-a-schoolwide-activity-initiative",
+      "category": 4,
+      "title": "Evaluate a schoolwide activity initiative",
+      "codes": "IV.A.3–4, IV.B.1–2",
+      "sources": [
+        "cspap",
+        "recess",
+        "pecat"
+      ],
+      "videos": [
+        "cspap"
+      ],
+      "reading": [
+        "A comprehensive approach can connect PE, active classrooms or recess, activities before and after school, staff involvement, and family and community partnerships. Identify the population and need before selecting one component. Build around feasible access rather than popularity among already-active students.",
+        "Set an evaluation question and collect baseline information. Participation counts describe reach; repeated attendance adds information about retention; observation and short student reports can show quality and access barriers. Keep the evaluation practical and avoid comparing raw totals when eligibility or opportunities differ.",
+        "Use results to test one improvement. If a lunch program serves fewer students in one grade because of scheduling, coordinate with staff to change the time and compare participation after the change. If participation is broad but activity quality is weak, improve staffing or task options rather than asking only for higher enrollment."
+      ],
+      "questions": [
+        {
+          "prompt": "Which result best shows broader reach?",
+          "choices": [
+            "More distinct students participate across grades and experience levels",
+            "A small group attends twice as often",
+            "More equipment is purchased",
+            "A promotional post reaches more adults"
+          ],
+          "explanation": "Unique participation and coverage show reach more directly than visit totals or inputs."
+        },
+        {
+          "prompt": "A grade has a conflicting lunch schedule. What adjustment should be tested first?",
+          "choices": [
+            "Work with staff to test a compatible time and compare participation",
+            "Double the intensity of activities",
+            "Measure only the program-wide average",
+            "Require the group with the conflict to sign up earlier"
+          ],
+          "explanation": "The evidence points to a schedule barrier, so test a change to that condition."
+        },
+        {
+          "prompt": "Which metric shows whether students keep returning?",
+          "choices": [
+            "Participation across multiple available sessions per student",
+            "First-day attendance alone",
+            "Number of invitations sent",
+            "Cost of each activity station"
+          ],
+          "explanation": "Repeated attendance indicates continued use after initial contact."
+        },
+        {
+          "prompt": "A recess project improves access but observation shows minimal active use. What next step fits the evaluation?",
+          "choices": [
+            "Observe task and space constraints, test a change, and measure active use again",
+            "Close the program because attendance is incomplete",
+            "Report enrollment as evidence of activity intensity",
+            "Replace the evaluation with equipment spending totals"
+          ],
+          "explanation": "Different evidence describes access and quality. Address the observed use problem and recheck it."
+        }
+      ],
+      "scenario": "A daily walking club doubles total visits, but most visits come from the same small group. Count unique participants and repeat attendance and ask nonparticipants about access. Use those findings to choose the next change."
+    },
+    {
+      "id": "video-feedback-and-reflective-improvement",
+      "category": 4,
+      "title": "Video feedback and reflective improvement",
+      "codes": "IV.B.1–2, IV.C.1–2",
+      "sources": [
+        "edtech",
+        "cast",
+        "open"
+      ],
+      "videos": [
+        "forearm"
+      ],
+      "reading": [
+        "Plan one instructional question, such as whether learners can identify and refine a platform cue. If recording is permitted, capture brief clips with school-approved tools and limited access. A live observation or a cue card can provide an equivalent option. Place devices where they do not create a floor hazard.",
+        "Give students a comparison task: locate the cue, describe an adjustment, try again, and compare observed execution. Keep video review short to preserve practice time. Record the learning evidence with a concise checklist instead of retaining unnecessary clips.",
+        "Evaluate the technology against the goal. If video review takes so much time that students complete fewer attempts and cue use does not improve, redesign the station or choose live feedback. For professional reflection, compare evidence from consecutive comparable lessons."
+      ],
+      "questions": [
+        {
+          "prompt": "What should a teacher compare to evaluate the value of the video station?",
+          "choices": [
+            "Criterion performance and meaningful practice attempts before and after the change",
+            "Only the number of clips saved",
+            "The cost of the camera and the number of users",
+            "Average views on a public video page"
+          ],
+          "explanation": "The choice is instructional. Compare both evidence of learning and the time available to practice."
+        },
+        {
+          "prompt": "A learner needs an equivalent alternative to video replay. Which option best preserves the task?",
+          "choices": [
+            "A brief peer observation using the same cue and another attempt",
+            "A rule quiz unrelated to the cue",
+            "A generic activity participation point",
+            "A public discussion of the learner’s score"
+          ],
+          "explanation": "The alternate method still lets the learner identify the cue, adjust, and retry."
+        },
+        {
+          "prompt": "What should a colleague record during an observation of feedback equity?",
+          "choices": [
+            "Which learners receive actionable feedback, under what conditions",
+            "Only the total number of instructions spoken",
+            "The final team scores",
+            "How many devices were available"
+          ],
+          "explanation": "The specified distribution gives evidence relevant to equity."
+        },
+        {
+          "prompt": "Which decision reflects a completed reflective cycle?",
+          "choices": [
+            "Compare attempts and cue use, revise the station, and check the revised setup",
+            "Add the device and assume results will improve",
+            "Survey student preferences without checking learning",
+            "Change the rubric to fit the device’s default score"
+          ],
+          "explanation": "Reflection connects evidence, revision, and follow-up assessment."
+        }
+      ],
+      "scenario": "A teacher wants to improve landing stability. Pairs use either one short approved clip or a peer observation card to identify whether balance is maintained. The teacher tracks repetitions and criterion attainment before deciding if the technology adds value."
+    },
+    {
+      "id": "softball-force-plays-tactics-and-skill-cues",
+      "category": 1,
+      "title": "Softball: force plays, tactics, and skill cues",
+      "codes": "I.A.7, III.A.2",
+      "sources": [
+        "softball",
+        "open"
+      ],
+      "videos": [],
+      "reading": [
+        "A force exists when a runner must advance because a following runner needs that base. With a runner on first and a fair ground ball, a fielder can usually retire the forced runner at second by possessing the ball and touching the base before the runner arrives. When no force exists, an off-base runner generally must be tagged. Situations can change as outs are recorded.",
+        "Teach strike and field skills separately before live play. Use a tee or soft toss to improve contact, then add predictable fielding lanes and a throwing decision. For underhand or overhand throwing, connect footwork to the intended target. For a ground ball, lower the body and receive in front where feasible.",
+        "Use short-sided striking games to increase decisions. Specify fair territory, retrieval rules, running direction, and bat control before the ball is live. Assess a rule choice using base-runner diagrams and execution using a small fielding drill."
+      ],
+      "questions": [
+        {
+          "prompt": "With a runner only on second and a fair ground ball, what is true about the runner’s advance to third?",
+          "choices": [
+            "The runner is not forced to third merely because the batter becomes a runner",
+            "The runner must advance to third in every case",
+            "Touching third always retires that runner",
+            "The batter must stop at home until the runner advances"
+          ],
+          "explanation": "With first base open, the runner on second can remain on second, subject to the play."
+        },
+        {
+          "prompt": "Which progression best adds tactical decisions after basic fielding practice?",
+          "choices": [
+            "Add a predictable ground ball and a choice between two marked bases",
+            "Start an inning with a regulation hard ball and no rehearsed routes",
+            "Give a batting technique quiz before any fielding",
+            "Add higher throwing speed without choosing a target"
+          ],
+          "explanation": "The drill retains a manageable fielding demand while adding an authentic target choice."
+        },
+        {
+          "prompt": "What is the most suitable first modification for beginners missing a moving pitch?",
+          "choices": [
+            "Use a tee while preserving the same striking objective",
+            "Require a smaller target ball",
+            "Move directly to live fielding",
+            "Score students by how far they run after misses"
+          ],
+          "explanation": "A stationary ball reduces interception demands and increases striking repetitions."
+        },
+        {
+          "prompt": "What is the strongest assessment of force-play understanding?",
+          "choices": [
+            "Use base-runner diagrams and ask students to justify where the fielder can record an out",
+            "Measure throwing distance only",
+            "Count the number of swings",
+            "Ask students to recall equipment dimensions"
+          ],
+          "explanation": "Diagrams allow tactical reasoning without confounding it with throwing ability."
+        }
+      ],
+      "scenario": "Set one runner at first and one at third in two separate freeze plays. Ask which runner is forced and why before allowing the fielder to act."
+    },
+    {
+      "id": "soccer-spacing-restarts-and-decisions",
+      "category": 1,
+      "title": "Soccer: spacing, restarts, and decisions",
+      "codes": "I.A.7, III.A.2",
+      "sources": [
+        "ifab",
+        "open"
+      ],
+      "videos": [],
+      "reading": [
+        "Teach passing and receiving as a linked decision. An open body position helps a receiver see the next option. Attackers create width and depth and move into playable lanes. Defenders apply pressure and support it with cover rather than all pursuing the ball.",
+        "Use the lines to distinguish restarts. A ball wholly crossing a touchline normally produces a throw-in to the opponents of the team that last touched it. Goal-line restarts depend on the last touch and whether a goal was scored. Teach offside as position plus involvement at the relevant moment, using simplified classroom diagrams.",
+        "Use small-sided games that reward movement into space. Add neutral players or preserve numerical superiority at first, then remove support as decisions improve. Avoid grading tactical understanding entirely on successful completion of technically difficult passes."
+      ],
+      "questions": [
+        {
+          "prompt": "The whole ball crosses the touchline after touching a defender last. What is the normal restart?",
+          "choices": [
+            "A throw-in for the opposing team",
+            "A goal kick for the defender’s team",
+            "A corner kick regardless of where it crossed",
+            "An indirect free kick at the touchline"
+          ],
+          "explanation": "The touchline crossing and last touch determine the throw-in."
+        },
+        {
+          "prompt": "Which simple task most directly teaches width?",
+          "choices": [
+            "Give two wide channels as options in a three-versus-two activity",
+            "Run a timed line drill without a ball",
+            "Require every player to stay centrally located",
+            "Assign a fixed sequence of passes regardless of defenders"
+          ],
+          "explanation": "Wide options make spacing visible while retaining a tactical choice."
+        },
+        {
+          "prompt": "How should a second defender support the teammate pressing the ball?",
+          "choices": [
+            "Provide cover in a position that can respond if the first defender is beaten",
+            "Sprint to the same exact spot",
+            "Ignore the open passing lane and move toward midfield",
+            "Move behind the attacker nearest the opposite goal"
+          ],
+          "explanation": "Cover addresses space behind or beside the first defender."
+        },
+        {
+          "prompt": "How can a teacher assess a pass decision if execution is still inconsistent?",
+          "choices": [
+            "Observe or ask students to explain the open passing option before evaluating ball delivery separately",
+            "Count only completed long passes",
+            "Assign points for goals scored by the team",
+            "Grade timed running as an indicator of tactical readiness"
+          ],
+          "explanation": "Separating choice from execution helps identify which skill needs practice."
+        }
+      ],
+      "scenario": "In three-versus-two play, freeze the moment the dribbler is pressured. Have each off-ball player show where they could move to make a pass possible."
+    },
+    {
+      "id": "swimming-stroke-identification-and-sequencing",
+      "category": 1,
+      "title": "Swimming: stroke identification and sequencing",
+      "codes": "I.A.7, III.A.2, III.A.11",
+      "sources": [
+        "swim",
+        "shapeGrid"
+      ],
+      "videos": [],
+      "reading": [
+        "Identify strokes using position, arm pattern, and kick. Backstroke is performed on the back except as allowed by turn rules. Breaststroke uses simultaneous arm and leg actions with a breaststroke kick. Butterfly features simultaneous arm recovery and a dolphin kick. Front crawl commonly uses alternating arm action and flutter kick.",
+        "Know the two medley sequences. Individual medley goes butterfly, backstroke, breaststroke, freestyle. Medley relay goes backstroke, breaststroke, butterfly, freestyle. Competitive starts, touches, and turns depend on stroke and rule details; use official rules for those distinctions.",
+        "Water instruction requires appropriate authorization, staff supervision, and school procedures. Use demonstrated progressions matched to readiness and instructional conditions. Skill assessment can use observation of a particular action, while poolside diagrams can assess stroke and order knowledge without requiring water performance."
+      ],
+      "questions": [
+        {
+          "prompt": "Which features identify breaststroke?",
+          "choices": [
+            "Simultaneous arm action paired with a breaststroke kick",
+            "Alternating arm recovery and flutter kick on the back",
+            "Simultaneous over-water recovery and dolphin kick",
+            "Alternating arm recovery and flutter kick on the front"
+          ],
+          "explanation": "The breaststroke pattern combines simultaneous actions with the distinctive kick."
+        },
+        {
+          "prompt": "Which stroke opens a medley relay?",
+          "choices": [
+            "Backstroke",
+            "Butterfly",
+            "Breaststroke",
+            "Freestyle"
+          ],
+          "explanation": "The medley relay begins with backstroke; butterfly opens the individual medley."
+        },
+        {
+          "prompt": "What evidence best assesses knowledge of medley order?",
+          "choices": [
+            "Arrange the four stroke cards for the named event",
+            "Score a single freestyle swim time",
+            "Observe a student’s first entrance into the water",
+            "Compare two students’ endurance"
+          ],
+          "explanation": "The task directly measures the event sequence without needing swim execution."
+        },
+        {
+          "prompt": "What is the most appropriate basis for an aquatic lesson progression?",
+          "choices": [
+            "Observed readiness plus the facility’s supervision and instructional procedures",
+            "Grade level alone",
+            "Fastest prior swim time in the class",
+            "Order of events in a competition"
+          ],
+          "explanation": "The teacher must plan from readiness and applicable safety procedures."
+        }
+      ],
+      "scenario": "Use cards showing stroke features and event order. For a pool lesson conducted under approved supervision, observe one movement feature at a time and use appropriate entry tasks based on readiness."
+    },
+    {
+      "id": "tennis-serving-boundaries-and-opening-space",
+      "category": 1,
+      "title": "Tennis: serving, boundaries, and opening space",
+      "codes": "I.A.7, III.A.2",
+      "sources": [
+        "usta",
+        "open"
+      ],
+      "videos": [],
+      "reading": [
+        "A conventional point begins with a serve into the diagonal service box. A first service fault usually gives a second attempt. Know court markings: a singles rally uses the inner sidelines and doubles uses the outer sidelines, while service-box rules still apply. Differentiate common tennis scoring and a local modified scoring system in PE.",
+        "Teach a ready position, controlled contact in front where appropriate, and recovery toward a position that covers likely returns. A cooperative rally can precede a tactical problem such as moving an opponent into space or placing a ball away from an opponent.",
+        "Use low-compression balls, shorter distances, or marked smaller courts to increase successful contacts. Set the assessment target before choosing modifications. Measure contact control separately from a placement decision when that distinction matters."
+      ],
+      "questions": [
+        {
+          "prompt": "A rally ball lands in the alley between the singles and doubles sidelines. Which interpretation fits ordinary play?",
+          "choices": [
+            "Out in singles and potentially in during doubles",
+            "In for singles and out in doubles",
+            "A service let automatically",
+            "Always in, regardless of which game is played"
+          ],
+          "explanation": "The alley is part of the doubles rally court and outside the singles rally court."
+        },
+        {
+          "prompt": "Which modification is best when beginning players cannot sustain a two-shot rally?",
+          "choices": [
+            "Shorten the space and use a slower ball",
+            "Add a more complex scoring format",
+            "Increase racket weight and court length",
+            "Make every shot an attempted winner"
+          ],
+          "explanation": "Changing space and ball speed gives learners more reaction time and manageable contacts."
+        },
+        {
+          "prompt": "What is the strongest tactical cue when an opponent is well to one side?",
+          "choices": [
+            "When in control, aim toward open space and recover",
+            "Always hit directly back to the opponent",
+            "Make the next shot as hard as possible",
+            "Remain beside the last contact position"
+          ],
+          "explanation": "Placement and recovery help create an advantage and prepare for the return."
+        },
+        {
+          "prompt": "Which assessment directly measures serve placement knowledge?",
+          "choices": [
+            "Identify the correct diagonal service box from each starting side",
+            "Count all rallies lasting more than three hits",
+            "Measure forehand speed",
+            "Score only the number of second serves attempted"
+          ],
+          "explanation": "Identifying the legal target answers the specific rules question."
+        }
+      ],
+      "scenario": "Begin with cooperative rallies across a short court. Then create two floor targets and have learners choose one when a partner shifts to the opposite side."
+    },
+    {
+      "id": "track-and-field-pacing-relays-and-safe-progressions",
+      "category": 1,
+      "title": "Track and field: pacing, relays, and safe progressions",
+      "codes": "I.A.7, III.A.2, III.A.11",
+      "sources": [
+        "track",
+        "shapeGrid"
+      ],
+      "videos": [],
+      "reading": [
+        "Sprinting emphasizes acceleration and fast, coordinated movement. Distance running requires sustainable pacing appropriate to the activity duration and learner. Students can compare splits or perceived effort to see whether starting pace allows them to maintain the target over time.",
+        "A relay exchange is a timing and communication problem. Teach a consistent communication cue and clear receiving action at controlled speed, then add acceleration and exchange-zone constraints. Competitive zone dimensions and event rules depend on the race and governing body.",
+        "In field events, distinguish jumps from throws and emphasize controlled landings, clear approach routes, and marked throw and retrieval zones. Teach learners to wait for the teacher’s retrieval signal when implements are in use. Adapt implement and approach demands to observed readiness."
+      ],
+      "questions": [
+        {
+          "prompt": "Runners repeatedly exceed a sustainable early pace. What is the best instructional evidence for a pacing lesson?",
+          "choices": [
+            "Compare segment times and perceived effort at different starting paces",
+            "Compare only finishing ranks",
+            "Record only the fastest ten seconds",
+            "Collect baton exchange times"
+          ],
+          "explanation": "Split patterns and perceived effort connect the opening decision to sustained performance."
+        },
+        {
+          "prompt": "What is the best first response to early baton departures?",
+          "choices": [
+            "Teach a consistent timing cue during controlled exchanges",
+            "Require the receiving runner to accelerate harder immediately",
+            "Remove communication from the task",
+            "Start with maximum speed and greater spacing"
+          ],
+          "explanation": "A predictable timing cue addresses the observed error before added speed."
+        },
+        {
+          "prompt": "Which procedure best addresses risk during a throwing station?",
+          "choices": [
+            "Keep retrieval behind a clear teacher signal and separate the approach and landing area",
+            "Have each student retrieve immediately after releasing",
+            "Allow a separate group to cross the landing area between turns",
+            "Use heavier equipment so throws travel on a straighter path"
+          ],
+          "explanation": "Controlled retrieval and visibly separated zones reduce exposure to thrown implements."
+        },
+        {
+          "prompt": "What should a student demonstrate before increasing the jump approach?",
+          "choices": [
+            "A controlled takeoff and stable landing under current conditions",
+            "The longest jump in the class",
+            "A competitive event time",
+            "The ability to recall all event names"
+          ],
+          "explanation": "Demonstrated control supports a safe increase in task demand."
+        }
+      ],
+      "scenario": "During relays, handoffs fail because outgoing runners leave before partners are within reach. Compare walking and jogging exchanges and establish one timing cue before increasing speed."
+    },
+    {
+      "id": "volleyball-controlled-contacts-rotation-and-team-play",
+      "category": 1,
+      "title": "Volleyball: controlled contacts, rotation, and team play",
+      "codes": "I.A.7, III.A.2",
+      "sources": [
+        "volley",
+        "open"
+      ],
+      "videos": [
+        "forearm"
+      ],
+      "reading": [
+        "With a forearm pass, present a stable platform and angle it toward the target. For early tasks, teach ready position and controlled contact with predictable tosses. Progress to receiving from different angles and then applying the pass in a team pattern.",
+        "Indoor teams generally may use up to three hits in addition to a block contact under USA Volleyball rules. A receiving team rotates when it wins the right to serve. Learn to identify first contact, set or second contact, and an attack or controlled return before adding scoring and positional complexity.",
+        "Give students a reason to communicate and share court space. Use smaller teams, lower nets or a marked rope where appropriate, lighter balls, and possible temporary catch-and-release constraints when the purpose is positioning. Reassess with consistent rules once the target is control of an actual contact."
+      ],
+      "questions": [
+        {
+          "prompt": "Which cue most directly addresses a ball rebounding unpredictably from the forearms?",
+          "choices": [
+            "Hold a firm platform angled toward the target",
+            "Swing the arms as far upward as possible",
+            "Wait until the ball is below knee height",
+            "Rotate positions after each contact"
+          ],
+          "explanation": "Platform angle and stability directly affect the direction of the rebound."
+        },
+        {
+          "prompt": "What occurs when the receiving team wins a rally and gains service?",
+          "choices": [
+            "It rotates before its next serve",
+            "The serving player repeats the same serve for both teams",
+            "The former serving team rotates every player out",
+            "Both teams rotate immediately after every rally"
+          ],
+          "explanation": "The team gaining the serve rotates under standard indoor rules."
+        },
+        {
+          "prompt": "What is a useful modification when students need time to learn team spacing before contact control?",
+          "choices": [
+            "Allow one temporary catch-and-release in a small-sided activity",
+            "Require three perfect hits before any point can count",
+            "Use a larger court with fewer instructions",
+            "Keep six-on-six play as the only practice format"
+          ],
+          "explanation": "The temporary constraint slows the sequence enough for students to practice moving and communicating."
+        },
+        {
+          "prompt": "Which assessment best evaluates individual first-contact improvement?",
+          "choices": [
+            "Tally controlled first contacts and observe the platform of each student",
+            "Count only rallies won by each team",
+            "Score the strongest player in each group",
+            "Ask students to memorize the serving order only"
+          ],
+          "explanation": "Individual observations reveal who is actually becoming more consistent."
+        }
+      ],
+      "scenario": "A group leaves most balls to its strongest player. Create short-sided courts and teach a clear calling-and-spacing routine. Count first contacts by student and observe whether the new groups improve control."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "concept-1-a-1",
+      "title": "Foundations of movement science",
+      "category": 1,
+      "codes": "1.A.1",
+      "cell": "A3",
+      "topic": "Terminology, principles, concepts, and applications of the basic sciences as related to motor skills and movement activities (e.g., anatomy and physiology, exercise physiology, biomechanics and kinesiology, motor development and motor learning)",
+      "group": "1.A",
+      "videoIds": [
+        "muscles",
+        "impulse",
+        "motorstages"
+      ],
+      "sources": [
+        "openstax",
+        "biomech",
+        "hhs",
+        "open",
+        "motor"
+      ],
+      "related": [
+        "anatomy-and-body-systems",
+        "biomechanics-and-kinesiology",
+        "exercise-physiology-and-fitness",
+        "motor-learning-practice-and-perception"
+      ],
+      "prompts": [
+        "What disciplines combine to create the foundation for physical education?",
+        "What is kinesiology?",
+        "What is the relationship between kinesiology and biomechanics?",
+        "How does an understanding of kinesiology help a person to teach physical education?",
+        "What are the important theories in fitness and physical education?",
+        "What are the different teaching methods physical education teachers can use?"
+      ],
+      "sections": [
+        [
+          "What each discipline explains",
+          "Anatomy identifies structures and their relationships. Physiology explains what those structures do. Exercise physiology asks how their function changes during exercise and with training. Kinesiology studies human movement across several disciplines; biomechanics uses mechanics to explain movement. Motor development concerns age- and experience-related changes, while motor learning concerns relatively enduring improvement from practice or experience."
+        ],
+        [
+          "Analyze one movement through several lenses",
+          "In a basketball jump shot, identify the hip, knee, and ankle actions and the muscles that contribute to extension. Then shift lenses: biomechanics explains how the ground reaction force and sequence of segment movements contribute to the release; motor learning explains why a clear cue and varied practice may improve later application. Exercise physiology becomes especially relevant if repeated bouts change performance because fatigue is developing."
+        ],
+        [
+          "Make the classroom decision",
+          "A student can describe the technique and execute it from one spot but fails when the distance changes. More terminology instruction does not address the observed transfer problem. Keep the cues familiar, introduce a small range of distances, and then check performance from a new spot. Decide which discipline answers the question you actually need to resolve."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "A teacher wants to explain why a student’s throwing improvement persists a week after practice. Which discipline best fits?",
+          "choices": [
+            "Motor learning",
+            "Musculoskeletal anatomy",
+            "Acute exercise physiology",
+            "Sport history"
+          ],
+          "explanation": "A delayed retention check concerns relatively enduring learning."
+        },
+        {
+          "prompt": "Which topic primarily uses a biomechanical lens?",
+          "choices": [
+            "How an increase in moment arm changes joint torque",
+            "How a practice schedule affects retention",
+            "How adolescents’ confidence affects participation",
+            "How ventilation adapts to repeated aerobic training"
+          ],
+          "explanation": "Biomechanics applies physical principles such as torque to movement."
+        }
+      ],
+      "example": "Watch a student land from a low jump. The knees and hips flex as the student decelerates. Ask which muscles control the motion and how a quiet landing changes the time over which force is applied.",
+      "context": [
+        "Major movements are described relative to a joint. Flexion decreases a joint angle, extension increases it, abduction moves away from the midline, and adduction moves toward it. At the ankle, dorsiflexion brings the top of the foot toward the shin and plantar flexion points the foot away. Movement descriptions depend on the joint and position being analyzed.",
+        "Skeletal muscles generate tension across joints. During the upward part of a biceps curl, elbow flexors shorten under load (concentric). During controlled lowering, they lengthen under load (eccentric). Holding the load still is isometric. The nervous system recruits motor units to produce force and uses sensory information to adjust the movement."
+      ]
+    },
+    {
+      "id": "concept-1-a-2",
+      "title": "Force, stability, torque, and impulse",
+      "category": 1,
+      "codes": "1.A.2",
+      "cell": "A4",
+      "topic": "Principles of biomechanics and kinesiology as they relate to motor skills and movement patterns (e.g., summation of forces, center of gravity, force/speed relations,torque)",
+      "group": "1.A",
+      "videoIds": [
+        "torque",
+        "impulse"
+      ],
+      "sources": [
+        "biomech"
+      ],
+      "related": [
+        "biomechanics-and-kinesiology"
+      ],
+      "prompts": [],
+      "sections": [
+        [
+          "Forces and movement",
+          "The ground can exert a reaction force when a student pushes against it. A larger net force changes acceleration for a body of the same mass. Analyze which direction matters: a defender needs a horizontal component to redirect movement, while an upward component contributes to a jump. Sequential contributions from legs, trunk, and arm can help produce effective throwing or striking speed."
+        ],
+        [
+          "Stability and turning effects",
+          "A wider base and lower center of mass generally improve static stability when the line of gravity stays inside the base. A broad stance may be less useful when rapid movement is the goal. Torque depends on force and the perpendicular distance from the axis. A load held farther from the shoulder usually creates more external torque."
+        ],
+        [
+          "Use an impulse comparison",
+          "Catching with a gradual give increases stopping time. With the same incoming ball and the same final state, the change in momentum is the same. A longer stopping time means a lower average stopping force. Apply this reasoning to comparing a stiff landing with a controlled landing that uses joint flexion."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "A learner reaches farther from the shoulder with the same stationary load. What primarily increases?",
+          "choices": [
+            "Moment arm and external torque",
+            "Load mass and gravity",
+            "The load’s linear momentum",
+            "The body’s stroke volume"
+          ],
+          "explanation": "The perpendicular distance from the joint increases while the load’s weight is unchanged."
+        },
+        {
+          "prompt": "Which change makes a stable catch less demanding on the hands?",
+          "choices": [
+            "Allow the hands to move backward as the ball slows",
+            "Stop the ball over a shorter time",
+            "Increase the ball’s incoming speed",
+            "Lock all joints at contact"
+          ],
+          "explanation": "Giving increases stopping time and reduces average force for the same momentum change."
+        }
+      ],
+      "example": "Compare catching a ball with stiff arms and catching while bringing it toward the body. Ask candidates to explain the same change in momentum over different stopping times.",
+      "context": [
+        "A stable position generally has a wider base of support and a lower center of mass, with the line of gravity within the base. In movement, stability and mobility are traded off. A player deliberately shifts weight outside the current base to initiate a step.",
+        "Torque depends on force and the perpendicular moment arm. Holding a load farther from the joint generally increases the torque the muscles must counter. In a throw, a coordinated step and trunk rotation help transfer momentum to the arm and hand. The segments need to contribute in a coordinated sequence."
+      ]
+    },
+    {
+      "id": "concept-1-a-3",
+      "title": "Body awareness, space, effort, and relationships",
+      "category": 1,
+      "codes": "1.A.3",
+      "cell": "A5",
+      "topic": "Movement concepts (e.g., body awareness, spatial awareness, effort, relationship)",
+      "group": "1.A",
+      "videoIds": [
+        "movement"
+      ],
+      "sources": [
+        "fms",
+        "open"
+      ],
+      "related": [
+        "movement-concepts-and-fundamental-skills"
+      ],
+      "prompts": [
+        "How do movement concepts impact students' ability to learn?"
+      ],
+      "sections": [
+        [
+          "Four questions to ask about movement",
+          "What body parts and shapes are involved? Where does the body move? How is the action performed? With whom or what does it move? These questions identify body awareness, space, effort, and relationships. Body awareness might involve a narrow shape or a rounded back. Space covers direction, pathway, level, and personal versus general space. Effort includes speed, force, and flow. Relationships include moving with a partner, apparatus, or another body part."
+        ],
+        [
+          "Separate the skill from the concept",
+          "Hopping is locomotor; hopping along a curved path adds a spatial concept. A catch is manipulative; catching a slow toss with a partner adds an effort condition and a relationship. Identifying the focus helps a teacher give a precise cue and score the right thing."
+        ],
+        [
+          "Try a movement progression",
+          "Ask learners to walk along their own straight pathway. Change only the pathway to curved and compare how they navigate the shared gym. Next have partners mirror one another at a low level. Ask which concept changed each time. Transfer the exploration into an invasion game by observing how a player changes direction to create space."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which prompt changes effort without changing the pathway?",
+          "choices": [
+            "Travel with lighter force on the same straight line",
+            "Travel on a zigzag line at the same pace",
+            "Travel beside a partner",
+            "Travel at a lower level"
+          ],
+          "explanation": "Force is an effort variable. The other prompts change pathway, relationship, or level."
+        },
+        {
+          "prompt": "A student mirrors a partner while both stay in place. Which concept is most explicit?",
+          "choices": [
+            "Relationship",
+            "Direction of travel",
+            "Aerobic intensity",
+            "Agility scoring"
+          ],
+          "explanation": "The focus is coordinating movement with another person."
+        }
+      ],
+      "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
+      "context": [
+        "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
+        "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
+      ]
+    },
+    {
+      "id": "concept-1-a-4",
+      "title": "Energy systems, exercise responses, and fitness programming",
+      "category": 1,
+      "codes": "1.A.4",
+      "cell": "A6",
+      "topic": "Exercise physiology (e.g., components of health-related fitness;components of skill· related fitness; fitness guidelines such as frequency, intensity,time/duration, type/ mode;principles of exercise such as specificity,overload, progression; roles of body systems in exercise;short- and long-term effects of physical training; nutrition as related to exercise; fitness; metabolic response to exercise)",
+      "group": "1.A",
+      "videoIds": [
+        "fitt",
+        "heart"
+      ],
+      "sources": [
+        "hhs",
+        "openstax",
+        "pyfp",
+        "fitness"
+      ],
+      "related": [
+        "exercise-physiology-and-fitness",
+        "high-school-lesson-case-personal-fitness-planning"
+      ],
+      "prompts": [
+        "What is the overall importance of exercise physiology in relation to physical education?",
+        "How does the body respond during an exercise session?",
+        "What are the componets of exercise physiology?",
+        "How can an understanding of exercise physiology contribute to lifelong fitness?",
+        "What are the different types of exercise a person can engage in?"
+      ],
+      "sections": [
+        [
+          "Fitness components and intensity",
+          "Health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition. Skill-related fitness includes balance, agility, coordination, power, reaction time, and speed. Some tasks demand several components. Label the capacity the task primarily tests. For example, a repeated set of push-ups usually places more emphasis on muscular endurance than a single high-force effort."
+        ],
+        [
+          "Short and sustained efforts",
+          "Energy systems overlap. Stored ATP and phosphocreatine support immediate high-power work. As intense exercise continues, glycolytic contribution increases; sustained moderate efforts depend more heavily on oxidative metabolism. Carbohydrate and fat both contribute to exercise metabolism. Demand also changes ventilation, heart rate, and blood flow. Training over time can alter the physiological response to the same submaximal workload."
+        ],
+        [
+          "Build a defensible plan",
+          "Use frequency, intensity, time, and type to describe a plan. Start from a feasible baseline, match the activity to the target, increase demand gradually, and allow recovery. Distinguish overload, the added stimulus, from progression, how that stimulus is changed over time. Reversibility accounts for changes when training stops. Teach students to justify effort and duration choices instead of copying a generic schedule."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which change increases exercise time without changing frequency?",
+          "choices": [
+            "Lengthen each of three weekly sessions from 15 to 20 minutes",
+            "Add a fourth 15-minute session",
+            "Replace walking with cycling for 15 minutes",
+            "Keep three sessions but increase effort"
+          ],
+          "explanation": "Duration is the variable deliberately altered."
+        },
+        {
+          "prompt": "A student wants a more powerful takeoff. Which task most directly targets power?",
+          "choices": [
+            "Practicing controlled explosive jumps when readiness permits",
+            "Sustaining a long low-intensity walk",
+            "Holding a passive stretch",
+            "Practicing a short written reaction task"
+          ],
+          "explanation": "Power involves producing force rapidly, and an explosive jump is a direct application."
+        }
+      ],
+      "example": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion.",
+      "context": [
+        "Health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition. Skill-related components include agility, balance, coordination, power, reaction time, and speed. A task can involve several qualities, so identify what the design primarily measures.",
+        "FITT describes frequency, intensity, time, and type. Overload means a stimulus beyond habitual demand. Progression is the gradual adjustment of that demand, specificity connects the stimulus to the target adaptation, and reversibility describes losses after training is reduced or stopped. Recovery supports adaptation."
+      ]
+    },
+    {
+      "id": "concept-1-a-5",
+      "title": "The skeletal, muscular, nervous, circulatory, and respiratory systems",
+      "category": 1,
+      "codes": "1.A.5",
+      "cell": "A7",
+      "topic": "Anatomy and physiology (e.g., skeletal, muscular, nervous, circulatory, and respiratory systems)",
+      "group": "1.A",
+      "videoIds": [
+        "skeleton",
+        "muscles",
+        "heart",
+        "breathing"
+      ],
+      "sources": [
+        "openstax"
+      ],
+      "related": [
+        "anatomy-and-body-systems"
+      ],
+      "prompts": [
+        "What are the body systems and how do they interact?",
+        "What roles do the body systems play in an understanding of physical education?"
+      ],
+      "sections": [
+        [
+          "Structure and movement",
+          "Bones provide leverage, joints allow or constrain motion, and skeletal muscles pull through tendons. A muscle may shorten while producing force, lengthen while controlling a load, or produce tension with little overall length change. For a controlled squat descent, identify hip and knee flexion as actions while the involved extensor muscles can act eccentrically."
+        ],
+        [
+          "Movement control",
+          "The nervous system organizes recruitment and adjusts the action using sensory information. Proprioception helps signal body and joint position even without constant visual monitoring. Vision can help locate an implement or track flight. A learner receiving a rolling ball may combine visual prediction with body-position information and adjust stance before contact."
+        ],
+        [
+          "Oxygen delivery during exercise",
+          "Ventilation moves air. Gas exchange occurs at the lungs, and the cardiovascular system transports oxygenated blood to active tissues. Cardiac output equals heart rate multiplied by stroke volume. Compare how the acute response changes as a student starts aerobic work with longer-term adaptations that can affect the response to a familiar workload."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "A student controls knee flexion while lowering from a step. Which best describes the knee extensors?",
+          "choices": [
+            "They lengthen while producing force",
+            "They shorten while producing force during descent",
+            "They remain motionless at a fixed length",
+            "They work only during the upward movement"
+          ],
+          "explanation": "The quadriceps can act eccentrically to control knee flexion."
+        },
+        {
+          "prompt": "Which sequence traces oxygen delivery after lung gas exchange?",
+          "choices": [
+            "Pulmonary blood, left heart, systemic arteries, working muscle",
+            "Working muscle, right heart, lungs, systemic arteries",
+            "Lungs, nerves, skeletal muscles",
+            "Pulmonary blood, right heart, working muscle without systemic circulation"
+          ],
+          "explanation": "Oxygenated blood returns to the left heart before systemic delivery."
+        }
+      ],
+      "example": "Watch a student land from a low jump. The knees and hips flex as the student decelerates. Ask which muscles control the motion and how a quiet landing changes the time over which force is applied.",
+      "context": [
+        "Major movements are described relative to a joint. Flexion decreases a joint angle, extension increases it, abduction moves away from the midline, and adduction moves toward it. At the ankle, dorsiflexion brings the top of the foot toward the shin and plantar flexion points the foot away. Movement descriptions depend on the joint and position being analyzed.",
+        "Skeletal muscles generate tension across joints. During the upward part of a biceps curl, elbow flexors shorten under load (concentric). During controlled lowering, they lengthen under load (eccentric). Holding the load still is isometric. The nervous system recruits motor units to produce force and uses sensory information to adjust the movement."
+      ]
+    },
+    {
+      "id": "concept-1-a-6",
+      "title": "PE history, current trends, and policy",
+      "category": 1,
+      "codes": "1.A.6",
+      "cell": "A8",
+      "topic": "Current and historical trends, issues, and developments in physical education (e.g., laws, teaching methods, theories, concepts, techniques)",
+      "group": "1.A",
+      "videoIds": [
+        "standards"
+      ],
+      "sources": [
+        "shape",
+        "idea",
+        "cdcSafety",
+        "tn",
+        "pecat"
+      ],
+      "related": [
+        "legal-foundations-history-and-substance-effects",
+        "standards-objectives-and-lesson-design"
+      ],
+      "prompts": [
+        "How does the law impact teaching physical education?",
+        "What historical developments have shaped how physical education is taught?",
+        "What are the current trends in teaching physical education?"
+      ],
+      "sections": [
+        [
+          "How the curriculum has broadened",
+          "Physical education has drawn from gymnastics, sport, fitness, health, and educational approaches across different periods. Earlier and current practices coexist. A standards-based program organizes content around observable student learning across physical, cognitive, and social goals. Games remain useful when they teach measurable skills and decisions."
+        ],
+        [
+          "Read standards and policy at the right level",
+          "A national framework provides guidance. State standards specify state expectations, and local procedures determine how a school operates. A candidate should distinguish national standards from local grading decisions. Current teaching trends include inclusive design, developmentally appropriate practice, varied movement experiences, and a focus on opportunities for activity beyond PE class."
+        ],
+        [
+          "Compare two programs",
+          "A schedule lists ten team sports and grades by participation alone. Another includes team and lifetime activities with skill progressions, tactical objectives, fitness planning, and assessments tied to observed learning. Evaluate the two by asking what every student has an opportunity to learn and how the teacher can tell. Avoid assuming a program is effective solely because each class is active."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which curriculum change most clearly reflects standards-based practice?",
+          "choices": [
+            "Pair each unit with observable outcomes, learning tasks, and aligned evidence",
+            "Add a sport without defining the intended learning",
+            "Assign the same participation grade in every unit",
+            "Match every unit to the professional sport calendar"
+          ],
+          "explanation": "The standard guides the selection of activities and the evidence of learning."
+        },
+        {
+          "prompt": "Which source controls a local gym emergency procedure?",
+          "choices": [
+            "Applicable law and the school’s approved emergency plan",
+            "National standards alone",
+            "A competitive sport rulebook alone",
+            "A commercial lesson’s sample template"
+          ],
+          "explanation": "Local procedures and applicable legal requirements govern operations."
+        }
+      ],
+      "example": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks.",
+      "context": [
+        "PE has evolved toward standards-based instruction, meaningful participation, and assessment of student learning. Compare curricula centered mainly on sport participation with curricula that intentionally teach movement skill, fitness knowledge, and personal and social skills across developmental levels.",
+        "Professional responsibilities include planning age-appropriate activities, checking equipment and space, communicating routines, and supervising effectively. In a test scenario, distinguish foreseeable hazards that can be addressed before class from response decisions after an incident. School procedures and applicable rules guide the details."
+      ]
+    },
+    {
+      "id": "concept-1-a-7",
+      "title": "Movement activities and game families",
+      "category": 1,
+      "codes": "1.A.7",
+      "cell": "A9",
+      "topic": "Apply rules, tactics, skills, and techniques across grade levels. ETS emphasizes softball, soccer, swimming, tennis, track and field, and volleyball. Other common PE activities may appear.",
+      "group": "1.A",
+      "videoIds": [
+        "softball",
+        "soccer",
+        "forehand",
+        "swimming",
+        "relay",
+        "forearm"
+      ],
+      "sources": [
+        "softball",
+        "ifab",
+        "open",
+        "usta",
+        "volley",
+        "swim",
+        "track",
+        "shapeGrid"
+      ],
+      "related": [
+        "striking-fielding-and-invasion-games",
+        "net-games-swimming-and-track-and-field",
+        "softball-force-plays-tactics-and-skill-cues",
+        "soccer-spacing-restarts-and-decisions",
+        "swimming-stroke-identification-and-sequencing",
+        "tennis-serving-boundaries-and-opening-space",
+        "track-and-field-pacing-relays-and-safe-progressions",
+        "volleyball-controlled-contacts-rotation-and-team-play"
+      ],
+      "prompts": [
+        "How are games and activities categorized? What is the basic idea of a given sport?",
+        "What are some basic rules or tactics of a given sport?"
+      ],
+      "sections": [
+        [
+          "Use game families to recognize transfer",
+          "Invasion games share decisions about creating and closing space. Net and wall games emphasize sending into space and recovering position. Striking and fielding games involve placing the ball and choosing an attainable out or limiting advancement. Target activities emphasize control toward a target. Unique rules matter, yet the game family helps organize tactical comparisons across activities."
+        ],
+        [
+          "Study the six named sports deliberately",
+          "Use the six linked sport lessons for softball force and tag situations, soccer restarts and support, swimming stroke features and event order, tennis service and boundaries, track pacing and exchanges, and volleyball contacts and rotation. Separate a competitive rule from a modification used to support learning. In a school activity, task rules may vary as long as the instructional purpose is clear."
+        ],
+        [
+          "Design a small-sided transfer task",
+          "Start with a soccer keep-away game to teach opening a passing lane. Introduce a different invasion game and observe whether students move away from an occupied lane without being told exactly where to stand. The rule details differ, but the shared tactical idea transfers."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "A net game requires participants to hit away from an opponent and return to cover likely replies. What is the most relevant game-family idea?",
+          "choices": [
+            "Placement and recovery",
+            "Force and tag decisions",
+            "Off-ball support toward a shared goal",
+            "Pacing a distance event"
+          ],
+          "explanation": "Placement and recovery match a separated-court tactical problem."
+        },
+        {
+          "prompt": "Why modify court size or ball speed while introducing a sport?",
+          "choices": [
+            "To increase useful decisions and controlled repetitions while preserving the target",
+            "To replace all sport knowledge with activity volume",
+            "To make classroom rules official competition rules",
+            "To remove the need to check understanding"
+          ],
+          "explanation": "A thoughtful modification keeps the purpose while scaling difficulty."
+        }
+      ],
+      "example": "In three-versus-two soccer, pause when all attackers crowd the ball. Restart with a challenge to create a wide passing lane without adding a rule that discourages decision-making.",
+      "context": [
+        "Softball is a striking-and-fielding game. On a force play, a runner loses the right to remain on a base because a following runner must advance. On a non-force play, a fielder generally must tag the runner while the runner is off base. Teach force decisions with marked bases and low-pressure scenarios before adding live play.",
+        "Soccer is an invasion game. Attackers create width and depth, support the player in possession, and move into open space. Defenders apply pressure and provide cover. Under IFAB rules, offside position alone is insufficient for an offense and is judged at the relevant teammate play or touch, with involvement and exceptions considered."
+      ]
+    },
+    {
+      "id": "concept-1-a-8",
+      "title": "Equipment, programming, and supervision liability",
+      "category": 1,
+      "codes": "1.A.8",
+      "cell": "A10",
+      "topic": "Liability and legal considerations pertaining to the use of equipment, class organization, supervision, and program selection",
+      "group": "1.A",
+      "videoIds": [
+        "eap"
+      ],
+      "sources": [
+        "shape",
+        "idea",
+        "cdcSafety",
+        "shapeGrid"
+      ],
+      "related": [
+        "legal-foundations-history-and-substance-effects",
+        "safety-injury-prevention-and-emergency-planning"
+      ],
+      "prompts": [
+        "How do liability concerns impact lesson planning?",
+        "How do laws affect a teacher of physical education?"
+      ],
+      "sections": [
+        [
+          "Recognize foreseeable hazards",
+          "Good planning anticipates hazards reasonably visible before or during activity. Common examples include loose fittings, wet floors, close throwing lanes, blocked exits, unsafe retrieval, and tasks that exceed students’ readiness. Inspect the site, choose suitable equipment, provide adequate spacing, teach procedures, and actively monitor. When a hazard develops, change the task or stop until safe conditions can be restored."
+        ],
+        [
+          "Different risks require different controls",
+          "If the equipment is damaged, remove it from use rather than relying on a warning. If the drill depends on safe spacing, mark boundaries and verify students can maintain them. If the teacher cannot see simultaneous high-risk activities, reorganize stations so the teacher can supervise them. Follow local reporting and operating procedures."
+        ],
+        [
+          "Work through a choice",
+          "A portable goal shifts even at low force. Lowering the drill intensity or warning students does not fix the equipment problem. Secure it under an approved procedure or move to an alternative task. In practice questions, distinguish immediate hazard removal from longer-term follow-up or documentation."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Two active striking zones overlap as students move for balls. What should happen first?",
+          "choices": [
+            "Stop the activity and reset boundaries and retrieval routes",
+            "Remind students to swing more gently while play continues",
+            "Collect scores before addressing the layout",
+            "Move only the recording table"
+          ],
+          "explanation": "Spatial separation addresses an immediate foreseeable hazard."
+        },
+        {
+          "prompt": "When should a teacher inspect an unfamiliar space and adapt programming?",
+          "choices": [
+            "Before beginning activity, and again if conditions change",
+            "Only after a student is injured",
+            "Only when the equipment supplier requests it",
+            "Only at the end of a semester"
+          ],
+          "explanation": "Inspection and monitoring support prevention before and during activity."
+        }
+      ],
+      "example": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks.",
+      "context": [
+        "PE has evolved toward standards-based instruction, meaningful participation, and assessment of student learning. Compare curricula centered mainly on sport participation with curricula that intentionally teach movement skill, fitness knowledge, and personal and social skills across developmental levels.",
+        "Professional responsibilities include planning age-appropriate activities, checking equipment and space, communicating routines, and supervising effectively. In a test scenario, distinguish foreseeable hazards that can be addressed before class from response decisions after an incident. School procedures and applicable rules guide the details."
+      ]
+    },
+    {
+      "id": "concept-1-a-9",
+      "title": "Substance effects on health, behavior, and movement",
+      "category": 1,
+      "codes": "1.A.9",
+      "cell": "A11",
+      "topic": "Effects of substance abuse on student performance, health, and behavior",
+      "group": "1.A",
+      "videoIds": [
+        "substance"
+      ],
+      "sources": [
+        "shape",
+        "idea",
+        "cdcSafety"
+      ],
+      "related": [
+        "legal-foundations-history-and-substance-effects"
+      ],
+      "prompts": [
+        "What are the effects of substance abuse on a person?",
+        "How can particular drugs affect a person?"
+      ],
+      "sections": [
+        [
+          "Connect effects to the task",
+          "Substances can alter reaction time, coordination, perception, mood, arousal, and judgment. In a setting with fast-moving equipment or peers, even a small delay can change a learner’s ability to stop or select a safe response. Alcohol can impair coordination and judgment; sedating drugs can reduce alertness. Stimulants can increase arousal and may change cardiovascular demands. Effects vary by substance, dose, individual, and context."
+        ],
+        [
+          "Separate teaching from assumptions",
+          "Explain possible effects on movement in terms students can observe or reason about. Avoid treating one behavior as proof of substance use. Fatigue, illness, medication effects, stress, and other factors can also change behavior. A teacher’s immediate responsibility is student safety, observation, communication, and following school procedures."
+        ],
+        [
+          "Apply the distinction",
+          "A normally coordinated student is suddenly unsteady and slow to respond during a striking lesson. Stop their exposure to immediate hazards and use school procedures for evaluation or reporting. Document observable behavior rather than a diagnosis. In a lesson on health effects, ask learners to explain how slower responses could affect timing, decisions, and collision risks."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which effect most directly raises risk while reacting to a moving implement?",
+          "choices": [
+            "Delayed response and impaired judgment",
+            "Increased knowledge of the rules",
+            "Greater flexibility",
+            "Improved force control"
+          ],
+          "explanation": "Timing and judgment directly influence safe decisions in moving environments."
+        },
+        {
+          "prompt": "What is the strongest PE response when a student shows sudden unexplained impairment?",
+          "choices": [
+            "Remove immediate activity risk and report observable behavior using school procedures",
+            "Infer the substance from appearance alone",
+            "Require the student to finish before checking",
+            "Discuss the assumption publicly with peers"
+          ],
+          "explanation": "Safety action and factual communication are appropriate without diagnosing the cause."
+        }
+      ],
+      "example": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks.",
+      "context": [
+        "PE has evolved toward standards-based instruction, meaningful participation, and assessment of student learning. Compare curricula centered mainly on sport participation with curricula that intentionally teach movement skill, fitness knowledge, and personal and social skills across developmental levels.",
+        "Professional responsibilities include planning age-appropriate activities, checking equipment and space, communicating routines, and supervising effectively. In a test scenario, distinguish foreseeable hazards that can be addressed before class from response decisions after an incident. School procedures and applicable rules guide the details."
+      ]
+    },
+    {
+      "id": "concept-1-b-1",
+      "title": "Developmentally appropriate skill progression",
+      "category": 1,
+      "codes": "1.B.1",
+      "cell": "B3",
+      "topic": "Sequential and developmentally appropriate learning and practice opportunities based on growth and motor development stages, individual characteristics and individual needs of students, learning environment, and task",
+      "group": "1.B",
+      "videoIds": [
+        "motorstages",
+        "locomotor"
+      ],
+      "sources": [
+        "fms",
+        "open",
+        "motor",
+        "shape",
+        "unified"
+      ],
+      "related": [
+        "movement-concepts-and-fundamental-skills",
+        "motor-learning-practice-and-perception",
+        "development-readiness-and-the-three-domains"
+      ],
+      "prompts": [
+        "How do growth and motor development stages affect learning?"
+      ],
+      "sections": [
+        [
+          "Start with what the students can do",
+          "Use a short observation related to the target. Identify the current movement pattern, how consistent it is, and the conditions in which it succeeds. Select a task just beyond the learner’s reliable starting point. Age or grade informs planning but does not determine the progression for every student."
+        ],
+        [
+          "Change one meaningful condition",
+          "Progress from predictable to variable conditions, from controlled practice to decisions, or from simple to combined skills. For receiving, begin with self-toss, then add a consistent partner toss, then variable toss heights, then movement before contact. Some students may need a larger or slower ball at the same stage. Increase complexity when evidence shows control, not according to a fixed timetable alone."
+        ],
+        [
+          "Observe and loop back",
+          "Create a brief check after each change. If control collapses, identify whether the added distance, speed, or decision caused the issue. Simplify that condition and rebuild. Assess both the movement’s key feature and its application in a more representative task when those are separate goals."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which progression best follows reliable catching of a self-toss?",
+          "choices": [
+            "Use a manageable, predictable partner toss",
+            "Begin catching in full-sided competition",
+            "Increase speed and distance together without a check",
+            "Replace catching practice with a written assignment"
+          ],
+          "explanation": "A predictable partner toss raises one manageable demand."
+        },
+        {
+          "prompt": "What evidence best supports moving to a harder level?",
+          "choices": [
+            "Repeated success on the prerequisite under current conditions",
+            "One exceptional attempt",
+            "The calendar has reached the final week",
+            "A different student completed the progression"
+          ],
+          "explanation": "Consistent prerequisite performance supports a readiness decision."
+        }
+      ],
+      "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
+      "context": [
+        "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
+        "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
+      ]
+    },
+    {
+      "id": "concept-1-b-2",
+      "title": "Monitor psychomotor, cognitive, and affective learning",
+      "category": 1,
+      "codes": "1.B.2",
+      "cell": "B4",
+      "topic": "Monitoring of individual performance and group performance in order to design safe instruction that meets students' developmental needs in the psychomotor, cognitive, and affective domains",
+      "group": "1.B",
+      "videoIds": [
+        "standards",
+        "formative"
+      ],
+      "sources": [
+        "shape",
+        "unified",
+        "open",
+        "pecat"
+      ],
+      "related": [
+        "development-readiness-and-the-three-domains",
+        "three-domains-choose-evidence-that-matches-learning"
+      ],
+      "prompts": [
+        "What are Bloom's Taxonomy Learning Domains and how do they affect the design of instruction?"
+      ],
+      "sections": [
+        [
+          "Name the claim before choosing evidence",
+          "Psychomotor learning involves performance of a movement. Cognitive learning involves understanding, reasoning, or decision-making. Affective learning involves dispositions, values, and social or personal behaviors as represented by observable evidence. A unit can address all three, but the same score rarely shows whether an individual learned each one."
+        ],
+        [
+          "A volleyball example",
+          "For psychomotor evidence, observe platform and contact on five manageable passes. For cognitive evidence, give a diagram or game situation and ask which pass choice supports the team and why. For affective evidence, use an observation criterion for specific, respectful peer feedback across several partner opportunities. Keep the evidence separate so strong movement skill does not mask gaps in reasoning or behavior."
+        ],
+        [
+          "Use individual and group data",
+          "Group evidence can flag a common instructional need. Individual evidence tells the teacher who needs feedback, a different starting condition, or additional challenge. Monitor whether tasks remain safe and appropriate as class conditions change. Observe repeated behavior before making a claim about an affective outcome."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What directly measures a cognitive goal about safe passing decisions?",
+          "choices": [
+            "A student explains the best option given defender positions",
+            "A student completes a passing drill for distance",
+            "A partner reports the student likes PE",
+            "A team wins a volleyball game"
+          ],
+          "explanation": "Reasoning about an option is direct evidence of tactical understanding."
+        },
+        {
+          "prompt": "What does a team score tell you about each student’s three-domain development?",
+          "choices": [
+            "Very little without separate individual evidence",
+            "It establishes equal affective progress",
+            "It establishes everyone’s movement form",
+            "It replaces the need for cognitive checks"
+          ],
+          "explanation": "Aggregate scores cannot isolate individual skill, reasoning, or behavior."
+        }
+      ],
+      "example": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective).",
+      "context": [
+        "Development reflects the interaction of the learner, task, and environment. Age is a starting point for planning, but experience, maturation, sensory access, confidence, and prior practice differ. Observe individuals before grouping or increasing challenge.",
+        "Psychomotor outcomes concern what students physically perform. Cognitive outcomes concern what students understand or decide. Affective outcomes concern attitudes, values, and personal or social behavior. A single PE lesson can address several domains while each assessment targets a specific observable outcome."
+      ]
+    },
+    {
+      "id": "concept-1-b-3",
+      "title": "Readiness and constraints on learning",
+      "category": 1,
+      "codes": "1.B.3",
+      "cell": "B5",
+      "topic": "Developmental readiness to learn and refine motor skills and movement patterns (e.g., biological, psychological, sociological, experiential, environmental)",
+      "group": "1.B",
+      "videoIds": [
+        "motorstages",
+        "movement"
+      ],
+      "sources": [
+        "shape",
+        "unified",
+        "open",
+        "motor"
+      ],
+      "related": [
+        "development-readiness-and-the-three-domains",
+        "motor-learning-practice-and-perception"
+      ],
+      "prompts": [
+        "What developmental factors play a role in activity choices in physical education?",
+        "What specifically can prevent a student from being physically developed within their age group?"
+      ],
+      "sections": [
+        [
+          "Readiness is task-specific",
+          "A learner can be ready for one variation but not another. Biological characteristics include growth, strength, and sensory access. Psychological characteristics include confidence, attention, and willingness to try. Social, experiential, and environmental factors include peer climate, previous practice, equipment, and available space. Development is an interaction among learner, task, and environment."
+        ],
+        [
+          "Distinguish likely causes through observation",
+          "A student executes a catch at a short distance but struggles as the flight becomes faster. Before repeating a full class lesson, compare success when speed, distance, and ball size are changed separately. If a slower ball restores success, task speed was a plausible constraint. If the student succeeds privately and withdraws in public, examine the social demand instead."
+        ],
+        [
+          "Plan several entry points",
+          "Provide options that share a target such as sending accurately or catching with control. Let repeated performance guide the next step. Include challenges for students whose technique is stable and supports for those working on a prerequisite. Record the conditions of the observation so comparisons are meaningful."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which conclusion is best when a learner catches reliably with a slower ball?",
+          "choices": [
+            "The learner shows the target under accessible conditions and can gradually progress",
+            "The learner is unable to catch at any developmental level",
+            "The only solution is permanent separation",
+            "The target must immediately change to a written test"
+          ],
+          "explanation": "Current success identifies a suitable entry point from which to increase demands."
+        },
+        {
+          "prompt": "Which factor could explain why technique fails only when peers watch?",
+          "choices": [
+            "Confidence or social pressure",
+            "The student’s age changed",
+            "The class must lack appropriate standards",
+            "The equipment has necessarily failed"
+          ],
+          "explanation": "The pattern suggests a social or psychological demand worth checking."
+        }
+      ],
+      "example": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective).",
+      "context": [
+        "Development reflects the interaction of the learner, task, and environment. Age is a starting point for planning, but experience, maturation, sensory access, confidence, and prior practice differ. Observe individuals before grouping or increasing challenge.",
+        "Psychomotor outcomes concern what students physically perform. Cognitive outcomes concern what students understand or decide. Affective outcomes concern attitudes, values, and personal or social behavior. A single PE lesson can address several domains while each assessment targets a specific observable outcome."
+      ]
+    },
+    {
+      "id": "concept-1-b-4",
+      "title": "Perception, anticipation, and movement",
+      "category": 1,
+      "codes": "1.B.4",
+      "cell": "B6",
+      "topic": "Perception in motor development",
+      "group": "1.B",
+      "videoIds": [
+        "nervous",
+        "motorstages"
+      ],
+      "sources": [
+        "open",
+        "motor",
+        "openstax"
+      ],
+      "related": [
+        "motor-learning-practice-and-perception",
+        "anatomy-and-body-systems"
+      ],
+      "prompts": [
+        "How does the body receive and process information to use in a physical education setting?"
+      ],
+      "sections": [
+        [
+          "Follow the information loop",
+          "The learner receives information, selects a response, and executes and adjusts movement. Vision can give clues about an object’s path and speed. Proprioception supports awareness of joint position and body movement. Vestibular information contributes to balance and orientation. Practice can help a student attend to relevant cues earlier and ignore irrelevant motion."
+        ],
+        [
+          "Predictable to representative practice",
+          "A catch with an identical toss lets a beginner coordinate a response with limited decisions. Varying the toss gradually introduces perceptual demands. A representative, modified game adds cues from teammates, opponents, and space. Review which cue the learner is using rather than assuming faster reactions are always the answer."
+        ],
+        [
+          "Use a classroom check",
+          "Have students track a partner’s release and call where a soft toss will arrive. Then catch from fixed distance, changing only height or speed. When the student misses, observe whether the first positioning step began early enough. A positioning decision may matter more than changing hand form."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which task most directly builds anticipation?",
+          "choices": [
+            "Predict an incoming toss from early flight clues and then move to receive it",
+            "Repeat an unrelated strength exercise with no stimulus",
+            "Copy sport terminology into a notebook",
+            "Practice a static balance with eyes fixed"
+          ],
+          "explanation": "Prediction and response are linked to incoming movement information."
+        },
+        {
+          "prompt": "What sensory information helps a learner know elbow position without looking?",
+          "choices": [
+            "Proprioception",
+            "Visual acuity alone",
+            "Cardiac output",
+            "Reaction to a starting whistle only"
+          ],
+          "explanation": "Proprioception contributes to awareness of body position and movement."
+        }
+      ],
+      "example": "A learner catches well with a partner at a fixed distance. Next vary the toss height or distance and check later whether the skill still holds in a simple game.",
+      "context": [
+        "In the cognitive stage, a learner is figuring out the task and benefits from simple cues and a clear model. In the associative stage, the learner refines timing and consistency. In the autonomous stage, basic execution takes less conscious attention and the learner can devote more attention to strategy and changing conditions.",
+        "Blocked practice repeats one variation predictably. Varied or interleaved practice changes the order or conditions and can help transfer after learners understand the task. Immediate practice performance may differ from later retention. Test retention after a delay or transfer by changing conditions."
+      ]
+    },
+    {
+      "id": "concept-1-b-5",
+      "title": "Culture, family, and community as instructional context",
+      "category": 1,
+      "codes": "1.B.5",
+      "cell": "B7",
+      "topic": "Appropriate and effective instruction related to students'cultures and ethnicities, personal values, family structures, home environments, and community values",
+      "group": "1.B",
+      "videoIds": [
+        "family",
+        "unified"
+      ],
+      "sources": [
+        "shape",
+        "unified",
+        "cspap",
+        "recess"
+      ],
+      "related": [
+        "development-readiness-and-the-three-domains",
+        "collaboration-across-classrooms-and-communities"
+      ],
+      "prompts": [
+        "What influences the way students interpret instruction?",
+        "What can be possible barriers to effective instruction?"
+      ],
+      "sections": [
+        [
+          "Learn from students and families",
+          "Movement experiences come from many sources: family activities, community recreation, clubs, informal play, work, and everyday travel. Ask what students know and what kinds of activity are accessible. Avoid assigning interests or abilities based on identity. Incorporate examples across contexts and invite meaningful student choices tied to the same learning outcome."
+        ],
+        [
+          "Check hidden demands",
+          "A task can assume access to particular equipment, paid leagues, outside practice, or English sports vocabulary. Such assumptions may distort who can participate or what an assessment measures. Provide demonstrations, images, or familiar movement analogies, and offer equivalent task options. Communicate through accessible channels and check whether schedules or transportation limit participation."
+        ],
+        [
+          "Use an inclusion scenario",
+          "If students unfamiliar with an invasion game miss the task directions, model a shared tactical idea using a familiar activity and identify one term at a time. Have all students demonstrate the idea in a small game before requiring sport-specific language. The target remains tactical understanding."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which choice best incorporates culture without stereotyping?",
+          "choices": [
+            "Invite learners to contribute familiar movement examples and connect them to a shared concept",
+            "Assign sports by presumed cultural interests",
+            "Require community club experience before a unit",
+            "Assume one home activity fits all families"
+          ],
+          "explanation": "Multiple authentic examples can support learning without presuming identity determines interests."
+        },
+        {
+          "prompt": "A written sport prompt assumes prior league vocabulary unrelated to the target decision. What should change?",
+          "choices": [
+            "Remove irrelevant wording barriers while preserving the decision criterion",
+            "Lower the decision criterion automatically",
+            "Grade prior experience rather than tactical understanding",
+            "Remove every opportunity for tactical learning"
+          ],
+          "explanation": "Improving access allows the assessment to better represent the intended construct."
+        }
+      ],
+      "example": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective).",
+      "context": [
+        "Development reflects the interaction of the learner, task, and environment. Age is a starting point for planning, but experience, maturation, sensory access, confidence, and prior practice differ. Observe individuals before grouping or increasing challenge.",
+        "Psychomotor outcomes concern what students physically perform. Cognitive outcomes concern what students understand or decide. Affective outcomes concern attitudes, values, and personal or social behavior. A single PE lesson can address several domains while each assessment targets a specific observable outcome."
+      ]
+    },
+    {
+      "id": "concept-1-b-6",
+      "title": "Student support services and professional collaboration",
+      "category": 1,
+      "codes": "1.B.6",
+      "cell": "B8",
+      "topic": "Use of appropriate professional support services and resources to meet students' needs",
+      "group": "1.B",
+      "videoIds": [
+        "unified",
+        "family"
+      ],
+      "sources": [
+        "unified",
+        "idea",
+        "sec504",
+        "cast"
+      ],
+      "related": [
+        "partner-with-families-and-school-specialists",
+        "inclusive-assessment-idea-and-section-504"
+      ],
+      "prompts": [
+        "What resources must be referenced and/or utilized in modifying activities for students with special needs?"
+      ],
+      "sections": [
+        [
+          "Select the support that fits the need",
+          "Start with the learner, the task, and your observations. A general PE teacher can adapt instruction and check outcomes. An adapted PE provider may assist with access or specially designed instruction. Other relevant school professionals may advise on communication, mobility, health plans, or learning supports according to their roles and the student’s plan. Avoid assuming a provider’s title determines an individual placement."
+        ],
+        [
+          "Bring usable evidence to the team",
+          "Document conditions, current performance, strengths, changes tried, and the effect of each support. A statement such as “caught four of six larger foam balls at two meters, but one of six smaller balls at the same distance” is more actionable than “poor coordination.” Use appropriate private communication and established referral procedures."
+        ],
+        [
+          "Implement and monitor",
+          "Identify what support is used, who provides it, and what data show whether it works. Follow the applicable plan, teach the agreed routine, and compare participation and learning after implementation. Include student and family perspectives when exploring accessible and meaningful options."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What information helps a specialist choose a support?",
+          "choices": [
+            "Observed performance across conditions and the results of prior adjustments",
+            "A grade with no explanation",
+            "An assumption about diagnosis",
+            "The skill level of the top group"
+          ],
+          "explanation": "Concrete data help identify barriers, assets, and promising accommodations."
+        },
+        {
+          "prompt": "What best follows a team decision to use modified equipment?",
+          "choices": [
+            "Provide the agreed equipment and check learning with the specified criteria",
+            "Store the equipment until the end-of-unit test",
+            "Ask the student to monitor the whole plan alone",
+            "Automatically change every objective"
+          ],
+          "explanation": "Implementation and follow-up evidence show whether the selected support works."
+        }
+      ],
+      "example": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports.",
+      "context": [
+        "Start with observable evidence, a student strength, and a specific question. Ask the student and family about what helps the student participate and invite input through accessible channels. Share individual results privately and use understandable language about the learning goal.",
+        "Bring a focused question to the relevant school team. For PE access, describe the activity, environment, supports already tried, and what changed when those supports were used. Coordinate with general and adapted PE staff and other relevant specialists through established procedures. Implement the applicable plan and gather evidence of participation and learning."
+      ]
+    },
+    {
+      "id": "concept-2-a-1",
+      "title": "Build, teach, and monitor PE routines",
+      "category": 2,
+      "codes": "2.A.1",
+      "cell": "E3",
+      "topic": "Apply classroom management practices that support effective learning in physical education.",
+      "group": "2.A",
+      "videoIds": [
+        "stopping",
+        "routines",
+        "supervision"
+      ],
+      "sources": [
+        "shapeGrid",
+        "iris"
+      ],
+      "related": [
+        "routines-active-supervision-and-equitable-practice",
+        "teach-and-reteach-gym-routines"
+      ],
+      "prompts": [
+        "What are skills that can be used to monitor and adjust instruction based on student need?",
+        "What are the benefits and consequences of implementing or not implementing these skills of classroom management?"
+      ],
+      "sections": [
+        [
+          "Translate expectations into actions",
+          "“Be safe” is a value, not a complete procedure. For a stop signal, show where feet, eyes, and equipment should be, what happens when an object is still rolling, and when students restart. Rehearse at low intensity before using the signal during a fast game. Pair a visible signal with sound if the space or student access warrants it."
+        ],
+        [
+          "Treat recurring errors as information",
+          "If several groups miss the same step, reteach that step and check the layout, wording, or signal. If the rest of the group responds and a few do not, use brief targeted prompts and investigate what they understood. Separate evidence of student knowledge from performance under the stress of a changing activity."
+        ],
+        [
+          "Plan the observation",
+          "During rotations, record both elapsed time and safe completion. A quick transition may still be unsafe. Decide in advance what level is acceptable, teach feedback in plain language, and recheck the next rotation before increasing complexity."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Balls roll across walkways during otherwise efficient rotations. What should be retaught first?",
+          "choices": [
+            "The equipment-securing step in the transition",
+            "The whole warm-up routine",
+            "The scoring rule for the next game",
+            "Any task unrelated to equipment"
+          ],
+          "explanation": "The shared error points to one unsafe part of the routine."
+        },
+        {
+          "prompt": "What evidence shows the stop routine is functional?",
+          "choices": [
+            "Students respond safely with equipment present during realistic practice",
+            "Students can define the word stop",
+            "Students say they enjoyed the activity",
+            "The teacher has a written rule by the door"
+          ],
+          "explanation": "Performance under actual task conditions is the relevant evidence."
+        }
+      ],
+      "example": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions.",
+      "context": [
+        "Teach routines before they are needed. Model how to enter the space, get equipment, stop on signal, rotate, and return equipment. Rehearse, observe, give feedback, and revisit weak routines. Predictable routines free time for learning.",
+        "Active supervision combines moving, scanning, and interacting. Position yourself so students and higher-risk zones remain visible. Use brief pre-corrections before transitions and reinforce specific behaviors. If a problem recurs, review the environment and the clarity of the routine before assuming intent."
+      ]
+    },
+    {
+      "id": "concept-2-a-2",
+      "title": "Psychological and social factors in participation",
+      "category": 2,
+      "codes": "2.A.2",
+      "cell": "E4",
+      "topic": "Psychological and social factors that affect individual learning and group learning, participation, cooperation, and performance in physical education settings",
+      "group": "2.A",
+      "videoIds": [
+        "motivation",
+        "praise"
+      ],
+      "sources": [
+        "iris",
+        "psych",
+        "unified"
+      ],
+      "related": [
+        "motivation-cooperation-and-behavior-support",
+        "motivation-belonging-and-individual-behavior-support"
+      ],
+      "prompts": [
+        "What are the psychological and social factors that affect student learning?",
+        "What can one do as an educator to influence these factors so that they have a positive effect on student learning?"
+      ],
+      "sections": [
+        [
+          "Ask which barrier is changing behavior",
+          "Low confidence, fear of embarrassment, peer status, and uncertainty about rules can affect willingness to participate. A student who avoids public trials but practices with a partner is giving information about the social setting. A learner who attempts eagerly but repeatedly fails may need a more attainable task. The same surface behavior can have different causes."
+        ],
+        [
+          "Build a mastery climate",
+          "Set goals relative to a meaningful baseline, acknowledge effective strategies, and create predictable supportive partner roles. Offer a reasonable choice in distance or task mode while preserving a shared goal. Help groups practice brief, specific, respectful feedback instead of assuming positive cooperation will occur on its own."
+        ],
+        [
+          "Check outcomes after the change",
+          "Record participation and successful attempts in the revised condition. If both improve, test a gradual transition back toward the full task. If avoidance remains, consult the learner and check for another access barrier rather than increasing public pressure."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "A student participates during private practice but stops when classmates publicly compare scores. What targets the likely barrier?",
+          "choices": [
+            "Private progress goals and respectful feedback routines",
+            "A louder demonstration of the skill",
+            "An even more public team score",
+            "A more complex competition format"
+          ],
+          "explanation": "The change is tied to the evaluation climate, not necessarily skill understanding."
+        },
+        {
+          "prompt": "What makes a choice instructionally meaningful?",
+          "choices": [
+            "Both options practice the same target at manageable challenge levels",
+            "Each option removes the common goal",
+            "Only advanced learners can choose",
+            "Students choose their result before practice"
+          ],
+          "explanation": "Choice should support autonomy and access while retaining meaningful learning."
+        }
+      ],
+      "example": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
+      "context": [
+        "Students are more likely to engage when tasks are attainable, progress is visible, they have meaningful choices, and they feel connected to others. A mastery climate emphasizes improvement, effort applied to a strategy, and learning from errors. Goals can be private, specific, and revised after feedback.",
+        "Positive behavior support starts with clearly described expectations plus opportunities to practice. Behavior-specific praise names the helpful behavior. When concerns persist, use observations of what happened before, during, and after the behavior, then teach and reinforce a useful replacement behavior."
+      ]
+    },
+    {
+      "id": "concept-2-a-3",
+      "title": "Manage time, space, equipment, and teacher attention",
+      "category": 2,
+      "codes": "2.A.3",
+      "cell": "E5",
+      "topic": "Organization, allocation, and management of resources to provide active and equitable learning experiences (e.g., time, space, equipment,activities, teacher attention, students)",
+      "group": "2.A",
+      "videoIds": [
+        "supervision",
+        "stopping"
+      ],
+      "sources": [
+        "shapeGrid",
+        "iris",
+        "open"
+      ],
+      "related": [
+        "routines-active-supervision-and-equitable-practice",
+        "active-supervision-and-equitable-practice-time"
+      ],
+      "prompts": [
+        "How does being a good teacher and resource manager affect student learning?",
+        "How does a teacher determine the appropriateness of using these resources to manage a class?"
+      ],
+      "sections": [
+        [
+          "Find the actual bottleneck",
+          "A long line, scarce equipment, or a complicated rotation can reduce the number of attempts. Count attempts from several students, including those who receive few passes or wait the longest. A high class average can conceal very uneven opportunities. Consider both opportunity and success quality when changing a lesson."
+        ],
+        [
+          "Design around space and risk",
+          "Parallel stations can multiply practice opportunities if equipment, spacing, procedures, and supervision permit. Separate throwing and retrieval lanes from travel paths. Position the teacher to see higher-risk stations and give feedback without losing overall coverage. Give low-risk stations concise task cards and an attainable independent focus."
+        ],
+        [
+          "Recheck distribution",
+          "In a crowded receiving activity, try smaller games or rotate meaningful roles. Observe whether individuals who had few opportunities now participate. If new stations add attempts but make feedback or safety worse, revise teacher positioning or reduce simultaneous complexity."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "One long line limits throwing attempts. Which adjustment directly targets the cause?",
+          "choices": [
+            "Add clearly separated, supervised practice lanes",
+            "Increase scoring complexity in the existing line",
+            "Give the best thrower extra turns",
+            "Begin with a longer whole-class lecture"
+          ],
+          "explanation": "Parallel lanes increase opportunities when they are safe and monitored."
+        },
+        {
+          "prompt": "How do you check whether increased practice is equitable?",
+          "choices": [
+            "Compare meaningful attempts across individual students",
+            "Look only at the class total",
+            "Count equipment pieces",
+            "Ask the highest-performing group"
+          ],
+          "explanation": "Distribution reveals which learners did or did not gain opportunities."
+        }
+      ],
+      "example": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions.",
+      "context": [
+        "Teach routines before they are needed. Model how to enter the space, get equipment, stop on signal, rotate, and return equipment. Rehearse, observe, give feedback, and revisit weak routines. Predictable routines free time for learning.",
+        "Active supervision combines moving, scanning, and interacting. Position yourself so students and higher-risk zones remain visible. Use brief pre-corrections before transitions and reinforce specific behaviors. If a problem recurs, review the environment and the clarity of the routine before assuming intent."
+      ]
+    },
+    {
+      "id": "concept-2-a-4",
+      "title": "Motivate activity inside and outside school",
+      "category": 2,
+      "codes": "2.A.4",
+      "cell": "E6",
+      "topic": "Motivation of students to participate in physical activity both in school and outside of school",
+      "group": "2.A",
+      "videoIds": [
+        "motivation",
+        "afterschool"
+      ],
+      "sources": [
+        "iris",
+        "psych",
+        "unified",
+        "cspap",
+        "recess",
+        "pecat"
+      ],
+      "related": [
+        "motivation-cooperation-and-behavior-support",
+        "motivation-belonging-and-individual-behavior-support",
+        "evaluate-a-schoolwide-activity-initiative"
+      ],
+      "prompts": [
+        "In what ways does instruction affect student motivation?",
+        "How can a teacher use instructional strategies to promote student motivation?"
+      ],
+      "sections": [
+        [
+          "Use three levers for sustained participation",
+          "Support autonomy through meaningful choices, competence through attainable progression and evidence of growth, and relatedness through a supportive climate. Praise an effective strategy rather than implying that success reflects fixed talent. External incentives can prompt participation, but a student also needs a feasible reason and opportunity to continue."
+        ],
+        [
+          "Make activity plans realistic",
+          "Connect students’ preferences to activities that are affordable and accessible. Ask about transportation, time, available spaces, and social comfort. A plan could include walking with a friend, a school club, or a home-based activity option. Practice decision-making about effort and duration rather than prescribing an inaccessible program to every learner."
+        ],
+        [
+          "Follow a student example",
+          "A student likes movement but cannot attend after-school sports. Explore low-cost options near home or at school during available hours, set a manageable activity goal, then have the student reflect on what made it workable. Adjust the plan based on evidence and student choice."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which design supports autonomy without sacrificing the curriculum?",
+          "choices": [
+            "Offer two equivalent tasks serving the same objective",
+            "Let every student avoid the learning outcome",
+            "Offer choice only to the best performers",
+            "Require the same external activity for all students"
+          ],
+          "explanation": "Meaningful choice can preserve the target while increasing ownership."
+        },
+        {
+          "prompt": "What is the best starting point for a student who lacks after-school transportation?",
+          "choices": [
+            "Find accessible activity options that fit the student’s actual schedule",
+            "Require a distant club",
+            "Recommend training only with a varsity team",
+            "Measure the student’s popularity in class"
+          ],
+          "explanation": "A feasible option targets the observed access barrier."
+        }
+      ],
+      "example": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
+      "context": [
+        "Students are more likely to engage when tasks are attainable, progress is visible, they have meaningful choices, and they feel connected to others. A mastery climate emphasizes improvement, effort applied to a strategy, and learning from errors. Goals can be private, specific, and revised after feedback.",
+        "Positive behavior support starts with clearly described expectations plus opportunities to practice. Behavior-specific praise names the helpful behavior. When concerns persist, use observations of what happened before, during, and after the behavior, then teach and reinforce a useful replacement behavior."
+      ]
+    },
+    {
+      "id": "concept-2-a-5",
+      "title": "Cooperation, relationships, and responsible behavior",
+      "category": 2,
+      "codes": "2.A.5",
+      "cell": "E7",
+      "topic": "Promotion of positive relationships, encouragement of responsible personal and social behaviors among students, and establishment of a productive learning environment",
+      "group": "2.A",
+      "videoIds": [
+        "praise",
+        "unified"
+      ],
+      "sources": [
+        "iris",
+        "psych",
+        "unified",
+        "idea",
+        "sec504"
+      ],
+      "related": [
+        "motivation-cooperation-and-behavior-support",
+        "motivation-belonging-and-individual-behavior-support",
+        "partner-with-families-and-school-specialists"
+      ],
+      "prompts": [
+        "What is the importance of demonstrating responsible personal and social behavior in the classroom?",
+        "How does the behavior of teachers affect the learning environment?"
+      ],
+      "sections": [
+        [
+          "Teach the social behavior alongside the skill",
+          "Define what cooperation looks like during the activity: share practice turns, give specific feedback, include an open teammate, handle disagreements respectfully, and secure equipment appropriately. Explain and model the behavior. Students need a chance to practice how to speak and act during movement, not only in a pre-lesson discussion."
+        ],
+        [
+          "Structure participation",
+          "Rotate meaningful roles so a few learners are not always leaders or performers. Plan individual accountability through short observation checks or reflections that reference observable actions. A team’s score does not show whether each person supported peers. Address exclusion directly and choose structures that prevent repeated relegation to inactive roles."
+        ],
+        [
+          "Model the tone",
+          "Teachers can use calm correction, private redirection where practical, and specific acknowledgement of appropriate behavior. In a game, praise the actual inclusion behavior and give another opportunity to repeat it. Assess the pattern over several opportunities before generalizing."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which evidence fits a responsible partnering target?",
+          "choices": [
+            "Observe equitable turns and appropriate feedback for each learner",
+            "Record only the team’s points",
+            "Ask students to rank teammates publicly",
+            "Use a timed fitness score"
+          ],
+          "explanation": "Observable partnering behavior matches the affective target."
+        },
+        {
+          "prompt": "A skilled student makes all tactical decisions for the group. Which design fosters cooperation?",
+          "choices": [
+            "Rotate decision-making roles and observe each learner’s contribution",
+            "Permanently assign that learner as captain",
+            "Increase the bonus for wins",
+            "Remove all roles without changing the task"
+          ],
+          "explanation": "Rotating roles opens opportunities for peers and makes their contributions visible."
+        }
+      ],
+      "example": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
+      "context": [
+        "Students are more likely to engage when tasks are attainable, progress is visible, they have meaningful choices, and they feel connected to others. A mastery climate emphasizes improvement, effort applied to a strategy, and learning from errors. Goals can be private, specific, and revised after feedback.",
+        "Positive behavior support starts with clearly described expectations plus opportunities to practice. Behavior-specific praise names the helpful behavior. When concerns persist, use observations of what happened before, during, and after the behavior, then teach and reinforce a useful replacement behavior."
+      ]
+    },
+    {
+      "id": "concept-2-a-6",
+      "title": "Behavior expectations, pre-correction, and response",
+      "category": 2,
+      "codes": "2.A.6",
+      "cell": "E8",
+      "topic": "Development and use of an effective behavior management plan",
+      "group": "2.A",
+      "videoIds": [
+        "precorrection",
+        "routines",
+        "praise"
+      ],
+      "sources": [
+        "shapeGrid",
+        "iris",
+        "psych",
+        "unified"
+      ],
+      "related": [
+        "teach-and-reteach-gym-routines",
+        "motivation-belonging-and-individual-behavior-support"
+      ],
+      "prompts": [
+        "What is a behavior management plan? What are the characteristics of a good behavior management plan?"
+      ],
+      "sections": [
+        [
+          "Build the plan before a conflict",
+          "Identify a few positive expectations and translated routines for common spaces and transitions. Teach them with demonstrations, brief rehearsal, and predictable feedback. A pre-correction occurs before a situation where problems are likely: “Before we rotate, put the ball in the rack and walk around the cones.”"
+        ],
+        [
+          "Respond to a pattern",
+          "Describe behaviors you can observe, note what precedes and follows them, and consider what need the behavior may serve. Leaving a difficult station may lead to avoidance of the task. Teach a useful replacement such as signaling for help or requesting a short approved reset. Implement individualized supports through the appropriate school process."
+        ],
+        [
+          "Reinforce and evaluate",
+          "Use specific feedback about the helpful action, and check whether the intervention changes the target behavior and learning opportunities. Use consistent, proportionate responses that preserve safety and dignity. If a whole class repeatedly misses a routine, inspect the design and clarity instead of treating it solely as individual misconduct."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which prompt is a pre-correction?",
+          "choices": [
+            "“Before we change stations, secure the equipment and walk clockwise.”",
+            "“Great job earlier.”",
+            "“Why did you walk the wrong way yesterday?”",
+            "“Your unit score is posted.”"
+          ],
+          "explanation": "The reminder is delivered before the predictable transition."
+        },
+        {
+          "prompt": "A learner leaves only when unable to begin a task. What is a useful replacement?",
+          "choices": [
+            "Use a practiced signal to get help while staying in the safe practice area",
+            "Continue wandering until someone notices",
+            "Leave the class without signaling",
+            "Let a partner perform the task in their place"
+          ],
+          "explanation": "The replacement gives access to needed help while maintaining the routine."
+        }
+      ],
+      "example": "A class reaches the next station quickly, but balls roll across walking routes. Reteach the sequence “ball in rack, walk around cones, wait behind line.” Rehearse without time pressure, then check both transition time and the number of unsecured balls. Keep the time goal secondary until the safety steps are consistent.",
+      "context": [
+        "Write routines as observable actions. For a stop signal, specify what students do with equipment, where they look, and what they do before restarting. Demonstrate the entire sequence in the activity space, rehearse at walking speed, then practice with equipment. Check students can respond under realistic noise and movement.",
+        "Diagnose the pattern before intervening. If most students miss a new routine or need repeated reminders at one station, check modeling, signal access, and task demands. If nearly everyone follows it and one student struggles, use a discreet prompt and investigate access or other individual needs. Use a dual sound and visual signal when the whole class cannot reliably detect sound alone."
+      ]
+    },
+    {
+      "id": "concept-2-b-1",
+      "title": "Verbal and nonverbal communication in active spaces",
+      "category": 2,
+      "codes": "2.B.1",
+      "cell": "F3",
+      "topic": "Effective verbal and nonverbal communication skills in a variety of physical activity settings",
+      "group": "2.B",
+      "videoIds": [
+        "stopping",
+        "forearm"
+      ],
+      "sources": [
+        "shapeGrid",
+        "open",
+        "cast"
+      ],
+      "related": [
+        "communication-and-instructional-feedback",
+        "specific-feedback-and-accessible-communication"
+      ],
+      "prompts": [
+        "How many different types of communication can a teacher use in the classroom?",
+        "How can nonverbal communication be utilized in the classroom to promote a positive learning environment?",
+        "What are appropriate uses and examples of communication with students?"
+      ],
+      "sections": [
+        [
+          "Match the message to the setting",
+          "In a noisy gym, long directions during movement are easy to miss. Gather attention before stating a few sequence steps, demonstrate, and ask students to show the first step. Verbal instructions name the important cue. Gestures, modeling, visual signals, and position make the meaning visible."
+        ],
+        [
+          "Plan access across conditions",
+          "Consider noise, distance, visual obstruction, language, and ability to respond while moving. Pair important signals with more than one mode when possible. Place yourself against a visual background that lets students see gestures. A voice-only stop signal can be inaccessible in a loud space. A visual signal is also ineffective if learners cannot see the teacher."
+        ],
+        [
+          "Verify instead of assuming",
+          "Ask one or two learners to demonstrate setup, then observe the first trial across groups. If errors cluster behind the demonstration area, change sightlines. If several students interpret the same phrase differently, replace it with a short observable action and a model."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "A verbal signal is routinely missed when music plays. Which plan best preserves the routine?",
+          "choices": [
+            "Use a consistent visual cue alongside sound and rehearse both",
+            "Change verbal signals whenever music starts",
+            "Rely on students to imitate whichever peer stops first",
+            "Use a longer explanation after each missed cue"
+          ],
+          "explanation": "A consistent accessible signal improves detection in the active setting."
+        },
+        {
+          "prompt": "How should a teacher most directly check the meaning of a task instruction?",
+          "choices": [
+            "Ask learners to demonstrate the setup and first repetition",
+            "Ask whether everyone understands and accept silence",
+            "Read directions faster",
+            "Check the task only after grading"
+          ],
+          "explanation": "A performance check reveals how learners interpreted the instruction."
+        }
+      ],
+      "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
+      "context": [
+        "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
+        "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ]
+    },
+    {
+      "id": "concept-2-b-2",
+      "title": "Specific feedback in skill acquisition",
+      "category": 2,
+      "codes": "2.B.2",
+      "cell": "F4",
+      "topic": "Specific appropriate instructional feedback in skill acquisition, student learning, and motivation",
+      "group": "2.B",
+      "videoIds": [
+        "pefeedback",
+        "forearm"
+      ],
+      "sources": [
+        "shapeGrid",
+        "open",
+        "cast",
+        "motor"
+      ],
+      "related": [
+        "communication-and-instructional-feedback",
+        "specific-feedback-and-accessible-communication",
+        "motor-learning-practice-and-perception"
+      ],
+      "prompts": [
+        "What is instructional feedback?",
+        "What are the means to provide feedback to students and offer suggestions and examples of when these types of feedback can be utilized in instruction?",
+        "Which types of feedback are appropriate during certain situations?"
+      ],
+      "sections": [
+        [
+          "Distinguish result, performance, and intrinsic feedback",
+          "“The ball went left” describes knowledge of results. “Your platform faced left” describes knowledge of performance. Learners also sense what happened from vision and proprioception. In a learning task, choose feedback based on the evidence: a rule misunderstanding, a recurring technique issue, or a constraint that exceeds current readiness."
+        ],
+        [
+          "Choose frequency and timing",
+          "Give immediate direction when safety is at stake. A beginner often benefits from one usable cue before another repetition. A learner who can self-monitor may benefit from being asked to identify the error before receiving confirmation. Give time to act on one change before adding others."
+        ],
+        [
+          "Include a retry and check",
+          "When a volleyball learner bends the elbows at contact, cue a stable platform and observe the next repetitions. If form works on a slow predictable toss and deteriorates only under pace, scale the toss instead of repeating the same cue without changing conditions."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "“Your knee stayed stiff at landing” is what kind of feedback?",
+          "choices": [
+            "Knowledge of performance",
+            "Knowledge of results only",
+            "An intrinsic sensation reported by the learner",
+            "Norm-referenced feedback"
+          ],
+          "explanation": "It describes how the movement was performed."
+        },
+        {
+          "prompt": "A novice receives four corrections at once and makes no improvement. What is the best next approach?",
+          "choices": [
+            "Choose one critical feature and offer an immediate opportunity to retry",
+            "Add details to all four corrections",
+            "Remove practice opportunities until the student memorizes them",
+            "Grade the learner against the highest-performing classmate"
+          ],
+          "explanation": "Focused feedback is easier to apply and observe."
+        }
+      ],
+      "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
+      "context": [
+        "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
+        "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ]
+    },
+    {
+      "id": "concept-2-b-3",
+      "title": "Task cards, demonstrations, and multimodal instruction",
+      "category": 2,
+      "codes": "2.B.3",
+      "cell": "F5",
+      "topic": "Communication of classroom management and instructional information in a variety of ways (e.g.,verbally and nonverbally and via bulletin boards, music, task cards, posters, technology)",
+      "group": "2.B",
+      "videoIds": [
+        "stopping",
+        "forearm"
+      ],
+      "sources": [
+        "shapeGrid",
+        "open",
+        "cast",
+        "edtech"
+      ],
+      "related": [
+        "communication-and-instructional-feedback",
+        "specific-feedback-and-accessible-communication",
+        "technology-for-feedback-access-and-records"
+      ],
+      "prompts": [
+        "What are effective communication strategies to present instructional material?",
+        "How does the choice of communication method affect student learning?",
+        "What are the benefits of using multiple forms of communication?"
+      ],
+      "sections": [
+        [
+          "Design a message learners can reuse",
+          "In a station activity, a model communicates what the movement looks like, a brief cue identifies a key feature, and a task card preserves setup, sequence, boundaries, and success criteria. Each mode has a purpose. Use a photograph or illustration only when it clarifies a step, and make key text readable from the point of practice."
+        ],
+        [
+          "Reduce unnecessary load",
+          "For unfamiliar equipment or safety expectations, demonstrate the first repetition and have learners show it back. Use symbols, consistent color meanings, and a small number of actions, with a practical alternative when a display or device is unavailable. Music or visual cues may help with timing, but verify that they are accessible and understood."
+        ],
+        [
+          "Diagnose the medium",
+          "If students start the action correctly but forget the progression at a distant station, a point-of-use card may solve the problem more directly than a longer lecture. If they misunderstand the motion itself, demonstrate from another angle and focus their attention on the movement criterion."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which station support best helps learners remember a sequence without returning to the teacher?",
+          "choices": [
+            "A short task card at the station with a diagram and observable cues",
+            "The full curriculum guide taped in the locker room",
+            "A long explanation after practice ends",
+            "A score sheet without instructions"
+          ],
+          "explanation": "The task card is concise and accessible at the point of use."
+        },
+        {
+          "prompt": "When does another demonstration angle best help?",
+          "choices": [
+            "When learners cannot see the critical movement feature from their current view",
+            "When the objective is unrelated to the demonstration",
+            "When learners already consistently demonstrate the feature",
+            "When the only issue is equipment affordability"
+          ],
+          "explanation": "A changed angle clarifies the missing visual information."
+        }
+      ],
+      "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
+      "context": [
+        "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
+        "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ]
+    },
+    {
+      "id": "concept-2-b-4",
+      "title": "Respectful professional communication",
+      "category": 2,
+      "codes": "2.B.4",
+      "cell": "F6",
+      "topic": "Communication in ways that show respect and consideration for students,colleagues, and parents",
+      "group": "2.B",
+      "videoIds": [
+        "family",
+        "privacy"
+      ],
+      "sources": [
+        "shapeGrid",
+        "open",
+        "unified",
+        "idea",
+        "sec504"
+      ],
+      "related": [
+        "communication-and-instructional-feedback",
+        "partner-with-families-and-school-specialists"
+      ],
+      "prompts": [
+        "What are effective and appropriate means of communication?",
+        "When is it appropriate or inappropriate to use certain forms of communication?"
+      ],
+      "sections": [
+        [
+          "Choose audience and channel first",
+          "Whole-class reminders can address a shared routine. Individual correction often works best delivered quietly and specifically. Share individual performance and support information through approved private channels. Use plain language and describe observations rather than attaching a broad label such as unmotivated."
+        ],
+        [
+          "Collaborate through an evidence-to-action sequence",
+          "Open with what the student can do, describe the conditions in which progress or difficulty was observed, and offer a realistic next step. Invite the student or family to share context. For colleagues, identify the question you need help answering and the supports already tried."
+        ],
+        [
+          "Check how wording affects action",
+          "“At two meters the student catches a foam ball on four of five tosses; with a faster ball control drops” gives a family or teammate a usable starting point. A public comparison to peers risks embarrassment and offers less guidance. Match communication to the task, language needs, and confidentiality requirements."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which message best supports a family conversation about skill growth?",
+          "choices": [
+            "Share specific observations privately, invite input, and explain the next step",
+            "Send the whole class’s identifiable scores",
+            "State that the student is below average with no evidence",
+            "Post an example clip publicly"
+          ],
+          "explanation": "Specific private communication invites collaboration and gives the family something useful to act on."
+        },
+        {
+          "prompt": "Which is the best way to address a minor individual error during a class drill?",
+          "choices": [
+            "Give a brief, respectful cue that the learner can apply next",
+            "Publicly compare the learner to a peer",
+            "Stop the class for a general warning unrelated to the error",
+            "Use a grade as the only response"
+          ],
+          "explanation": "Targeted feedback preserves dignity and supports the next practice attempt."
+        }
+      ],
+      "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
+      "context": [
+        "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
+        "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ]
+    },
+    {
+      "id": "concept-3-a-1",
+      "title": "Teach movement by connecting science and pedagogy",
+      "category": 3,
+      "codes": "3.A.1",
+      "cell": "I3",
+      "topic": "Teaching of skillful movement, physical activity, and fitness via pedagogy, sociology, psychology, anatomy and physiology, exercise physiology, biomechanics and kinesiology, motor development and motor learning",
+      "group": "3.A",
+      "videoIds": [
+        "motorstages",
+        "impulse",
+        "forearm"
+      ],
+      "sources": [
+        "open",
+        "shapeGrid",
+        "biomech",
+        "motor"
+      ],
+      "related": [
+        "teaching-strategies-cues-and-task-progressions",
+        "biomechanics-and-kinesiology",
+        "motor-learning-practice-and-perception"
+      ],
+      "prompts": [
+        "What are some various teaching styles and when might each of these styles be appropriate?",
+        "What are the basic concepts of motor development and motor learning?",
+        "How do individual differences, environment, culture, etc., affect motor development and learning?",
+        "What concepts and principals of biomechanics, kinesiology, and exercise physiology support learning of motor skills?",
+        "What are some motivational techniques that can be used to help students learn movement skills?"
+      ],
+      "sections": [
+        [
+          "Explain the movement problem",
+          "Use scientific concepts to diagnose what the learner needs. A controlled landing involves reducing momentum over time; a safe lesson uses a low height, manageable space, and a cue to absorb the landing. The mechanical explanation guides the teacher’s design. The student cue can be brief and concrete."
+        ],
+        [
+          "Choose a method for the learning goal",
+          "Direct instruction helps when a common procedure or new movement must be modeled. Guided discovery suits a problem with several effective solutions. Reciprocal teaching gives peers an observable criterion to watch. Modified games can reveal whether students apply a concept under representative conditions."
+        ],
+        [
+          "Check what changed",
+          "If technique improves in a static drill but not under game pressure, add a representative decision in a limited space. If students understand tactically but cannot execute, reduce a movement demand and restore it gradually. Ask learners to explain when the technique is useful and observe whether they can perform it."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What choice best connects impulse to instruction?",
+          "choices": [
+            "Teach learners to flex hips and knees to increase stopping time when landing",
+            "Use higher platforms immediately",
+            "Grade only the sound of landing without observing movement",
+            "Have learners memorize impulse without practicing"
+          ],
+          "explanation": "The cue and task apply the concept to an observable movement."
+        },
+        {
+          "prompt": "Which strategy best teaches choosing a support position?",
+          "choices": [
+            "Guided questioning in a small-sided game",
+            "An isolated sprint with no choices",
+            "A demonstration followed only by a rules test",
+            "A full game with no discussion or observation"
+          ],
+          "explanation": "A constrained game creates authentic options, and questioning helps learners compare them."
+        }
+      ],
+      "example": "When introducing volleying, progress from self-toss and tap to predictable partner exchanges. Use a small-sided game once students can control the ball and communicate.",
+      "context": [
+        "Use direct explanation and demonstration when students need a common technique or safety routine. Use guided discovery when the target is a tactical concept and there is room to compare solutions. Reciprocal tasks can support peer observation when criteria are brief and reviewers have practiced applying them.",
+        "A skill progression adds complexity intentionally. Change one meaningful variable, such as distance, speed, implement size, number of decisions, or defensive pressure. Closed practice offers stable conditions for learning an initial pattern. Open practice prepares learners to adapt as cues change."
+      ]
+    },
+    {
+      "id": "concept-3-a-2",
+      "title": "Sequence motor skills from foundation to application",
+      "category": 3,
+      "codes": "3.A.2",
+      "cell": "I4",
+      "topic": "Sequencing of motor skill activities and use of movement concepts and effective strategies to improve learning in physical education activities and to improve skill development",
+      "group": "3.A",
+      "videoIds": [
+        "movement",
+        "motorstages",
+        "forearm"
+      ],
+      "sources": [
+        "fms",
+        "open",
+        "shapeGrid",
+        "tn",
+        "ifab"
+      ],
+      "related": [
+        "movement-concepts-and-fundamental-skills",
+        "teaching-strategies-cues-and-task-progressions",
+        "middle-school-lesson-case-invasion-game-tactics"
+      ],
+      "prompts": [
+        "What are the sequences of motor-skill development for different movements?",
+        "What are the basic movement concepts and skills that are the foundation for advanced movement?",
+        "What are some instructional strategies that will foster skill development of all students?"
+      ],
+      "sections": [
+        [
+          "Identify prerequisites",
+          "Observe the component actions that must be stable before increasing difficulty. For throwing during movement, check a controlled release and step at a stationary target. For volleying, establish an appropriate ready position and predictable controlled contacts before adding partners, space, or opposition."
+        ],
+        [
+          "Set a progression rule",
+          "Change one demand, such as body motion, ball speed, distance, or number of options. Give some learners a repeat or an adaptation while others progress. Move to different conditions when evidence indicates consistency. Avoid requiring perfection in an isolated drill before any tactical application."
+        ],
+        [
+          "Plan a bridge and a check",
+          "Practice a predictable pass, then receive on a slow move to marked space, then add a defender walking in one area. Observe whether learners adjust their position and maintain the target cue. Return to an earlier task when one constraint blocks learning and then reintroduce it gradually."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which task adds an appropriate decision after reliable passing?",
+          "choices": [
+            "A two-versus-one task with a choice of open receiver",
+            "An unrelated running circuit",
+            "A full game with several new rules at once",
+            "More stationary passes under exactly the same conditions"
+          ],
+          "explanation": "The simplified game adds one tactical decision while retaining manageable passing conditions."
+        },
+        {
+          "prompt": "What shows a learner should return briefly to an earlier task?",
+          "choices": [
+            "The key cue consistently breaks down under a single new demand",
+            "One peer attempts a harder level",
+            "The class schedule says to change",
+            "The student prefers a different sport"
+          ],
+          "explanation": "The repeated breakdown identifies an appropriate variable to scale."
+        }
+      ],
+      "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
+      "context": [
+        "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
+        "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
+      ]
+    },
+    {
+      "id": "concept-3-a-3",
+      "title": "Feedback that changes the next repetition",
+      "category": 3,
+      "codes": "3.A.3",
+      "cell": "I5",
+      "topic": "Provision of feedback to enhance skill development",
+      "group": "3.A",
+      "videoIds": [
+        "pefeedback",
+        "reciprocal"
+      ],
+      "sources": [
+        "shapeGrid",
+        "open",
+        "cast"
+      ],
+      "related": [
+        "communication-and-instructional-feedback",
+        "specific-feedback-and-accessible-communication"
+      ],
+      "prompts": [
+        "What are the guidelines to follow to enhance the benefits of feedback when commenting on motor skills?",
+        "What are the various types of feedback and their effects on student learning?"
+      ],
+      "sections": [
+        [
+          "Specify the performance feature",
+          "Watch carefully before suggesting a change. If the goal is a stable volleyball platform, note the arm position rather than only the direction of the ball. Describe what you observed and tell the learner what to try. Feedback is useful when it is tied to a criterion the learner can recognize and apply."
+        ],
+        [
+          "Balance immediate and delayed information",
+          "Stop a hazardous repetition at once. For ordinary technique, choose whether to cue now or allow the student to first identify what happened. A demonstration, peer cue, or short video comparison may be useful when the student cannot visualize the error. One clear correction beats several competing directions."
+        ],
+        [
+          "Check for learning",
+          "Ask the learner to perform another attempt. Look for a change in the target feature as well as the outcome. Give another opportunity later or under a changed condition before assuming learning has persisted or transferred."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which feedback is strongest when a catching learner keeps rigid hands?",
+          "choices": [
+            "“Give with the ball and bring it toward your body.”",
+            "“You’re not good at catching.”",
+            "“We all need to try harder.”",
+            "“The ball landed behind you,” without a next step"
+          ],
+          "explanation": "The action cue tells the learner how to change the next catch."
+        },
+        {
+          "prompt": "What should follow an actionable cue?",
+          "choices": [
+            "Another attempt and observation of the feature",
+            "An immediate final grade regardless of performance",
+            "A change to an unrelated task",
+            "Several new cues without time to practice"
+          ],
+          "explanation": "A retry shows whether the feedback changed performance."
+        }
+      ],
+      "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
+      "context": [
+        "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
+        "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ]
+    },
+    {
+      "id": "concept-3-a-4",
+      "title": "Design activities for health and skill-related fitness",
+      "category": 3,
+      "codes": "3.A.4",
+      "cell": "I6",
+      "topic": "Activities designed to improve health-related and skill-related fitness",
+      "group": "3.A",
+      "videoIds": [
+        "fitt",
+        "pacer"
+      ],
+      "sources": [
+        "hhs",
+        "openstax",
+        "pyfp",
+        "fitness"
+      ],
+      "related": [
+        "exercise-physiology-and-fitness",
+        "high-school-lesson-case-personal-fitness-planning"
+      ],
+      "prompts": [
+        "How can health-related fitness programs be structured so that they provide opportunities to learn basic concepts as well as increase fitness?",
+        "What role should fitness testing play in a program designed to improve health-related fitness?",
+        "What types of activities can be incorporated into the physical education curriculum that will enhance the components of skill-related fitness?",
+        "How can drills and modified games be used to improve skill-related fitness?"
+      ],
+      "sections": [
+        [
+          "Choose the intended component",
+          "A sustained movement circuit can emphasize cardiorespiratory endurance. A short series of responsive cuts can emphasize agility if learners react to a cue. Repeated controlled bodyweight actions can develop muscular endurance. Name the component and make the practice conditions fit it. A fast moving circuit does not measure every type of fitness."
+        ],
+        [
+          "Teach the concept through doing",
+          "Ask students to compare how mode, pace, or recovery changes perceived effort. Record one indicator that matches the objective. A simple interval or a small-sided game can create different intensity levels, while the teacher can adapt space and rest to support participation."
+        ],
+        [
+          "Separate testing and training",
+          "Fitness assessment supplies baseline evidence and feedback. Learning also requires regular appropriately challenging activity, gradual progression, and reflection. Let learners revise a feasible plan from their evidence. Avoid treating repeated maximal tests as the main training experience."
+        ],
+        [
+          "Compare two designs",
+          "A continuous moderate walk and a reactive cone drill serve different aims. Use perceived effort and duration for the cardiorespiratory task. In the cone drill, score how accurately learners change direction in response to a signal. If the class starts competing for speed before responding accurately, simplify the cue or reduce approach speed."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which activity targets agility most directly?",
+          "choices": [
+            "Respond to a partner’s cue by changing direction under control",
+            "Complete a fixed-distance steady walk",
+            "Hold a static stretch",
+            "Report the number of repetitions completed last week"
+          ],
+          "explanation": "An unpredictable cue adds the response component central to agility."
+        },
+        {
+          "prompt": "What makes a fitness lesson both active and cognitive?",
+          "choices": [
+            "Students compare effort at two paces and justify a suitable training level",
+            "Students train at one pace without discussing or monitoring it",
+            "Students memorize FITT without moving",
+            "Students are graded solely on a raw fitness score"
+          ],
+          "explanation": "Comparing and explaining effort connects experience to the concept."
+        }
+      ],
+      "example": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion.",
+      "context": [
+        "Health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition. Skill-related components include agility, balance, coordination, power, reaction time, and speed. A task can involve several qualities, so identify what the design primarily measures.",
+        "FITT describes frequency, intensity, time, and type. Overload means a stimulus beyond habitual demand. Progression is the gradual adjustment of that demand, specificity connects the stimulus to the target adaptation, and reversibility describes losses after training is reduced or stopped. Recovery supports adaptation."
+      ]
+    },
+    {
+      "id": "concept-3-a-5",
+      "title": "Choose activities under current standards, laws, and policy",
+      "category": 3,
+      "codes": "3.A.5",
+      "cell": "I7",
+      "topic": "Current issues,trends,and laws affecting the choice of appropriate physical education activities",
+      "group": "3.A",
+      "videoIds": [
+        "standards",
+        "unified"
+      ],
+      "sources": [
+        "shape",
+        "tn",
+        "pecat",
+        "idea",
+        "sec504",
+        "unified",
+        "cast",
+        "cdcSafety",
+        "shapeGrid"
+      ],
+      "related": [
+        "standards-objectives-and-lesson-design",
+        "inclusive-assessment-idea-and-section-504",
+        "safety-injury-prevention-and-emergency-planning"
+      ],
+      "prompts": [
+        "What are the national content standards for physical education?",
+        "How do federal laws affect physical education programs?"
+      ],
+      "sections": [
+        [
+          "Consider standards and access together",
+          "The standards clarify what students should know and do. School policy guides supervision, facilities, equipment, and procedures. Applicable disability requirements and individual plans can affect how learners access the same unit. Select an activity that serves the intended outcome and can operate safely and inclusively in the actual setting."
+        ],
+        [
+          "Modify thoughtfully",
+          "Shorten a field, change a ball’s speed or size, adjust the number of students, or make instructions accessible without losing the learning goal. If a proposed change replaces the target skill, document the modified target rather than treating the evidence as identical. Consult the applicable school team when individualized supports are needed."
+        ],
+        [
+          "Apply a selection check",
+          "For an invasion unit in a small gym, a full game may create unsafe traffic and few decisions for some students. A small-sided version with a safe boundary can teach the same tactical concept. Observe opportunities and role participation before concluding the modification worked."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What should drive the choice of a modified activity?",
+          "choices": [
+            "Alignment with the learning goal, student access, and safe operation",
+            "How closely it resembles professional competition",
+            "Which team wins in the least time",
+            "Which activity requires the most complex rules"
+          ],
+          "explanation": "Instructional value and safe, equitable access are the controlling considerations."
+        },
+        {
+          "prompt": "If an adaptation changes what is assessed, what should the teacher do?",
+          "choices": [
+            "Document and interpret the modified target accurately",
+            "Treat the scores as interchangeable",
+            "Automatically penalize the learner",
+            "Disregard the needed accommodation"
+          ],
+          "explanation": "Transparent interpretation keeps the evidence tied to what was actually assessed."
+        }
+      ],
+      "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
+      "context": [
+        "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
+        "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
+      ]
+    },
+    {
+      "id": "concept-3-a-6",
+      "title": "Program goals and measurable lesson objectives",
+      "category": 3,
+      "codes": "3.A.6",
+      "cell": "I8",
+      "topic": "Identification, development, and implementation of appropriate program and instructional goals and objectives",
+      "group": "3.A",
+      "videoIds": [
+        "standards",
+        "formative"
+      ],
+      "sources": [
+        "shape",
+        "tn",
+        "pecat",
+        "fms",
+        "hhs",
+        "pyfp",
+        "fitness"
+      ],
+      "related": [
+        "standards-objectives-and-lesson-design",
+        "elementary-lesson-case-controlled-landing",
+        "high-school-lesson-case-personal-fitness-planning"
+      ],
+      "prompts": [
+        "How do instructional objectives differ from instructional goals?",
+        "How can objectives be used to develop assessment instruments?"
+      ],
+      "sections": [
+        [
+          "Write at the correct level",
+          "A program goal may aim for learners to become competent and confident in varied activity. A lesson objective identifies an observable behavior, the condition, and a criterion. For example, given five low jumps over a marked line, hold a balanced two-foot landing for two seconds on four trials. The larger goal helps select a sequence; the objective guides the day’s lesson and check."
+        ],
+        [
+          "Check the assessment against the verb",
+          "Perform requires observation, explain requires reasoning expressed in an accessible way, and demonstrate respectful feedback requires evidence of the behavior. If a criterion specifies control on four of five trials, counting mere participation cannot establish mastery."
+        ],
+        [
+          "Plan a plausible threshold",
+          "Choose meaningful conditions and a criterion that reflects readiness and the standard. Gather baseline data when needed. Adjust practice levels while keeping common success conditions clear when appropriate. Use emerging evidence to revise the next objective rather than silently shifting the score."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "In a lesson review, which objective includes behavior, condition, and criterion?",
+          "choices": [
+            "Given five short tosses, catch four while demonstrating the selected cue",
+            "Learn to be better at catching",
+            "Practice throwing after lunch",
+            "Improve a fitness score eventually"
+          ],
+          "explanation": "The target states what, under what conditions, and to what standard."
+        },
+        {
+          "prompt": "What assessment fits an objective to explain a tactical choice?",
+          "choices": [
+            "Present a game situation and ask the learner to justify the option",
+            "Count the learner’s sprint laps",
+            "Observe only throwing distance",
+            "Record whether the student wore gym shoes"
+          ],
+          "explanation": "A justification directly measures reasoning about the decision."
+        }
+      ],
+      "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
+      "context": [
+        "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
+        "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
+      ]
+    },
+    {
+      "id": "concept-3-a-7",
+      "title": "Build standards-based units and coherent lessons",
+      "category": 3,
+      "codes": "3.A.7",
+      "cell": "I9",
+      "topic": "Development of unit and lesson plans based on local, state, and national standards, program goals,instructional goals, and students'needs",
+      "group": "3.A",
+      "videoIds": [
+        "standards",
+        "formative"
+      ],
+      "sources": [
+        "shape",
+        "tn",
+        "pecat",
+        "fms",
+        "open",
+        "ifab",
+        "hhs",
+        "pyfp",
+        "fitness"
+      ],
+      "related": [
+        "standards-objectives-and-lesson-design",
+        "elementary-lesson-case-controlled-landing",
+        "middle-school-lesson-case-invasion-game-tactics",
+        "high-school-lesson-case-personal-fitness-planning"
+      ],
+      "prompts": [
+        "What are the guidelines for developing standards-based unit and lesson plans?",
+        "How are instructional and program goals influenced by student needs?"
+      ],
+      "sections": [
+        [
+          "Start with the destination",
+          "Select a suitable standard and grade-band outcome. Decide which student performance will show achievement by the end. Break it into prerequisites, choose the progression, and plan criteria for advancing. This sequence prevents isolated activities from taking over the lesson when they do not build toward the goal."
+        ],
+        [
+          "Sequence the evidence",
+          "Begin with a diagnostic observation, embed short formative checks, and use a final task requiring application. A controlled drill can show form; a simple game can show selection and use. Include written or oral explanation when the target includes reasoning. Schedule individual observation so every learner has a chance to produce evidence."
+        ],
+        [
+          "Use one unit example",
+          "A middle school unit progresses from controlled passing to support in a two-versus-one task, then to an open passing lane under slightly increased pressure. The final check observes each learner’s support decisions. A separate cue check helps distinguish tactical success from physical execution."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which unit sequence is strongest?",
+          "choices": [
+            "Prerequisite check, guided progression, then aligned application",
+            "Competition first and unrelated practice afterward",
+            "A series of favored activities with no common goal",
+            "A final fitness score for every skill unit"
+          ],
+          "explanation": "A coherent sequence builds and measures the intended outcome."
+        },
+        {
+          "prompt": "Why include an early check?",
+          "choices": [
+            "To identify the starting point and adapt practice demands",
+            "To assign the final grade before learning",
+            "To replace all later checks",
+            "To make team assignments permanent"
+          ],
+          "explanation": "Baseline evidence supports intentional differentiation and progress checks."
+        }
+      ],
+      "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
+      "context": [
+        "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
+        "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
+      ]
+    },
+    {
+      "id": "concept-3-a-8",
+      "title": "Choose instruction for learners, facilities, and safety",
+      "category": 3,
+      "codes": "3.A.8",
+      "cell": "I10",
+      "topic": "Appropriate instructional strategies to facilitate learning in the physical activity setting based on selected content students' needs, safety concerns, facilities and equipment, and instructional models",
+      "group": "3.A",
+      "videoIds": [
+        "supervision",
+        "reciprocal"
+      ],
+      "sources": [
+        "open",
+        "shapeGrid",
+        "cdcSafety"
+      ],
+      "related": [
+        "teaching-strategies-cues-and-task-progressions",
+        "safety-injury-prevention-and-emergency-planning",
+        "active-supervision-and-equitable-practice-time"
+      ],
+      "prompts": [
+        "What are some situations that might occur in physical education that would demand modifications in a lesson plan?",
+        "How do students' needs, safety, types of facilities, and equipment influence the choice of instructional strategies?"
+      ],
+      "sections": [
+        [
+          "Compare models by what they teach",
+          "Direct instruction can be appropriate when a skill cue or safety routine must be communicated consistently. Guided discovery can expose the consequences of different tactical choices. Reciprocal practice builds observation and feedback when students use a small number of clear criteria. Select a model based on the goal and learners’ readiness."
+        ],
+        [
+          "Adapt to conditions",
+          "Consider sightlines, surface, weather, equipment, group size, and available time. A wet area or inadequate safe spacing calls for a change in activity before proceeding. When equipment is limited, a station with a useful alternative task can keep learners working toward the same outcome while they wait for a specific implement."
+        ],
+        [
+          "Test the design",
+          "Watch who practices, whether they can apply the cue, and whether safe routines hold. Shift to smaller groups when learners need more decisions, or slow a task when execution breaks under added pressure. Modify the condition causing the difficulty, then reassess."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which strategy fits initial teaching of safe throwing retrieval?",
+          "choices": [
+            "Model the required procedure and rehearse it under supervision",
+            "Let several groups infer separate retrieval rules",
+            "Make rules optional during competitive play",
+            "Replace it with peer scoring of throwing distance"
+          ],
+          "explanation": "Safety procedures need clear expectations and rehearsal."
+        },
+        {
+          "prompt": "Which decision fits a tactical lesson in a small gym?",
+          "choices": [
+            "Use a modified game that preserves the key choice and fits safe boundaries",
+            "Use a full game regardless of intersecting routes",
+            "Judge tactics solely from fitness scores",
+            "Remove all decisions without a route back to application"
+          ],
+          "explanation": "A smaller representative game retains the decision and fits available space."
+        }
+      ],
+      "example": "When introducing volleying, progress from self-toss and tap to predictable partner exchanges. Use a small-sided game once students can control the ball and communicate.",
+      "context": [
+        "Use direct explanation and demonstration when students need a common technique or safety routine. Use guided discovery when the target is a tactical concept and there is room to compare solutions. Reciprocal tasks can support peer observation when criteria are brief and reviewers have practiced applying them.",
+        "A skill progression adds complexity intentionally. Change one meaningful variable, such as distance, speed, implement size, number of decisions, or defensive pressure. Closed practice offers stable conditions for learning an initial pattern. Open practice prepares learners to adapt as cues change."
+      ]
+    },
+    {
+      "id": "concept-3-a-9",
+      "title": "Evaluate curriculum materials and teaching resources",
+      "category": 3,
+      "codes": "3.A.9",
+      "cell": "I11",
+      "topic": "Use of teaching resources and curriculum materials to design learning experiences",
+      "group": "3.A",
+      "videoIds": [
+        "standards",
+        "plc",
+        "privacy"
+      ],
+      "sources": [
+        "shape",
+        "tn",
+        "pecat",
+        "open",
+        "shapeGrid",
+        "edtech",
+        "cast"
+      ],
+      "related": [
+        "standards-objectives-and-lesson-design",
+        "teaching-strategies-cues-and-task-progressions",
+        "reflection-and-professional-growth",
+        "technology-for-feedback-access-and-records"
+      ],
+      "prompts": [
+        "What types of instructional materials and management tools will engage all learners?",
+        "What are some examples of written assessment other than the traditional written test?",
+        "How might technology be used in the K-12 physical education curriculum and classroom?",
+        "How can membership in state and national professional organizations help a physical educator?",
+        "What are some ways that physical educators can satisfy district requirements for participation in professional development activities?"
+      ],
+      "sections": [
+        [
+          "Screen the resource for fit",
+          "Check the publisher, grade span, standards alignment, learning demands, equipment, cultural assumptions, and any access barriers. A commercial drill can be adapted if it supports the outcome, but attractive materials are not evidence of alignment. For sport rules and safety, favor the current governing or official source appropriate to the situation."
+        ],
+        [
+          "Use a small resource set purposefully",
+          "A task card can support independent practice, a diagram can reveal tactical reasoning, an observation checklist can capture individual performance, and a short video can focus attention on a single cue. Choose a tool because it addresses a measured need. Plan an equivalent option if a medium or device is inaccessible."
+        ],
+        [
+          "Review before adoption",
+          "Try the material in a focused lesson and observe learning and participation. Check if the directions actually work within class time and space. Revise wording, examples, or equipment requirements from the evidence. Professional organizations and district resources can inform changes when a problem extends beyond one lesson."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What is the strongest criterion for choosing a teaching resource?",
+          "choices": [
+            "It helps learners practice the target and allows aligned evidence at their readiness level",
+            "It is the most visually polished option",
+            "It has the largest number of activities",
+            "It requires expensive equipment"
+          ],
+          "explanation": "Resource quality depends on fit, access, and the evidence it enables."
+        },
+        {
+          "prompt": "Which written resource best supports tactical reasoning?",
+          "choices": [
+            "A game diagram with competing passing lanes and a request to justify a choice",
+            "A word search of unrelated terms",
+            "A roster of team captains",
+            "A spreadsheet of warm-up times only"
+          ],
+          "explanation": "An applied diagram prompts the intended cognitive decision."
+        }
+      ],
+      "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
+      "context": [
+        "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
+        "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
+      ]
+    },
+    {
+      "id": "concept-3-a-10",
+      "title": "Explain, demonstrate, and cue motor performance",
+      "category": 3,
+      "codes": "3.A.10",
+      "cell": "I12",
+      "topic": "Use explanations, demonstrations, cues, and prompts to connect concepts to activities and improve skill performance.",
+      "group": "3.A",
+      "videoIds": [
+        "forearm",
+        "forehand",
+        "pefeedback"
+      ],
+      "sources": [
+        "shapeGrid",
+        "open",
+        "cast"
+      ],
+      "related": [
+        "communication-and-instructional-feedback",
+        "specific-feedback-and-accessible-communication",
+        "teaching-strategies-cues-and-task-progressions"
+      ],
+      "prompts": [
+        "What are various ways that a physical educator can use cues and prompts in order to help students successfully learn a movement?",
+        "How will the proper explanation and demonstration of skills help a student link concepts to learning?",
+        "When explaining or demonstrating a skill, what are some guidelines to follow that will facilitate the performance of the motor skill?"
+      ],
+      "sections": [
+        [
+          "Show the action with intent",
+          "Orient learners so they can see the movement and the feature that matters. Demonstrate the whole movement, then repeat at a useful angle or speed with one or two cues. Give a clear purpose: “Watch how the forearms create a stable platform.” Use an implement appropriate to novice skill."
+        ],
+        [
+          "Match cues to the learner",
+          "A cue should be short and connected to an observable feature or effect. “Hold the landing” directs attention more efficiently than an abstract explanation of stability for a beginner. A prompt can ask a learner to compare what happened with the model. Adjust language, view, or mode to reduce barriers."
+        ],
+        [
+          "Use check and retry",
+          "Ask a student to demonstrate the first attempt and describe which cue they used. Observe a representative sample of the class. If students copied a different feature than intended, re-demonstrate and emphasize the criterion. Allow sufficient repetitions to use the cue."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which cue is most useful for a beginning landing task?",
+          "choices": [
+            "“Bend and hold.”",
+            "“Exhibit superior biomechanics.”",
+            "“Move correctly in every joint.”",
+            "“Remember the entire performance rubric.”"
+          ],
+          "explanation": "A concise observable cue directs attention during movement."
+        },
+        {
+          "prompt": "If the critical movement is obscured for half the group, what should change?",
+          "choices": [
+            "The viewing position or demonstration angle",
+            "The grading scale",
+            "The entire activity objective",
+            "Only the volume of music"
+          ],
+          "explanation": "A different view makes the target feature accessible."
+        }
+      ],
+      "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
+      "context": [
+        "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
+        "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ]
+    },
+    {
+      "id": "concept-3-a-11",
+      "title": "Warm-up, prevention, emergency action, and school safety",
+      "category": 3,
+      "codes": "3.A.11",
+      "cell": "I13",
+      "topic": "General and specific safety and injury prevention guidelines for planning of movement and fitness activities (e.g., first aid, cardiopulmonary resuscitation)",
+      "group": "3.A",
+      "videoIds": [
+        "eap",
+        "concussion"
+      ],
+      "sources": [
+        "cdcSafety",
+        "shapeGrid",
+        "shape",
+        "idea"
+      ],
+      "related": [
+        "safety-injury-prevention-and-emergency-planning",
+        "legal-foundations-history-and-substance-effects"
+      ],
+      "prompts": [
+        "What are liability issues that surround the maintenance and safety of equipment?",
+        "From a legal perspective, how can a well designed lesson plan protect a teacher?",
+        "What are the components of an appropriate warm-up and cool-down?",
+        "What are the components of an emergency action plan that should be followed when a student suffers an injury?",
+        "Why is it important to regularly inspect facilities and equipment?",
+        "How can training in CPR and AED and basic first aid help the physical educator?",
+        "What are some guidelines that should be followed when dealing with weather warnings and watches?"
+      ],
+      "sections": [
+        [
+          "Prevent predictable problems",
+          "Inspect space and equipment, choose appropriately progressive tasks, teach stop and retrieval signals, and actively supervise. A warm-up generally raises activity gradually and prepares for the lesson’s movements. A cool-down can reduce intensity gradually and provide time for reflection or recovery. Adapt to environmental conditions under school procedures."
+        ],
+        [
+          "Know the purpose of the emergency action plan",
+          "A plan clarifies who contacts responders, directs access, obtains emergency equipment, monitors the injured person within training, and supervises other students. Location, communication, role assignments, and practice matter. Follow current school procedures and certified training for first aid, CPR, and AED use."
+        ],
+        [
+          "Respond to changes in conditions",
+          "A lightning concern, suspected concussion, damaged equipment, or blocked access changes whether a task can proceed. Follow applicable school and facility procedures and do not rely on student self-clearance. Make immediate safe decisions first, then document and communicate as required."
+        ],
+        [
+          "Walk through an emergency scenario",
+          "If a student is injured on an outdoor field, a trained staff member follows the appropriate response protocol, another adult can help guide responders to the correct entry, and the rest of the group remains supervised. Before class, confirm the procedure, the equipment location, and a route that an emergency vehicle can actually reach."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which information should be checked in an emergency plan before using a distant field?",
+          "choices": [
+            "Responder access, communication, equipment locations, and staff roles",
+            "Only attendance and playing time",
+            "The names of team captains",
+            "The highest fitness score"
+          ],
+          "explanation": "Location-specific roles and access are needed for an effective response."
+        },
+        {
+          "prompt": "What should happen when a student may have sustained a concussion?",
+          "choices": [
+            "Remove the student from activity and follow school emergency and concussion procedures",
+            "Use a brief relay to test readiness",
+            "Let a teammate decide when the student can play",
+            "Continue until symptoms become severe"
+          ],
+          "explanation": "A suspected concussion requires the established evaluation and return procedure."
+        }
+      ],
+      "example": "During an emergency drill, name who calls for help, who meets responders, who brings equipment, and who supervises the rest of the class.",
+      "context": [
+        "Design for predictable risk: inspect facilities, control collision paths, check surface and weather conditions, teach spacing, choose appropriate equipment, and plan active supervision. Adapt or stop activities when the environment or equipment no longer supports safe participation.",
+        "A school emergency action plan typically establishes staff roles, communication, access for responders, location of emergency equipment, supervision of other students, and documentation. Review local requirements and practice role assignments. Current training and school procedures guide first aid and emergency response."
+      ]
+    },
+    {
+      "id": "concept-3-b-1",
+      "title": "Observe and record skill performance and fitness evidence",
+      "category": 3,
+      "codes": "3.B.1",
+      "cell": "J3",
+      "topic": "Assessment of student skill performance and fitness via a variety of tools (e.g., observations, data, charts, graphs, rating scales)",
+      "group": "3.B",
+      "videoIds": [
+        "rubric",
+        "pacer"
+      ],
+      "sources": [
+        "open",
+        "pecat",
+        "pyfp",
+        "fitness",
+        "tn",
+        "shape",
+        "fms"
+      ],
+      "related": [
+        "assessment-design-and-instructional-decisions",
+        "fitness-assessment-and-responsible-interpretation",
+        "elementary-lesson-case-controlled-landing"
+      ],
+      "prompts": [
+        "What are some ways that observations can be used for assessment in physical education?",
+        "What are some advantages to using performance-based assessment?",
+        "What are different situations in which teachers can use observation as assessment?",
+        "What types of assessment can be used to measure kinesthetic learning?"
+      ],
+      "sections": [
+        [
+          "Match the tool to the action",
+          "A checklist tracks whether a feature occurred. A rating scale describes quality or consistency across levels. A tally can show opportunities or successful trials. A graph can show change over time. Use a criterion that can be observed in the lesson conditions. A team score cannot identify a student’s movement form."
+        ],
+        [
+          "Collect representative evidence",
+          "Decide which students to observe in each practice window so everyone contributes. Observe multiple attempts and note task conditions. Use a controlled drill to isolate form and representative play to assess decisions or application. For fitness, choose measures matched to the component and follow the relevant protocol."
+        ],
+        [
+          "Read the pattern",
+          "If a student repeatedly meets a criterion in drills but rarely has opportunities in games, the game evidence is incomplete. Design a representative small-sided check. Report what was observed before making a judgment about why the performance differed."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What is best for measuring whether each learner steps with the opposite foot on a throw?",
+          "choices": [
+            "An individual checklist over several defined trials",
+            "The team’s total hits",
+            "A written quiz on rules only",
+            "Attendance at throwing practice"
+          ],
+          "explanation": "The checklist tracks the named movement feature for each learner."
+        },
+        {
+          "prompt": "What does a graph of comparable observations add?",
+          "choices": [
+            "A way to examine growth or patterns over time",
+            "Proof that every assessment was valid",
+            "A replacement for the underlying observations",
+            "A substitute for identifying the task criterion"
+          ],
+          "explanation": "A graph makes a recorded pattern visible; it depends on comparable data."
+        }
+      ],
+      "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
+      "context": [
+        "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
+        "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
+      ]
+    },
+    {
+      "id": "concept-3-b-2",
+      "title": "Gather cognitive and affective evidence",
+      "category": 3,
+      "codes": "3.B.2",
+      "cell": "J4",
+      "topic": "Gathering of data and assessment of student learning in the cognitive and affective domains by a variety of techniques (e.g., wsritten assessments, rating scales, observations)",
+      "group": "3.B",
+      "videoIds": [
+        "formative",
+        "selfassessment"
+      ],
+      "sources": [
+        "shape",
+        "open",
+        "pecat"
+      ],
+      "related": [
+        "three-domains-choose-evidence-that-matches-learning",
+        "assessment-design-and-instructional-decisions"
+      ],
+      "prompts": [
+        "What types of assessment can be used to measure cognitive development?"
+      ],
+      "sections": [
+        [
+          "Make evidence match the claim",
+          "For cognitive learning, ask students to explain a movement principle, diagram a decision, compare strategies, or justify a fitness plan. For affective learning, observe relevant behaviors or ask learners to reflect on a described event. Avoid equating skill, compliance, or enthusiasm with a social disposition."
+        ],
+        [
+          "Use multiple useful formats",
+          "Written, oral, demonstrative, or visual responses can assess understanding when they preserve the reasoning target. A student may point to a game option and explain the choice verbally. For affective evidence, use criteria such as “gives partner specific feedback respectfully” and collect observations across different opportunities."
+        ],
+        [
+          "Apply the distinction to grading",
+          "A learner with strong movement technique may not explain when to apply it, while a learner with limited physical execution can understand the tactic. Record and report the domains separately when the objectives differ. Use the discrepancy to choose the next experience or support."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which task assesses tactical understanding?",
+          "choices": [
+            "Explain why a lane in a game diagram is playable",
+            "Complete four accurate passes on a fixed drill",
+            "Run for five minutes at a steady pace",
+            "Identify which teammate scored most"
+          ],
+          "explanation": "Justifying the option reveals tactical reasoning."
+        },
+        {
+          "prompt": "What gives stronger evidence of respectful feedback?",
+          "choices": [
+            "Observation of specific behavior across different partner opportunities",
+            "A score for enthusiasm on one day",
+            "The team’s win-loss record",
+            "How often the student completed a sprint"
+          ],
+          "explanation": "A repeated observable behavior directly matches the claim."
+        }
+      ],
+      "example": "A team wins despite several students receiving few passes and one student giving most of the feedback. A team score cannot show which students can pass, explain a tactical option, or provide constructive feedback. Collect individual evidence for each target while students continue to work in groups.",
+      "context": [
+        "A domain is identified by the learning claim. If the claim is “performs a forearm pass,” observe the movement. If it is “explains when a forearm pass is useful,” gather an explanation or tactical decision. If it is “demonstrates respectful peer feedback,” observe behaviors that represent respectful feedback with criteria students understand.",
+        "One lesson can produce all three forms of evidence. During the same volleyball sequence, use five predictable passes for the skill, a diagram showing alternatives for the tactical explanation, and a checklist for whether partners offer specific and respectful feedback. Separate the scores so a strong motor performance cannot conceal a gap in reasoning or feedback behavior."
+      ]
+    },
+    {
+      "id": "concept-3-b-3",
+      "title": "FitnessGram and Presidential Youth Fitness Program",
+      "category": 3,
+      "codes": "3.B.3",
+      "cell": "J5",
+      "topic": "Understand fitness assessments used in the Presidential Youth Fitness Program and FitnessGram.",
+      "group": "3.B",
+      "videoIds": [
+        "pacer",
+        "fitt"
+      ],
+      "sources": [
+        "pyfp",
+        "fitness",
+        "hhs"
+      ],
+      "related": [
+        "fitness-assessment-and-responsible-interpretation",
+        "high-school-lesson-case-personal-fitness-planning"
+      ],
+      "prompts": [
+        "What are the components of FitnessGram and the Presidential Youth Fitness Program?",
+        "Why should fitness testing be included in the physical education curriculum?"
+      ],
+      "sections": [
+        [
+          "Know the program and its measures",
+          "Use the Presidential Youth Fitness Program and FitnessGram terminology in the current ETS study companion. FitnessGram assesses health-related fitness using defined protocols. Examples include aerobic capacity measures such as the PACER, and measures of muscular fitness and flexibility. Know which component a test is meant to assess rather than memorizing a single score table."
+        ],
+        [
+          "Interpret with care",
+          "FitnessGram commonly uses criterion-based Healthy Fitness Zone interpretation. This is different from ranking a class. Familiarity, pacing, test conditions, accessibility, and protocol matter. Follow the current instructions and use an appropriate accessible assessment when needed. Results support learning and private goal setting."
+        ],
+        [
+          "Connect testing to instruction",
+          "Teach the procedure before the baseline. Afterward, help learners identify an attainable next step, such as building a feasible weekly activity plan. Recheck under comparable conditions. A fitness event supplies information; a planned sequence of activity and reflection supports improvement."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What does a Healthy Fitness Zone comparison exemplify?",
+          "choices": [
+            "Criterion-referenced interpretation",
+            "A class percentile ranking",
+            "A score for cooperation",
+            "A comparison based solely on age-grade peer rank"
+          ],
+          "explanation": "The result is compared with a defined fitness criterion."
+        },
+        {
+          "prompt": "What is a sound use of baseline fitness results?",
+          "choices": [
+            "Privately help the student select an attainable fitness goal",
+            "Post a class leaderboard by name",
+            "Grade every PE domain by the score",
+            "Repeat maximal testing every day"
+          ],
+          "explanation": "The assessment supports instruction and private progress monitoring."
+        }
+      ],
+      "example": "A student’s PACER performance falls after a testing disruption. Verify procedure and conditions and look for patterns across comparable evidence before interpreting the change.",
+      "context": [
+        "Select a measure based on the fitness component. The PACER is a cardiorespiratory endurance assessment. Curl-ups and push-ups can provide muscular endurance data under their specified protocols, and flexibility tests assess specific movement ranges rather than total fitness.",
+        "FitnessGram’s Healthy Fitness Zone interpretation compares results to criteria. Follow current test protocols and select appropriate alternatives when needed. Explain the purpose, teach the test procedure, record results accurately, and provide private feedback."
+      ]
+    },
+    {
+      "id": "concept-3-b-4",
+      "title": "Formative, summative, authentic, and referenced assessment",
+      "category": 3,
+      "codes": "3.B.4",
+      "cell": "J6",
+      "topic": "Types of assessments and assessment methods (e.g., formative, summative, authentic, portfolio, standardized,rubric, criterion referenced, norm referenced)",
+      "group": "3.B",
+      "videoIds": [
+        "formative",
+        "rubric"
+      ],
+      "sources": [
+        "open",
+        "pecat",
+        "cast"
+      ],
+      "related": [
+        "assessment-design-and-instructional-decisions",
+        "rubrics-rater-calibration-and-bias"
+      ],
+      "prompts": [
+        "What are guidelines to remember when writing a rubric for an activity in physical education?",
+        "What are some factors to consider when selecting an assessment technique?"
+      ],
+      "sections": [
+        [
+          "Classify by purpose and interpretation",
+          "Formative assessment informs adjustments during learning; summative assessment describes achievement at a point in time. A checklist can be used either way. Authentic assessment asks learners to apply knowledge or skill in a meaningful context. Portfolios can show a pattern of work when tasks and criteria are documented."
+        ],
+        [
+          "Distinguish score references",
+          "Criterion-referenced interpretation compares performance with defined expectations. Norm-referenced interpretation compares it with a reference population. A standardized instrument prescribes administration or scoring conditions. Standardization alone does not determine whether the result is used formatively or summatively."
+        ],
+        [
+          "Select a useful design",
+          "An analytic rubric separates features such as form, control, and selection. A holistic rubric summarizes an integrated performance. If the teacher needs to identify a next cue, an analytic record is often more actionable. If the goal is tactical choice, use a setting where a decision is actually required."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "A teacher checks passing halfway through a lesson and changes the next task. What is the purpose?",
+          "choices": [
+            "Formative",
+            "Only summative",
+            "Norm-referenced by definition",
+            "A fitness screening"
+          ],
+          "explanation": "The evidence is used to improve ongoing instruction."
+        },
+        {
+          "prompt": "“Performs three of four specified cues” is which kind of interpretation?",
+          "choices": [
+            "Criterion-referenced",
+            "Norm-referenced",
+            "Only peer-assessed",
+            "A standardized norm score"
+          ],
+          "explanation": "A defined performance requirement is the comparison."
+        }
+      ],
+      "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
+      "context": [
+        "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
+        "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
+      ]
+    },
+    {
+      "id": "concept-3-b-5",
+      "title": "Validity, reliability, bias, and interpretation",
+      "category": 3,
+      "codes": "3.B.5",
+      "cell": "J7",
+      "topic": "Validity, reliability, bias,and ways of interpreting assessment results",
+      "group": "3.B",
+      "videoIds": [
+        "rubric",
+        "formative"
+      ],
+      "sources": [
+        "open",
+        "pecat",
+        "cast"
+      ],
+      "related": [
+        "assessment-design-and-instructional-decisions",
+        "rubrics-rater-calibration-and-bias"
+      ],
+      "prompts": [
+        "What are the definitions of validity and reliability?",
+        "How can a teacher select valid and reliable tests?"
+      ],
+      "sections": [
+        [
+          "Separate two questions",
+          "Validity asks whether evidence supports the interpretation and intended use. Reliability asks about consistency across raters or occasions under comparable conditions. An assessment can be consistently scored while measuring the wrong thing. A sprint time can be reliable as a timing measure and weak evidence of tactical decisions."
+        ],
+        [
+          "Check for irrelevant barriers",
+          "Bias can arise when unrelated language demands, equipment familiarity, or unequal opportunities interfere with interpretation. Ensure all students have access to the intended task. Use common criteria, clarify boundaries between scores, and calibrate with sample performances. Do not confuse changing the response mode with changing the target."
+        ],
+        [
+          "Interpret cautiously",
+          "If two teachers score the same student differently, review their criterion and compare sample cases. If equipment or task conditions differed, document the condition before claiming improvement or decline. Decide which confidence in the inference you have earned from the actual evidence."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Two raters consistently agree when scoring a drill that does not include the target decision. What is true?",
+          "choices": [
+            "Agreement supports reliability, but validity for the intended decision is weak",
+            "Agreement establishes all validity",
+            "The results are necessarily unbiased",
+            "The drill must be summative"
+          ],
+          "explanation": "Consistency alone does not establish that the construct was measured."
+        },
+        {
+          "prompt": "What improves inter-rater reliability most directly?",
+          "choices": [
+            "Clarify observable descriptors and calibrate with common samples",
+            "Average all scores without discussion",
+            "Choose a more complicated objective",
+            "Add unrelated vocabulary demands"
+          ],
+          "explanation": "Calibration reduces scoring differences due to inconsistent use of criteria."
+        }
+      ],
+      "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
+      "context": [
+        "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
+        "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
+      ]
+    },
+    {
+      "id": "concept-3-b-6",
+      "title": "Use assessment to guide next steps and goals",
+      "category": 3,
+      "codes": "3.B.6",
+      "cell": "J8",
+      "topic": "Appropriate assessment techniques to assess and improve students' understanding and performance, provide feedback, communicate students'progress,guide students' personal goal setting,and guide curricular and instructional decisions",
+      "group": "3.B",
+      "videoIds": [
+        "formative",
+        "selfassessment"
+      ],
+      "sources": [
+        "open",
+        "pecat",
+        "hhs",
+        "pyfp",
+        "fitness",
+        "shapeGrid"
+      ],
+      "related": [
+        "assessment-design-and-instructional-decisions",
+        "high-school-lesson-case-personal-fitness-planning",
+        "reflection-and-professional-growth"
+      ],
+      "prompts": [
+        "How can assessment be used to improve student understanding and performance?",
+        "How does assessment influence instructional decisions and curricular planning?"
+      ],
+      "sections": [
+        [
+          "Act on the criterion",
+          "Look at the performance feature that caused the score. If most students identify open space on paper but do not move there during a game, provide a simplified representative task with time to scan. If only a few learners struggle, provide a targeted cue or task adaptation while others progress."
+        ],
+        [
+          "Share evidence clearly",
+          "Give students a strength, a specific next action, and time to try it. Share family updates privately. Help learners write a specific goal grounded in their baseline and identify an appropriate check for growth. Raw grades alone seldom tell learners what to practice next."
+        ],
+        [
+          "Recheck the change",
+          "Collect comparable evidence after revising instruction. Note whether the modification changed the actual outcome or only improved initial participation. Continue, adjust, or withdraw the support based on the pattern. Use findings to revise unit sequence, task difficulty, and the distribution of lesson time."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which next step follows widespread trouble holding a balanced landing?",
+          "choices": [
+            "Reteach the balance feature and observe comparable new attempts",
+            "Move immediately to higher jumps",
+            "Focus on the already-mastered knee-flexion cue only",
+            "Base the next lesson solely on participation grades"
+          ],
+          "explanation": "The criterion pattern identifies the missing feature."
+        },
+        {
+          "prompt": "What makes student goal setting evidence-based?",
+          "choices": [
+            "A baseline, specific desired change, and an appropriate follow-up check",
+            "A public rank compared with peers",
+            "A broad intention with no measure",
+            "A task unrelated to the evidence"
+          ],
+          "explanation": "A measurable change and check connect the goal to learning."
+        }
+      ],
+      "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
+      "context": [
+        "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
+        "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
+      ]
+    },
+    {
+      "id": "concept-3-b-7",
+      "title": "Teach peer assessment and self-assessment",
+      "category": 3,
+      "codes": "3.B.7",
+      "cell": "J9",
+      "topic": "Involvement of students in self-assessment and peer assessment",
+      "group": "3.B",
+      "videoIds": [
+        "reciprocal",
+        "selfassessment"
+      ],
+      "sources": [
+        "open",
+        "pecat",
+        "cast",
+        "edtech"
+      ],
+      "related": [
+        "assessment-design-and-instructional-decisions",
+        "rubrics-rater-calibration-and-bias",
+        "video-feedback-and-reflective-improvement"
+      ],
+      "prompts": [
+        "What are the benefits to self and peer assessment?",
+        "What learning must occur before students will be successful in self assessment or peer assessment?"
+      ],
+      "sections": [
+        [
+          "Teach assessment before assigning it",
+          "Learners need to know the goal, the observable criterion, what evidence counts, and how to communicate feedback respectfully. Model a performance and let students practice identifying one feature. Discuss differences in ratings using an example before partners assess one another."
+        ],
+        [
+          "Give learners workable roles",
+          "Rotate performer and observer so each student practices and provides feedback. Use short accessible criteria. Ask the observer to describe what happened and a next step. Self-assessment can combine intrinsic feedback with a checklist, a brief replay where allowed, or targeted teacher observation."
+        ],
+        [
+          "Keep the teacher’s evidence role clear",
+          "Peer and self-assessment support skill awareness and feedback. They need calibration and teacher checks before being used for consequential decisions. Compare descriptions with a shared model and revise confusing wording or observation positions."
+        ],
+        [
+          "Try an example with two criteria",
+          "In a landing task, the observer watches whether the knees flex and whether the performer holds balance for two seconds. The learner first predicts how the landing felt, then compares that prediction with the partner’s count. If they disagree, show a shared example, change where the observer stands, and repeat the same low jump."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What should precede peer scoring of a new skill?",
+          "choices": [
+            "Model the criterion and calibrate with a common example",
+            "Assign final grades from the first peer trial",
+            "Ask everyone to invent separate criteria",
+            "Assess only student confidence"
+          ],
+          "explanation": "A shared example helps learners use criteria consistently and respectfully."
+        },
+        {
+          "prompt": "Which peer feedback is most useful?",
+          "choices": [
+            "“Your platform stayed flat; keep it pointed toward the target.”",
+            "“You are the best player.”",
+            "“I gave you a seven.”",
+            "“Do better next time.”"
+          ],
+          "explanation": "Specific evidence and a next action make the feedback usable."
+        }
+      ],
+      "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
+      "context": [
+        "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
+        "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
+      ]
+    },
+    {
+      "id": "concept-3-b-8",
+      "title": "Accommodate and assess learners with disabilities",
+      "category": 3,
+      "codes": "3.B.8",
+      "cell": "J10",
+      "topic": "Appropriate assessment of individuals with disabilities",
+      "group": "3.B",
+      "videoIds": [
+        "unified",
+        "standards"
+      ],
+      "sources": [
+        "idea",
+        "sec504",
+        "unified",
+        "cast"
+      ],
+      "related": [
+        "inclusive-assessment-idea-and-section-504",
+        "partner-with-families-and-school-specialists"
+      ],
+      "prompts": [
+        "What are some adaptations, modifications, or accommodations that can be made when assessing individuals with disabilities?",
+        "What are some guidelines to consider when assessing children with disabilities in regards to proper placement in physical education classes?",
+        "How can curricular goals and objectives be written to ensure success for individuals with disabilities?"
+      ],
+      "sections": [
+        [
+          "Preserve the target when possible",
+          "An accommodation changes access or response mode while keeping the intended construct. A modification can change the expected performance or goal. A high-contrast target, accessible signal, or chosen implement may allow the learner to reveal the same skill. Decide by examining the objective rather than by applying a label to an equipment change alone."
+        ],
+        [
+          "Select and record an appropriate assessment",
+          "Review the learner’s applicable plan and consult the relevant team. Consider baseline performance, sensory access, equipment, time, environment, and communication. Document the conditions and criteria. For skill, look for a suitable way to observe the intended movement or use an agreed modified target when needed."
+        ],
+        [
+          "Use a real distinction",
+          "If the target is tactical reasoning, accepting an oral explanation in place of a written response can preserve the construct. If the target is a distinct overhand pattern and the alternative is pushing the ball, the expected performance changes. Document that difference when reporting progress."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which adjustment preserves a tactical-reasoning target?",
+          "choices": [
+            "Accept an oral justification using the same criteria",
+            "Replace the reasoning with sprint speed",
+            "Accept only naming the equipment",
+            "Have a peer provide the answer"
+          ],
+          "explanation": "Response mode changes while the reasoning criterion stays the same."
+        },
+        {
+          "prompt": "Why record the conditions of an adapted assessment?",
+          "choices": [
+            "To interpret what the evidence represents and support comparable checks",
+            "To grade the student against every peer",
+            "To eliminate the need to observe movement",
+            "To make all modifications count as identical"
+          ],
+          "explanation": "Conditions define how a score can reasonably be interpreted."
+        }
+      ],
+      "example": "If the goal is accurately sending an object toward a target, use a high-contrast target or an appropriate object to remove access barriers. If the target is a particular movement pattern, first consider whether an adaptation changes the pattern being assessed.",
+      "context": [
+        "Identify what the assessment should measure before deciding on access supports. An accommodation can change how the student accesses or responds to the task while preserving the target. A modification can change the target or expected performance. Explain and document what the resulting evidence represents.",
+        "IDEA regulations address access to PE and specially designed PE when prescribed. Section 504 addresses disability discrimination and provision of appropriate supports for eligible students. Teachers contribute observations, implement applicable plans, and collaborate through the school’s evaluation and team procedures."
+      ]
+    },
+    {
+      "id": "concept-3-b-9",
+      "title": "IDEA, Section 504, and referral procedures",
+      "category": 3,
+      "codes": "3.B.9",
+      "cell": "J11",
+      "topic": "Referral procedures under the Individuals with Disabilities Education Act and Section 504 of the Vocational Rehabilitation Act",
+      "group": "3.B",
+      "videoIds": [
+        "unified",
+        "family"
+      ],
+      "sources": [
+        "idea",
+        "sec504",
+        "unified",
+        "cast"
+      ],
+      "related": [
+        "inclusive-assessment-idea-and-section-504",
+        "partner-with-families-and-school-specialists"
+      ],
+      "prompts": [
+        "What are the evaluation and placement procedures as outlined in IDEA?",
+        "What steps must be a state take in order to fulfill the responsibility of providing a free, appropriate publick education to children with disabilities?",
+        "What are the evaluation/placement procedures as outlined in IDEA and Section 504 of the Rehabilitation Act?"
+      ],
+      "sections": [
+        [
+          "Distinguish the frameworks",
+          "IDEA is a special education law that includes physical education provisions and may require specially designed PE when specified in a qualifying student’s individualized education program. Section 504 is a disability civil rights framework; eligible students may need aids, services, or accommodations for appropriate access and education. Use the official references and local procedures when applying these concepts."
+        ],
+        [
+          "Understand the teacher’s role",
+          "Teachers contribute objective observations and task information, document interventions or supports tried, participate through the school’s established procedures, and follow the student’s applicable plan. Eligibility and placement are team and agency decisions made with required procedures, not a unilateral classroom judgment based on one performance."
+        ],
+        [
+          "Gather defensible information",
+          "Provide the task, conditions, evidence across opportunities, successful supports, and remaining access barriers. Continue appropriate access and plan implementation while concerns are addressed. Include student and family perspectives and communicate privately through approved channels."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What is the appropriate response to repeated unresolved access barriers?",
+          "choices": [
+            "Document observations and work through established school referral procedures",
+            "Unilaterally decide eligibility",
+            "Remove the student from PE indefinitely",
+            "Publish concerns for peer advice"
+          ],
+          "explanation": "Evidence and the authorized school process support appropriate evaluation and decisions."
+        },
+        {
+          "prompt": "Which statement about IDEA and Section 504 fits the role of a PE teacher?",
+          "choices": [
+            "Implement applicable supports and contribute evidence to the team",
+            "Independently determine eligibility from a skill score",
+            "Provide PE access only after a student earns it",
+            "Use the same support plan for every learner"
+          ],
+          "explanation": "The teacher contributes evidence and implements plans through authorized processes."
+        }
+      ],
+      "example": "If the goal is accurately sending an object toward a target, use a high-contrast target or an appropriate object to remove access barriers. If the target is a particular movement pattern, first consider whether an adaptation changes the pattern being assessed.",
+      "context": [
+        "Identify what the assessment should measure before deciding on access supports. An accommodation can change how the student accesses or responds to the task while preserving the target. A modification can change the target or expected performance. Explain and document what the resulting evidence represents.",
+        "IDEA regulations address access to PE and specially designed PE when prescribed. Section 504 addresses disability discrimination and provision of appropriate supports for eligible students. Teachers contribute observations, implement applicable plans, and collaborate through the school’s evaluation and team procedures."
+      ]
+    },
+    {
+      "id": "concept-4-a-1",
+      "title": "Schoolwide issues that cross subject boundaries",
+      "category": 4,
+      "codes": "4.A.1",
+      "cell": "N3",
+      "topic": "Current educational issues that cross subject matter boundaries",
+      "group": "4.A",
+      "videoIds": [
+        "cspap",
+        "afterschool"
+      ],
+      "sources": [
+        "cspap",
+        "recess",
+        "unified",
+        "pecat"
+      ],
+      "related": [
+        "collaboration-across-classrooms-and-communities",
+        "evaluate-a-schoolwide-activity-initiative"
+      ],
+      "prompts": [
+        "What types of educational issues are encountered by teachers in different disciplines?"
+      ],
+      "sections": [
+        [
+          "Define a shared problem",
+          "Physical activity, attendance, student belonging, access, and school climate often involve multiple departments. Decide which specific student outcome is shared. Define the population and measure the starting condition before proposing an intervention. A common target lets PE teachers, classroom teachers, counselors, and leaders contribute without losing their distinct roles."
+        ],
+        [
+          "Use coordinated supports",
+          "An initiative to increase movement can include quality PE, opportunities during and beyond school, staff involvement, and family or community partnerships. Classroom movement breaks serve a different purpose from sequential skill instruction. Align the pieces and avoid treating one opportunity as sufficient for every need."
+        ],
+        [
+          "Check reach and outcomes",
+          "Review who has access, who repeatedly participates, and which barriers remain. If a schedule conflicts for one grade or group, test a different time and compare participation. Use distinct participant counts as well as total attendance to avoid confusing frequency with reach."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "What is the strongest first measure for a schoolwide access concern?",
+          "choices": [
+            "Participation and barriers across the groups the initiative aims to reach",
+            "Number of announcements sent",
+            "The price of equipment only",
+            "Wins in a varsity league"
+          ],
+          "explanation": "Disaggregated observations show who is served and who faces barriers."
+        },
+        {
+          "prompt": "What makes a cross-discipline problem actionable?",
+          "choices": [
+            "A shared outcome, distinct responsibilities, and a useful follow-up measure",
+            "A generic agreement that movement is positive",
+            "A program with no assigned roles",
+            "A public ranking of classrooms without context"
+          ],
+          "explanation": "Clarity of roles and evidence allows coordinated action."
+        }
+      ],
+      "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
+      "context": [
+        "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
+        "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
+      ]
+    },
+    {
+      "id": "concept-4-a-2",
+      "title": "Design interdisciplinary PE tasks",
+      "category": 4,
+      "codes": "4.A.2",
+      "cell": "N4",
+      "topic": "Integration of knowledge and skills from multiple subject areas in physical education",
+      "group": "4.A",
+      "videoIds": [
+        "mathmovement",
+        "standards"
+      ],
+      "sources": [
+        "cspap",
+        "recess",
+        "unified",
+        "shape",
+        "tn",
+        "pecat"
+      ],
+      "related": [
+        "collaboration-across-classrooms-and-communities",
+        "standards-objectives-and-lesson-design"
+      ],
+      "prompts": [
+        "How can teachers infuse information from other subjects into physical education?",
+        "How can a PE teacher and a classroom teacher assess a shared learning goal?",
+        "How can teachers from different disciplines work together to present cross-curricular information to students?"
+      ],
+      "sections": [
+        [
+          "Preserve both learning goals",
+          "A math–PE task might ask learners to record comparable laps, represent the data, and use the graph to justify a pacing decision. A literacy–PE task might ask students to explain a game decision with evidence. The activity is integrated when the connection does useful work for both subjects."
+        ],
+        [
+          "Plan it together",
+          "Choose timing, role, language, and assessment with the classroom teacher. Check that the physical task still provides meaningful movement opportunities. Decide whether evidence supports each target separately: graph construction may be a math criterion while interpreting pace to guide running is a PE criterion."
+        ],
+        [
+          "Gather and use evidence",
+          "Collect an example graph and a short explanation of a movement decision. If students can draw the graph but cannot interpret the pacing pattern, revisit the connection between the slope or split times and the effort choice. Adjust the next task around the gap."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which activity preserves a math and PE target?",
+          "choices": [
+            "Graph activity data and use it to justify a pace choice",
+            "Complete unrelated worksheets during PE practice",
+            "Play a game with no discussion or analysis",
+            "Replace both targets with team points"
+          ],
+          "explanation": "The graph and pacing justification show two distinct outcomes."
+        },
+        {
+          "prompt": "Why decide scoring criteria with the other teacher?",
+          "choices": [
+            "To make each discipline’s evidence clear and aligned",
+            "To require identical grades in both courses",
+            "To eliminate movement tasks",
+            "To make the project harder to access"
+          ],
+          "explanation": "Joint criteria explain what each discipline contributes and how learning is assessed."
+        }
+      ],
+      "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
+      "context": [
+        "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
+        "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
+      ]
+    },
+    {
+      "id": "concept-4-a-3",
+      "title": "Build productive relationships with families, colleagues, and community partners",
+      "category": 4,
+      "codes": "4.A.3",
+      "cell": "N5",
+      "topic": "Establishment of productive relationships to support student growth and well-being with school colleagues and administrators, parents and guardians, community members, and organizations",
+      "group": "4.A",
+      "videoIds": [
+        "family",
+        "unified"
+      ],
+      "sources": [
+        "unified",
+        "idea",
+        "sec504",
+        "cspap",
+        "recess"
+      ],
+      "related": [
+        "partner-with-families-and-school-specialists",
+        "collaboration-across-classrooms-and-communities"
+      ],
+      "prompts": [
+        "How can teachers generate and foster good relationships with co-workers, parents, and other stakeholders?"
+      ],
+      "sections": [
+        [
+          "Build the relationship around student learning",
+          "Identify a strength and an observable need. Ask what supports the student’s participation and which communication method works for the family. Seek feedback without assuming people have the same schedule, resources, or background. Retain confidentiality when discussing individual data."
+        ],
+        [
+          "Agree on practical roles",
+          "For an adapted task, clarify who obtains equipment, teaches directions, and monitors participation. For community programs, confirm responsibilities, access, facility use, supervision, and how updates will be shared. A partner’s visibility is less important than whether the arrangement serves student needs."
+        ],
+        [
+          "Close the feedback loop",
+          "Share relevant outcomes in plain language and invite feedback on barriers. If attendance is uneven, seek input from nonparticipants, not only the most involved families. Adjust the program and check whether the change increased meaningful access."
+        ],
+        [
+          "Make the meeting useful",
+          "A classroom teacher may notice that a learner responds well to picture cues while the PE teacher finds that verbal instructions get lost in the gym. Share these observations privately and agree to test a diagram at the equipment station. Recheck whether the learner can begin independently before adding another change."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which is a productive first message to a family?",
+          "choices": [
+            "Share a specific observation and invite input on supports that help",
+            "Assume what happens at home based on one score",
+            "Send another student’s results as a model",
+            "Share the concern publicly"
+          ],
+          "explanation": "Specific private information supports an evidence-based partnership."
+        },
+        {
+          "prompt": "What should happen after a team assigns roles?",
+          "choices": [
+            "Check that the supports were implemented and examine their effects",
+            "Assume completion because a plan exists",
+            "Assign all responsibility to the student",
+            "Document only who attended the meeting"
+          ],
+          "explanation": "Follow-through connects the relationship to student outcomes."
+        }
+      ],
+      "example": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports.",
+      "context": [
+        "Start with observable evidence, a student strength, and a specific question. Ask the student and family about what helps the student participate and invite input through accessible channels. Share individual results privately and use understandable language about the learning goal.",
+        "Bring a focused question to the relevant school team. For PE access, describe the activity, environment, supports already tried, and what changed when those supports were used. Coordinate with general and adapted PE staff and other relevant specialists through established procedures. Implement the applicable plan and gather evidence of participation and learning."
+      ]
+    },
+    {
+      "id": "concept-4-a-4",
+      "title": "Promote physical activity in school and community",
+      "category": 4,
+      "codes": "4.A.4",
+      "cell": "N6",
+      "topic": "Promotion of a variety of opportunities for physical activity in the school and the community",
+      "group": "4.A",
+      "videoIds": [
+        "cspap",
+        "afterschool"
+      ],
+      "sources": [
+        "cspap",
+        "recess",
+        "unified",
+        "pecat"
+      ],
+      "related": [
+        "collaboration-across-classrooms-and-communities",
+        "evaluate-a-schoolwide-activity-initiative"
+      ],
+      "prompts": [
+        "In what ways can a teacher promote physical activities which take place outside of the school environment for their students?"
+      ],
+      "sections": [
+        [
+          "Know the opportunity types",
+          "A comprehensive program can include PE, before- or after-school activity, recess and classroom movement, staff involvement, and family and community engagement. PE provides planned sequential instruction. Additional activity opportunities can reinforce engagement and movement across the day."
+        ],
+        [
+          "Design for participation",
+          "Offer a range of competitive and noncompetitive activities. Check cost, transportation, time, disability access, and equipment availability. Include students who have not traditionally joined. A walking club, flexible lunchtime activity, or accessible family event may reach groups a paid league does not."
+        ],
+        [
+          "Evaluate the opportunity",
+          "Count distinct participants, repeat participation, and reasons some students cannot attend. Match changes to the barriers people describe. Compare data over similar periods. If a program is popular but reaches only a narrow group, broaden options rather than equating total visits with access."
+        ],
+        [
+          "Compare opportunity and sustained use",
+          "A lunchtime walk can create a low-cost option for learners unable to stay after school. Measure uptake separately from return visits: first participation indicates reach; continued visits indicate use over time. Ask students who do not join about barriers, and check whether a different schedule or an accessible route makes participation easier."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which result most clearly shows wider reach?",
+          "choices": [
+            "More distinct students participate across previously underserved groups",
+            "A small set of students attends more sessions",
+            "One team wins more frequently",
+            "More equipment is purchased"
+          ],
+          "explanation": "Unique attendance across groups measures breadth of access."
+        },
+        {
+          "prompt": "What should guide an after-school activity redesign when transportation is a barrier?",
+          "choices": [
+            "Consult students and families and test a more accessible time or option",
+            "Raise the entry fee",
+            "Compare participants only by skill",
+            "Switch activities while keeping the barrier unchanged"
+          ],
+          "explanation": "The change should target the identified access problem."
+        }
+      ],
+      "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
+      "context": [
+        "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
+        "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
+      ]
+    },
+    {
+      "id": "concept-4-b-1",
+      "title": "Use the reflective cycle to revise instruction",
+      "category": 4,
+      "codes": "4.B.1",
+      "cell": "O3",
+      "topic": "Use of the reflective cycle to facilitate change in teacher performance, student learning,and instructional goals and decisions (e.g., planning, teaching, assessment, reflection)",
+      "group": "4.B",
+      "videoIds": [
+        "teacherreflection",
+        "selfassessment"
+      ],
+      "sources": [
+        "pecat",
+        "shapeGrid",
+        "edtech",
+        "cast",
+        "open"
+      ],
+      "related": [
+        "reflection-and-professional-growth",
+        "video-feedback-and-reflective-improvement"
+      ],
+      "prompts": [
+        "How can an educator use the reflective cycle of teaching to enhance lesson planning and improve teaching skills?"
+      ],
+      "sections": [
+        [
+          "Begin with a focused question",
+          "Instead of asking whether a lesson went well, ask whether the intended learners got opportunities to practice and meet one criterion. Decide what evidence will answer it. Teach the task and collect attempt counts, student explanations, observation ratings, or other aligned indicators."
+        ],
+        [
+          "Interpret and revise",
+          "If many students miss the same cue, examine how it was modeled and practiced. If only a few students have a chance to perform, revise grouping or task constraints before assuming a technique problem. Name the revised action and predict what evidence should change."
+        ],
+        [
+          "Check follow-up",
+          "Measure the same criterion under comparable conditions after the change. Observe both overall improvement and differences across students. Distinguish a useful revision from a simultaneous change in task difficulty or access. Use the result to retain, adjust, or replace the design."
+        ],
+        [
+          "A worked reflection",
+          "The teacher sees high team scores but counts only one or two meaningful touches for several players. She halves group size, keeps the same passing target, and counts each learner’s opportunities again. If touches increase while students retain control, she has evidence for preserving smaller groups; if control deteriorates, she checks space or speed before reaching a conclusion."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which action completes a reflective cycle?",
+          "choices": [
+            "Collect follow-up evidence after testing a specific instructional change",
+            "Record only whether a lesson felt successful",
+            "Change several variables and do not recheck",
+            "Use another class’s grade without checking the task"
+          ],
+          "explanation": "Reflection connects evidence, revision, and verification."
+        },
+        {
+          "prompt": "What evidence best supports a question about unequal opportunity?",
+          "choices": [
+            "Counts of meaningful attempts per learner",
+            "The class’s average score only",
+            "The number of cones set out",
+            "A teacher’s broad impression of energy"
+          ],
+          "explanation": "Individual counts show who received opportunities and who did not."
+        }
+      ],
+      "example": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
+      "context": [
+        "A reflective cycle connects planning, teaching, assessment, and revision. Begin with a question about learning or participation. Gather evidence, look for patterns, test a feasible change, and check the result. Reflection is strongest when changes are tied to evidence.",
+        "Useful evidence includes brief observation counts, skill samples, student explanations, video of instruction when allowed, and colleague observations. Avoid drawing broad conclusions from one incident. Use comparable evidence before and after a change."
+      ]
+    },
+    {
+      "id": "concept-4-b-2",
+      "title": "Professional growth and useful learning resources",
+      "category": 4,
+      "codes": "4.B.2",
+      "cell": "O4",
+      "topic": "Use of available resources to develop and grow as a reflective professional (e.g., students colleagues, literature, professional organization memberships, professional development opportunities)",
+      "group": "4.B",
+      "videoIds": [
+        "plc",
+        "teacherreflection"
+      ],
+      "sources": [
+        "pecat",
+        "shapeGrid",
+        "cspap",
+        "recess",
+        "unified"
+      ],
+      "related": [
+        "reflection-and-professional-growth",
+        "collaboration-across-classrooms-and-communities"
+      ],
+      "prompts": [
+        "In what ways can teachers grow as professionals?",
+        "What resources can teachers use to assist in personal and professional growth and development?"
+      ],
+      "sections": [
+        [
+          "Choose learning based on a problem of practice",
+          "Identify the improvement target before selecting a resource. For inconsistent rubric scoring, use a colleague and sample performances to calibrate. For an inclusion concern, use relevant specialists and current guidance. Use professional organizations, education agencies, research, and structured peer observation for complementary roles."
+        ],
+        [
+          "Transfer learning into the gym",
+          "Set a manageable change, decide how success will be observed, and try it. A workshop about feedback is useful when the teacher can apply one practice and examine its consequences. A professional learning community can compare evidence, reflect with shared criteria, and revise together."
+        ],
+        [
+          "Evaluate the quality of the source",
+          "Check relevance to PE or the instructional construct, source expertise, publication context, and fit with local procedures. Distinguish a promising classroom example from a generalizable finding. Seek student feedback and observation evidence alongside professional recommendations."
+        ],
+        [
+          "Turn a broad interest into a growth plan",
+          "Instead of pursuing “better assessment,” ask whether two teachers score the same landing criterion consistently. Each rates three sample performances, then both explain disagreements and refine one descriptor. They independently rate fresh performances to see whether the calibration improved agreement. Student outcomes and consistent scoring both inform subsequent work."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Which activity best connects professional development to teaching improvement?",
+          "choices": [
+            "Try a specific observed practice and examine student evidence with a colleague",
+            "Collect workshop attendance titles only",
+            "Implement every recommendation at once without review",
+            "Buy new equipment before identifying the need"
+          ],
+          "explanation": "Applying and examining one change connects professional learning to outcomes."
+        },
+        {
+          "prompt": "Which peer observation request is strongest for a feedback goal?",
+          "choices": [
+            "Track who receives specific feedback and which cues are used",
+            "Rate the teacher’s personality",
+            "Count every spoken word without context",
+            "Report only the final game score"
+          ],
+          "explanation": "A focused request produces information tied to the improvement target."
+        }
+      ],
+      "example": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
+      "context": [
+        "A reflective cycle connects planning, teaching, assessment, and revision. Begin with a question about learning or participation. Gather evidence, look for patterns, test a feasible change, and check the result. Reflection is strongest when changes are tied to evidence.",
+        "Useful evidence includes brief observation counts, skill samples, student explanations, video of instruction when allowed, and colleague observations. Avoid drawing broad conclusions from one incident. Use comparable evidence before and after a change."
+      ]
+    },
+    {
+      "id": "concept-4-c-1",
+      "title": "Design technology-supported PE activities",
+      "category": 4,
+      "codes": "4.C.1",
+      "cell": "P3",
+      "topic": "Design, development, and implementation of student learning activities that integrate information technology",
+      "group": "4.C",
+      "videoIds": [
+        "forearm",
+        "teacherreflection"
+      ],
+      "sources": [
+        "edtech",
+        "cast",
+        "open"
+      ],
+      "related": [
+        "technology-for-feedback-access-and-records",
+        "video-feedback-and-reflective-improvement"
+      ],
+      "prompts": [
+        "In what ways can technology be used to develop, design, and implement activities in school?"
+      ],
+      "sections": [
+        [
+          "Start with a learning purpose",
+          "A short movement video can help learners compare an observed feature with a model. A digital diagram can allow students to explain tactical choices. A record of repetitions is useful when opportunities are the focus. Choose the simplest tool that adds usable feedback, access, or evidence and keeps movement time available."
+        ],
+        [
+          "Create an equitable alternative",
+          "Plan an equivalent method for a learner who cannot or does not use the device: a peer observation card, verbal explanation, or teacher check can preserve the target. Place devices safely, provide clear station roles, and use school-approved tools and procedures for recording."
+        ],
+        [
+          "Evaluate the instructional tradeoff",
+          "Have learners compare one cue, practice again, and record a new observation. If viewing time reduces useful repetitions without greater understanding, shorten or redesign the station. Test learning with the same criterion regardless of the tool used."
+        ],
+        [
+          "A two-minute replay task",
+          "In volleyball, a pair records a short pass clip where permitted. The observer checks a single visible cue, such as platform stability. The performer watches once and immediately tries again. If a device is unavailable, a partner uses the same checklist live. Compare the next attempts rather than rewarding the quality of the recording."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "When does video feedback add instructional value?",
+          "choices": [
+            "When students identify a cue, try an adjustment, and collect new evidence",
+            "Whenever every class member is recorded",
+            "When all movement is replaced with video viewing",
+            "When a video is graded for length regardless of purpose"
+          ],
+          "explanation": "A focused replay supports action and measurable learning."
+        },
+        {
+          "prompt": "Which alternative preserves a video-based skill-feedback goal?",
+          "choices": [
+            "A peer checklist using the same criterion followed by a retry",
+            "A quiz on unrelated terminology",
+            "Device ownership verification",
+            "A score for video editing"
+          ],
+          "explanation": "The alternative provides equivalent cue evidence and a new performance opportunity."
+        }
+      ],
+      "example": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation.",
+      "context": [
+        "Choose technology around an instructional purpose. A short replay can help students compare one movement cue with their own performance. A digital checklist can collect observations and reveal which criterion needs reteaching. Use technology when it improves access, evidence, or feedback within the lesson.",
+        "Plan device positioning, safety, accessibility, and an equivalent option when students cannot use a device. A student who cannot view a video may use a peer cue card or teacher observation to gather comparable evidence."
+      ]
+    },
+    {
+      "id": "concept-4-c-2",
+      "title": "Use technology for records, communication, and resources",
+      "category": 4,
+      "codes": "4.C.2",
+      "cell": "P4",
+      "topic": "Use of technologies to communicate, instruct, assess, keep records, network, locate resources, present information, and enhance professional development.",
+      "group": "4.C",
+      "videoIds": [
+        "privacy",
+        "teacherreflection"
+      ],
+      "sources": [
+        "edtech",
+        "cast",
+        "open"
+      ],
+      "related": [
+        "technology-for-feedback-access-and-records",
+        "video-feedback-and-reflective-improvement"
+      ],
+      "prompts": [
+        "What types of technology can a teacher use to organize, teach, and communicate?",
+        "What other types of activities can a teacher use technology for?"
+      ],
+      "sections": [
+        [
+          "Separate collection from interpretation",
+          "A digital checklist can make performance evidence easier to organize and compare. A wearable may estimate activity but may not measure technique or tactical choice. Define the construct, check comparability across devices and conditions, and use the smallest set of data needed for instruction."
+        ],
+        [
+          "Communicate and protect records",
+          "Use school-approved channels and procedures for student records, recordings, and feedback. Share individual progress privately with useful context. Consider who needs access, when data are retained, and what participation alternatives exist. Do not make personal device ownership part of the achievement grade."
+        ],
+        [
+          "Use resources professionally",
+          "Select trusted sources for rules, standards, and instruction. Collaborate with colleagues using approved tools and keep professional records focused on actionable evidence. Evaluate whether a resource helps solve the problem before incorporating it widely."
+        ],
+        [
+          "Make a useful recording decision",
+          "If the goal is peer observation of a landing cue, a teacher may be able to gather evidence with a short checklist instead of retaining video. When a recording adds useful detail, use authorized storage and limit access. An activity tracker’s count and a movement rubric answer separate questions, so keep them separate in student records."
+        ]
+      ],
+      "questions": [
+        {
+          "prompt": "Why not infer landing technique from a device that only counts steps?",
+          "choices": [
+            "The measure does not represent the movement feature being assessed",
+            "The measure is always norm-referenced",
+            "The device necessarily measures all skills",
+            "A larger class would make technique visible in step count"
+          ],
+          "explanation": "An instrument may be useful for activity volume while lacking evidence about form."
+        },
+        {
+          "prompt": "Which is an appropriate use of digital records?",
+          "choices": [
+            "Send an individual progress update through the approved private channel",
+            "Post a list of named scores publicly",
+            "Require personal video uploads to an open folder",
+            "Use device ownership as a grade criterion"
+          ],
+          "explanation": "Use approved handling and keep records tied to the educational purpose."
+        }
+      ],
+      "example": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation.",
+      "context": [
+        "Choose technology around an instructional purpose. A short replay can help students compare one movement cue with their own performance. A digital checklist can collect observations and reveal which criterion needs reteaching. Use technology when it improves access, evidence, or feedback within the lesson.",
+        "Plan device positioning, safety, accessibility, and an equivalent option when students cannot use a device. A student who cannot view a video may use a peer cue card or teacher observation to gather comparable evidence."
+      ]
+    }
+  ],
+  "sources": {
+    "ets": [
+      "ETS 5091 Study Companion",
+      "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5091.pdf"
+    ],
+    "openstax": [
+      "OpenStax Anatomy and Physiology 2e",
+      "https://openstax.org/details/books/anatomy-and-physiology-2e"
+    ],
+    "biomech": [
+      "Biomechanics of Human Movement",
+      "https://pressbooks.bccampus.ca/humanbiomechanics/"
+    ],
+    "hhs": [
+      "Physical Activity Guidelines for Americans",
+      "https://odphp.health.gov/our-work/nutrition-physical-activity/physical-activity-guidelines/current-guidelines"
+    ],
+    "fms": [
+      "Fundamental Movement Skills",
+      "https://www.education.vic.gov.au/documents/school/teachers/teachingresources/social/physed/phasefms.pdf"
+    ],
+    "open": [
+      "OPEN Phys Ed instructional guide and rubric examples",
+      "https://openphysed.org/wp-content/uploads/2015/10/OPEN-Guide-V1.pdf"
+    ],
+    "motor": [
+      "How Do We Learn Skilled Movements?",
+      "https://kids.frontiersin.org/articles/10.3389/frym.2022.676806/full"
+    ],
+    "shape": [
+      "SHAPE America National PE Standards",
+      "https://www.shapeamerica.org/standards/pe/"
+    ],
+    "shapeGrid": [
+      "SHAPE America Appropriate Instructional Practices",
+      "https://www.shapeamerica.org/wp-content/uploads/Appropriate-Instructional-Practices-Grid.pdf"
+    ],
+    "unified": [
+      "Special Olympics Unified Physical Education",
+      "https://resources.specialolympics.org/community-building/youth-and-school/unified-champion-schools/special-olympics-unified-sports/unified-physical-education"
+    ],
+    "softball": [
+      "USA Softball Rulebook",
+      "https://www.usasoftball.com/official-rulebook/"
+    ],
+    "ifab": [
+      "IFAB Laws of the Game",
+      "https://www.theifab.com/documents/?documentType=law-book&language=en"
+    ],
+    "usta": [
+      "USTA Friend at Court",
+      "https://www.usta.com/en/home/rules-and-regulations.html"
+    ],
+    "volley": [
+      "USA Volleyball Rulebooks",
+      "https://usavolleyball.org/resources-for-officials/rulebooks-and-interpretations/"
+    ],
+    "swim": [
+      "USA Swimming Rulebook",
+      "https://www.usaswimming.org/docs/default-source/governance/governance-lsc-website/rules_policies/rulebooks/2026-rulebook.pdf"
+    ],
+    "track": [
+      "World Athletics Competition Rules",
+      "https://worldathletics.org/about-iaaf/documents/book-of-rules"
+    ],
+    "idea": [
+      "U.S. Department of Education IDEA Physical Education Rule",
+      "https://sites.ed.gov/idea/regs/b/b/300.108"
+    ],
+    "cdcSafety": [
+      "CDC HEADS UP concussion guidance",
+      "https://www.cdc.gov/heads-up/guidelines/"
+    ],
+    "iris": [
+      "Vanderbilt IRIS Center classroom management resources",
+      "https://iris.peabody.vanderbilt.edu/resources/iris-resource-locator/"
+    ],
+    "psych": [
+      "Essentials of Exercise and Sport Psychology",
+      "https://med.libretexts.org/Bookshelves/Sports_and_Exercise/Essentials_of_Exercise_and_Sport_Psychology__-_An_Open_Access_Textbook_%28Zenko_and_Jones%29"
+    ],
+    "tn": [
+      "Tennessee K–12 Physical Education Standards",
+      "https://www.tn.gov/education/districts/academic-standards/physical-education-standards.html"
+    ],
+    "pecat": [
+      "CDC Physical Education Curriculum Analysis Tool",
+      "https://www.cdc.gov/assessing-improving-school-health/pecat/"
+    ],
+    "pyfp": [
+      "Presidential Youth Fitness Program Teacher’s Guide",
+      "https://www.shapevt.org/PYFP%20teacher-guide.pdf"
+    ],
+    "fitness": [
+      "FitnessGram Student Reports",
+      "https://help.fitnessgram.net/reports/fitnessgram-reports-overview/about-fitnessgram-student-reports/"
+    ],
+    "sec504": [
+      "U.S. Department of Education Section 504 Resource Guide",
+      "https://www.ed.gov/sites/ed/files/about/offices/list/ocr/docs/504-resource-guide-201612.pdf"
+    ],
+    "cast": [
+      "CAST Universal Design for Learning Guidelines",
+      "https://udlguidelines.cast.org/more/downloads/"
+    ],
+    "cspap": [
+      "CDC Comprehensive School Physical Activity Program",
+      "https://www.cdc.gov/physical-activity-education/physical-activity-plan/index.html"
+    ],
+    "recess": [
+      "CDC Strategies for Recess in Schools",
+      "https://www.cdc.gov/physical-activity-education/media/pdfs/2019_04_25_SchoolRecess_strategies_508tagged.pdf"
+    ],
+    "edtech": [
+      "National Educational Technology Plan",
+      "https://eric.ed.gov/?id=ED641164"
+    ]
+  },
+  "videos": {
+    "muscles": [
+      "Muscles, Part 1: Muscle Cells",
+      "Crash Course Anatomy & Physiology",
+      "Ktv-CaOt6UQ",
+      "Explain how a muscle cell’s ability to generate tension relates to lifting and controlled lowering."
+    ],
+    "systems": [
+      "Crash Course Office Hours: Anatomy & Physiology",
+      "Crash Course",
+      "-eIuQAMTI4I",
+      "Start around 15:01. Explain how a neural signal contributes to muscle contraction."
+    ],
+    "praise": [
+      "Behavior-Specific Praise: Example and Non-Example",
+      "Vanderbilt IRIS Center",
+      "IrVRJOKYEMo",
+      "Rewrite an example as brief, specific feedback for a PE transition or partner task."
+    ],
+    "standards": [
+      "The SHAPE America National PE Standards",
+      "SHAPE America",
+      "TEEi79IdjXw",
+      "Choose one grade-band outcome and write an observable assessment that measures it."
+    ],
+    "forearm": [
+      "USAV Skill Video: Forearm Passing",
+      "USA Volleyball",
+      "DdMQns95WDI",
+      "Choose one observable cue from the demonstration and plan a task a beginner could use to practice it."
+    ],
+    "cspap": [
+      "What Is a Comprehensive School Physical Activity Program?",
+      "CDC",
+      "mdvM8vrCZ6I",
+      "Identify two roles outside the PE department that could help create more activity opportunities."
+    ],
+    "skeleton": [
+      "The Skeletal System",
+      "Crash Course Anatomy & Physiology",
+      "rDGqkMHPDqE",
+      "Connect the functions of the skeleton to support, leverage, and movement at a joint."
+    ],
+    "impulse": [
+      "Linear Momentum and Impulse",
+      "Khan Academy",
+      "u1SOrLcHtVA",
+      "Explain what changes and what stays constant when you give with your hands during a catch."
+    ],
+    "torque": [
+      "Torque, Lever Arm, and Moment of Force",
+      "The Organic Chemistry Tutor",
+      "jg4e8W44_E4",
+      "Sketch the moment arm at the shoulder when a student holds a ball closer and farther away."
+    ],
+    "motorstages": [
+      "Fitts and Posner’s Stages of Learning Theory",
+      "The PE Tutor",
+      "XjGRVJfqOhI",
+      "Describe how practice and feedback would differ for a beginner and an experienced learner."
+    ],
+    "fitt": [
+      "Understanding the FITT Principle",
+      "Geisinger",
+      "EIk3JuWteyY",
+      "Choose one FITT variable to change in an example and explain why you would hold the others steady."
+    ],
+    "heart": [
+      "The Heart, Part 1",
+      "Crash Course Anatomy & Physiology",
+      "X9ZZ6tcxArI",
+      "Trace the flow from lungs to the working muscles and identify the job of the left heart."
+    ],
+    "breathing": [
+      "Respiratory System, Part 1",
+      "Crash Course Anatomy & Physiology",
+      "bHZsvBdUC2I",
+      "Distinguish ventilation from blood transport in a learner who begins exercising."
+    ],
+    "nervous": [
+      "Crash Course Office Hours: Anatomy & Physiology",
+      "Crash Course",
+      "-eIuQAMTI4I",
+      "Use the section beginning around 15:01 to explain how a neural signal contributes to a muscle action."
+    ],
+    "softball": [
+      "Softball Infield Fundamentals: Foundations of Fielding",
+      "USA Softball",
+      "nVOPt303vro",
+      "Identify an infield cue and design one progression before adding a decision about which base to throw to."
+    ],
+    "soccer": [
+      "Combination Passing and Receiving",
+      "England Football Learning",
+      "Yp84Yigd1CM",
+      "Identify where a second player moves to support a pass and explain why the lane is playable."
+    ],
+    "forehand": [
+      "How to Perfect Your Forehand",
+      "USTA",
+      "WXSI9PZrmI0",
+      "Choose a cue a beginner could apply and state what observable change would show it worked."
+    ],
+    "swimming": [
+      "Improve Your Catch in All Four Strokes",
+      "U.S. Masters Swimming",
+      "AVqtxLr8PNU",
+      "Compare the four strokes’ arm actions and explain which movement features help identify a stroke."
+    ],
+    "relay": [
+      "Perfect Pass",
+      "World Athletics",
+      "1af7esCt-Yc",
+      "Observe the timing of the exchange and identify one feature a novice could practice at a controlled speed."
+    ],
+    "movement": [
+      "Teaching Elementary PE Movement Concepts",
+      "GVSU Health and Physical Education",
+      "XLK8vmatFys",
+      "Find an example of a spatial concept and design a version that changes only one movement variable."
+    ],
+    "locomotor": [
+      "Locomotor Movements Explained",
+      "Physical Education Videos For All",
+      "YDHJkBK410c",
+      "Compare two locomotor skills and identify a prerequisite for a learner progressing toward one of them."
+    ],
+    "substance": [
+      "Mind Matters: How Do Drugs Work on the Brain?",
+      "National Institute on Drug Abuse",
+      "ivzxGOK2nQ0",
+      "Connect an effect on brain function to a movement or safety decision in a PE setting."
+    ],
+    "routines": [
+      "PE Class Rules, Expectations, and Consequences",
+      "The PE Specialist",
+      "sW6L__-jchE",
+      "Choose one routine and rewrite it as actions you could observe at game speed."
+    ],
+    "stopping": [
+      "Using a Stopping Signal in Elementary PE",
+      "The PE Specialist",
+      "h_Q6RS660LM",
+      "Identify what students are expected to do with their equipment and how you could check that everyone received the signal."
+    ],
+    "supervision": [
+      "Active Supervision: Secondary Example and Non-Example",
+      "IRIS Center, Vanderbilt University",
+      "yeeEcQuDpU4",
+      "Compare the way the adult moves, scans, and interacts in the two examples. Apply the pattern to a gym station."
+    ],
+    "precorrection": [
+      "Precorrection: Secondary Example and Non-Example",
+      "IRIS Center, Vanderbilt University",
+      "6X9fmqXngyU",
+      "Write a short pre-correction for a predictable equipment or station transition."
+    ],
+    "motivation": [
+      "Research@Work: Motivation and Self-Determination Theory",
+      "Research@Work",
+      "1UOJHB62p6k",
+      "Identify an autonomy, competence, or belonging support and apply it to a learner who rarely voluntarily practices."
+    ],
+    "formative": [
+      "An Introduction to Formative Assessment",
+      "Dylan Wiliam",
+      "zZL6Zf5lMVw",
+      "Identify the evidence that could trigger a real change to the next PE task."
+    ],
+    "rubric": [
+      "How to Create Rubrics for Assignments",
+      "University of Alberta Centre for Teaching and Learning",
+      "Fr48veTtVpM",
+      "Rewrite one vague sports skill descriptor as an observable criterion with stated conditions."
+    ],
+    "eap": [
+      "Revamping Emergency Action Plans in Sports",
+      "Journal of Athletic Training",
+      "vZkA77MU_6k",
+      "Identify the roles, communication, and facility details to verify before a class uses a new space."
+    ],
+    "concussion": [
+      "HEADS UP to Schools: What Is a Concussion?",
+      "CDC",
+      "5wZAhk7LsV8",
+      "Identify what the teacher observes, what gets reported, and which decisions depend on the school’s procedures."
+    ],
+    "unified": [
+      "This Is Special Olympics Unified Physical Education",
+      "Generation Unified",
+      "SKYBZ4jprbc",
+      "Note one way learners participate meaningfully and identify what evidence would show that the adaptation supports learning."
+    ],
+    "pefeedback": [
+      "A PE-Specific Feedback Process",
+      "The EverLearner",
+      "mE2ZJQlNbf4",
+      "Turn a vague comment like “good job” into an observed feature, a cue, and a retry."
+    ],
+    "reciprocal": [
+      "Reciprocal Teaching in Physical Education: Roles and Feedback",
+      "Physical Education",
+      "DN075jGq4NA",
+      "Describe how performer and observer rotate and what shared criterion they need before starting."
+    ],
+    "pacer": [
+      "FitnessGram 20-Meter PACER Test",
+      "FitnessGram protocol demonstration",
+      "7YhHg1wwa1I",
+      "Identify the health-related component and explain how consistent procedure improves interpretation."
+    ],
+    "selfassessment": [
+      "Daily Self Assessment in PE Class",
+      "The PE Specialist",
+      "IgoAFKDGd38",
+      "Propose one piece of evidence students could collect rather than relying only on a feeling or impression."
+    ],
+    "family": [
+      "Component 5: Family and Community Engagement",
+      "CDC",
+      "CI7jdWAcxBM",
+      "Identify one barrier to family participation and describe how the school could gather input and respond."
+    ],
+    "teacherreflection": [
+      "Empowering New Educators: Accelerating Teacher Growth with Video",
+      "Teaching Channel",
+      "xdonE00pAts",
+      "Plan a short video observation question tied to what students actually do or learn."
+    ],
+    "privacy": [
+      "Protecting Student Privacy While Using Online Educational Services",
+      "U.S. Department of Education",
+      "deo2F19DK_o",
+      "Identify which student data a PE tool needs and what access or sharing should be controlled."
+    ],
+    "plc": [
+      "Four Critical Questions of a Professional Learning Community",
+      "Solution Tree",
+      "Ds7fmtamZ5w",
+      "Apply the question about what to do when students do not learn to a PE skill assessment."
+    ],
+    "afterschool": [
+      "Component 3: Physical Activity Before and After School",
+      "CDC",
+      "bbzJo0WMRF4",
+      "Choose an indicator that would reveal whether the program reaches students with limited after-school access."
+    ],
+    "mathmovement": [
+      "Kindergarten Math and Movement Tabata",
+      "PE with Coach Smith",
+      "Vo_bQMA1WDk",
+      "Identify a math action and a movement action, then suggest observable criteria for each."
+    ]
+  },
+  "mock": [
+    {
+      "prompt": "When stepping off a low platform, the knee bends while the quadriceps control descent. Which description fits?",
+      "choices": [
+        "Knee extensors act eccentrically",
+        "Knee extensors act concentrically",
+        "Knee flexors act isometrically",
+        "Knee extensors are passive throughout"
+      ],
+      "explanation": "The quadriceps resist knee flexion while lengthening under tension.",
+      "lesson": "anatomy-and-body-systems",
+      "category": 1,
+      "key": "mock:1"
+    },
+    {
+      "prompt": "At the same submaximal workload, a trained student’s heart rate drops while oxygen delivery is maintained. Which adaptation helps explain this?",
+      "choices": [
+        "Greater stroke volume",
+        "Greater resting ventilation only",
+        "Lower muscle capillary density",
+        "Lower oxygen content in arterial blood"
+      ],
+      "explanation": "More blood per beat can maintain cardiac output with fewer beats.",
+      "lesson": "anatomy-and-body-systems",
+      "category": 1,
+      "key": "mock:2"
+    },
+    {
+      "prompt": "During an exercise physiology demonstration, students trace gases from alveoli to contracting muscle. What occurs immediately after oxygen enters pulmonary capillaries?",
+      "choices": [
+        "Oxygenated blood travels toward the left side of the heart",
+        "Oxygenated blood enters the right ventricle directly",
+        "Oxygen enters systemic veins before the heart",
+        "Oxygen travels through nerves to the muscle"
+      ],
+      "explanation": "Pulmonary veins return oxygenated blood to the left atrium before systemic circulation.",
+      "lesson": "anatomy-and-body-systems",
+      "category": 1,
+      "key": "mock:3"
+    },
+    {
+      "prompt": "During a controlled squat descent, which ankle action commonly allows forward knee movement while the heel stays down?",
+      "choices": [
+        "Dorsiflexion",
+        "Plantar flexion",
+        "Inversion",
+        "Eversion"
+      ],
+      "explanation": "The shin moves toward the top of the foot as the ankle dorsiflexes.",
+      "lesson": "anatomy-and-body-systems",
+      "category": 1,
+      "key": "mock:4"
+    },
+    {
+      "prompt": "A learner holds a ball straight out, then bends the elbow to bring it closer to the shoulder. Why does the second position feel easier?",
+      "choices": [
+        "The perpendicular moment arm about the shoulder is smaller",
+        "The ball’s weight has decreased",
+        "The learner’s center of mass has moved outside the base",
+        "The ball imparts a greater impulse while still"
+      ],
+      "explanation": "Moving the load closer generally reduces the external torque at the shoulder.",
+      "lesson": "biomechanics-and-kinesiology",
+      "category": 1,
+      "key": "mock:5"
+    },
+    {
+      "prompt": "Two students catch identical balls moving at the same speed. One catches with rigid arms and the other with a backward movement. How do the catches compare?",
+      "choices": [
+        "The same momentum change occurs over more time in the backward catch",
+        "The backward catch produces a larger change in momentum",
+        "The rigid catch requires less average force",
+        "The backward catch starts with lower ball momentum"
+      ],
+      "explanation": "Both balls stop, but increasing the stopping time reduces average force.",
+      "lesson": "biomechanics-and-kinesiology",
+      "category": 1,
+      "key": "mock:6"
+    },
+    {
+      "prompt": "A learner is moved by a small side push while standing with feet together. Which change best increases stability without using a handhold?",
+      "choices": [
+        "Widen the stance toward the expected push and lower the center of mass",
+        "Extend the arms but raise onto the toes",
+        "Lean sideways outside the base before the push",
+        "Keep the feet together and straighten the knees"
+      ],
+      "explanation": "A wider lateral base and lower center of mass help resist tipping.",
+      "lesson": "biomechanics-and-kinesiology",
+      "category": 1,
+      "key": "mock:7"
+    },
+    {
+      "prompt": "A tennis player moving right plants the outside foot and changes direction left. Which factor most directly explains the directional change?",
+      "choices": [
+        "A horizontal ground reaction force contributes to the change in momentum",
+        "The center of mass stays stationary through the cut",
+        "The vertical component of gravity reverses",
+        "The shoe mass changes at the moment of contact"
+      ],
+      "explanation": "Applying force against the ground produces an external reaction force that helps redirect the body.",
+      "lesson": "biomechanics-and-kinesiology",
+      "category": 1,
+      "key": "mock:8"
+    },
+    {
+      "prompt": "A student wants better performance on sustained moderate cycling but trains only with brief maximal upper-body lifts. Which principle best explains the mismatch?",
+      "choices": [
+        "Specificity",
+        "Progression",
+        "Reversibility",
+        "Recovery"
+      ],
+      "explanation": "The training mode and energy demands do not closely match the cycling goal.",
+      "lesson": "exercise-physiology-and-fitness",
+      "category": 1,
+      "key": "mock:9"
+    },
+    {
+      "prompt": "Two groups complete the same movement for the same duration, but one uses a pace allowing conversation while the other can speak only briefly. Which FITT variable was manipulated?",
+      "choices": [
+        "Intensity",
+        "Frequency",
+        "Time",
+        "Type"
+      ],
+      "explanation": "The pace changes effort while the activity and duration remain the same.",
+      "lesson": "exercise-physiology-and-fitness",
+      "category": 1,
+      "key": "mock:10"
+    },
+    {
+      "prompt": "A student responds to an unpredictable light and then sprints a fixed distance. Which measure isolates reaction time most closely?",
+      "choices": [
+        "Time between the light and the first movement",
+        "Time from first movement to finish",
+        "Total elapsed time from light to finish",
+        "Average velocity over the fixed distance"
+      ],
+      "explanation": "Reaction time ends when movement begins; later movement time is a separate component.",
+      "lesson": "exercise-physiology-and-fitness",
+      "category": 1,
+      "key": "mock:11"
+    },
+    {
+      "prompt": "After several weeks away from training, a student’s performance declines when repeating the prior workload. Which principle primarily applies?",
+      "choices": [
+        "Reversibility",
+        "Overload",
+        "Specificity",
+        "Progression"
+      ],
+      "explanation": "Fitness adaptations can diminish when the training stimulus is reduced for a sustained period.",
+      "lesson": "exercise-physiology-and-fitness",
+      "category": 1,
+      "key": "mock:12"
+    },
+    {
+      "prompt": "A movement task asks students to repeat a skip on straight and curved paths at the same pace. Which concept changes?",
+      "choices": [
+        "Spatial pathway",
+        "Temporal effort",
+        "Object relationship",
+        "Base of support as the objective"
+      ],
+      "explanation": "The skip and pace are held constant while the path through space changes.",
+      "lesson": "movement-concepts-and-fundamental-skills",
+      "category": 1,
+      "key": "mock:13"
+    },
+    {
+      "prompt": "A student can hop repeatedly on either foot but has difficulty alternating a step-hop pattern. Which task is the strongest bridge to skipping?",
+      "choices": [
+        "Practice alternating step-hops slowly using a rhythm cue",
+        "Practice hopping higher on the preferred foot",
+        "Introduce lateral galloping at higher speed",
+        "Begin with a long-distance run"
+      ],
+      "explanation": "The bridge practices the coordination and rhythm specific to skipping.",
+      "lesson": "movement-concepts-and-fundamental-skills",
+      "category": 1,
+      "key": "mock:14"
+    },
+    {
+      "prompt": "Pairs move around the gym without approaching others’ personal space. Which manipulation primarily changes relationship?",
+      "choices": [
+        "Have partners mirror each other",
+        "Have students follow a curved path",
+        "Alternate high and low levels",
+        "Change from light to strong force"
+      ],
+      "explanation": "Mirroring changes how each student moves relative to another person.",
+      "lesson": "movement-concepts-and-fundamental-skills",
+      "category": 1,
+      "key": "mock:15"
+    },
+    {
+      "prompt": "A teacher wants to assess object-control skill separately from locomotion. Which task is most suitable?",
+      "choices": [
+        "Strike a stationary ball from a stable position",
+        "Run and leap over low obstacles",
+        "Change direction through a cone pattern",
+        "Hold a balance and then hop to a spot"
+      ],
+      "explanation": "The task centers on manipulating an object while minimizing locomotor demands.",
+      "lesson": "movement-concepts-and-fundamental-skills",
+      "category": 1,
+      "key": "mock:16"
+    },
+    {
+      "prompt": "Students show rapid gains during blocked practice but must perform the skill in unpredictable situations. What should the teacher assess next?",
+      "choices": [
+        "Performance in a changed game context after brief preparation",
+        "Only their final blocked practice score",
+        "Number of attempts completed",
+        "Confidence before practice begins"
+      ],
+      "explanation": "A changed representative context measures whether the practiced skill transfers.",
+      "lesson": "motor-learning-practice-and-perception",
+      "category": 1,
+      "key": "mock:17"
+    },
+    {
+      "prompt": "A shooter says the ball felt unusually far back on release before seeing where it landed. What type of information is this?",
+      "choices": [
+        "Intrinsic sensory feedback",
+        "Knowledge of results supplied by a coach",
+        "A norm-referenced assessment",
+        "Extrinsic knowledge of performance"
+      ],
+      "explanation": "The learner uses body sensation before receiving any outside information.",
+      "lesson": "motor-learning-practice-and-perception",
+      "category": 1,
+      "key": "mock:18"
+    },
+    {
+      "prompt": "A beginner tracks a consistent underhand toss but misses catches when the release point changes. What progression best targets the problem?",
+      "choices": [
+        "Vary one toss feature at a time while keeping speed manageable",
+        "Repeat the same toss indefinitely",
+        "Increase speed and distance simultaneously",
+        "Shift entirely to a written rules task"
+      ],
+      "explanation": "A manageable variation helps the student learn to use changing visual cues.",
+      "lesson": "motor-learning-practice-and-perception",
+      "category": 1,
+      "key": "mock:19"
+    },
+    {
+      "prompt": "A student’s passing is accurate in practice and retains accuracy a week later, but drops sharply against defenders. Which conclusion is best supported?",
+      "choices": [
+        "Retention is evident and transfer needs work",
+        "Acquisition failed entirely",
+        "Transfer is established because practice was accurate",
+        "Retention cannot be assessed with a repeated task"
+      ],
+      "explanation": "The delayed same task supports retention, whereas the altered context challenges transfer.",
+      "lesson": "motor-learning-practice-and-perception",
+      "category": 1,
+      "key": "mock:20"
+    },
+    {
+      "prompt": "A student can describe two components of a fair tag game but repeatedly crosses a boundary while playing. What should the teacher infer first?",
+      "choices": [
+        "Rule knowledge is evident; in-game application needs separate evidence and practice",
+        "Affective development is lacking because a boundary was crossed",
+        "The student has no cognitive understanding of rules",
+        "The psychomotor assessment should be replaced with a written test"
+      ],
+      "explanation": "Understanding a rule and applying it during movement are separable learning claims.",
+      "lesson": "development-readiness-and-the-three-domains",
+      "category": 1,
+      "key": "mock:21"
+    },
+    {
+      "prompt": "A learner with limited visual access succeeds when a ball has an audible cue. What changed?",
+      "choices": [
+        "An environmental or equipment constraint while preserving the catching goal",
+        "The catching construct changed to scoring only auditory ability",
+        "The performance became norm-referenced",
+        "The developmental stage changed immediately"
+      ],
+      "explanation": "The audible cue improves access to the same object-control goal.",
+      "lesson": "development-readiness-and-the-three-domains",
+      "category": 1,
+      "key": "mock:22"
+    },
+    {
+      "prompt": "A student gives respectful prompts to one close friend but struggles with new partners. What evidence would support the affective claim across settings?",
+      "choices": [
+        "Repeated observation with varied partners using the same criteria",
+        "A team victory with the friend",
+        "One additional observation with the friend only",
+        "The student’s written definition of respect"
+      ],
+      "explanation": "Varied, repeated observations better support a claim about behavior across settings.",
+      "lesson": "development-readiness-and-the-three-domains",
+      "category": 1,
+      "key": "mock:23"
+    },
+    {
+      "prompt": "Why should a teacher avoid using age alone to select a throwing progression?",
+      "choices": [
+        "Experience and individual constraints can produce different readiness within the same age group",
+        "Age predicts readiness precisely only in individual sports",
+        "Performance observation instead makes adaptations irrelevant",
+        "All students of one age need identical practice volume"
+      ],
+      "explanation": "Readiness reflects multiple interacting factors, including prior practice and task demands.",
+      "lesson": "development-readiness-and-the-three-domains",
+      "category": 1,
+      "key": "mock:24"
+    },
+    {
+      "prompt": "In softball with a runner on first, a fielder steps on first to retire the batter-runner before trying to retire the original runner at second. What generally changes?",
+      "choices": [
+        "The force on the original runner is removed, so a tag is generally needed",
+        "The runner at second becomes forced a second time",
+        "Touching second now automatically records another out",
+        "The original runner is automatically returned to first"
+      ],
+      "explanation": "Retiring the following runner removes the force on the preceding runner.",
+      "lesson": "striking-fielding-and-invasion-games",
+      "category": 1,
+      "key": "mock:25"
+    },
+    {
+      "prompt": "In soccer, the ball crosses the goal line outside the goal after last touching a goalkeeper defending that goal. What is the ordinary restart?",
+      "choices": [
+        "Corner kick for the attacking team",
+        "Goal kick for the defending team",
+        "Throw-in for the attacking team",
+        "Indirect free kick inside the field"
+      ],
+      "explanation": "A defender’s last touch over their own goal line without a goal results in a corner kick.",
+      "lesson": "striking-fielding-and-invasion-games",
+      "category": 1,
+      "key": "mock:26"
+    },
+    {
+      "prompt": "In a striking game, everyone moves to retrieve a hit while no one covers a base. Which tactical adjustment addresses the problem?",
+      "choices": [
+        "Assign coverage roles and have nearby fielders communicate who retrieves",
+        "Have every player sprint faster toward the ball",
+        "Start base runners farther from all bases",
+        "Focus on the batter’s stance alone"
+      ],
+      "explanation": "Role clarity maintains coverage while one fielder retrieves.",
+      "lesson": "striking-fielding-and-invasion-games",
+      "category": 1,
+      "key": "mock:27"
+    },
+    {
+      "prompt": "An invasion-game team keeps the ball safely but never advances. Which condition best elicits forward support without prescribing a fixed route?",
+      "choices": [
+        "Award a practice point for receiving a pass in a useful forward support area",
+        "Require every pass to be longer than ten meters",
+        "Require the same student to pass immediately after every restart",
+        "Eliminate defenders and all choices"
+      ],
+      "explanation": "The condition creates a purpose for advancing while leaving tactical options open.",
+      "lesson": "striking-fielding-and-invasion-games",
+      "category": 1,
+      "key": "mock:28"
+    },
+    {
+      "prompt": "A tennis player’s serve lands in the correct diagonal box after touching the net. Under ordinary rules, what is the usual call?",
+      "choices": [
+        "Service let and replay that serve",
+        "Fault because the net was touched",
+        "Point for the receiver",
+        "Point for the server"
+      ],
+      "explanation": "An otherwise legal serve that touches the net and lands correctly is generally a let.",
+      "lesson": "net-games-swimming-and-track-and-field",
+      "category": 1,
+      "key": "mock:29"
+    },
+    {
+      "prompt": "An indoor volleyball blocker touches a ball that stays on the blocker’s side. What generally remains available to the team under USA Volleyball rules?",
+      "choices": [
+        "Up to three legal team hits following that block contact",
+        "Only one legal team hit after the block",
+        "Two team hits because the block always counts as one",
+        "No contact because a block ends the rally"
+      ],
+      "explanation": "A block contact is not counted as one of the three team hits under standard indoor rules.",
+      "lesson": "net-games-swimming-and-track-and-field",
+      "category": 1,
+      "key": "mock:30"
+    },
+    {
+      "prompt": "Which description correctly distinguishes the start of backstroke from the usual competitive front crawl start?",
+      "choices": [
+        "Backstroke normally starts in the water facing the starting end",
+        "Backstroke and front crawl always start with both feet on the deck",
+        "Backstroke starts with the swimmer facing away from the wall on deck",
+        "Backstroke starts after one length of freestyle"
+      ],
+      "explanation": "The backstroke start is performed from the water at the starting end.",
+      "lesson": "net-games-swimming-and-track-and-field",
+      "category": 1,
+      "key": "mock:31"
+    },
+    {
+      "prompt": "An introductory track lesson asks students to identify how pace changes over a 600-meter effort. Which data collection design fits?",
+      "choices": [
+        "Record consistent segment times for each student",
+        "Record only who crossed the line first",
+        "Measure only the first three strides",
+        "Compare baton exchanges with another class"
+      ],
+      "explanation": "Segment times allow students to examine changes across the full run.",
+      "lesson": "net-games-swimming-and-track-and-field",
+      "category": 1,
+      "key": "mock:32"
+    },
+    {
+      "prompt": "Before a unit starts, the teacher notices that one exit is blocked by stored mats. Which response best addresses duty of care?",
+      "choices": [
+        "Clear or report the obstruction and ensure usable exit access before activity",
+        "Tell students to be careful while leaving the mats in place",
+        "Offer to move the mats after the unit",
+        "Reduce activity intensity while relying on the blocked exit"
+      ],
+      "explanation": "The immediately foreseeable access hazard should be addressed before activity.",
+      "lesson": "legal-foundations-history-and-substance-effects",
+      "category": 1,
+      "key": "mock:33"
+    },
+    {
+      "prompt": "An administrator asks why a broad PE curriculum includes dance and lifetime activity alongside team games. Which response fits standards-based instruction?",
+      "choices": [
+        "Different movement contexts provide opportunities to demonstrate a range of standards and pursue lifelong participation",
+        "Team games are removed from all current standards",
+        "Activity variety makes assessment unnecessary",
+        "Competitive games are the sole setting for social learning"
+      ],
+      "explanation": "A varied curriculum supports broader motor, cognitive, and personal learning outcomes.",
+      "lesson": "legal-foundations-history-and-substance-effects",
+      "category": 1,
+      "key": "mock:34"
+    },
+    {
+      "prompt": "A case asks why slowed reaction and impaired judgment can affect a striking activity. What is the most direct implication?",
+      "choices": [
+        "Students may respond late or choose an unsafe location during a rapidly changing play",
+        "The force created by a bat always decreases independent of technique",
+        "The rules become less complex",
+        "Group supervision becomes less necessary"
+      ],
+      "explanation": "Judgment and response speed both matter when equipment and players are moving quickly.",
+      "lesson": "legal-foundations-history-and-substance-effects",
+      "category": 1,
+      "key": "mock:35"
+    },
+    {
+      "prompt": "An unfamiliar space is scheduled for a unit with moving implements. What should the teacher do before selecting tasks?",
+      "choices": [
+        "Check layout, hazards, and supervision feasibility and plan modifications",
+        "Use the regular gym plan automatically",
+        "Choose by the equipment students request",
+        "Copy the full competition rules and keep all task dimensions"
+      ],
+      "explanation": "The available facilities and foreseeable hazards determine whether existing tasks are appropriate.",
+      "lesson": "legal-foundations-history-and-substance-effects",
+      "category": 1,
+      "key": "mock:36"
+    },
+    {
+      "prompt": "A class retrieves balls correctly until music begins and the verbal signal becomes hard to hear. What adjustment targets the observed problem?",
+      "choices": [
+        "Add and rehearse a visible retrieval signal while keeping the safe sequence",
+        "Review how to collect balls without modifying how the signal is given",
+        "Move all retrieval tasks to the end of class",
+        "Shorten the time allowed for every rotation"
+      ],
+      "explanation": "The routine is established. The signal’s accessibility changed when music began.",
+      "lesson": "teach-and-reteach-gym-routines",
+      "category": 2,
+      "key": "mock:37"
+    },
+    {
+      "prompt": "During a new stop routine, most students freeze but continue dribbling. Which action is most efficient?",
+      "choices": [
+        "Model the equipment-control step and rehearse the full routine with balls",
+        "Review participation grades immediately",
+        "Switch to a whistle with a different tone but keep directions the same",
+        "Have students repeat the word stop without equipment"
+      ],
+      "explanation": "The difficulty is controlling equipment during the stop, so practice that component within the actual context.",
+      "lesson": "teach-and-reteach-gym-routines",
+      "category": 2,
+      "key": "mock:38"
+    },
+    {
+      "prompt": "A teacher wants evidence that a transition intervention improved safety and time. Which record best answers both questions?",
+      "choices": [
+        "Elapsed transition time and observed route or equipment violations",
+        "Overall activity time and students’ favorite station",
+        "Attendance and successful skill repetitions",
+        "Number of times the teacher blew a whistle only"
+      ],
+      "explanation": "Time and violations measure the two targets directly.",
+      "lesson": "teach-and-reteach-gym-routines",
+      "category": 2,
+      "key": "mock:39"
+    },
+    {
+      "prompt": "A few students consistently start before the cue even after successful whole-group rehearsal. What is the next best response?",
+      "choices": [
+        "Use a brief targeted prompt and check what they interpret as the start cue",
+        "Replace the routine for every class period",
+        "Assign another lengthy whole-class demonstration before each trial",
+        "Increase task difficulty to keep them occupied"
+      ],
+      "explanation": "A targeted check addresses the subset that still needs help without losing class practice time.",
+      "lesson": "teach-and-reteach-gym-routines",
+      "category": 2,
+      "key": "mock:40"
+    },
+    {
+      "prompt": "An efficient routine includes collecting floor spots. Which action best tests that it generalizes to another room?",
+      "choices": [
+        "Observe whether students follow the same safety steps in a changed layout after a brief reminder",
+        "Ask students to list the steps again in the original room",
+        "Time a teacher demonstration in the new room",
+        "Survey student preference about floor spots"
+      ],
+      "explanation": "Changed conditions plus observed performance show whether students can apply the routine.",
+      "lesson": "teach-and-reteach-gym-routines",
+      "category": 2,
+      "key": "mock:41"
+    },
+    {
+      "prompt": "A teacher must give lengthy feedback at a striking station while another striking station is behind the teacher. Which initial correction is most effective?",
+      "choices": [
+        "Move or redesign stations so hazardous areas remain in view during feedback",
+        "Deliver the same feedback more loudly",
+        "Show both groups a printed checklist while keeping the layout",
+        "Start both stations earlier to allow extra practice"
+      ],
+      "explanation": "Layout and teacher sightlines address the persistent oversight problem.",
+      "lesson": "active-supervision-and-equitable-practice-time",
+      "category": 2,
+      "key": "mock:42"
+    },
+    {
+      "prompt": "In a passing activity, low participation comes from only one ball per group while students already know the rules. Which change best addresses the cause?",
+      "choices": [
+        "Use safe parallel groups with additional balls and a similar goal",
+        "Re-explain all rules and keep the same group size",
+        "Make groups larger and have team captains distribute turns",
+        "Increase pass distance for all groups"
+      ],
+      "explanation": "The bottleneck is opportunities to act, so parallel practice directly increases them.",
+      "lesson": "active-supervision-and-equitable-practice-time",
+      "category": 2,
+      "key": "mock:43"
+    },
+    {
+      "prompt": "Which measure would reveal a problem hidden by a high class average for repetitions?",
+      "choices": [
+        "The distribution of successful attempts across individual students",
+        "The number of cones used by the class",
+        "A team’s combined point total",
+        "The fastest group’s time to finish"
+      ],
+      "explanation": "An individual distribution shows who is receiving few meaningful attempts.",
+      "lesson": "active-supervision-and-equitable-practice-time",
+      "category": 2,
+      "key": "mock:44"
+    },
+    {
+      "prompt": "Some students dominate receiving roles because teams have no role expectations. What change fits the concern?",
+      "choices": [
+        "Add and rotate meaningful roles while observing each student’s attempts",
+        "Give each team a larger playing space with the same role structure",
+        "Score the total touches for each team only",
+        "Remove peer roles and use a lecture on fair play"
+      ],
+      "explanation": "Role rotation directly changes access to the practice that was concentrated among a few.",
+      "lesson": "active-supervision-and-equitable-practice-time",
+      "category": 2,
+      "key": "mock:45"
+    },
+    {
+      "prompt": "Which supervision route is strongest when stations vary by risk?",
+      "choices": [
+        "A route that prioritizes high-risk zones and preserves a view of other stations",
+        "A fixed position beside the entry regardless of activity",
+        "One lap at the beginning followed by desk work",
+        "A route based only on which group calls loudest"
+      ],
+      "explanation": "Active supervision incorporates risk, sightlines, and timely interactions.",
+      "lesson": "active-supervision-and-equitable-practice-time",
+      "category": 2,
+      "key": "mock:46"
+    },
+    {
+      "prompt": "A novice participates when choosing a distance but withdraws once all students must start far away. What is the strongest next move?",
+      "choices": [
+        "Provide constrained choices that preserve the goal at attainable distances",
+        "Keep the common distance and give praise before every attempt",
+        "Assign the student as equipment manager for the whole lesson",
+        "Make the student’s attempts a public team challenge"
+      ],
+      "explanation": "The task difficulty is linked to withdrawal; choice and a manageable distance support participation.",
+      "lesson": "motivation-belonging-and-individual-behavior-support",
+      "category": 2,
+      "key": "mock:47"
+    },
+    {
+      "prompt": "Students continue passing only to friends despite a class talk on respect. Which support most directly changes practice?",
+      "choices": [
+        "Add rotating support roles and observe inclusion in representative play",
+        "Add a written definition of respect with no game changes",
+        "Keep teams fixed and score wins more heavily",
+        "Let team captains make all decisions"
+      ],
+      "explanation": "A task structure creates actual opportunities to practice inclusive behavior and observe it.",
+      "lesson": "motivation-belonging-and-individual-behavior-support",
+      "category": 2,
+      "key": "mock:48"
+    },
+    {
+      "prompt": "After a learner throws equipment, the activity immediately ends and the learner leaves an unwanted task. Which behavior hypothesis should staff examine?",
+      "choices": [
+        "Escaping the task may be maintaining the behavior",
+        "The equipment choice proves poor motor development",
+        "Peer praise is necessarily the cause",
+        "The behavior must result from inadequate physical conditioning"
+      ],
+      "explanation": "The observed consequence is removal from the task. More observation is needed to confirm a pattern.",
+      "lesson": "motivation-belonging-and-individual-behavior-support",
+      "category": 2,
+      "key": "mock:49"
+    },
+    {
+      "prompt": "A student has strong motor skills but avoids performing when teammates mock errors. Which intervention is most responsive?",
+      "choices": [
+        "Teach and reinforce supportive peer responses and address inappropriate comments",
+        "Provide only a lower-difficulty task in the same group",
+        "Increase the frequency of public trials without responding to comments",
+        "Switch to a harder conditioning challenge"
+      ],
+      "explanation": "The evidence suggests belonging and peer climate, not lack of movement ability.",
+      "lesson": "motivation-belonging-and-individual-behavior-support",
+      "category": 2,
+      "key": "mock:50"
+    },
+    {
+      "prompt": "Which recognition best reinforces students’ control over improvement?",
+      "choices": [
+        "“Your decision to check your stance before each throw improved your accuracy.”",
+        "“You have the best natural arm here.”",
+        "“You are finally as good as the student next to you.”",
+        "“Good job getting a high rank.”"
+      ],
+      "explanation": "The feedback connects progress to a specific controllable strategy.",
+      "lesson": "motivation-belonging-and-individual-behavior-support",
+      "category": 2,
+      "key": "mock:51"
+    },
+    {
+      "prompt": "A student begins a correct practice sequence but repeatedly changes one critical part of the movement. Which feedback fits?",
+      "choices": [
+        "Give a brief observable cue for the specific feature and allow a retry",
+        "Reteach the full routine to everyone",
+        "Change the success criteria without observing again",
+        "Say “try harder” before the next repetition"
+      ],
+      "explanation": "A targeted cue and retry address the isolated performance error.",
+      "lesson": "specific-feedback-and-accessible-communication",
+      "category": 2,
+      "key": "mock:52"
+    },
+    {
+      "prompt": "A class follows verbal directions in the classroom but cannot recall a multi-stage station task in the gym. What supports independent practice?",
+      "choices": [
+        "Model the sequence and provide short visual reminders at the point of use",
+        "Add a longer group explanation once at the start",
+        "Use a single graphic in the locker room away from the stations",
+        "Attach the entire unit rubric without highlighting the task steps"
+      ],
+      "explanation": "Point-of-use prompts reduce the memory burden while preserving task independence.",
+      "lesson": "specific-feedback-and-accessible-communication",
+      "category": 2,
+      "key": "mock:53"
+    },
+    {
+      "prompt": "An emerging learner stops before every repetition until the teacher gives an answer. What adjustment can encourage self-monitoring?",
+      "choices": [
+        "Use the same cue as a self-check, then offer feedback after a few attempts",
+        "Add more teacher feedback before every repetition",
+        "Remove the cue and assess without preparation",
+        "Change the task after each attempt"
+      ],
+      "explanation": "A self-check shifts some regulation to the learner without removing useful feedback.",
+      "lesson": "specific-feedback-and-accessible-communication",
+      "category": 2,
+      "key": "mock:54"
+    },
+    {
+      "prompt": "A ball rolls into an active sprint lane while the teacher is giving feedback. What communication priority applies?",
+      "choices": [
+        "Stop the nearby activity immediately using the established signal",
+        "Finish technique feedback before attending to the ball",
+        "Ask the student to explain why the ball rolled away first",
+        "Wait for the next routine rotation"
+      ],
+      "explanation": "A live hazard takes priority over routine technique feedback.",
+      "lesson": "specific-feedback-and-accessible-communication",
+      "category": 2,
+      "key": "mock:55"
+    },
+    {
+      "prompt": "A demonstration is clear for students near the front and obscured for those behind. Which change most directly improves access?",
+      "choices": [
+        "Reposition the group or repeat from a second angle before practice",
+        "Increase the complexity of the verbal instructions",
+        "Grade only students who saw the demonstration clearly",
+        "Keep the same positioning and add a longer reflection afterward"
+      ],
+      "explanation": "Changing sightlines addresses the actual access barrier.",
+      "lesson": "specific-feedback-and-accessible-communication",
+      "category": 2,
+      "key": "mock:56"
+    },
+    {
+      "prompt": "A teacher’s planned station rotation is efficient, but one station has intense activity next to a quiet assessment station with intersecting paths. Which change best protects both goals?",
+      "choices": [
+        "Separate movement routes and keep a clear observation lane for assessment",
+        "Ask the assessment group to move faster",
+        "Have both groups rotate more often on the existing paths",
+        "Move only the assessment clipboard"
+      ],
+      "explanation": "Physical separation reduces conflict and preserves the quality of both practice and observation.",
+      "lesson": "routines-active-supervision-and-equitable-practice",
+      "category": 2,
+      "key": "mock:57"
+    },
+    {
+      "prompt": "Which class organization supports more meaningful repetitions when there is limited equipment?",
+      "choices": [
+        "Use stations with related off-equipment tasks and predictable access to equipment",
+        "Keep students lined up while one performs and others wait",
+        "Use equipment only with students who can demonstrate advanced skills",
+        "Replace the entire skill unit with a written assignment"
+      ],
+      "explanation": "Purposeful station tasks preserve engagement and give learners planned access to the equipment.",
+      "lesson": "routines-active-supervision-and-equitable-practice",
+      "category": 2,
+      "key": "mock:58"
+    },
+    {
+      "prompt": "A teacher plans student-led warm-ups and wants them consistent. What preparation is most effective?",
+      "choices": [
+        "Teach a common sequence and criteria, then rehearse the leader role",
+        "Rotate leaders before clarifying the sequence",
+        "Grade leaders solely on student popularity",
+        "Allow every leader to design an unreviewed high-intensity routine"
+      ],
+      "explanation": "A clear model and rehearsal help learners lead safely and consistently.",
+      "lesson": "routines-active-supervision-and-equitable-practice",
+      "category": 2,
+      "key": "mock:59"
+    },
+    {
+      "prompt": "Repeated teacher reminders occur at the same point of rotation. Which evidence best differentiates an unclear expectation from a lack of monitoring?",
+      "choices": [
+        "Observe whether students can demonstrate the expectation without the teacher present after a clear rehearsal",
+        "Count the number of students enrolled in the class",
+        "Survey preferences for different gym activities",
+        "Check the number of weeks left in the unit"
+      ],
+      "explanation": "Demonstration under comparable conditions indicates whether students understand and can execute the expectation.",
+      "lesson": "routines-active-supervision-and-equitable-practice",
+      "category": 2,
+      "key": "mock:60"
+    },
+    {
+      "prompt": "Which adjustment most directly addresses inactivity in an elimination game while preserving the target of dodging?",
+      "choices": [
+        "Keep everyone active with quick re-entry or continuous role changes",
+        "Award more points for each elimination",
+        "Replace dodging with a static stretching activity",
+        "Increase the time eliminated students must wait"
+      ],
+      "explanation": "Continuous participation retains opportunities to practice the intended movement.",
+      "lesson": "routines-active-supervision-and-equitable-practice",
+      "category": 2,
+      "key": "mock:61"
+    },
+    {
+      "prompt": "Which task design best combines autonomy with a consistent learning goal?",
+      "choices": [
+        "Let learners choose two ball sizes that both permit practice of the stated catching cue",
+        "Allow students to opt out without an equivalent practice task",
+        "Assign all equipment strictly by age without observation",
+        "Offer a choice between unrelated tasks graded on the same rubric"
+      ],
+      "explanation": "Meaningful choices can support autonomy while both options preserve the intended construct.",
+      "lesson": "motivation-cooperation-and-behavior-support",
+      "category": 2,
+      "key": "mock:62"
+    },
+    {
+      "prompt": "A teacher wants partners to improve feedback quality. Which sequence is strongest?",
+      "choices": [
+        "Model useful feedback, practice on a sample, then rotate roles and observe actual use",
+        "Pair students and let them invent criteria without guidance",
+        "Ask students to grade partners only at the end",
+        "Demonstrate the movement but omit examples of feedback"
+      ],
+      "explanation": "Modeling and rehearsal give partners a usable feedback routine.",
+      "lesson": "motivation-cooperation-and-behavior-support",
+      "category": 2,
+      "key": "mock:63"
+    },
+    {
+      "prompt": "A student receives praise for talent after each success and avoids unfamiliar tasks. Which shift better supports growth?",
+      "choices": [
+        "Recognize effective strategies and improvement on appropriately challenging tasks",
+        "Increase the number of public winner awards",
+        "Assign only tasks the student already performs perfectly",
+        "Withhold feedback until the student competes"
+      ],
+      "explanation": "Strategy-focused feedback encourages attention to controllable improvement.",
+      "lesson": "motivation-cooperation-and-behavior-support",
+      "category": 2,
+      "key": "mock:64"
+    },
+    {
+      "prompt": "During mixed-skill games, a team captain consistently assigns peers inactive roles. Which response best supports cooperation?",
+      "choices": [
+        "Rotate meaningful roles and require visible participation from all members",
+        "Take away all student roles in every activity",
+        "Have inactive students record only team scores",
+        "Allow the captain’s choices because they improve team wins"
+      ],
+      "explanation": "Role rotation protects opportunities and provides evidence of shared participation.",
+      "lesson": "motivation-cooperation-and-behavior-support",
+      "category": 2,
+      "key": "mock:65"
+    },
+    {
+      "prompt": "Which response best supports activity beyond school for a student with limited transportation?",
+      "choices": [
+        "Help the student identify accessible activity options near home or at home",
+        "Assign an after-school program across town",
+        "Require enrollment in a paid league",
+        "Recommend the highest-performing team regardless of access"
+      ],
+      "explanation": "Locally feasible choices remove an identified participation barrier.",
+      "lesson": "motivation-cooperation-and-behavior-support",
+      "category": 2,
+      "key": "mock:66"
+    },
+    {
+      "prompt": "A district standard calls for applying movement concepts in varied settings. Which lesson objective is most aligned and measurable?",
+      "choices": [
+        "Given three pathways, change direction on cue while maintaining personal space in four of five trials",
+        "Understand movement in all situations",
+        "Name two sport leagues in writing",
+        "Run as fast as possible during every trial"
+      ],
+      "explanation": "The objective specifies conditions, observable application, and a criterion.",
+      "lesson": "standards-objectives-and-lesson-design",
+      "category": 3,
+      "key": "mock:67"
+    },
+    {
+      "prompt": "A lesson is planned around accurate throwing to a target, but the class rubric rewards only throwing distance. Which revision maintains the original objective?",
+      "choices": [
+        "Score target accuracy under a defined distance and number of attempts",
+        "Rewrite the objective to match whichever student throws farthest",
+        "Increase the number of attempts without changing what is scored",
+        "Add a participation point to every score"
+      ],
+      "explanation": "Accuracy requires a measure of target hits under stated conditions.",
+      "lesson": "standards-objectives-and-lesson-design",
+      "category": 3,
+      "key": "mock:68"
+    },
+    {
+      "prompt": "What should determine which modified game is selected for a final lesson?",
+      "choices": [
+        "How closely its decisions and conditions match the intended learning outcome",
+        "Whether the game requires the most equipment",
+        "Whether it resembles a popular televised sport",
+        "How many rules candidates can memorize beforehand"
+      ],
+      "explanation": "A representative task elicits the evidence the objective needs.",
+      "lesson": "standards-objectives-and-lesson-design",
+      "category": 3,
+      "key": "mock:69"
+    },
+    {
+      "prompt": "Two students reach the same goal from different starting points. Which method best keeps a common standard while supporting growth?",
+      "choices": [
+        "Use the same target criteria, with adjustable intermediate practice tasks",
+        "Use unrelated objectives for all low-baseline learners",
+        "Award all scores based only on raw improvement",
+        "Keep practice difficulty fixed and vary only grades"
+      ],
+      "explanation": "Flexible pathways can prepare different learners for common criteria.",
+      "lesson": "standards-objectives-and-lesson-design",
+      "category": 3,
+      "key": "mock:70"
+    },
+    {
+      "prompt": "A teacher wants a learning objective that integrates science without losing the PE target. Which is strongest?",
+      "choices": [
+        "Explain how landing mechanics affect force and demonstrate a controlled landing",
+        "Complete five unrelated science questions during activity time",
+        "Correctly name the author of a physics text",
+        "Run a race and award points for the fastest finish only"
+      ],
+      "explanation": "The objective pairs a science principle with a relevant PE performance.",
+      "lesson": "standards-objectives-and-lesson-design",
+      "category": 3,
+      "key": "mock:71"
+    },
+    {
+      "prompt": "Students can sustain a closed passing drill, yet crowd the ball in open play. What is the next best task?",
+      "choices": [
+        "Use a small-sided game with limited defensive pressure and a spacing prompt",
+        "Extend the same closed drill without changing decisions",
+        "Start a full-sided match and remove all prompting",
+        "Switch to isolated running drills"
+      ],
+      "explanation": "A manageable open task teaches spacing while retaining practiced passing.",
+      "lesson": "teaching-strategies-cues-and-task-progressions",
+      "category": 3,
+      "key": "mock:72"
+    },
+    {
+      "prompt": "When teaching a new movement, what demonstration sequence makes the key feature most visible?",
+      "choices": [
+        "Show the whole skill, isolate the relevant feature at a useful angle, then have learners practice",
+        "Explain every biomechanical detail before showing any movement",
+        "Show only an advanced version performed at full speed",
+        "Have students practice first and withhold the model until grading"
+      ],
+      "explanation": "A whole model and focused view support an initial movement representation.",
+      "lesson": "teaching-strategies-cues-and-task-progressions",
+      "category": 3,
+      "key": "mock:73"
+    },
+    {
+      "prompt": "Which task most effectively uses reciprocal instruction for a beginner skill?",
+      "choices": [
+        "Pairs alternate performer and observer using one demonstrated criterion",
+        "The less experienced student permanently observes a skilled partner",
+        "Partners offer broad advice without agreed criteria",
+        "Pairs assign a single shared grade before practice"
+      ],
+      "explanation": "Alternating roles and one clear criterion make feedback feasible and observable.",
+      "lesson": "teaching-strategies-cues-and-task-progressions",
+      "category": 3,
+      "key": "mock:74"
+    },
+    {
+      "prompt": "A teacher wants students to discover how changing force affects roll distance. What approach fits?",
+      "choices": [
+        "Have learners compare a gentle and stronger roll under otherwise similar conditions, then explain the result",
+        "Give a written definition and prohibit testing it",
+        "Teach five entirely different games and compare winners",
+        "Increase ball mass and change surface at the same time"
+      ],
+      "explanation": "Changing one feature gives learners evidence for the force–distance relationship.",
+      "lesson": "teaching-strategies-cues-and-task-progressions",
+      "category": 3,
+      "key": "mock:75"
+    },
+    {
+      "prompt": "Which is a useful adaptation for students with sound technique at close range and low accuracy farther away?",
+      "choices": [
+        "Increase distance incrementally and monitor the same technique cues",
+        "Change both equipment and scoring after every attempt",
+        "Begin practice at maximum distance only",
+        "Drop the accuracy criterion and evaluate participation alone"
+      ],
+      "explanation": "Gradual variation challenges the skill while preserving the target.",
+      "lesson": "teaching-strategies-cues-and-task-progressions",
+      "category": 3,
+      "key": "mock:76"
+    },
+    {
+      "prompt": "Two lessons assess respectful feedback with different teachers. One measures specific peer comments while the other rates how cheerful learners appear. Which concern is strongest?",
+      "choices": [
+        "The second measure may not support the intended interpretation",
+        "Both measures are necessarily reliable",
+        "The assessments are equivalent because both are observational",
+        "The measures must be compared only with class norms"
+      ],
+      "explanation": "Cheerfulness is not direct evidence that a student gave respectful feedback.",
+      "lesson": "assessment-design-and-instructional-decisions",
+      "category": 3,
+      "key": "mock:77"
+    },
+    {
+      "prompt": "A skill rubric is consistent across raters but all ratings reflect throwing distance instead of the intended form. What is the main issue?",
+      "choices": [
+        "Reliability is plausible, but the interpretation lacks validity for form",
+        "Validity is established because raters agree",
+        "A norm table will fix the construct mismatch",
+        "The instrument necessarily measures the affective domain"
+      ],
+      "explanation": "Consistent scoring does not establish that the intended aspect of performance was measured.",
+      "lesson": "assessment-design-and-instructional-decisions",
+      "category": 3,
+      "key": "mock:78"
+    },
+    {
+      "prompt": "When is a video clip used formatively?",
+      "choices": [
+        "When the learner analyzes the clip and applies a correction in the next attempt",
+        "When the only use is assigning the final unit grade",
+        "When it is stored without review",
+        "When it is compared solely with class rank after instruction ends"
+      ],
+      "explanation": "Using evidence to guide a subsequent attempt is formative.",
+      "lesson": "assessment-design-and-instructional-decisions",
+      "category": 3,
+      "key": "mock:79"
+    },
+    {
+      "prompt": "A rubric asks learners to meet three of four separate criteria. A team leaderboard ranks each team against peers. What is true of the rubric interpretation?",
+      "choices": [
+        "It is criterion-referenced",
+        "It is norm-referenced if students work in groups",
+        "It is norm-referenced because there are four criteria",
+        "It is based on student preference"
+      ],
+      "explanation": "The rubric compares evidence to defined criteria regardless of group organization.",
+      "lesson": "assessment-design-and-instructional-decisions",
+      "category": 3,
+      "key": "mock:80"
+    },
+    {
+      "prompt": "A student’s portfolio shows improved movement quality across several videos, but tasks became easier over time. What should the teacher do before claiming growth?",
+      "choices": [
+        "Compare performances under comparable conditions or explain the change in task demand",
+        "Ignore the task differences because multiple clips exist",
+        "Use the last clip alone as proof",
+        "Average unrelated grades with the video scores"
+      ],
+      "explanation": "Task difficulty affects how the observed differences can be interpreted.",
+      "lesson": "assessment-design-and-instructional-decisions",
+      "category": 3,
+      "key": "mock:81"
+    },
+    {
+      "prompt": "A school wants to test muscular endurance but selects a single maximal effort. Which change improves alignment?",
+      "choices": [
+        "Use a safe protocol requiring repeated or sustained effort",
+        "Increase the weight of the single attempt",
+        "Count how quickly learners start",
+        "Use maximal distance from one jump"
+      ],
+      "explanation": "Muscular endurance involves repeated or sustained force production.",
+      "lesson": "fitness-assessment-and-responsible-interpretation",
+      "category": 3,
+      "key": "mock:82"
+    },
+    {
+      "prompt": "What is the strongest reason to teach the fitness protocol before recording a baseline?",
+      "choices": [
+        "Reduce variation caused by unfamiliarity with procedures",
+        "Ensure all candidates receive an identical score",
+        "Remove every difference in student fitness",
+        "Make criterion-referenced interpretation impossible"
+      ],
+      "explanation": "Standardizing familiarity and procedure makes results more interpretable.",
+      "lesson": "fitness-assessment-and-responsible-interpretation",
+      "category": 3,
+      "key": "mock:83"
+    },
+    {
+      "prompt": "A student’s fitness result falls into a different criterion zone from last year. Which response is most responsible?",
+      "choices": [
+        "Explain the criterion privately, consider protocol and conditions, and use results for a feasible goal",
+        "Announce the student’s new placement to the class",
+        "Treat it as direct proof of motivation",
+        "Replace it with a class ranking and report the rank only"
+      ],
+      "explanation": "Fitness evidence should be contextualized and used constructively.",
+      "lesson": "fitness-assessment-and-responsible-interpretation",
+      "category": 3,
+      "key": "mock:84"
+    },
+    {
+      "prompt": "A wheelchair user and ambulatory classmates have the same broad fitness-learning goal. What should guide assessment selection?",
+      "choices": [
+        "Use an appropriate accessible assessment of the intended component and interpret it for that protocol",
+        "Use the same movement protocol regardless of access",
+        "Compare the student’s performance with a different component",
+        "Give no chance to demonstrate fitness learning"
+      ],
+      "explanation": "The measure should be accessible and matched to the intended component.",
+      "lesson": "fitness-assessment-and-responsible-interpretation",
+      "category": 3,
+      "key": "mock:85"
+    },
+    {
+      "prompt": "Which follow-up is strongest after a baseline aerobic assessment?",
+      "choices": [
+        "Teach feasible aerobic activity planning and check progress under comparable conditions",
+        "Repeat maximal testing every lesson",
+        "Use fitness rank as the grade across all domains",
+        "Stop teaching activity once every student has a baseline"
+      ],
+      "explanation": "Assessment should guide instruction and goal setting rather than replace them.",
+      "lesson": "fitness-assessment-and-responsible-interpretation",
+      "category": 3,
+      "key": "mock:86"
+    },
+    {
+      "prompt": "Students must identify a tactical option in a written scenario. A learner can respond accurately verbally but the written format is a barrier. Which change best preserves the target?",
+      "choices": [
+        "Accept an oral explanation scored with the same tactical criteria",
+        "Replace the decision with a running task",
+        "Lower the required level of tactical reasoning",
+        "Have a partner answer on the student’s behalf"
+      ],
+      "explanation": "Changing the response mode preserves the tactical reasoning criterion.",
+      "lesson": "inclusive-assessment-idea-and-section-504",
+      "category": 3,
+      "key": "mock:87"
+    },
+    {
+      "prompt": "What should guide the implementation of a school-approved individualized PE support?",
+      "choices": [
+        "The applicable plan and input from the responsible school team",
+        "The teacher’s preferred method alone",
+        "The highest-achieving student’s practice plan",
+        "The sport’s standard competition format in every lesson"
+      ],
+      "explanation": "Individualized services and supports are implemented through the applicable plan and team process.",
+      "lesson": "inclusive-assessment-idea-and-section-504",
+      "category": 3,
+      "key": "mock:88"
+    },
+    {
+      "prompt": "A new adaptation allows success but changes the task from overhand throwing to pushing a ball. How should the evidence be recorded?",
+      "choices": [
+        "State that it measures the modified performance rather than the original overhand pattern",
+        "Report both performances as identical evidence of an overhand throw",
+        "Replace all scores with a class rank",
+        "Ignore the adaptation when interpreting the result"
+      ],
+      "explanation": "Changing the essential movement pattern changes what the assessment result can support.",
+      "lesson": "inclusive-assessment-idea-and-section-504",
+      "category": 3,
+      "key": "mock:89"
+    },
+    {
+      "prompt": "A teacher sees difficulty across several lessons and suspects a barrier requiring specialist input. Which information should be provided?",
+      "choices": [
+        "Task conditions, observations across lessons, and results of supports already tried",
+        "An independent diagnosis based on one competition",
+        "Raw scores without task descriptions",
+        "Only the student’s attendance record"
+      ],
+      "explanation": "Detailed instructional evidence supports the school’s evaluation and planning process.",
+      "lesson": "inclusive-assessment-idea-and-section-504",
+      "category": 3,
+      "key": "mock:90"
+    },
+    {
+      "prompt": "Which approach gives a student meaningful participation during a throwing unit?",
+      "choices": [
+        "Adapt equipment and space so the student can work on the identified movement goal",
+        "Assign a permanent observer role",
+        "Record participation without providing movement opportunities",
+        "Remove all incidentally related peer interaction"
+      ],
+      "explanation": "The adaptation supports access to the learning goal and active participation.",
+      "lesson": "inclusive-assessment-idea-and-section-504",
+      "category": 3,
+      "key": "mock:91"
+    },
+    {
+      "prompt": "A forecast and site observations indicate unsafe heat during a strenuous planned lesson. Which action best aligns with professional practice?",
+      "choices": [
+        "Apply school procedures and adjust, relocate, or suspend the activity as conditions require",
+        "Continue unchanged after telling students to drink water",
+        "Let the most conditioned students determine the class plan",
+        "Wait until a student reports symptoms before reviewing conditions"
+      ],
+      "explanation": "Use procedures and conditions to prevent foreseeable exposure before symptoms appear.",
+      "lesson": "safety-injury-prevention-and-emergency-planning",
+      "category": 3,
+      "key": "mock:92"
+    },
+    {
+      "prompt": "A class uses a field away from the main building. What should the teacher verify before starting?",
+      "choices": [
+        "How to reach responders, direct them to the site, and supervise remaining students",
+        "The number of students who own a wearable device",
+        "Whether the class can finish a game before the bell",
+        "Which teams played on the field last week"
+      ],
+      "explanation": "Location-specific communication, access, and supervision are central to an effective plan.",
+      "lesson": "safety-injury-prevention-and-emergency-planning",
+      "category": 3,
+      "key": "mock:93"
+    },
+    {
+      "prompt": "Equipment is safe when stationary but shifts when students push against it. What should the teacher do first?",
+      "choices": [
+        "Remove it from use until it can be secured according to school procedures",
+        "Allow students to use it only at a lower height without fixing it",
+        "Use a spotter who has not been trained",
+        "Wait for the class to test whether it moves again"
+      ],
+      "explanation": "Removing the immediate hazard is the appropriate initial response.",
+      "lesson": "safety-injury-prevention-and-emergency-planning",
+      "category": 3,
+      "key": "mock:94"
+    },
+    {
+      "prompt": "A student reports dizziness after a collision and asks to return after resting briefly. What is the best teacher response?",
+      "choices": [
+        "Keep the student out of activity and apply school concussion and emergency procedures",
+        "Use a short sprint as the only clearance check",
+        "Allow return if a teammate thinks the student looks fine",
+        "Wait for the next day before reporting the incident"
+      ],
+      "explanation": "Suspected concussion calls for the established process rather than an informal return decision.",
+      "lesson": "safety-injury-prevention-and-emergency-planning",
+      "category": 3,
+      "key": "mock:95"
+    },
+    {
+      "prompt": "A class is ready to start an unfamiliar vaulting task. Which decision best prevents avoidable injury?",
+      "choices": [
+        "Verify prerequisites, equipment setup, and appropriate supervision before offering the progression",
+        "Have students attempt the complete skill before assessing readiness",
+        "Use the highest successful attempt by a classmate as evidence for all",
+        "Focus on scoring height before landing control"
+      ],
+      "explanation": "Prerequisite skill and safe conditions guide appropriate progression.",
+      "lesson": "safety-injury-prevention-and-emergency-planning",
+      "category": 3,
+      "key": "mock:96"
+    },
+    {
+      "prompt": "A math colleague proposes a graphing project tied to PE. What planning action most strengthens the collaboration?",
+      "choices": [
+        "Agree on both the activity-data question and the PE decision students will make from the graph",
+        "Collect any available numbers solely to fill graph paper",
+        "Remove the PE outcome because math already has one",
+        "Use students’ data publicly with identifying information"
+      ],
+      "explanation": "A shared purpose makes the data meaningful for both disciplines.",
+      "lesson": "collaboration-across-classrooms-and-communities",
+      "category": 4,
+      "key": "mock:97"
+    },
+    {
+      "prompt": "Before launching an after-school activity, how should a teacher identify community partners?",
+      "choices": [
+        "Match potential partners to the identified access need and clarify roles",
+        "Choose the nearest partner without confirming access",
+        "Use whoever offers the most visible logo",
+        "Select a competitive team simply because it already exists"
+      ],
+      "explanation": "Partnerships should fit the purpose and practical constraints.",
+      "lesson": "collaboration-across-classrooms-and-communities",
+      "category": 4,
+      "key": "mock:98"
+    },
+    {
+      "prompt": "Which evidence best shows that an integrated unit advances both subjects?",
+      "choices": [
+        "Students interpret a graph accurately and use it to explain a movement or fitness decision",
+        "Students submit a graph with no PE application",
+        "Students play a game whose scores are never interpreted",
+        "Both teachers give the same participation grade"
+      ],
+      "explanation": "The two forms of evidence address the distinct learning goals.",
+      "lesson": "collaboration-across-classrooms-and-communities",
+      "category": 4,
+      "key": "mock:99"
+    },
+    {
+      "prompt": "A parent group suggests adding an event based on paid registration and travel. What factor should school planners examine first?",
+      "choices": [
+        "Whether costs and travel create barriers for intended participants",
+        "How competitive the results will be",
+        "Whether the event can publish scores",
+        "What uniforms would look best"
+      ],
+      "explanation": "Feasible access should be considered before committing to a program design.",
+      "lesson": "collaboration-across-classrooms-and-communities",
+      "category": 4,
+      "key": "mock:100"
+    },
+    {
+      "prompt": "High engagement is visible, but skill-check scores do not improve. What is the strongest reflective question?",
+      "choices": [
+        "Which task features or feedback practices are failing to target the scored criterion?",
+        "How can the teacher preserve engagement without checking learning?",
+        "Should all difficult items be deleted immediately?",
+        "Which class had the loudest participation?"
+      ],
+      "explanation": "The tension between engagement and outcome warrants examining alignment and instructional evidence.",
+      "lesson": "reflection-and-professional-growth",
+      "category": 4,
+      "key": "mock:101"
+    },
+    {
+      "prompt": "After changing feedback timing, a teacher compares this class with an unrelated class using a different skill. What would improve the comparison?",
+      "choices": [
+        "Collect before-and-after evidence on the same criterion under similar conditions",
+        "Add more unrelated classes to the average",
+        "Use only a student enjoyment rating",
+        "Compare teachers’ years of experience"
+      ],
+      "explanation": "Comparable tasks and criteria make differences easier to interpret.",
+      "lesson": "reflection-and-professional-growth",
+      "category": 4,
+      "key": "mock:102"
+    },
+    {
+      "prompt": "A department wants professional learning on inclusive skill assessment. Which activity best connects training to practice?",
+      "choices": [
+        "Calibrate scoring with examples, try an access adjustment, and review student evidence",
+        "Attend any general workshop and record attendance only",
+        "Read a glossary without testing it in PE",
+        "Purchase identical equipment for every site before discussing needs"
+      ],
+      "explanation": "A targeted cycle of practice and review links professional learning to student outcomes.",
+      "lesson": "reflection-and-professional-growth",
+      "category": 4,
+      "key": "mock:103"
+    },
+    {
+      "prompt": "Which evidence would help a teacher distinguish between poor task design and unequal opportunities?",
+      "choices": [
+        "Criterion performance plus attempts recorded by learner or group",
+        "Only average class points",
+        "Number of minutes shown on the lesson plan",
+        "The teacher’s overall confidence rating"
+      ],
+      "explanation": "Attempts reveal opportunity, while criterion performance reveals what students learned.",
+      "lesson": "reflection-and-professional-growth",
+      "category": 4,
+      "key": "mock:104"
+    },
+    {
+      "prompt": "A tablet tool automatically counts movement but cannot distinguish whether the landing criteria were met. What should the teacher do?",
+      "choices": [
+        "Use a direct observation or appropriate video rubric for the landing criterion",
+        "Treat the activity count as mastery of landing mechanics",
+        "Convert movement counts into effort grades for all goals",
+        "Remove the criterion because the technology lacks it"
+      ],
+      "explanation": "The instrument needs to measure the intended movement feature.",
+      "lesson": "technology-for-feedback-access-and-records",
+      "category": 4,
+      "key": "mock:105"
+    },
+    {
+      "prompt": "A video feedback activity reduces practice time while providing no clearer evidence than a cue card. What decision best serves the goal?",
+      "choices": [
+        "Use the simpler cue card or redesign the station and recheck learning",
+        "Add more recording requirements",
+        "Keep the tool because it produces a permanent file",
+        "Assess device skill instead of movement"
+      ],
+      "explanation": "Technology should improve access, feedback, or evidence without unnecessarily reducing practice.",
+      "lesson": "technology-for-feedback-access-and-records",
+      "category": 4,
+      "key": "mock:106"
+    },
+    {
+      "prompt": "Which practice is strongest when sharing student fitness progress electronically?",
+      "choices": [
+        "Use the approved private channel and include evidence and a next step",
+        "Publish a classwide spreadsheet by name",
+        "Send videos through personal public accounts",
+        "Use a general social media poll to report individual scores"
+      ],
+      "explanation": "Private school-approved communication supports confidentiality and actionable feedback.",
+      "lesson": "technology-for-feedback-access-and-records",
+      "category": 4,
+      "key": "mock:107"
+    },
+    {
+      "prompt": "What should a teacher inspect when comparing wearable estimates from different models?",
+      "choices": [
+        "Whether the measurements are comparable and appropriate for the learning claim",
+        "Whether all students prefer one color of wearable",
+        "Whether the resulting scores create a convenient ranking",
+        "Whether the retailers have similar websites"
+      ],
+      "explanation": "Device outputs may differ and should not be treated as interchangeable without checking.",
+      "lesson": "technology-for-feedback-access-and-records",
+      "category": 4,
+      "key": "mock:108"
+    },
+    {
+      "prompt": "A student can access a practice drill but observes during games because the ball is too fast. What should a team meeting prioritize?",
+      "choices": [
+        "Review evidence and plan an adaptation that supports meaningful game involvement",
+        "Focus on drill scores and avoid discussing game participation",
+        "Remove the game objective from PE for all learners",
+        "Assume family support requires supplying new equipment"
+      ],
+      "explanation": "The access barrier occurs at application, so plan supports in that context.",
+      "lesson": "partner-with-families-and-school-specialists",
+      "category": 4,
+      "key": "mock:109"
+    },
+    {
+      "prompt": "Which communication invites useful family input?",
+      "choices": [
+        "Share one observation and ask what conditions help the student participate",
+        "Send a final decision with no explanation or questions",
+        "Compare the learner to classmates in a group message",
+        "Ask a family to diagnose the learner for the school"
+      ],
+      "explanation": "An observation and a focused question establish a collaborative exchange.",
+      "lesson": "partner-with-families-and-school-specialists",
+      "category": 4,
+      "key": "mock:110"
+    },
+    {
+      "prompt": "A specialist recommends a slower ball. What data can show whether it supports the intended goal?",
+      "choices": [
+        "Receiving opportunities and controlled catches in comparable tasks with the adaptation",
+        "Overall class attendance",
+        "Use of all equipment in the gym",
+        "Team wins alone"
+      ],
+      "explanation": "The proposed support should be evaluated against directly relevant participation and skill evidence.",
+      "lesson": "partner-with-families-and-school-specialists",
+      "category": 4,
+      "key": "mock:111"
+    },
+    {
+      "prompt": "Which school collaboration is most appropriate for implementing an applicable individualized support?",
+      "choices": [
+        "Clarify responsibilities with the relevant team and monitor performance in PE",
+        "Ask classmates to decide when the support applies",
+        "Use the support only on assessment day",
+        "Treat it as optional whenever competition begins"
+      ],
+      "explanation": "Team coordination helps the support remain consistent during learning and assessment.",
+      "lesson": "partner-with-families-and-school-specialists",
+      "category": 4,
+      "key": "mock:112"
+    },
+    {
+      "prompt": "A recess program has strong total attendance but draws few students who prefer noncompetitive activity. What revision best fits the evidence?",
+      "choices": [
+        "Offer and evaluate accessible noncompetitive choices",
+        "Add more team rankings",
+        "Keep activities identical and expand awards for winners",
+        "Track only total attendance again"
+      ],
+      "explanation": "The observed gap concerns the type of opportunity, so diversify it and check who participates.",
+      "lesson": "evaluate-a-schoolwide-activity-initiative",
+      "category": 4,
+      "key": "mock:113"
+    },
+    {
+      "prompt": "Which comparison gives a fairer view of participation across grades with unequal enrollment?",
+      "choices": [
+        "Proportion of eligible students participating in each grade",
+        "Raw total visits without grade size",
+        "Number of staff at the largest grade’s event",
+        "Combined school attendance only"
+      ],
+      "explanation": "A denominator makes comparisons more meaningful when group size differs.",
+      "lesson": "evaluate-a-schoolwide-activity-initiative",
+      "category": 4,
+      "key": "mock:114"
+    },
+    {
+      "prompt": "A local partner offers a before-school walking program. Which question best supports a sustainable plan?",
+      "choices": [
+        "Who supervises, how will students get there, and how will access and use be checked?",
+        "What color shirts should students wear?",
+        "How can points for speed be distributed?",
+        "Can the program operate without coordinating with the school?"
+      ],
+      "explanation": "Staff responsibility, access, and evaluation are core planning factors.",
+      "lesson": "evaluate-a-schoolwide-activity-initiative",
+      "category": 4,
+      "key": "mock:115"
+    },
+    {
+      "prompt": "An initiative aims to expand opportunities across the day, but the evaluation counts only participation in varsity sport. What change is strongest?",
+      "choices": [
+        "Include opportunities and participation during PE, recess, class, and before or after school as relevant",
+        "Use only championship results",
+        "Measure varsity attendance twice",
+        "Drop participation measures and count equipment only"
+      ],
+      "explanation": "The evaluation must reflect the breadth of the initiative.",
+      "lesson": "evaluate-a-schoolwide-activity-initiative",
+      "category": 4,
+      "key": "mock:116"
+    },
+    {
+      "prompt": "A video comparison shows the desired cue more clearly, but only one learner in each pair may operate the device. What revision best improves equity without replacing the learning goal?",
+      "choices": [
+        "Rotate roles and gather one observed cue and retry from each learner",
+        "Let the same learner operate the device each day",
+        "Score teams by the quality of their best clip only",
+        "Move all feedback from practice to the end of the unit"
+      ],
+      "explanation": "Role rotation and individual evidence protect access to the feedback cycle.",
+      "lesson": "video-feedback-and-reflective-improvement",
+      "category": 4,
+      "key": "mock:117"
+    },
+    {
+      "prompt": "Before filming, a teacher should choose a location that supports which two needs?",
+      "choices": [
+        "Clear view of the selected movement cue and safe device placement",
+        "Maximum visibility to visitors and the longest recording",
+        "A public backdrop and easy uploading",
+        "Closest distance regardless of movement paths"
+      ],
+      "explanation": "The recording should reveal relevant evidence without creating a new hazard.",
+      "lesson": "video-feedback-and-reflective-improvement",
+      "category": 4,
+      "key": "mock:118"
+    },
+    {
+      "prompt": "Which post-lesson reflection best informs the next lesson?",
+      "choices": [
+        "“Most groups identified the cue, but only half used it on the retry; build more guided retries next time.”",
+        "“The technology worked because students were excited.”",
+        "“The clips look good, so no assessment is needed.”",
+        "“The device was expensive, so it should be used every lesson.”"
+      ],
+      "explanation": "The reflection identifies a gap between recognition and application, then proposes a specific change.",
+      "lesson": "video-feedback-and-reflective-improvement",
+      "category": 4,
+      "key": "mock:119"
+    },
+    {
+      "prompt": "Which design checks whether live feedback teaches the same skill as video feedback?",
+      "choices": [
+        "Use the same criterion and comparable practice conditions in both tasks",
+        "Use entirely different skills in the two groups",
+        "Count saved files as the outcome for both groups",
+        "Let each group choose a different assessment target"
+      ],
+      "explanation": "Comparability supports a claim about the instructional difference rather than task differences.",
+      "lesson": "video-feedback-and-reflective-improvement",
+      "category": 4,
+      "key": "mock:120"
+    }
+  ]
+};

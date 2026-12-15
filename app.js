@@ -1,0 +1,506 @@
+"use strict";
+
+const { concepts, lessons, sources, videos, mock } = window.PraxisCurriculum;
+const categories = [
+  { id: 1, roman: "I", title: "Content Knowledge and Student Growth and Development", short: "Content & development", weight: 30, count: 36 },
+  { id: 2, roman: "II", title: "Management, Motivation, and Communication", short: "Management & motivation", weight: 25, count: 30 },
+  { id: 3, roman: "III", title: "Planning, Instruction, and Student Assessment", short: "Instruction & assessment", weight: 25, count: 30 },
+  { id: 4, roman: "IV", title: "Collaboration, Reflection, and Technology", short: "Collaboration & technology", weight: 20, count: 24 },
+];
+const conceptGroups = {
+  "1.A": "Core Concepts", "1.B": "Student Growth and Development",
+  "2.A": "Management and Motivation", "2.B": "Communication",
+  "3.A": "Planning and Instruction", "3.B": "Student Assessment",
+  "4.A": "Collaboration", "4.B": "Reflection", "4.C": "Technology",
+};
+const topics = [...concepts, ...lessons];
+const topicById = new Map(topics.map(topic => [topic.id, topic]));
+const topicRoute = topic => (topic.group ? "concept/" : "lesson/") + topic.id;
+const bank = topics.flatMap(lesson => lesson.questions.map((question, index) => ({
+  ...question, key: lesson.id + ":" + (index + 1), lesson: lesson.id, category: lesson.category,
+})));
+const storageKey = "pe-praxis-5091-v1";
+let storageEnabled = true;
+let saved = { plan: {}, attempts: [], missed: [] };
+try {
+  const previous = localStorage.getItem(storageKey);
+  if (previous) saved = { ...saved, ...JSON.parse(previous) };
+} catch { storageEnabled = false; }
+
+const main = document.querySelector("main");
+let quiz;
+let results;
+const sessionKey = storageKey + "-session";
+try { quiz = JSON.parse(sessionStorage.getItem(sessionKey)); } catch {}
+function saveSession() {
+  try {
+    if (quiz) sessionStorage.setItem(sessionKey, JSON.stringify(quiz));
+    else sessionStorage.removeItem(sessionKey);
+  } catch {}
+}
+let clock;
+let search = "";
+let selectedCategory = 0;
+const html = value => String(value ?? "").replace(/[&<>"']/g, char => ({
+  "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
+})[char]);
+const link = (url, label) => '<a href="' + html(url) + '" target="_blank" rel="noopener noreferrer">' + html(label) + '</a>';
+const button = (label, target, primary = false) =>
+  '<a class="button' + (primary ? " primary" : "") + '" href="#' + target + '">' + html(label) + '</a>';
+const intro = (title, description) => '<div class="page-intro"><h1>' + html(title) +
+  '</h1><p>' + html(description) + '</p></div>';
+const startButton = (label, mode, primary = false) => '<button type="button" class="button' +
+  (primary ? ' primary' : '') + '" data-start="' + html(mode) + '">' + html(label) + '</button>';
+const completedCount = () => concepts.filter(concept => saved.plan[concept.id]?.done).length;
+function persist() {
+  try { localStorage.setItem(storageKey, JSON.stringify(saved)); }
+  catch { storageEnabled = false; }
+}
+function shuffled(values) {
+  const copy = [...values];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+function categoryCard(category) {
+  return '<a class="card category-card" href="#study/' + category.id + '"><span class="weight">' +
+    category.weight + '%</span><h3>' + html(category.title) + '</h3><span class="meta">' +
+    concepts.filter(concept => concept.category === category.id).length + ' concept pages · About ' + category.count + ' exam questions</span></a>';
+}
+function home() {
+  return '<section class="hero"><div class="hero-copy"><span class="kicker">Physical Education · Praxis 5091</span>' +
+    '<h1>PE Praxis<br>Study Guide</h1><p>Read the concepts in the 5091 outline, watch worked examples, and check what you learned at the end of each page.</p>' +
+    '<div class="actions">' + button("Browse concept pages", "study", true) + startButton("Take the diagnostic", "diagnostic") +
+    '</div></div><div class="hero-image" role="img" aria-label="Physical education teacher demonstrating a skill in a school gym"></div></section>' +
+    '<section class="strip" aria-label="Study guide at a glance"><div><strong>' + concepts.length + ' concept pages</strong><span>Readings, videos, and a quiz on each page</span></div>' +
+    '<div><strong>' + (bank.length + mock.length) + ' original questions</strong><span>Lesson practice and a separate full-length exam</span></div>' +
+    '<div><strong>120 questions · 2 hours</strong><span>Official exam format</span></div></section>' +
+    '<section aria-labelledby="categories"><div class="heading"><h2 id="categories">Study by Category</h2>' +
+    '<p>Use the exam weights to plan your time, then spend extra time on the topics you miss.</p></div>' +
+    '<div class="grid category-grid">' + categories.map(categoryCard).join("") + '</div></section>';
+}
+function topicCard(topic) {
+  return '<a class="card topic" href="#' + topicRoute(topic) + '"><h3>' + html(topic.title) +
+    '</h3><p class="meta">ETS ' + html(topic.codes) +
+    (saved.plan[topic.id]?.done ? ' · <span class="completed">Complete</span>' : '') + '</p></a>';
+}
+function topicRows() {
+  const query = search.trim().toLowerCase();
+  const matches = concepts.filter(concept => (!selectedCategory || concept.category === selectedCategory) &&
+    (!query || [concept.title, concept.codes, concept.topic, ...concept.sections.flat(), ...concept.prompts].join(" ").toLowerCase().includes(query)));
+  if (!matches.length) return '<p class="panel">No concept pages match your search.</p>';
+  return categories.map(category => {
+    const listed = matches.filter(concept => concept.category === category.id);
+    if (!listed.length) return "";
+    const groups = [...new Set(listed.map(concept => concept.group))];
+    return '<section class="group"><h2>' + category.roman + '. ' + html(category.title) + '</h2>' +
+      groups.map(group => '<section class="concept-group"><h3>' + html(group.slice(2)) + '. ' +
+        html(conceptGroups[group]) + '</h3><div class="grid topic-grid">' +
+        listed.filter(concept => concept.group === group).map(topicCard).join("") + '</div></section>').join("") + '</section>';
+  }).join("");
+}
+function study() {
+  return intro("Study by Category", "Work through the 53 concepts in the study-topics workbook. Every page includes a reading, a video with a focus question, and a quiz.") +
+    '<div class="filters"><label>Search concepts<input type="search" id="lesson-search" placeholder="Try 3.B.5, biomechanics, or FitnessGram" value="' + html(search) +
+    '"></label><label>Category<select id="category-filter"><option value="0">All categories</option>' +
+    categories.map(category => '<option value="' + category.id + '"' + (selectedCategory === category.id ? ' selected' : '') + '>' +
+      html(category.short) + '</option>').join("") + '</select></label></div><div id="topic-results" aria-live="polite">' + topicRows() + '</div>';
+}
+function videoEntry(key) {
+  const [title, creator, id, prompt] = videos[key];
+  return '<div class="video"><h3>' + html(title) + '</h3><p class="meta">' + html(creator) + '</p><p>' + html(prompt) +
+    '</p><details data-video="' + html(key) + '"><summary>Play video</summary><div class="video-player"></div></details>' +
+    link("https://www.youtube.com/watch?v=" + id, "Open on YouTube") + '</div>';
+}
+function completeButton(topic) {
+  const done = Boolean(saved.plan[topic.id]?.done);
+  return '<button class="button" type="button" data-complete="' + topic.id + '" aria-pressed="' + done + '">' +
+    (done ? "Marked complete" : "Mark complete") + '</button>';
+}
+function conceptPage(concept) {
+  if (!concept) return notFound();
+  const category = categories[concept.category - 1];
+  const position = concepts.indexOf(concept);
+  const next = concepts[position + 1];
+  const previous = concepts[position - 1];
+  const prior = saved.plan[concept.id]?.check;
+  return '<div class="narrow"><a class="breadcrumb" href="#study/' + concept.category + '">' +
+    html(category.short) + '</a><article class="lesson concept-page"><span class="kicker">ETS ' + html(concept.codes) +
+    ' · ' + html(conceptGroups[concept.group]) + '</span><h1>' + html(concept.title) +
+    '</h1><p class="meta concept-meta">Workbook cell ' + html(concept.cell) + ' · ' +
+    concept.videoIds.length + (concept.videoIds.length === 1 ? ' video' : ' videos') + '</p>' +
+    '<div class="concept-objective"><strong>Study focus</strong><p>' + html(concept.topic) + '</p></div>' +
+    concept.sections.map(([heading, body]) => '<section class="subsection reading-block"><h2>' + html(heading) +
+      '</h2><p>' + html(body) + '</p></section>').join("") +
+    '<aside><h2>Apply it in PE</h2><p>' + html(concept.example) + '</p></aside>' +
+    '<section class="subsection reading-block"><h2>Background and connections</h2>' +
+    concept.context.map(p => '<p>' + html(p) + '</p>').join("") + '</section>' +
+    '<section class="subsection"><h2>Watch and apply</h2>' +
+    concept.videoIds.map(videoEntry).join("") + '</section>' +
+    (concept.prompts.length ? '<section class="subsection"><h2>Workbook discussion prompts</h2><ul class="refs">' +
+      concept.prompts.map(prompt => '<li>' + html(prompt) + '</li>').join("") + '</ul></section>' : '') +
+    '<details class="subsection extra-reading"><summary>Sources and related applied lessons</summary><ul class="refs">' +
+      concept.sources.map(key => '<li>' + link(sources[key][1], sources[key][0]) + '</li>').join("") +
+      concept.related.map(id => '<li><a href="#lesson/' + id + '">' + html(topicById.get(id).title) + '</a></li>').join("") +
+    '</ul></details>' +
+    '<section class="subsection concept-check" aria-labelledby="check-heading"><h2 id="check-heading">Check your understanding</h2>' +
+    '<p>Choose an answer for each question, then review the explanations.</p>' +
+    (prior ? '<p class="meta">Last check: ' + prior.right + ' of ' + prior.total + ' correct.</p>' : '') +
+    '<form id="concept-check" data-concept="' + concept.id + '">' +
+    concept.questions.map((question, index) => {
+      const choices = shuffled([0, 1, 2, 3]);
+      return '<fieldset><legend>' + html(question.prompt) + '</legend>' + choices.map(choice =>
+        '<label class="choice"><input type="radio" name="check-' + index + '" value="' + choice +
+        '" required><span>' + html(question.choices[choice]) + '</span></label>').join("") + '</fieldset>';
+    }).join("") + '<button class="button primary" type="submit">Check my answers</button>' +
+    '<div id="check-feedback" aria-live="polite"></div></form></section>' +
+    '<div class="actions">' + completeButton(concept) +
+    (previous ? button("Previous concept", topicRoute(previous)) : '') +
+    (next ? button("Next concept", topicRoute(next)) : '') + '</div></article></div>';
+}
+function scoreConcept(form) {
+  const concept = topicById.get(form.dataset.concept);
+  if (!concept?.group) return;
+  const missed = new Set(saved.missed);
+  let right = 0;
+  const feedback = concept.questions.map((question, index) => {
+    const choice = form.elements.namedItem("check-" + index).value;
+    const correct = choice === "0";
+    const key = concept.id + ":" + (index + 1);
+    if (correct) {
+      right++;
+      missed.delete(key);
+    } else missed.add(key);
+    return '<li><strong>' + (correct ? 'Correct. ' : 'Correct answer: ' + html(question.choices[0]) + '. ') +
+      '</strong>' + html(question.explanation) + '</li>';
+  });
+  saved.missed = [...missed];
+  updatePlan(concept.id, "check", { right, total: concept.questions.length });
+  form.querySelector("#check-feedback").innerHTML = '<div class="feedback"><strong>' + right + ' of ' +
+    concept.questions.length + ' correct</strong><ol class="refs">' + feedback.join("") + '</ol></div>';
+}
+function lessonPage(lesson) {
+  if (!lesson) return notFound();
+  const category = categories[lesson.category - 1];
+  return '<div class="narrow"><a class="breadcrumb" href="#study/' + lesson.category + '">' + html(category.short) +
+    '</a><article class="lesson"><span class="kicker">ETS ' + html(lesson.codes) + '</span><h1>' + html(lesson.title) +
+    '</h1><section class="subsection"><h2>What to know</h2>' + lesson.reading.map(p => '<p>' + html(p) + '</p>').join("") +
+    '</section><aside><h2>Apply it in PE</h2><p>' + html(lesson.scenario) + '</p></aside>' +
+    (lesson.videos.length ? '<section class="subsection"><h2>Watch and apply</h2>' + lesson.videos.map(videoEntry).join("") + '</section>' : '') +
+    '<section class="subsection"><h2>Read further</h2><ul class="refs">' +
+    lesson.sources.map(key => '<li>' + link(sources[key][1], sources[key][0]) + '</li>').join("") + '</ul></section>' +
+    '<section class="subsection"><h2>Workbook concept pages</h2><ul class="refs">' +
+    concepts.filter(concept => concept.related.includes(lesson.id)).map(concept => '<li><a href="#' +
+      topicRoute(concept) + '">' + html(concept.codes + ' · ' + concept.title) + '</a></li>').join("") + '</ul></section>' +
+    '<div class="actions">' + startButton("Practice this lesson", "lesson:" + lesson.id, true) +
+    '<button class="button" type="button" data-complete="' + lesson.id + '" aria-pressed="' + Boolean(saved.plan[lesson.id]?.done) +
+    '">' + (saved.plan[lesson.id]?.done ? "Lesson complete" : "Mark complete") + '</button></div></article></div>';
+}
+function practiceCard(title, description, mode, disabled = false) {
+  return '<section class="card practice-card"><h2>' + html(title) + '</h2><p>' + html(description) +
+    '</p><div class="actions">' + (disabled ? '<span class="meta">Available after you miss a question.</span>' :
+      startButton("Start " + title.toLowerCase(), mode, mode === "diagnostic")) + '</div></section>';
+}
+function practice() {
+  return intro("Practice", "Use original selected-response questions to test both recall and classroom decisions. The full-length exam uses a separate question pool. Scores are raw practice results, not ETS scaled scores.") +
+    '<div class="grid">' +
+    practiceCard("Diagnostic", "20 questions across all four categories. Use the results to identify where to begin.", "diagnostic") +
+    practiceCard("Full-length exam", "120 reserved questions in 120 minutes, matched to the four ETS category weights. Review answers at the end.", "full") +
+    practiceCard("Timed practice", "40 questions in 40 minutes. Check answers and explanations at the end.", "timed") +
+    practiceCard("Mixed review", "16 questions with feedback after each response.", "mixed") +
+    practiceCard("Missed questions", saved.missed.length + " questions in your review queue. Correct answers clear questions from the queue.", "missed", !saved.missed.length) +
+    '</div><section class="subsection"><h2>Practice by category</h2><div class="actions">' +
+    categories.map(category => startButton(category.short, "category:" + category.id)).join("") + '</div></section>';
+}
+function plan() {
+  const last = saved.attempts.at(-1);
+  const report = last ? ' Most recent result: ' + last.right + ' of ' + last.total + ' correct.' : '';
+  return intro("My Study Plan", "Rate your confidence, schedule a study date, and mark each lesson complete.") +
+    '<div class="panel plan-summary"><strong>' + completedCount() + ' of ' + concepts.length + ' concepts complete.</strong>' +
+    '<p>' + html(report.trim() || "Take the diagnostic to choose your first review topics.") + '</p>' +
+    '<p class="meta">' + (storageEnabled ? 'Progress is stored in this browser.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p></div>' +
+    categories.map(category => '<section class="panel group"><h2>' + html(category.short) + '</h2>' +
+      concepts.filter(lesson => lesson.category === category.id).map(lesson => {
+        const record = saved.plan[lesson.id] || {};
+        return '<div class="plan-row"><a href="#' + topicRoute(lesson) + '">' + html(lesson.title) +
+          '</a><label>Confidence<select data-lesson="' + lesson.id + '" data-field="confidence"><option value="">Unrated</option>' +
+          [1, 2, 3, 4, 5].map(n => '<option value="' + n + '"' + (String(n) === record.confidence ? ' selected' : '') +
+            '>' + n + (n === 1 ? ' · Begin here' : n === 5 ? ' · Ready' : '') + '</option>').join("") +
+          '</select></label><label>Study date<input type="date" data-lesson="' + lesson.id + '" data-field="date" value="' +
+          html(record.date || "") + '"></label><label class="check"><input type="checkbox" data-lesson="' + lesson.id +
+          '" data-field="done"' + (record.done ? ' checked' : '') + '> Complete</label></div>';
+      }).join("") + '</section>').join("");
+}
+function sourcesPage() {
+  return '<div class="narrow">' + intro("Sources and exam information", "ETS sets the exam blueprint. The teaching explanations and practice items here were written for this study guide.") +
+    '<section class="panel"><h2>Official exam information</h2><ul class="refs"><li>' +
+    link(sources.ets[1], sources.ets[0]) + '</li><li>' +
+    link("https://praxis.ets.org/test/physical-education-content-knowledge-5091.html", "ETS test page and practice forms") +
+    '</li></ul></section><section class="panel subsection"><h2>Instruction and content references</h2><ul class="refs">' +
+    Object.entries(sources).filter(([key]) => key !== "ets").map(([, entry]) => '<li>' + link(entry[1], entry[0]) + '</li>').join("") +
+    '</ul></section></div>';
+}
+function notFound() {
+  return intro("Page unavailable", "Choose a lesson from the study guide.") + button("Browse lessons", "study", true);
+}
+const sessionModes = {
+  diagnostic: { title: "Diagnostic", quotas: [6, 5, 5, 4], deferred: true },
+  timed: { title: "Timed practice", quotas: [12, 10, 10, 8], minutes: 40, deferred: true },
+  mixed: { title: "Mixed review", quotas: [5, 4, 4, 3] },
+};
+function begin(mode) {
+  let chosen;
+  let settings = sessionModes[mode];
+  if (mode === "full") {
+    settings = { title: "Full-length exam", minutes: 120, deferred: true, full: true };
+    chosen = shuffled(mock);
+  } else if (settings) {
+    chosen = shuffled(settings.quotas.flatMap((count, index) =>
+      shuffled(bank.filter(q => q.category === index + 1)).slice(0, count)));
+  } else if (mode === "missed") {
+    settings = { title: "Missed questions" };
+    chosen = shuffled([...bank, ...mock].filter(question => saved.missed.includes(question.key)));
+  } else {
+    const [type, key] = mode.split(":");
+    const lesson = type === "lesson" ? lessons.find(item => item.id === key) : null;
+    const category = type === "category" ? categories.find(item => item.id === Number(key)) : null;
+    if (!lesson && !category) return;
+    settings = { title: lesson?.title || category.short };
+    chosen = shuffled(bank.filter(question => lesson ? question.lesson === key : question.category === category.id));
+  }
+  if (!chosen.length) return;
+  quiz = {
+    ...settings, questions: chosen.map(q => ({ ...q, options: shuffled(q.choices) })),
+    index: 0, answers: [], selected: null, flags: {},
+    deadline: settings.minutes ? Date.now() + settings.minutes * 60_000 : null,
+  };
+  results = null;
+  saveSession();
+  if (location.hash === "#quiz") render();
+  else location.hash = "quiz";
+}
+function quizPage() {
+  if (!quiz) return intro("Practice session", "Choose a practice set to begin or resume from the practice page.") + button("Choose practice", "practice", true);
+  const item = quiz.questions[quiz.index];
+  const response = quiz.answers[quiz.index];
+  const reviewed = !quiz.full && typeof response === "string";
+  const answered = quiz.answers.filter(value => typeof value === "string").length;
+  const correct = item.choices[0];
+  const showFeedback = reviewed && !quiz.deferred;
+  return '<div class="narrow"><section class="lesson"><div class="quizbar"><span>' + html(quiz.title) +
+    '</span><span>Question ' + (quiz.index + 1) + ' of ' + quiz.questions.length +
+    '</span>' + (quiz.deadline ? '<span id="clock" aria-label="Time remaining"></span>' : '') + '</div>' +
+    '<progress max="' + quiz.questions.length + '" value="' + answered + '" aria-label="Questions answered"></progress>' +
+    '<form id="answer-form"><fieldset style="border:0;padding:0;margin:0;min-width:0"><legend class="question">' + html(item.prompt) + '</legend>' +
+    item.options.map((option, index) => {
+      const status = showFeedback && option === correct ? " correct" : showFeedback && option === response ? " missed" : "";
+      return '<label class="choice' + status + '"><input type="radio" name="choice" value="' + index +
+        '"' + ((quiz.full ? response === option : reviewed ? response === option : quiz.selected === index) ? ' checked' : '') +
+        (reviewed ? ' disabled' : quiz.full ? '' : ' required') + '><span>' + html(option) + '</span></label>';
+    }).join("") + '</fieldset>' +
+    (showFeedback ? '<p class="feedback" role="status"><strong>' + (response === correct ? 'Correct. ' : 'Correct answer: ' +
+      html(correct) + '. ') + '</strong>' + html(item.explanation) + '</p>' : '') +
+    (quiz.full ? '<div class="actions"><button type="button" class="button" data-jump="' +
+      (quiz.index - 1) + '"' + (quiz.index === 0 ? ' disabled' : '') + '>Previous</button>' +
+      '<button type="button" class="button" data-flag aria-pressed="' + Boolean(quiz.flags[quiz.index]) + '">' +
+      (quiz.flags[quiz.index] ? 'Flagged for review' : 'Flag for review') + '</button>' +
+      (quiz.index < quiz.questions.length - 1 ? '<button class="button primary" type="button" data-jump="' +
+        (quiz.index + 1) + '">Next question</button>' : '') +
+      '<button type="button" class="button" data-finish>Finish exam</button></div>' + reviewNav(answered) :
+    '<div class="actions">' + (reviewed ? '<button type="button" class="button primary" data-next>' +
+      (quiz.index + 1 === quiz.questions.length ? 'See results' : 'Next question') + '</button>' :
+      '<button class="button primary" type="submit">' + (quiz.deferred ? (quiz.index + 1 === quiz.questions.length ? 'Finish practice' : 'Next question') : 'Check answer') +
+      '</button>') + '</div>') + '</form></section></div>';
+}
+function reviewNav(answered) {
+  return '<details class="subsection"><summary>' + answered + ' of ' + quiz.questions.length +
+    ' answered · ' + Object.values(quiz.flags).filter(Boolean).length + ' flagged</summary>' +
+    '<div class="question-nav">' + quiz.questions.map((_, index) => '<button type="button" class="button" data-jump="' +
+      index + '" aria-label="Question ' + (index + 1) + (quiz.flags[index] ? ', flagged' : '') +
+      (quiz.answers[index] ? ', answered' : ', unanswered') + '"' + (quiz.index === index ? ' aria-current="step"' : '') +
+      '>' + (index + 1) + (quiz.flags[index] ? ' ⚑' : '') + '</button>').join("") + '</div></details>';
+}
+function jump(index) {
+  if (!quiz || index < 0 || index >= quiz.questions.length) return;
+  quiz.index = index;
+  saveSession();
+  render();
+  main.focus();
+}
+function advance() {
+  if (quiz.index + 1 >= quiz.questions.length) {
+    finish();
+    return;
+  }
+  quiz.index++;
+  quiz.selected = null;
+  saveSession();
+  render();
+  main.focus();
+}
+function finish() {
+  const scored = quiz.questions.map((item, index) => ({
+    ...item, response: quiz.answers[index], correct: quiz.answers[index] === item.choices[0],
+  }));
+  const missed = new Set(saved.missed);
+  scored.forEach(item => {
+    if (item.correct) missed.delete(item.key);
+    else if (!quiz.full || item.response !== undefined && item.response !== null) missed.add(item.key);
+  });
+  saved.missed = [...missed];
+  results = {
+    title: quiz.title,
+    items: scored,
+    right: scored.filter(item => item.correct).length,
+    total: scored.length,
+    timedOut: quiz.deadline !== null && Date.now() >= quiz.deadline && quiz.answers.filter(value => typeof value === "string").length < scored.length,
+  };
+  saved.attempts = [...saved.attempts, { right: results.right, total: results.total }].slice(-25);
+  persist();
+  quiz = null;
+  saveSession();
+  location.hash = "results";
+}
+function resultPage() {
+  if (!results) return notFound();
+  const sections = categories.map(category => {
+    const subset = results.items.filter(item => item.category === category.id);
+    if (!subset.length) return "";
+    return '<li>' + html(category.short) + ': ' + subset.filter(item => item.correct).length + ' of ' + subset.length +
+      ' correct · <a href="#study/' + category.id + '">Review lessons</a></li>';
+  }).join("");
+  return '<div class="narrow">' + intro(results.title + " results", (results.timedOut ? "Time expired. " : "") + results.right +
+    " of " + results.total + " correct. Review the explanations and revisit any topics you missed.") +
+    '<section class="panel"><h2>Results by category</h2><ul class="refs">' + sections +
+    '</ul><div class="actions">' + button("Open my study plan", "plan", true) + button("More practice", "practice") + '</div></section>' +
+    '<section class="panel subsection"><h2>Question review</h2><ol class="quiz-results">' +
+    results.items.map(item => '<li><h3>' + html(item.prompt) + '</h3><p><strong>' + (item.correct ? 'Correct' : 'Review needed') +
+      '</strong> · Your answer: ' + html(item.response || 'Unanswered') + '</p><p><strong>Correct answer: ' +
+      html(item.choices[0]) + '.</strong> ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
+      '">Study ' + html(topicById.get(item.lesson).title) + '</a></li>').join("") + '</ol></section></div>';
+}
+function tick() {
+  if (!quiz?.deadline) return;
+  const seconds = Math.max(0, Math.ceil((quiz.deadline - Date.now()) / 1000));
+  const element = document.querySelector("#clock");
+  if (element) element.textContent = Math.floor(seconds / 60) + ":" + String(seconds % 60).padStart(2, "0") + " remaining";
+  if (!seconds) finish();
+}
+function render() {
+  clearInterval(clock);
+  const route = location.hash.slice(1) || "home";
+  const [page, id] = route.split("/");
+  const navPage = ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results"].includes(page) ? "practice" : page;
+  document.querySelectorAll("[data-nav]").forEach(a => {
+    if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
+  const pages = { home, study, practice, plan, sources: sourcesPage, quiz: quizPage, results: resultPage };
+  main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
+    page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
+    Object.hasOwn(pages, page) ? pages[page]() : notFound();
+  if (page === "practice" && quiz) {
+    main.insertAdjacentHTML("afterbegin", '<p class="panel">A practice session is in progress. ' + button("Resume practice", "quiz") + '</p>');
+  }
+  if (page === "quiz" && quiz?.deadline) {
+    tick();
+    if (quiz) clock = setInterval(tick, 1000);
+  }
+}
+function updatePlan(id, field, value) {
+  saved.plan[id] = { ...saved.plan[id], [field]: value };
+  persist();
+}
+main.addEventListener("input", event => {
+  if (event.target.id === "lesson-search") {
+    search = event.target.value;
+    document.querySelector("#topic-results").innerHTML = topicRows();
+  }
+});
+main.addEventListener("change", event => {
+  const item = event.target;
+  if (item.id === "category-filter") {
+    selectedCategory = Number(item.value);
+    history.replaceState(null, "", selectedCategory ? "#study/" + selectedCategory : "#study");
+    document.querySelector("#topic-results").innerHTML = topicRows();
+  }
+  if (item.dataset.field) updatePlan(item.dataset.lesson, item.dataset.field, item.type === "checkbox" ? item.checked : item.value);
+  if (item.name === "choice" && quiz) {
+    quiz.selected = Number(item.value);
+    if (quiz.full) {
+      quiz.answers[quiz.index] = quiz.questions[quiz.index].options[quiz.selected];
+      saveSession();
+      const progress = main.querySelector("progress");
+      if (progress) progress.value = quiz.answers.filter(value => typeof value === "string").length;
+    }
+  }
+});
+main.addEventListener("click", event => {
+  const trigger = event.target.closest("button");
+  if (!trigger) return;
+  if (trigger.dataset.start) begin(trigger.dataset.start);
+  if (trigger.hasAttribute("data-next") && quiz) advance();
+  if (trigger.hasAttribute("data-jump")) jump(Number(trigger.dataset.jump));
+  if (trigger.hasAttribute("data-flag") && quiz) {
+    quiz.flags[quiz.index] = !quiz.flags[quiz.index];
+    saveSession();
+    render();
+    main.querySelector("[data-flag]")?.focus();
+  }
+  if (trigger.hasAttribute("data-finish") && quiz) {
+    const remaining = quiz.questions.length - quiz.answers.filter(value => typeof value === "string").length;
+    if (!remaining || window.confirm("Finish the exam with " + remaining + " unanswered questions?")) finish();
+  }
+  if (trigger.dataset.complete) {
+    const id = trigger.dataset.complete;
+    const done = !saved.plan[id]?.done;
+    updatePlan(id, "done", done);
+    trigger.textContent = done ? "Lesson complete" : "Mark complete";
+    trigger.setAttribute("aria-pressed", String(done));
+  }
+});
+main.addEventListener("submit", event => {
+  if (event.target.id === "concept-check") {
+    event.preventDefault();
+    scoreConcept(event.target);
+    return;
+  }
+  if (event.target.id !== "answer-form" || !quiz) return;
+  event.preventDefault();
+  if (quiz.full) return;
+  const value = quiz.selected;
+  if (!Number.isInteger(value)) return;
+  quiz.answers[quiz.index] = quiz.questions[quiz.index].options[value];
+  saveSession();
+  if (quiz.deferred) advance();
+  else {
+    render();
+    document.querySelector("[data-next]")?.focus();
+  }
+});
+main.addEventListener("toggle", event => {
+  const details = event.target;
+  if (!details.open || !details.dataset.video) return;
+  const holder = details.querySelector(".video-player");
+  if (holder.firstChild) return;
+  const [title, , id] = videos[details.dataset.video];
+  const iframe = document.createElement("iframe");
+  iframe.title = title;
+  iframe.src = "https://www.youtube-nocookie.com/embed/" + id;
+  iframe.allowFullscreen = true;
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  holder.append(iframe);
+}, true);
+document.querySelector(".skip").addEventListener("click", event => {
+  event.preventDefault();
+  main.focus();
+});
+window.addEventListener("hashchange", () => {
+  render();
+  window.scrollTo(0, 0);
+  main.focus({ preventScroll: true });
+});
+render();
