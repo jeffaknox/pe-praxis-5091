@@ -1,6 +1,6 @@
 "use strict";
 
-const { concepts, lessons, sources, videos, mock, statistics, anatomyPractice } = window.PraxisCurriculum;
+const { concepts, lessons, sources, videos, mock, assessmentSections, statistics, anatomyPractice } = window.PraxisCurriculum;
 const categories = [
   { id: 1, roman: "I", title: "Content Knowledge and Student Growth and Development", short: "Content & development", weight: 30, count: 36 },
   { id: 2, roman: "II", title: "Management, Motivation, and Communication", short: "Management & motivation", weight: 25, count: 30 },
@@ -31,13 +31,14 @@ try {
 
 const main = document.querySelector("main");
 let quiz;
-let results;
+let results = saved.lastAssessmentResult;
 const sessionKey = storageKey + "-session";
-try { quiz = JSON.parse(sessionStorage.getItem(sessionKey)); } catch {}
+try { quiz = JSON.parse(localStorage.getItem(sessionKey) || sessionStorage.getItem(sessionKey)); } catch {}
 function saveSession() {
   try {
-    if (quiz) sessionStorage.setItem(sessionKey, JSON.stringify(quiz));
-    else sessionStorage.removeItem(sessionKey);
+    if (quiz) localStorage.setItem(sessionKey, JSON.stringify(quiz));
+    else localStorage.removeItem(sessionKey);
+    sessionStorage.removeItem(sessionKey);
   } catch {}
 }
 let clock;
@@ -517,7 +518,7 @@ function examPractice() {
 function practice() {
   return intro("Practice", "Use original selected-response questions to test both recall and classroom decisions. The full-length exam uses a separate question pool. Scores are raw practice results, not ETS scaled scores.") +
     '<div class="grid">' +
-    practiceCard("Diagnostic", "20 questions across all four categories. Use the results to identify where to begin.", "diagnostic") +
+    practiceCard("Diagnostic pre-test", "60 questions across 12 study sections. Get answers and your personalized plan after submitting.", "diagnostic") +
     practiceCard("Full-length exam", "120 reserved questions in 120 minutes, matched to the four ETS category weights. Review answers at the end.", "full") +
     practiceCard("Timed practice", "40 questions in 40 minutes. Check answers and explanations at the end.", "timed") +
     practiceCard("Mixed review", "16 questions with feedback after each response.", "mixed") +
@@ -528,32 +529,59 @@ function practice() {
     '</div><section class="subsection"><h2>Practice by category</h2><div class="actions">' +
     categories.map(category => startButton(category.short, "category:" + category.id)).join("") + '</div></section>';
 }
-function diagnosticRecommendations() {
-  const ids = saved.diagnosticReview;
-  if (!ids) return '<section class="panel subsection"><h2>Find your starting topics</h2><p>Finish the diagnostic to get lesson links based on your missed questions.</p>' +
-    startButton("Take the diagnostic", "diagnostic", true) + '</section>';
-  if (!ids.length) return '<section class="panel subsection"><h2>Next after the diagnostic</h2><p>You answered every diagnostic question correctly. Try a timed set to check pacing and uncover other topics to review.</p>' +
-    startButton("Start timed practice", "timed", true) + '</section>';
-  return '<section class="panel subsection"><h2>Lessons to revisit from your diagnostic</h2><ol class="refs">' +
-    ids.map(id => topicById.get(id)).filter(Boolean).map(topic => '<li><a href="#' + topicRoute(topic) + '">' +
-      html(topic.title) + '</a>' + (saved.plan[topic.id]?.done ? ' · Marked complete' : '') + '</li>').join("") +
-    '</ol></section>';
+function assessmentProgress() {
+  const { diagnostic, full } = saved.assessments || {};
+  const latest = !full || (diagnostic?.finishedAt ?? 0) > full.finishedAt ? diagnostic : full;
+  if (!latest) {
+    return '<section class="panel subsection"><h2>Start with the 60-question pre-test</h2>' +
+      '<p>Work without notes. You can flag questions, change answers, and review your choices before submitting. After submission, you’ll get a study plan based on your results across 12 sections.</p>' +
+      startButton("Start diagnostic pre-test", "diagnostic", true) + '</section>';
+  }
+  const revised = latest === full;
+  const ranked = [...latest.sections].filter(section => section.total).sort((a, b) =>
+    a.right / a.total - b.right / b.total || b.total - b.right - (a.total - a.right));
+  const priorities = ranked.filter(section => section.right < section.total);
+  const strengths = ranked.filter(section => section.right / section.total >= 0.8).reverse();
+  const comparison = revised && diagnostic && diagnostic.finishedAt <= full.finishedAt ? diagnostic : null;
+  const stage = revised ? "Your revised plan after the full-length exam" : "Your personalized plan from the pre-test";
+  return '<section class="panel subsection"><h2>' + stage + '</h2>' +
+    '<p><strong>' + latest.right + ' of ' + latest.total + ' correct.</strong> ' +
+    (latest.unanswered ? latest.unanswered + ' unanswered. Review skipped sections and practice pacing. ' : '') +
+    'Section results are based on the questions sampled.</p>' +
+    (strengths.length ? '<p><strong>Current strengths:</strong> ' + html(strengths.map(section => section.title).join(", ")) +
+      '. Revisit them with short mixed practice.</p>' : '') +
+    '<div class="study-table-wrap"><table class="study-table"><caption>Scores by study section</caption><thead><tr><th scope="col">Section</th>' +
+    (comparison ? '<th scope="col">Pre-test</th>' : '') + '<th scope="col">Latest</th><th scope="col">Study focus</th></tr></thead><tbody>' +
+    ranked.map(section => {
+      const baseline = comparison?.sections.find(item => item.id === section.id);
+      const label = section.right / section.total >= 0.8 ? "Maintain" : section.right / section.total >= 0.6 ? "Review" : "Start here";
+      return '<tr><th scope="row">' + html(section.title) + '</th>' +
+        (baseline ? '<td>' + baseline.right + '/' + baseline.total + '</td>' : '') +
+        '<td>' + section.right + '/' + section.total + '</td><td>' + label + '</td></tr>';
+    }).join("") + '</tbody></table></div>' +
+    '<div class="actions">' + (saved.lastAssessmentResult ? button("Review latest assessment answers", "assessment-results") : '') +
+    '</div></section>' +
+    '<section class="panel subsection"><h2>Study in this order</h2>' +
+    (priorities.length ? '<p>Start with the first section. Read each listed topic, write out why you missed or skipped the question, and complete the topic check. Revisit errors in missed-question practice before moving on.</p>' +
+      '<ol class="refs">' + priorities.map(section =>
+      '<li><strong>' + html(section.title) + '</strong><ul>' + section.review.map(id => topicById.get(id)).filter(Boolean).map(topic =>
+        '<li><a href="#' + topicRoute(topic) + '">' + html(topic.title) + '</a>' +
+        (saved.plan[topic.id]?.done ? ' · Marked complete' : '') + '</li>').join("") +
+      '</ul></li>').join("") + '</ol>' :
+      '<p>Every sampled question was correct. Explain your reasoning on any questions you guessed and do a short mixed review before moving on.</p>') +
+    '<div class="actions">' + (saved.missed.length ? startButton("Practice missed questions", "missed") : '') + button("Choose another practice set", "practice") +
+    '</div></section>' +
+    '<section class="panel subsection"><h2>' + (revised ? "Recheck readiness" : "Finish with the full-length exam") + '</h2>' +
+    '<p>' + (revised ? "After you can explain the missed ideas and apply them in practice, take a timed set to check pacing. The full-length exam uses the same question bank on a retake." :
+      "After reviewing your priority sections and completing their checks, take the 120-question, two-hour exam. It uses a separate question bank and generates a revised plan.") + '</p>' +
+    '<div class="actions">' + (revised ? startButton("Start timed practice", "timed", true) : button("Continue to the full-length exam", "exam-practice", true)) +
+    '</div></section>';
 }
-
 function plan() {
-  const last = saved.attempts.at(-1);
-  const report = last ? ' Most recent result: ' + last.right + ' of ' + last.total + ' correct.' : '';
-  return intro("My Study Plan", "Rate your confidence, schedule a study date, and mark each lesson complete.") +
+  return intro("My Study Plan", "Take the pre-test, work through your priorities, and take the full-length exam to get a revised plan.") +
     '<div class="panel plan-summary"><strong>' + completedCount() + ' of ' + concepts.length + ' concepts complete.</strong>' +
-    '<p>' + html(report.trim() || "Take the diagnostic to choose your first review topics.") + '</p>' +
-    '<p class="meta">' + (storageEnabled ? 'Progress is stored in this browser.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p></div>' +
-    diagnosticRecommendations() +
-    '<section class="panel subsection"><h2>Your first study week</h2><ol class="refs">' +
-    '<li><strong>Day 1.</strong> Finish the diagnostic and schedule two priority lessons below.</li>' +
-    '<li><strong>Days 2–3.</strong> Read those lessons, respond to the video prompts, and finish each check. Write down why you missed any item.</li>' +
-    '<li><strong>Days 4–5.</strong> Explain each missed concept from memory before reviewing your notes. Then redo the missed questions.</li>' +
-    '<li><strong>Day 6 or 7.</strong> Try mixed practice. Carry persistent errors into your next week and set a date for timed practice.</li></ol>' +
-    '<div class="actions">' + button("Open practice and missed questions", "practice") + '</div></section>' +
+    '<p class="meta">' + (storageEnabled ? 'Progress and assessment results are saved in this browser on this device.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p></div>' +
+    assessmentProgress() +
     categories.map(category => '<section class="panel group"><h2>' + html(category.short) + '</h2>' +
       concepts.filter(lesson => lesson.category === category.id).map(lesson => {
         const record = saved.plan[lesson.id] || {};
@@ -645,7 +673,6 @@ function notFound() {
   return intro("Page unavailable", "Choose a lesson from the study guide.") + button("Browse lessons", "study", true);
 }
 const sessionModes = {
-  diagnostic: { title: "Diagnostic", quotas: [6, 5, 5, 4], deferred: true },
   timed: { title: "Timed practice", quotas: [12, 10, 10, 8], minutes: 40, deferred: true },
   mixed: { title: "Mixed review", quotas: [5, 4, 4, 3] },
 };
@@ -661,7 +688,27 @@ function freshPracticeQuestions(pool, count, seen) {
 function begin(mode) {
   let chosen;
   let settings = sessionModes[mode];
-  if (mode === "full") {
+  if (quiz) {
+    if (quiz.mode === mode) {
+      location.hash = "quiz";
+      return;
+    }
+    if (!window.confirm("Replace the practice session currently in progress?")) return;
+  }
+  if (mode === "diagnostic") {
+    settings = { title: "Diagnostic pre-test", deferred: true, full: true };
+    chosen = shuffled(assessmentSections.flatMap(section => {
+      const pools = shuffled(section.topics).map(id => shuffled(bank.filter(question => question.lesson === id)));
+      const selected = [];
+      for (let round = 0; selected.length < section.count; round++) {
+        for (const pool of pools) {
+          if (pool[round]) selected.push({ ...pool[round], section: section.id });
+          if (selected.length === section.count) break;
+        }
+      }
+      return selected;
+    }));
+  } else if (mode === "full") {
     settings = { title: "Full-length exam", minutes: 120, deferred: true, full: true };
     chosen = shuffled(mock);
   } else if (settings) {
@@ -730,7 +777,7 @@ function quizPage() {
       (quiz.flags[quiz.index] ? 'Flagged for review' : 'Flag for review') + '</button>' +
       (quiz.index < quiz.questions.length - 1 ? '<button class="button primary" type="button" data-jump="' +
         (quiz.index + 1) + '">Next question</button>' : '') +
-      '<button type="button" class="button" data-finish>Finish exam</button></div>' + reviewNav(answered) :
+      '<button type="button" class="button" data-finish>Submit assessment</button></div>' + reviewNav(answered) :
     '<div class="actions">' + (reviewed ? '<button type="button" class="button primary" data-next>' +
       (quiz.index + 1 === quiz.questions.length ? 'See results' : 'Next question') + '</button>' :
       '<button class="button primary" type="submit">' + (quiz.deferred ? (quiz.index + 1 === quiz.questions.length ? 'Finish practice' : 'Next question') : 'Check answer') +
@@ -769,7 +816,7 @@ function finish() {
   const missed = new Set(saved.missed);
   scored.forEach(item => {
     if (item.correct) missed.delete(item.key);
-    else if (!quiz.full || item.response !== undefined && item.response !== null) missed.add(item.key);
+    else missed.add(item.key);
   });
   saved.missed = [...missed];
   results = {
@@ -779,12 +826,24 @@ function finish() {
     total: scored.length,
     timedOut: quiz.deadline !== null && Date.now() >= quiz.deadline && quiz.answers.filter(value => typeof value === "string").length < scored.length,
   };
-  if (quiz.mode === "diagnostic" || quiz.title === sessionModes.diagnostic.title) {
-    const counts = new Map();
-    for (const item of scored) {
-      if (!item.correct) counts.set(item.lesson, (counts.get(item.lesson) || 0) + 1);
+  if ((quiz.mode === "diagnostic" && scored.length === 60) || quiz.mode === "full") {
+    const sections = assessmentSections.map(section => {
+      const items = scored.filter(item => item.section === section.id ||
+        (!item.section && (section.topics.includes(item.lesson) || mock.find(question => question.key === item.key)?.section === section.id)));
+      const errors = new Map();
+      for (const item of items.filter(item => !item.correct)) {
+        errors.set(item.lesson, (errors.get(item.lesson) || 0) + 1);
+      }
+      return { id: section.id, title: section.title, total: items.length, right: items.filter(item => item.correct).length,
+        review: [...errors].sort((a, b) => b[1] - a[1]).map(([id]) => id) };
+    });
+    if (sections.reduce((total, section) => total + section.total, 0) === scored.length) {
+      saved.assessments = { ...saved.assessments, [quiz.mode]: {
+        finishedAt: Date.now(), right: results.right, total: results.total, sections,
+        unanswered: scored.filter(item => item.response == null).length,
+      } };
     }
-    saved.diagnosticReview = [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a));
+    saved.lastAssessmentResult = results;
   }
   saved.attempts = [...saved.attempts, { right: results.right, total: results.total }].slice(-25);
   persist();
@@ -792,20 +851,20 @@ function finish() {
   saveSession();
   location.hash = "results";
 }
-function resultPage() {
-  if (!results) return notFound();
+function resultPage(report = results || saved.lastAssessmentResult) {
+  if (!report) return notFound();
   const sections = categories.map(category => {
-    const subset = results.items.filter(item => item.category === category.id);
+    const subset = report.items.filter(item => item.category === category.id);
     if (!subset.length) return "";
     return '<li>' + html(category.short) + ': ' + subset.filter(item => item.correct).length + ' of ' + subset.length +
       ' correct · <a href="#study/' + category.id + '">Review lessons</a></li>';
   }).join("");
-  return '<div class="narrow">' + intro(results.title + " results", (results.timedOut ? "Time expired. " : "") + results.right +
-    " of " + results.total + " correct. Review the explanations and revisit any topics you missed.") +
+  return '<div class="narrow">' + intro(report.title + " results", (report.timedOut ? "Time expired. " : "") + report.right +
+    " of " + report.total + " correct. Review the explanations and revisit any topics you missed.") +
     '<section class="panel"><h2>Results by category</h2><ul class="refs">' + sections +
     '</ul><div class="actions">' + button("Open my study plan", "plan", true) + button("More practice", "practice") + '</div></section>' +
     '<section class="panel subsection"><h2>Question review</h2><ol class="quiz-results">' +
-    results.items.map(item => '<li><h3>' + html(item.prompt) + '</h3><p><strong>' + (item.correct ? 'Correct' : 'Review needed') +
+    report.items.map(item => '<li><h3>' + html(item.prompt) + '</h3><p><strong>' + (item.correct ? 'Correct' : 'Review needed') +
       '</strong> · Your answer: ' + html(item.response || 'Unanswered') + '</p><p><strong>Correct answer: ' +
       sentence(item.choices[0]) + '</strong> ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
       '">Study ' + html(topicById.get(item.lesson).title) + '</a></li>').join("") + '</ol></section></div>';
@@ -827,11 +886,11 @@ function render() {
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { home, study, practice, plan, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
+  const pages = { home, study, practice, plan, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
   main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
-  if (["practice", "exam-practice"].includes(page) && quiz) {
+  if (["practice", "exam-practice", "plan"].includes(page) && quiz) {
     main.insertAdjacentHTML("afterbegin", '<p class="panel">A practice session is in progress. ' + button("Resume practice", "quiz") + '</p>');
   }
   if (page === "quiz" && quiz?.deadline) {
@@ -899,7 +958,7 @@ main.addEventListener("click", event => {
   }
   if (trigger.hasAttribute("data-finish") && quiz) {
     const remaining = quiz.questions.length - quiz.answers.filter(value => typeof value === "string").length;
-    if (!remaining || window.confirm("Finish the exam with " + remaining + " unanswered questions?")) finish();
+    if (!remaining || window.confirm("Submit with " + remaining + " unanswered questions?")) finish();
   }
   if (trigger.dataset.complete) {
     const id = trigger.dataset.complete;
