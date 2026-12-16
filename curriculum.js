@@ -4176,6 +4176,7 @@ window.PraxisCurriculum = {
         "soccer-spacing-restarts-and-decisions",
         "swimming-stroke-identification-and-sequencing",
         "tennis-serving-boundaries-and-opening-space",
+        "golf-rules-scoring-and-technique",
         "track-and-field-pacing-relays-and-safe-progressions",
         "volleyball-controlled-contacts-rotation-and-team-play",
         "dance-fitness-and-tumbling-cues"
@@ -6181,6 +6182,148 @@ window.PraxisCurriculum = {
         "concept-3-b-2:1",
         "concept-3-b-5:1"
       ]
+    },
+    {
+      "id": "golf-rules-scoring-and-technique",
+      "category": 1,
+      "title": "Golf: rules, scoring, and technique",
+      "codes": "1.A.7, 3.A.2",
+      "sources": [
+        "usga",
+        "shapeGrid"
+      ],
+      "videos": [],
+      "reading": [
+        "### Basic rules and scoring",
+        "Play each hole from the teeing area to the cup. In ordinary stroke play, count strokes and penalty strokes for each hole, and add the hole scores for the round. The lowest total wins. If you make five strokes and incur a one-stroke penalty, record six. In match play the lower score wins that hole. Tied holes are halved, and the winner takes more holes than the opponent can still win.",
+        "Par is the expected score for a hole for a skilled golfer. A three on a par four is a birdie, a four is par, and a five is a bogey. A six is a double bogey. Play the ball as it lies unless a rule allows or requires another procedure. Under stroke-and-distance relief for a ball lost outside a penalty area or out of bounds, add one penalty stroke and play again from where the previous stroke was made. Penalty areas have separate relief options.",
+        "### Putting and reading the green",
+        "Aim the putter face along the intended start line. Take a stable stance with relaxed hands, and move the shoulders to create a smooth stroke. Match stroke length to the distance and speed of the surface. Start with a flat lane, then try a mild slope. When a putt starts on line but stops short, coach pace before changing aim. When it starts left or right on a flat surface, check face alignment and contact.",
+        "### Chipping and pitching",
+        "A chip typically flies briefly and rolls toward the hole. A pitch is useful when the ball needs more carry before it lands. For a basic chip, use a narrow stance, keep pressure slightly forward, and turn through a short motion with a quiet wrist action. Cue “brush the grass.” Use an intermediate landing target and observe where the ball first lands. For a short pitch, use a lofted club and a smooth, slightly longer motion. Introduce soft equipment and one hitting direction with clearly separated waiting space.",
+        "### Full swing and progressions",
+        "Start from a balanced athletic stance with a neutral grip and the clubface aimed at the target. Turn the shoulders and hips on the backswing, then turn through contact and finish balanced over the lead side. Begin with half swings from a low tee or with a foam ball. If the student repeatedly loses balance, reduce swing length and check the finish before adding speed. Move from a consistent target to choosing a club or shot for a new distance. Allow swings and retrieval in marked areas only on the teacher's signal."
+      ],
+      "questions": [
+        {
+          "prompt": "In stroke play, a student makes four strokes on a par-four hole and incurs one penalty stroke. What should they record?",
+          "choices": [
+            "Five, a bogey",
+            "Four, par",
+            "Five, a birdie",
+            "Three, a birdie"
+          ],
+          "explanation": "The penalty is included in the hole score. Five is one over par.",
+          "key": "golf-rules-scoring-and-technique:1"
+        },
+        {
+          "prompt": "Which shot suits a ball just off the green with a clear runway to the hole?",
+          "choices": [
+            "A chip that lands early and rolls",
+            "A high pitch over an imaginary obstacle",
+            "A full-speed drive",
+            "A long backswing with a putter"
+          ],
+          "explanation": "A chip uses the available green to roll the ball toward the cup. A higher pitch is more useful when there is an obstacle or less landing room.",
+          "key": "golf-rules-scoring-and-technique:2"
+        },
+        {
+          "prompt": "A learner's flat putts start on the intended line and repeatedly stop short. Which cue best fits the evidence?",
+          "choices": [
+            "Use a slightly longer, smooth stroke.",
+            "Aim farther left.",
+            "Open the clubface.",
+            "Move to a more sharply sloped surface."
+          ],
+          "explanation": "The starting direction is already consistent. A small change in stroke length directly targets pace.",
+          "key": "golf-rules-scoring-and-technique:3"
+        },
+        {
+          "prompt": "Two players each score five on a hole in match play. What happens to that hole?",
+          "choices": [
+            "The hole is halved.",
+            "Both add a penalty stroke.",
+            "It goes to the player with the lower round total.",
+            "The hole is replayed automatically."
+          ],
+          "explanation": "Match play compares scores on the individual hole. Equal scores halve the hole.",
+          "key": "golf-rules-scoring-and-technique:4"
+        },
+        {
+          "prompt": "A learner's chip lands at the intended spot but rolls past the cup. What should they try first on the same green?",
+          "choices": [
+            "Choose a closer landing target and keep the same basic motion.",
+            "Swing harder to reach the same target.",
+            "Aim at the cup and ignore rollout.",
+            "Immediately change to a full swing."
+          ],
+          "explanation": "The observed carry is already predictable. Moving the landing target accounts for the roll.",
+          "key": "golf-rules-scoring-and-technique:5"
+        },
+        {
+          "prompt": "Which practice progression best prepares a beginner to control a putt's pace?",
+          "choices": [
+            "Use a flat lane at a fixed distance, then vary the distance, then add a slight slope.",
+            "Start on the steepest slope and score only holed putts.",
+            "Use an identical distance and slope throughout the entire unit.",
+            "Change the slope, ball, and target distance on every early attempt."
+          ],
+          "explanation": "A predictable task isolates pace. Adding distance and slope separately makes changes in performance easier to diagnose.",
+          "key": "golf-rules-scoring-and-technique:6"
+        },
+        {
+          "prompt": "A ball must carry over a small obstacle before reaching a green with little room to roll. Which shot fits?",
+          "choices": [
+            "A higher pitch with a controlled landing target",
+            "A low chip meant to roll most of the way",
+            "A putt across the obstacle",
+            "A low drive aimed at the cup"
+          ],
+          "explanation": "The required carry and limited rollout favor the pitch.",
+          "key": "golf-rules-scoring-and-technique:7"
+        },
+        {
+          "prompt": "What would be the best separate measure of a beginning golfer's putting technique on a flat lane?",
+          "choices": [
+            "Whether the putt starts through a narrow gate aligned with the target.",
+            "The student's final score across all holes.",
+            "How fast the learner finishes the station.",
+            "Whether the learner can define the term birdie."
+          ],
+          "explanation": "The gate provides direct evidence of starting direction, which can guide feedback on aim and contact.",
+          "key": "golf-rules-scoring-and-technique:8"
+        },
+        {
+          "prompt": "Three holes take 4, 5, and 3 strokes, with one additional penalty stroke. What is the stroke-play total?",
+          "choices": [
+            "13",
+            "12",
+            "11",
+            "15"
+          ],
+          "explanation": "Add all three hole stroke counts and the penalty.",
+          "key": "golf-rules-scoring-and-technique:9"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "Set up a three-hole putting course. Have learners report actual strokes, a total score, and one reason for changing aim or stroke length. Score technique separately from the number of putts.",
+      "reviewKeys": [
+        "golf-rules-scoring-and-technique:1",
+        "golf-rules-scoring-and-technique:2",
+        "golf-rules-scoring-and-technique:3",
+        "golf-rules-scoring-and-technique:4",
+        "golf-rules-scoring-and-technique:5",
+        "golf-rules-scoring-and-technique:6",
+        "golf-rules-scoring-and-technique:7",
+        "golf-rules-scoring-and-technique:8",
+        "golf-rules-scoring-and-technique:9",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "sports-rules-and-skill-cues:1"
+      ]
     }
   ],
   "concepts": [
@@ -8118,6 +8261,7 @@ window.PraxisCurriculum = {
         "tennis-serving-boundaries-and-opening-space",
         "track-and-field-pacing-relays-and-safe-progressions",
         "volleyball-controlled-contacts-rotation-and-team-play",
+        "golf-rules-scoring-and-technique",
         "educational-gymnastics-and-rhythmic-movement",
         "teaching-games-for-understanding-and-small-sided-games"
       ],
@@ -8208,6 +8352,7 @@ window.PraxisCurriculum = {
         "striking-and-fielding-games-rules-and-cues",
         "target-games-and-outdoor-events-rules-and-cues",
         "dance-fitness-and-tumbling-cues",
+        "golf-rules-scoring-and-technique",
         "educational-gymnastics-and-rhythmic-movement",
         "teaching-games-for-understanding-and-small-sided-games"
       ],

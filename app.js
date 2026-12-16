@@ -112,10 +112,35 @@ const saTopics = [
   ]],
 ];
 
+const saFocus = [
+  ["Sport rules, scoring, and technique", [
+    "sports-rules-and-skill-cues", "golf-rules-scoring-and-technique",
+    "tennis-serving-boundaries-and-opening-space", "softball-force-plays-tactics-and-skill-cues",
+    "soccer-spacing-restarts-and-decisions", "swimming-stroke-identification-and-sequencing",
+    "track-and-field-pacing-relays-and-safe-progressions", "volleyball-controlled-contacts-rotation-and-team-play",
+  ]],
+  ["Feedback, assessment, and tactics", [
+    "feedback-in-physical-education", "concept-3-a-3", "assessment-in-physical-education",
+    "concept-3-b-4", "concept-3-b-7", "tactical-understanding-in-physical-education",
+  ]],
+  ["Cognitive, psychomotor, and affective learning", [
+    "the-three-learning-domains-in-physical-education", "cognitive-learning-in-physical-education",
+    "psychomotor-learning-in-physical-education", "affective-learning-in-physical-education",
+  ]],
+  ["Professional development and SHAPE America", [
+    "professional-development-for-pe-teachers", "shape-america-national-and-state-pe-standards",
+  ]],
+];
+
 function saPage() {
   return '<div class="narrow"><section class="lesson sa-intro"><span class="sa-mark" aria-hidden="true">SA</span>' +
-    '<div><h1>SA Study Guide</h1><p>Start with the two focus areas below. Each topic links to the full reading, videos, and end-of-page quiz.</p></div></section>' +
-    '<section class="panel subsection sa-feature"><h2>Start here: Assistive technology ranking</h2>' +
+    '<div><h1>SA Study Guide</h1><p>Start with the focus areas below. Open a topic to study examples and practice applying what you know.</p></div></section>' +
+    '<section class="panel subsection sa-feature"><h2>Concurrent feedback</h2>' +
+    '<p>Concurrent feedback is available during the movement. A teacher saying “bend your knees” while a student lowers into a squat gives concurrent feedback. The same cue after the movement ends is terminal feedback. The timing tells you which label to choose.</p>' +
+    '<div class="actions">' + button("Study feedback types and timing", "lesson/feedback-in-physical-education", true) + '</div></section>' +
+    saFocus.map(([heading, ids]) => '<section class="subsection sa-topics"><h2>' + html(heading) +
+      '</h2><div class="grid">' + ids.map(id => topicCard(topicById.get(id))).join("") + '</div></section>').join("") +
+    '<section class="panel subsection sa-feature"><h2>Assistive technology ranking</h2>' +
     '<p>Practice ranking supports from least to most effective. Identify the learning goal and the barrier first, then compare how well each choice supports safe, independent participation.</p>' +
     '<div class="actions">' + button("Try the ranking exercises", "assistive-technology", true) + '</div></section>' +
     '<section class="panel subsection"><h2>Follow a complete PE unit</h2><p>Use a five-lesson passing unit to connect objectives, progressions, feedback, and assessment.</p>' +
