@@ -1,6 +1,6 @@
 "use strict";
 
-const { concepts, lessons, sources, videos, mock, anatomyPractice } = window.PraxisCurriculum;
+const { concepts, lessons, sources, videos, mock, statistics, anatomyPractice } = window.PraxisCurriculum;
 const categories = [
   { id: 1, roman: "I", title: "Content Knowledge and Student Growth and Development", short: "Content & development", weight: 30, count: 36 },
   { id: 2, roman: "II", title: "Management, Motivation, and Communication", short: "Management & motivation", weight: 25, count: 30 },
@@ -79,7 +79,7 @@ function home() {
     '</div></div><div class="hero-image" role="img" aria-label="Physical education teacher demonstrating a skill in a school gym"></div></section>' +
     '<nav class="strip" aria-label="Study shortcuts">' +
     '<a href="#study"><strong>Browse ' + concepts.length + ' concepts</strong><span>Read a lesson and check your understanding</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
-    '<a href="#practice"><strong>Practice with ' + (bank.length + mock.length) + ' questions</strong><span>Choose a diagnostic, drill, or review set</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
+    '<a href="#practice"><strong>Practice with ' + (bank.length + mock.length + statistics.length) + ' questions</strong><span>Choose a diagnostic, drill, or review set</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
     '<a href="#exam-practice"><strong>Full-length practice exam</strong><span>120 questions · 2 hours</span><span class="strip-arrow" aria-hidden="true">→</span></a></nav>' +
     '<section aria-labelledby="categories"><div class="heading"><h2 id="categories">Study by Category</h2>' +
     '<p>Use the exam weights to plan your time, then spend extra time on the topics you miss.</p></div>' +
@@ -475,6 +475,7 @@ function practice() {
     practiceCard("Full-length exam", "120 reserved questions in 120 minutes, matched to the four ETS category weights. Review answers at the end.", "full") +
     practiceCard("Timed practice", "40 questions in 40 minutes. Check answers and explanations at the end.", "timed") +
     practiceCard("Mixed review", "16 questions with feedback after each response.", "mixed") +
+    practiceCard("Statistics and data interpretation", "20 questions on PE performance data, scoring, and comparisons. Draws from " + statistics.length + " practice scenarios.", "statistics") +
     practiceCard("Missed questions", saved.missed.length + " questions in your review queue. Correct answers clear questions from the queue.", "missed", !saved.missed.length) +
     '<section class="card practice-card"><h2>Assistive technology ranking</h2><p>Compare supports from least to most effective for three PE scenarios, then see the rationale for each choice.</p><div class="actions">' +
     button("Try the ranking exercises", "assistive-technology") + '</div></section>' +
@@ -623,9 +624,21 @@ function begin(mode) {
       freshPracticeQuestions(bank.filter(q => q.category === index + 1), count, seen)));
     saved.seenPractice = [...seen];
     persist();
+  } else if (mode === "statistics") {
+    settings = { title: "Statistics and data interpretation" };
+    const seen = new Set(saved.seenPractice);
+    const kinds = new Map();
+    for (const question of statistics) {
+      const kind = question.key.split(":")[1];
+      if (!kinds.has(kind)) kinds.set(kind, []);
+      kinds.get(kind).push(question);
+    }
+    chosen = shuffled([...kinds.values()].flatMap(pool => freshPracticeQuestions(pool, 2, seen)));
+    saved.seenPractice = [...seen];
+    persist();
   } else if (mode === "missed") {
     settings = { title: "Missed questions" };
-    chosen = shuffled([...bank, ...mock].filter(question => saved.missed.includes(question.key)));
+    chosen = shuffled([...bank, ...mock, ...statistics].filter(question => saved.missed.includes(question.key)));
   } else {
     const [type, key] = mode.split(":");
     const lesson = type === "lesson" ? lessons.find(item => item.id === key) : null;

@@ -15632,6 +15632,3128 @@ window.PraxisCurriculum = {
       "key": "mock:120"
     }
   ],
+  "statistics": [
+    {
+      "key": "stats:mean:0:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.1: A learner records 5, 8, and 11 controlled catches across three equally long rounds in a partner catching drill. What is the mean per round?",
+      "choices": [
+        "8",
+        "5",
+        "11",
+        "24"
+      ],
+      "explanation": "Add the three counts and divide by three: 24 ÷ 3 = 8."
+    },
+    {
+      "key": "stats:median:0:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.1: Five students record 8, 5, 14, 9, 6 controlled catches in a partner catching drill. What is the median?",
+      "choices": [
+        "8",
+        "9",
+        "6",
+        "14"
+      ],
+      "explanation": "Sort the counts to 5, 6, 8, 9, 14. The middle (third) count is 8."
+    },
+    {
+      "key": "stats:range:0:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.1: Counts of controlled catches in a partner catching drill are 8, 14, 5, and 9. What is the range?",
+      "choices": [
+        "9",
+        "14",
+        "6",
+        "15"
+      ],
+      "explanation": "Subtract the smallest count, 5, from the largest, 14."
+    },
+    {
+      "key": "stats:accuracy:0:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.1: A student makes 7 controlled catches in 20 comparable opportunities in a partner catching drill. What percentage of opportunities was successful?",
+      "choices": [
+        "35%",
+        "7%",
+        "65%",
+        "40%"
+      ],
+      "explanation": "Divide 7 by 20 and multiply by 100 to get 35%."
+    },
+    {
+      "key": "stats:points:0:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 1.1: Success on controlled catches in a partner catching drill rises from 30% to 40%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "30",
+        "40",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 40 − 30 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:0:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 1.1: A learner makes 6 controlled catches in 3 minutes in a partner catching drill. What is the average number of successes per minute?",
+      "choices": [
+        "2",
+        "4",
+        "6",
+        "3"
+      ],
+      "explanation": "Divide 6 successes by 3 minutes: 2 successes per minute."
+    },
+    {
+      "key": "stats:compare:0:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.1: In the same task in a partner catching drill, Pat records 8 of 20 controlled catches and Lee records 9 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 8/20 = 40%. Lee: 9/25 = 36%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:0:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.1: The teacher sees 6 successful and 3 unsuccessful attempts in a partner catching drill. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "6/9",
+        "6/11",
+        "8/11",
+        "3/9"
+      ],
+      "explanation": "Use the 9 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:0:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 1.1: A class has 8 of 20 learners meet the criterion for controlled catches in a partner catching drill. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "8 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:0:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.1: A student’s counts improve from 4 to 6 controlled catches in a partner catching drill, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:0:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.2: A learner records 7, 10, and 13 controlled catches across three equally long rounds in a partner catching drill. What is the mean per round?",
+      "choices": [
+        "10",
+        "7",
+        "13",
+        "30"
+      ],
+      "explanation": "Add the three counts and divide by three: 30 ÷ 3 = 10."
+    },
+    {
+      "key": "stats:median:0:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.2: Five students record 10, 7, 16, 11, 8 controlled catches in a partner catching drill. What is the median?",
+      "choices": [
+        "10",
+        "11",
+        "8",
+        "16"
+      ],
+      "explanation": "Sort the counts to 7, 8, 10, 11, 16. The middle (third) count is 10."
+    },
+    {
+      "key": "stats:range:0:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.2: Counts of controlled catches in a partner catching drill are 10, 17, 7, and 11. What is the range?",
+      "choices": [
+        "10",
+        "17",
+        "7",
+        "18"
+      ],
+      "explanation": "Subtract the smallest count, 7, from the largest, 17."
+    },
+    {
+      "key": "stats:accuracy:0:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.2: A student makes 8 controlled catches in 20 comparable opportunities in a partner catching drill. What percentage of opportunities was successful?",
+      "choices": [
+        "40%",
+        "8%",
+        "60%",
+        "45%"
+      ],
+      "explanation": "Divide 8 by 20 and multiply by 100 to get 40%."
+    },
+    {
+      "key": "stats:points:0:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 1.2: Success on controlled catches in a partner catching drill rises from 30% to 45%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "30",
+        "45",
+        "17"
+      ],
+      "explanation": "Subtract the two percentages: 45 − 30 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:0:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 1.2: A learner makes 9 controlled catches in 3 minutes in a partner catching drill. What is the average number of successes per minute?",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "4"
+      ],
+      "explanation": "Divide 9 successes by 3 minutes: 3 successes per minute."
+    },
+    {
+      "key": "stats:compare:0:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.2: In the same task in a partner catching drill, Pat records 9 of 20 controlled catches and Lee records 10 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 9/20 = 45%. Lee: 10/25 = 40%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:0:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.2: The teacher sees 6 successful and 4 unsuccessful attempts in a partner catching drill. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "6/10",
+        "6/13",
+        "9/13",
+        "4/10"
+      ],
+      "explanation": "Use the 10 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:0:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 1.2: A class has 8 of 20 learners meet the criterion for controlled catches in a partner catching drill. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "8 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:0:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.2: A student’s counts improve from 4 to 7 controlled catches in a partner catching drill, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:0:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.3: A learner records 9, 12, and 15 controlled catches across three equally long rounds in a partner catching drill. What is the mean per round?",
+      "choices": [
+        "12",
+        "9",
+        "15",
+        "36"
+      ],
+      "explanation": "Add the three counts and divide by three: 36 ÷ 3 = 12."
+    },
+    {
+      "key": "stats:median:0:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.3: Five students record 12, 9, 18, 13, 10 controlled catches in a partner catching drill. What is the median?",
+      "choices": [
+        "12",
+        "13",
+        "10",
+        "18"
+      ],
+      "explanation": "Sort the counts to 9, 10, 12, 13, 18. The middle (third) count is 12."
+    },
+    {
+      "key": "stats:range:0:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.3: Counts of controlled catches in a partner catching drill are 12, 20, 9, and 13. What is the range?",
+      "choices": [
+        "11",
+        "20",
+        "8",
+        "21"
+      ],
+      "explanation": "Subtract the smallest count, 9, from the largest, 20."
+    },
+    {
+      "key": "stats:accuracy:0:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.3: A student makes 9 controlled catches in 20 comparable opportunities in a partner catching drill. What percentage of opportunities was successful?",
+      "choices": [
+        "45%",
+        "9%",
+        "55%",
+        "50%"
+      ],
+      "explanation": "Divide 9 by 20 and multiply by 100 to get 45%."
+    },
+    {
+      "key": "stats:points:0:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 1.3: Success on controlled catches in a partner catching drill rises from 30% to 50%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "30",
+        "50",
+        "40"
+      ],
+      "explanation": "Subtract the two percentages: 50 − 30 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:0:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 1.3: A learner makes 12 controlled catches in 3 minutes in a partner catching drill. What is the average number of successes per minute?",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "5"
+      ],
+      "explanation": "Divide 12 successes by 3 minutes: 4 successes per minute."
+    },
+    {
+      "key": "stats:compare:0:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.3: In the same task in a partner catching drill, Pat records 10 of 20 controlled catches and Lee records 11 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 10/20 = 50%. Lee: 11/25 = 44%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:0:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 1.3: The teacher sees 6 successful and 5 unsuccessful attempts in a partner catching drill. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "6/11",
+        "6/15",
+        "10/15",
+        "5/11"
+      ],
+      "explanation": "Use the 11 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:0:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 1.3: A class has 8 of 20 learners meet the criterion for controlled catches in a partner catching drill. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "8 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:0:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 1.3: A student’s counts improve from 4 to 8 controlled catches in a partner catching drill, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:1:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.1: A learner records 6, 9, and 12 accurate passes across three equally long rounds during a short passing station. What is the mean per round?",
+      "choices": [
+        "9",
+        "6",
+        "12",
+        "27"
+      ],
+      "explanation": "Add the three counts and divide by three: 27 ÷ 3 = 9."
+    },
+    {
+      "key": "stats:median:1:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.1: Five students record 9, 6, 15, 10, 7 accurate passes during a short passing station. What is the median?",
+      "choices": [
+        "9",
+        "10",
+        "7",
+        "15"
+      ],
+      "explanation": "Sort the counts to 6, 7, 9, 10, 15. The middle (third) count is 9."
+    },
+    {
+      "key": "stats:range:1:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.1: Counts of accurate passes during a short passing station are 9, 15, 6, and 10. What is the range?",
+      "choices": [
+        "9",
+        "15",
+        "6",
+        "16"
+      ],
+      "explanation": "Subtract the smallest count, 6, from the largest, 15."
+    },
+    {
+      "key": "stats:accuracy:1:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.1: A student makes 8 accurate passes in 20 comparable opportunities during a short passing station. What percentage of opportunities was successful?",
+      "choices": [
+        "40%",
+        "8%",
+        "60%",
+        "45%"
+      ],
+      "explanation": "Divide 8 by 20 and multiply by 100 to get 40%."
+    },
+    {
+      "key": "stats:points:1:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 2.1: Success on accurate passes during a short passing station rises from 35% to 45%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "35",
+        "45",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 45 − 35 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:1:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 2.1: A learner makes 9 accurate passes in 3 minutes during a short passing station. What is the average number of successes per minute?",
+      "choices": [
+        "3",
+        "6",
+        "9",
+        "4"
+      ],
+      "explanation": "Divide 9 successes by 3 minutes: 3 successes per minute."
+    },
+    {
+      "key": "stats:compare:1:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.1: In the same task during a short passing station, Pat records 9 of 20 accurate passes and Lee records 10 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 9/20 = 45%. Lee: 10/25 = 40%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:1:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.1: The teacher sees 7 successful and 3 unsuccessful attempts during a short passing station. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "7/10",
+        "7/12",
+        "9/12",
+        "3/10"
+      ],
+      "explanation": "Use the 10 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:1:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 2.1: A class has 9 of 20 learners meet the criterion for accurate passes during a short passing station. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "9 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:1:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.1: A student’s counts improve from 5 to 7 accurate passes during a short passing station, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:1:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.2: A learner records 8, 11, and 14 accurate passes across three equally long rounds during a short passing station. What is the mean per round?",
+      "choices": [
+        "11",
+        "8",
+        "14",
+        "33"
+      ],
+      "explanation": "Add the three counts and divide by three: 33 ÷ 3 = 11."
+    },
+    {
+      "key": "stats:median:1:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.2: Five students record 11, 8, 17, 12, 9 accurate passes during a short passing station. What is the median?",
+      "choices": [
+        "11",
+        "12",
+        "9",
+        "17"
+      ],
+      "explanation": "Sort the counts to 8, 9, 11, 12, 17. The middle (third) count is 11."
+    },
+    {
+      "key": "stats:range:1:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.2: Counts of accurate passes during a short passing station are 11, 18, 8, and 12. What is the range?",
+      "choices": [
+        "10",
+        "18",
+        "7",
+        "19"
+      ],
+      "explanation": "Subtract the smallest count, 8, from the largest, 18."
+    },
+    {
+      "key": "stats:accuracy:1:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.2: A student makes 9 accurate passes in 20 comparable opportunities during a short passing station. What percentage of opportunities was successful?",
+      "choices": [
+        "45%",
+        "9%",
+        "55%",
+        "50%"
+      ],
+      "explanation": "Divide 9 by 20 and multiply by 100 to get 45%."
+    },
+    {
+      "key": "stats:points:1:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 2.2: Success on accurate passes during a short passing station rises from 35% to 50%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "35",
+        "50",
+        "30"
+      ],
+      "explanation": "Subtract the two percentages: 50 − 35 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:1:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 2.2: A learner makes 12 accurate passes in 3 minutes during a short passing station. What is the average number of successes per minute?",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "5"
+      ],
+      "explanation": "Divide 12 successes by 3 minutes: 4 successes per minute."
+    },
+    {
+      "key": "stats:compare:1:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.2: In the same task during a short passing station, Pat records 10 of 20 accurate passes and Lee records 11 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 10/20 = 50%. Lee: 11/25 = 44%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:1:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.2: The teacher sees 7 successful and 4 unsuccessful attempts during a short passing station. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "7/11",
+        "7/14",
+        "10/14",
+        "4/11"
+      ],
+      "explanation": "Use the 11 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:1:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 2.2: A class has 9 of 20 learners meet the criterion for accurate passes during a short passing station. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "9 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:1:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.2: A student’s counts improve from 5 to 8 accurate passes during a short passing station, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:1:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.3: A learner records 10, 13, and 16 accurate passes across three equally long rounds during a short passing station. What is the mean per round?",
+      "choices": [
+        "13",
+        "10",
+        "16",
+        "39"
+      ],
+      "explanation": "Add the three counts and divide by three: 39 ÷ 3 = 13."
+    },
+    {
+      "key": "stats:median:1:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.3: Five students record 13, 10, 19, 14, 11 accurate passes during a short passing station. What is the median?",
+      "choices": [
+        "13",
+        "14",
+        "11",
+        "19"
+      ],
+      "explanation": "Sort the counts to 10, 11, 13, 14, 19. The middle (third) count is 13."
+    },
+    {
+      "key": "stats:range:1:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.3: Counts of accurate passes during a short passing station are 13, 21, 10, and 14. What is the range?",
+      "choices": [
+        "11",
+        "21",
+        "8",
+        "22"
+      ],
+      "explanation": "Subtract the smallest count, 10, from the largest, 21."
+    },
+    {
+      "key": "stats:accuracy:1:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.3: A student makes 10 accurate passes in 20 comparable opportunities during a short passing station. What percentage of opportunities was successful?",
+      "choices": [
+        "50%",
+        "10%",
+        "60%",
+        "40%"
+      ],
+      "explanation": "Divide 10 by 20 and multiply by 100 to get 50%."
+    },
+    {
+      "key": "stats:points:1:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 2.3: Success on accurate passes during a short passing station rises from 35% to 55%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "35",
+        "55",
+        "40"
+      ],
+      "explanation": "Subtract the two percentages: 55 − 35 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:1:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 2.3: A learner makes 15 accurate passes in 3 minutes during a short passing station. What is the average number of successes per minute?",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "6"
+      ],
+      "explanation": "Divide 15 successes by 3 minutes: 5 successes per minute."
+    },
+    {
+      "key": "stats:compare:1:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.3: In the same task during a short passing station, Pat records 11 of 20 accurate passes and Lee records 12 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 11/20 = 55%. Lee: 12/25 = 48%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:1:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 2.3: The teacher sees 7 successful and 5 unsuccessful attempts during a short passing station. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "7/12",
+        "7/16",
+        "11/16",
+        "5/12"
+      ],
+      "explanation": "Use the 12 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:1:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 2.3: A class has 9 of 20 learners meet the criterion for accurate passes during a short passing station. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "9 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:1:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 2.3: A student’s counts improve from 5 to 9 accurate passes during a short passing station, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:2:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.1: A learner records 7, 10, and 13 balanced landings across three equally long rounds on supported landing tasks. What is the mean per round?",
+      "choices": [
+        "10",
+        "7",
+        "13",
+        "30"
+      ],
+      "explanation": "Add the three counts and divide by three: 30 ÷ 3 = 10."
+    },
+    {
+      "key": "stats:median:2:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.1: Five students record 10, 7, 16, 11, 8 balanced landings on supported landing tasks. What is the median?",
+      "choices": [
+        "10",
+        "11",
+        "8",
+        "16"
+      ],
+      "explanation": "Sort the counts to 7, 8, 10, 11, 16. The middle (third) count is 10."
+    },
+    {
+      "key": "stats:range:2:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.1: Counts of balanced landings on supported landing tasks are 10, 16, 7, and 11. What is the range?",
+      "choices": [
+        "9",
+        "16",
+        "6",
+        "17"
+      ],
+      "explanation": "Subtract the smallest count, 7, from the largest, 16."
+    },
+    {
+      "key": "stats:accuracy:2:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.1: A student makes 9 balanced landings in 20 comparable opportunities on supported landing tasks. What percentage of opportunities was successful?",
+      "choices": [
+        "45%",
+        "9%",
+        "55%",
+        "50%"
+      ],
+      "explanation": "Divide 9 by 20 and multiply by 100 to get 45%."
+    },
+    {
+      "key": "stats:points:2:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 3.1: Success on balanced landings on supported landing tasks rises from 40% to 50%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "40",
+        "50",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 50 − 40 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:2:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 3.1: A learner makes 12 balanced landings in 3 minutes on supported landing tasks. What is the average number of successes per minute?",
+      "choices": [
+        "4",
+        "8",
+        "12",
+        "5"
+      ],
+      "explanation": "Divide 12 successes by 3 minutes: 4 successes per minute."
+    },
+    {
+      "key": "stats:compare:2:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.1: In the same task on supported landing tasks, Pat records 10 of 20 balanced landings and Lee records 11 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 10/20 = 50%. Lee: 11/25 = 44%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:2:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.1: The teacher sees 8 successful and 3 unsuccessful attempts on supported landing tasks. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "8/11",
+        "8/13",
+        "10/13",
+        "3/11"
+      ],
+      "explanation": "Use the 11 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:2:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 3.1: A class has 10 of 20 learners meet the criterion for balanced landings on supported landing tasks. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "10 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:2:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.1: A student’s counts improve from 6 to 8 balanced landings on supported landing tasks, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:2:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.2: A learner records 9, 12, and 15 balanced landings across three equally long rounds on supported landing tasks. What is the mean per round?",
+      "choices": [
+        "12",
+        "9",
+        "15",
+        "36"
+      ],
+      "explanation": "Add the three counts and divide by three: 36 ÷ 3 = 12."
+    },
+    {
+      "key": "stats:median:2:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.2: Five students record 12, 9, 18, 13, 10 balanced landings on supported landing tasks. What is the median?",
+      "choices": [
+        "12",
+        "13",
+        "10",
+        "18"
+      ],
+      "explanation": "Sort the counts to 9, 10, 12, 13, 18. The middle (third) count is 12."
+    },
+    {
+      "key": "stats:range:2:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.2: Counts of balanced landings on supported landing tasks are 12, 19, 9, and 13. What is the range?",
+      "choices": [
+        "10",
+        "19",
+        "7",
+        "20"
+      ],
+      "explanation": "Subtract the smallest count, 9, from the largest, 19."
+    },
+    {
+      "key": "stats:accuracy:2:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.2: A student makes 10 balanced landings in 20 comparable opportunities on supported landing tasks. What percentage of opportunities was successful?",
+      "choices": [
+        "50%",
+        "10%",
+        "60%",
+        "40%"
+      ],
+      "explanation": "Divide 10 by 20 and multiply by 100 to get 50%."
+    },
+    {
+      "key": "stats:points:2:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 3.2: Success on balanced landings on supported landing tasks rises from 40% to 55%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "40",
+        "55",
+        "30"
+      ],
+      "explanation": "Subtract the two percentages: 55 − 40 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:2:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 3.2: A learner makes 15 balanced landings in 3 minutes on supported landing tasks. What is the average number of successes per minute?",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "6"
+      ],
+      "explanation": "Divide 15 successes by 3 minutes: 5 successes per minute."
+    },
+    {
+      "key": "stats:compare:2:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.2: In the same task on supported landing tasks, Pat records 11 of 20 balanced landings and Lee records 12 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 11/20 = 55%. Lee: 12/25 = 48%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:2:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.2: The teacher sees 8 successful and 4 unsuccessful attempts on supported landing tasks. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "8/12",
+        "8/15",
+        "11/15",
+        "4/12"
+      ],
+      "explanation": "Use the 12 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:2:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 3.2: A class has 10 of 20 learners meet the criterion for balanced landings on supported landing tasks. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "10 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:2:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.2: A student’s counts improve from 6 to 9 balanced landings on supported landing tasks, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:2:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.3: A learner records 11, 14, and 17 balanced landings across three equally long rounds on supported landing tasks. What is the mean per round?",
+      "choices": [
+        "14",
+        "11",
+        "17",
+        "42"
+      ],
+      "explanation": "Add the three counts and divide by three: 42 ÷ 3 = 14."
+    },
+    {
+      "key": "stats:median:2:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.3: Five students record 14, 11, 20, 15, 12 balanced landings on supported landing tasks. What is the median?",
+      "choices": [
+        "14",
+        "15",
+        "12",
+        "20"
+      ],
+      "explanation": "Sort the counts to 11, 12, 14, 15, 20. The middle (third) count is 14."
+    },
+    {
+      "key": "stats:range:2:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.3: Counts of balanced landings on supported landing tasks are 14, 22, 11, and 15. What is the range?",
+      "choices": [
+        "11",
+        "22",
+        "8",
+        "23"
+      ],
+      "explanation": "Subtract the smallest count, 11, from the largest, 22."
+    },
+    {
+      "key": "stats:accuracy:2:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.3: A student makes 11 balanced landings in 20 comparable opportunities on supported landing tasks. What percentage of opportunities was successful?",
+      "choices": [
+        "55%",
+        "11%",
+        "45%",
+        "60%"
+      ],
+      "explanation": "Divide 11 by 20 and multiply by 100 to get 55%."
+    },
+    {
+      "key": "stats:points:2:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 3.3: Success on balanced landings on supported landing tasks rises from 40% to 60%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "40",
+        "60",
+        "22"
+      ],
+      "explanation": "Subtract the two percentages: 60 − 40 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:2:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 3.3: A learner makes 18 balanced landings in 3 minutes on supported landing tasks. What is the average number of successes per minute?",
+      "choices": [
+        "6",
+        "12",
+        "18",
+        "7"
+      ],
+      "explanation": "Divide 18 successes by 3 minutes: 6 successes per minute."
+    },
+    {
+      "key": "stats:compare:2:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.3: In the same task on supported landing tasks, Pat records 12 of 20 balanced landings and Lee records 13 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 12/20 = 60%. Lee: 13/25 = 52%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:2:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 3.3: The teacher sees 8 successful and 5 unsuccessful attempts on supported landing tasks. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "8/13",
+        "8/17",
+        "12/17",
+        "5/13"
+      ],
+      "explanation": "Use the 13 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:2:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 3.3: A class has 10 of 20 learners meet the criterion for balanced landings on supported landing tasks. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "10 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:2:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 3.3: A student’s counts improve from 6 to 10 balanced landings on supported landing tasks, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:3:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.1: A learner records 8, 11, and 14 target hits across three equally long rounds during a striking lesson. What is the mean per round?",
+      "choices": [
+        "11",
+        "8",
+        "14",
+        "33"
+      ],
+      "explanation": "Add the three counts and divide by three: 33 ÷ 3 = 11."
+    },
+    {
+      "key": "stats:median:3:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.1: Five students record 11, 8, 17, 12, 9 target hits during a striking lesson. What is the median?",
+      "choices": [
+        "11",
+        "12",
+        "9",
+        "17"
+      ],
+      "explanation": "Sort the counts to 8, 9, 11, 12, 17. The middle (third) count is 11."
+    },
+    {
+      "key": "stats:range:3:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.1: Counts of target hits during a striking lesson are 11, 17, 8, and 12. What is the range?",
+      "choices": [
+        "9",
+        "17",
+        "6",
+        "18"
+      ],
+      "explanation": "Subtract the smallest count, 8, from the largest, 17."
+    },
+    {
+      "key": "stats:accuracy:3:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.1: A student makes 10 target hits in 20 comparable opportunities during a striking lesson. What percentage of opportunities was successful?",
+      "choices": [
+        "50%",
+        "10%",
+        "60%",
+        "40%"
+      ],
+      "explanation": "Divide 10 by 20 and multiply by 100 to get 50%."
+    },
+    {
+      "key": "stats:points:3:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 4.1: Success on target hits during a striking lesson rises from 45% to 55%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "45",
+        "55",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 55 − 45 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:3:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 4.1: A learner makes 15 target hits in 3 minutes during a striking lesson. What is the average number of successes per minute?",
+      "choices": [
+        "5",
+        "10",
+        "15",
+        "6"
+      ],
+      "explanation": "Divide 15 successes by 3 minutes: 5 successes per minute."
+    },
+    {
+      "key": "stats:compare:3:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.1: In the same task during a striking lesson, Pat records 11 of 20 target hits and Lee records 12 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 11/20 = 55%. Lee: 12/25 = 48%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:3:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.1: The teacher sees 9 successful and 3 unsuccessful attempts during a striking lesson. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "9/12",
+        "9/14",
+        "11/14",
+        "3/12"
+      ],
+      "explanation": "Use the 12 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:3:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 4.1: A class has 11 of 20 learners meet the criterion for target hits during a striking lesson. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "11 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:3:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.1: A student’s counts improve from 7 to 9 target hits during a striking lesson, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:3:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.2: A learner records 10, 13, and 16 target hits across three equally long rounds during a striking lesson. What is the mean per round?",
+      "choices": [
+        "13",
+        "10",
+        "16",
+        "39"
+      ],
+      "explanation": "Add the three counts and divide by three: 39 ÷ 3 = 13."
+    },
+    {
+      "key": "stats:median:3:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.2: Five students record 13, 10, 19, 14, 11 target hits during a striking lesson. What is the median?",
+      "choices": [
+        "13",
+        "14",
+        "11",
+        "19"
+      ],
+      "explanation": "Sort the counts to 10, 11, 13, 14, 19. The middle (third) count is 13."
+    },
+    {
+      "key": "stats:range:3:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.2: Counts of target hits during a striking lesson are 13, 20, 10, and 14. What is the range?",
+      "choices": [
+        "10",
+        "20",
+        "7",
+        "21"
+      ],
+      "explanation": "Subtract the smallest count, 10, from the largest, 20."
+    },
+    {
+      "key": "stats:accuracy:3:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.2: A student makes 11 target hits in 20 comparable opportunities during a striking lesson. What percentage of opportunities was successful?",
+      "choices": [
+        "55%",
+        "11%",
+        "45%",
+        "60%"
+      ],
+      "explanation": "Divide 11 by 20 and multiply by 100 to get 55%."
+    },
+    {
+      "key": "stats:points:3:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 4.2: Success on target hits during a striking lesson rises from 45% to 60%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "45",
+        "60",
+        "30"
+      ],
+      "explanation": "Subtract the two percentages: 60 − 45 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:3:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 4.2: A learner makes 18 target hits in 3 minutes during a striking lesson. What is the average number of successes per minute?",
+      "choices": [
+        "6",
+        "12",
+        "18",
+        "7"
+      ],
+      "explanation": "Divide 18 successes by 3 minutes: 6 successes per minute."
+    },
+    {
+      "key": "stats:compare:3:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.2: In the same task during a striking lesson, Pat records 12 of 20 target hits and Lee records 13 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 12/20 = 60%. Lee: 13/25 = 52%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:3:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.2: The teacher sees 9 successful and 4 unsuccessful attempts during a striking lesson. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "9/13",
+        "9/16",
+        "12/16",
+        "4/13"
+      ],
+      "explanation": "Use the 13 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:3:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 4.2: A class has 11 of 20 learners meet the criterion for target hits during a striking lesson. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "11 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:3:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.2: A student’s counts improve from 7 to 10 target hits during a striking lesson, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:3:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.3: A learner records 12, 15, and 18 target hits across three equally long rounds during a striking lesson. What is the mean per round?",
+      "choices": [
+        "15",
+        "12",
+        "18",
+        "45"
+      ],
+      "explanation": "Add the three counts and divide by three: 45 ÷ 3 = 15."
+    },
+    {
+      "key": "stats:median:3:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.3: Five students record 15, 12, 21, 16, 13 target hits during a striking lesson. What is the median?",
+      "choices": [
+        "15",
+        "16",
+        "13",
+        "21"
+      ],
+      "explanation": "Sort the counts to 12, 13, 15, 16, 21. The middle (third) count is 15."
+    },
+    {
+      "key": "stats:range:3:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.3: Counts of target hits during a striking lesson are 15, 23, 12, and 16. What is the range?",
+      "choices": [
+        "11",
+        "23",
+        "8",
+        "24"
+      ],
+      "explanation": "Subtract the smallest count, 12, from the largest, 23."
+    },
+    {
+      "key": "stats:accuracy:3:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.3: A student makes 12 target hits in 20 comparable opportunities during a striking lesson. What percentage of opportunities was successful?",
+      "choices": [
+        "60%",
+        "12%",
+        "40%",
+        "65%"
+      ],
+      "explanation": "Divide 12 by 20 and multiply by 100 to get 60%."
+    },
+    {
+      "key": "stats:points:3:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 4.3: Success on target hits during a striking lesson rises from 45% to 65%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "45",
+        "65",
+        "40"
+      ],
+      "explanation": "Subtract the two percentages: 65 − 45 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:3:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 4.3: A learner makes 21 target hits in 3 minutes during a striking lesson. What is the average number of successes per minute?",
+      "choices": [
+        "7",
+        "14",
+        "21",
+        "8"
+      ],
+      "explanation": "Divide 21 successes by 3 minutes: 7 successes per minute."
+    },
+    {
+      "key": "stats:compare:3:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.3: In the same task during a striking lesson, Pat records 13 of 20 target hits and Lee records 14 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 13/20 = 65%. Lee: 14/25 = 56%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:3:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 4.3: The teacher sees 9 successful and 5 unsuccessful attempts during a striking lesson. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "9/14",
+        "9/18",
+        "13/18",
+        "5/14"
+      ],
+      "explanation": "Use the 14 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:3:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 4.3: A class has 11 of 20 learners meet the criterion for target hits during a striking lesson. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "11 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:3:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 4.3: A student’s counts improve from 7 to 11 target hits during a striking lesson, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:4:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.1: A learner records 9, 12, and 15 correct lane choices across three equally long rounds in a small-sided invasion game. What is the mean per round?",
+      "choices": [
+        "12",
+        "9",
+        "15",
+        "36"
+      ],
+      "explanation": "Add the three counts and divide by three: 36 ÷ 3 = 12."
+    },
+    {
+      "key": "stats:median:4:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.1: Five students record 12, 9, 18, 13, 10 correct lane choices in a small-sided invasion game. What is the median?",
+      "choices": [
+        "12",
+        "13",
+        "10",
+        "18"
+      ],
+      "explanation": "Sort the counts to 9, 10, 12, 13, 18. The middle (third) count is 12."
+    },
+    {
+      "key": "stats:range:4:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.1: Counts of correct lane choices in a small-sided invasion game are 12, 18, 9, and 13. What is the range?",
+      "choices": [
+        "9",
+        "18",
+        "6",
+        "19"
+      ],
+      "explanation": "Subtract the smallest count, 9, from the largest, 18."
+    },
+    {
+      "key": "stats:accuracy:4:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.1: A student makes 11 correct lane choices in 20 comparable opportunities in a small-sided invasion game. What percentage of opportunities was successful?",
+      "choices": [
+        "55%",
+        "11%",
+        "45%",
+        "60%"
+      ],
+      "explanation": "Divide 11 by 20 and multiply by 100 to get 55%."
+    },
+    {
+      "key": "stats:points:4:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 5.1: Success on correct lane choices in a small-sided invasion game rises from 50% to 60%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "50",
+        "60",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 60 − 50 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:4:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 5.1: A learner makes 18 correct lane choices in 3 minutes in a small-sided invasion game. What is the average number of successes per minute?",
+      "choices": [
+        "6",
+        "12",
+        "18",
+        "7"
+      ],
+      "explanation": "Divide 18 successes by 3 minutes: 6 successes per minute."
+    },
+    {
+      "key": "stats:compare:4:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.1: In the same task in a small-sided invasion game, Pat records 12 of 20 correct lane choices and Lee records 13 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 12/20 = 60%. Lee: 13/25 = 52%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:4:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.1: The teacher sees 10 successful and 3 unsuccessful attempts in a small-sided invasion game. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "10/13",
+        "10/15",
+        "12/15",
+        "3/13"
+      ],
+      "explanation": "Use the 13 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:4:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 5.1: A class has 12 of 20 learners meet the criterion for correct lane choices in a small-sided invasion game. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "12 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:4:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.1: A student’s counts improve from 8 to 10 correct lane choices in a small-sided invasion game, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:4:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.2: A learner records 11, 14, and 17 correct lane choices across three equally long rounds in a small-sided invasion game. What is the mean per round?",
+      "choices": [
+        "14",
+        "11",
+        "17",
+        "42"
+      ],
+      "explanation": "Add the three counts and divide by three: 42 ÷ 3 = 14."
+    },
+    {
+      "key": "stats:median:4:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.2: Five students record 14, 11, 20, 15, 12 correct lane choices in a small-sided invasion game. What is the median?",
+      "choices": [
+        "14",
+        "15",
+        "12",
+        "20"
+      ],
+      "explanation": "Sort the counts to 11, 12, 14, 15, 20. The middle (third) count is 14."
+    },
+    {
+      "key": "stats:range:4:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.2: Counts of correct lane choices in a small-sided invasion game are 14, 21, 11, and 15. What is the range?",
+      "choices": [
+        "10",
+        "21",
+        "7",
+        "22"
+      ],
+      "explanation": "Subtract the smallest count, 11, from the largest, 21."
+    },
+    {
+      "key": "stats:accuracy:4:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.2: A student makes 12 correct lane choices in 20 comparable opportunities in a small-sided invasion game. What percentage of opportunities was successful?",
+      "choices": [
+        "60%",
+        "12%",
+        "40%",
+        "65%"
+      ],
+      "explanation": "Divide 12 by 20 and multiply by 100 to get 60%."
+    },
+    {
+      "key": "stats:points:4:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 5.2: Success on correct lane choices in a small-sided invasion game rises from 50% to 65%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "50",
+        "65",
+        "30"
+      ],
+      "explanation": "Subtract the two percentages: 65 − 50 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:4:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 5.2: A learner makes 21 correct lane choices in 3 minutes in a small-sided invasion game. What is the average number of successes per minute?",
+      "choices": [
+        "7",
+        "14",
+        "21",
+        "8"
+      ],
+      "explanation": "Divide 21 successes by 3 minutes: 7 successes per minute."
+    },
+    {
+      "key": "stats:compare:4:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.2: In the same task in a small-sided invasion game, Pat records 13 of 20 correct lane choices and Lee records 14 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 13/20 = 65%. Lee: 14/25 = 56%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:4:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.2: The teacher sees 10 successful and 4 unsuccessful attempts in a small-sided invasion game. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "10/14",
+        "10/17",
+        "13/17",
+        "4/14"
+      ],
+      "explanation": "Use the 14 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:4:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 5.2: A class has 12 of 20 learners meet the criterion for correct lane choices in a small-sided invasion game. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "12 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:4:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.2: A student’s counts improve from 8 to 11 correct lane choices in a small-sided invasion game, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:4:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.3: A learner records 13, 16, and 19 correct lane choices across three equally long rounds in a small-sided invasion game. What is the mean per round?",
+      "choices": [
+        "16",
+        "13",
+        "19",
+        "48"
+      ],
+      "explanation": "Add the three counts and divide by three: 48 ÷ 3 = 16."
+    },
+    {
+      "key": "stats:median:4:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.3: Five students record 16, 13, 22, 17, 14 correct lane choices in a small-sided invasion game. What is the median?",
+      "choices": [
+        "16",
+        "17",
+        "14",
+        "22"
+      ],
+      "explanation": "Sort the counts to 13, 14, 16, 17, 22. The middle (third) count is 16."
+    },
+    {
+      "key": "stats:range:4:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.3: Counts of correct lane choices in a small-sided invasion game are 16, 24, 13, and 17. What is the range?",
+      "choices": [
+        "11",
+        "24",
+        "8",
+        "25"
+      ],
+      "explanation": "Subtract the smallest count, 13, from the largest, 24."
+    },
+    {
+      "key": "stats:accuracy:4:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.3: A student makes 13 correct lane choices in 20 comparable opportunities in a small-sided invasion game. What percentage of opportunities was successful?",
+      "choices": [
+        "65%",
+        "13%",
+        "35%",
+        "70%"
+      ],
+      "explanation": "Divide 13 by 20 and multiply by 100 to get 65%."
+    },
+    {
+      "key": "stats:points:4:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 5.3: Success on correct lane choices in a small-sided invasion game rises from 50% to 70%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "50",
+        "70",
+        "40"
+      ],
+      "explanation": "Subtract the two percentages: 70 − 50 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:4:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 5.3: A learner makes 24 correct lane choices in 3 minutes in a small-sided invasion game. What is the average number of successes per minute?",
+      "choices": [
+        "8",
+        "16",
+        "24",
+        "9"
+      ],
+      "explanation": "Divide 24 successes by 3 minutes: 8 successes per minute."
+    },
+    {
+      "key": "stats:compare:4:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.3: In the same task in a small-sided invasion game, Pat records 14 of 20 correct lane choices and Lee records 15 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 14/20 = 70%. Lee: 15/25 = 60%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:4:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 5.3: The teacher sees 10 successful and 5 unsuccessful attempts in a small-sided invasion game. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "10/15",
+        "10/19",
+        "14/19",
+        "5/15"
+      ],
+      "explanation": "Use the 15 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:4:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 5.3: A class has 12 of 20 learners meet the criterion for correct lane choices in a small-sided invasion game. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Keep practicing and reassess before advancing under the class rule.",
+        "Advance because the class has completed 20 trials.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "12 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:4:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 5.3: A student’s counts improve from 8 to 12 correct lane choices in a small-sided invasion game, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:5:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.1: A learner records 10, 13, and 16 on-beat transitions across three equally long rounds during an eight-count movement task. What is the mean per round?",
+      "choices": [
+        "13",
+        "10",
+        "16",
+        "39"
+      ],
+      "explanation": "Add the three counts and divide by three: 39 ÷ 3 = 13."
+    },
+    {
+      "key": "stats:median:5:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.1: Five students record 13, 10, 19, 14, 11 on-beat transitions during an eight-count movement task. What is the median?",
+      "choices": [
+        "13",
+        "14",
+        "11",
+        "19"
+      ],
+      "explanation": "Sort the counts to 10, 11, 13, 14, 19. The middle (third) count is 13."
+    },
+    {
+      "key": "stats:range:5:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.1: Counts of on-beat transitions during an eight-count movement task are 13, 19, 10, and 14. What is the range?",
+      "choices": [
+        "9",
+        "19",
+        "6",
+        "20"
+      ],
+      "explanation": "Subtract the smallest count, 10, from the largest, 19."
+    },
+    {
+      "key": "stats:accuracy:5:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.1: A student makes 12 on-beat transitions in 20 comparable opportunities during an eight-count movement task. What percentage of opportunities was successful?",
+      "choices": [
+        "60%",
+        "12%",
+        "40%",
+        "65%"
+      ],
+      "explanation": "Divide 12 by 20 and multiply by 100 to get 60%."
+    },
+    {
+      "key": "stats:points:5:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 6.1: Success on on-beat transitions during an eight-count movement task rises from 55% to 65%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "55",
+        "65",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 65 − 55 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:5:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 6.1: A learner makes 21 on-beat transitions in 3 minutes during an eight-count movement task. What is the average number of successes per minute?",
+      "choices": [
+        "7",
+        "14",
+        "21",
+        "8"
+      ],
+      "explanation": "Divide 21 successes by 3 minutes: 7 successes per minute."
+    },
+    {
+      "key": "stats:compare:5:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.1: In the same task during an eight-count movement task, Pat records 13 of 20 on-beat transitions and Lee records 14 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 13/20 = 65%. Lee: 14/25 = 56%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:5:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.1: The teacher sees 11 successful and 3 unsuccessful attempts during an eight-count movement task. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "11/14",
+        "11/16",
+        "13/16",
+        "3/14"
+      ],
+      "explanation": "Use the 14 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:5:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 6.1: A class has 13 of 20 learners meet the criterion for on-beat transitions during an eight-count movement task. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "13 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:5:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.1: A student’s counts improve from 9 to 11 on-beat transitions during an eight-count movement task, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:5:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.2: A learner records 12, 15, and 18 on-beat transitions across three equally long rounds during an eight-count movement task. What is the mean per round?",
+      "choices": [
+        "15",
+        "12",
+        "18",
+        "45"
+      ],
+      "explanation": "Add the three counts and divide by three: 45 ÷ 3 = 15."
+    },
+    {
+      "key": "stats:median:5:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.2: Five students record 15, 12, 21, 16, 13 on-beat transitions during an eight-count movement task. What is the median?",
+      "choices": [
+        "15",
+        "16",
+        "13",
+        "21"
+      ],
+      "explanation": "Sort the counts to 12, 13, 15, 16, 21. The middle (third) count is 15."
+    },
+    {
+      "key": "stats:range:5:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.2: Counts of on-beat transitions during an eight-count movement task are 15, 22, 12, and 16. What is the range?",
+      "choices": [
+        "10",
+        "22",
+        "7",
+        "23"
+      ],
+      "explanation": "Subtract the smallest count, 12, from the largest, 22."
+    },
+    {
+      "key": "stats:accuracy:5:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.2: A student makes 13 on-beat transitions in 20 comparable opportunities during an eight-count movement task. What percentage of opportunities was successful?",
+      "choices": [
+        "65%",
+        "13%",
+        "35%",
+        "70%"
+      ],
+      "explanation": "Divide 13 by 20 and multiply by 100 to get 65%."
+    },
+    {
+      "key": "stats:points:5:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 6.2: Success on on-beat transitions during an eight-count movement task rises from 55% to 70%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "55",
+        "70",
+        "30"
+      ],
+      "explanation": "Subtract the two percentages: 70 − 55 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:5:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 6.2: A learner makes 24 on-beat transitions in 3 minutes during an eight-count movement task. What is the average number of successes per minute?",
+      "choices": [
+        "8",
+        "16",
+        "24",
+        "9"
+      ],
+      "explanation": "Divide 24 successes by 3 minutes: 8 successes per minute."
+    },
+    {
+      "key": "stats:compare:5:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.2: In the same task during an eight-count movement task, Pat records 14 of 20 on-beat transitions and Lee records 15 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 14/20 = 70%. Lee: 15/25 = 60%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:5:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.2: The teacher sees 11 successful and 4 unsuccessful attempts during an eight-count movement task. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "11/15",
+        "11/18",
+        "14/18",
+        "4/15"
+      ],
+      "explanation": "Use the 15 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:5:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 6.2: A class has 13 of 20 learners meet the criterion for on-beat transitions during an eight-count movement task. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "13 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:5:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.2: A student’s counts improve from 9 to 12 on-beat transitions during an eight-count movement task, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:5:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.3: A learner records 14, 17, and 20 on-beat transitions across three equally long rounds during an eight-count movement task. What is the mean per round?",
+      "choices": [
+        "17",
+        "14",
+        "20",
+        "51"
+      ],
+      "explanation": "Add the three counts and divide by three: 51 ÷ 3 = 17."
+    },
+    {
+      "key": "stats:median:5:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.3: Five students record 17, 14, 23, 18, 15 on-beat transitions during an eight-count movement task. What is the median?",
+      "choices": [
+        "17",
+        "18",
+        "15",
+        "23"
+      ],
+      "explanation": "Sort the counts to 14, 15, 17, 18, 23. The middle (third) count is 17."
+    },
+    {
+      "key": "stats:range:5:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.3: Counts of on-beat transitions during an eight-count movement task are 17, 25, 14, and 18. What is the range?",
+      "choices": [
+        "11",
+        "25",
+        "8",
+        "26"
+      ],
+      "explanation": "Subtract the smallest count, 14, from the largest, 25."
+    },
+    {
+      "key": "stats:accuracy:5:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.3: A student makes 14 on-beat transitions in 20 comparable opportunities during an eight-count movement task. What percentage of opportunities was successful?",
+      "choices": [
+        "70%",
+        "14%",
+        "30%",
+        "75%"
+      ],
+      "explanation": "Divide 14 by 20 and multiply by 100 to get 70%."
+    },
+    {
+      "key": "stats:points:5:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 6.3: Success on on-beat transitions during an eight-count movement task rises from 55% to 75%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "55",
+        "75",
+        "40"
+      ],
+      "explanation": "Subtract the two percentages: 75 − 55 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:5:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 6.3: A learner makes 27 on-beat transitions in 3 minutes during an eight-count movement task. What is the average number of successes per minute?",
+      "choices": [
+        "9",
+        "18",
+        "27",
+        "10"
+      ],
+      "explanation": "Divide 27 successes by 3 minutes: 9 successes per minute."
+    },
+    {
+      "key": "stats:compare:5:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.3: In the same task during an eight-count movement task, Pat records 15 of 20 on-beat transitions and Lee records 16 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 15/20 = 75%. Lee: 16/25 = 64%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:5:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 6.3: The teacher sees 11 successful and 5 unsuccessful attempts during an eight-count movement task. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "11/16",
+        "11/20",
+        "15/20",
+        "5/16"
+      ],
+      "explanation": "Use the 16 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:5:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 6.3: A class has 13 of 20 learners meet the criterion for on-beat transitions during an eight-count movement task. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "13 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:5:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 6.3: A student’s counts improve from 9 to 13 on-beat transitions during an eight-count movement task, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:6:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.1: A learner records 11, 14, and 17 controlled dribbles across three equally long rounds around floor markers. What is the mean per round?",
+      "choices": [
+        "14",
+        "11",
+        "17",
+        "42"
+      ],
+      "explanation": "Add the three counts and divide by three: 42 ÷ 3 = 14."
+    },
+    {
+      "key": "stats:median:6:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.1: Five students record 14, 11, 20, 15, 12 controlled dribbles around floor markers. What is the median?",
+      "choices": [
+        "14",
+        "15",
+        "12",
+        "20"
+      ],
+      "explanation": "Sort the counts to 11, 12, 14, 15, 20. The middle (third) count is 14."
+    },
+    {
+      "key": "stats:range:6:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.1: Counts of controlled dribbles around floor markers are 14, 20, 11, and 15. What is the range?",
+      "choices": [
+        "9",
+        "20",
+        "6",
+        "21"
+      ],
+      "explanation": "Subtract the smallest count, 11, from the largest, 20."
+    },
+    {
+      "key": "stats:accuracy:6:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.1: A student makes 13 controlled dribbles in 20 comparable opportunities around floor markers. What percentage of opportunities was successful?",
+      "choices": [
+        "65%",
+        "13%",
+        "35%",
+        "70%"
+      ],
+      "explanation": "Divide 13 by 20 and multiply by 100 to get 65%."
+    },
+    {
+      "key": "stats:points:6:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 7.1: Success on controlled dribbles around floor markers rises from 60% to 70%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "60",
+        "70",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 70 − 60 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:6:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 7.1: A learner makes 24 controlled dribbles in 3 minutes around floor markers. What is the average number of successes per minute?",
+      "choices": [
+        "8",
+        "16",
+        "24",
+        "9"
+      ],
+      "explanation": "Divide 24 successes by 3 minutes: 8 successes per minute."
+    },
+    {
+      "key": "stats:compare:6:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.1: In the same task around floor markers, Pat records 14 of 20 controlled dribbles and Lee records 15 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 14/20 = 70%. Lee: 15/25 = 60%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:6:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.1: The teacher sees 12 successful and 3 unsuccessful attempts around floor markers. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "12/15",
+        "12/17",
+        "14/17",
+        "3/15"
+      ],
+      "explanation": "Use the 15 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:6:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 7.1: A class has 14 of 20 learners meet the criterion for controlled dribbles around floor markers. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "14 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:6:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.1: A student’s counts improve from 10 to 12 controlled dribbles around floor markers, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:6:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.2: A learner records 13, 16, and 19 controlled dribbles across three equally long rounds around floor markers. What is the mean per round?",
+      "choices": [
+        "16",
+        "13",
+        "19",
+        "48"
+      ],
+      "explanation": "Add the three counts and divide by three: 48 ÷ 3 = 16."
+    },
+    {
+      "key": "stats:median:6:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.2: Five students record 16, 13, 22, 17, 14 controlled dribbles around floor markers. What is the median?",
+      "choices": [
+        "16",
+        "17",
+        "14",
+        "22"
+      ],
+      "explanation": "Sort the counts to 13, 14, 16, 17, 22. The middle (third) count is 16."
+    },
+    {
+      "key": "stats:range:6:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.2: Counts of controlled dribbles around floor markers are 16, 23, 13, and 17. What is the range?",
+      "choices": [
+        "10",
+        "23",
+        "7",
+        "24"
+      ],
+      "explanation": "Subtract the smallest count, 13, from the largest, 23."
+    },
+    {
+      "key": "stats:accuracy:6:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.2: A student makes 14 controlled dribbles in 20 comparable opportunities around floor markers. What percentage of opportunities was successful?",
+      "choices": [
+        "70%",
+        "14%",
+        "30%",
+        "75%"
+      ],
+      "explanation": "Divide 14 by 20 and multiply by 100 to get 70%."
+    },
+    {
+      "key": "stats:points:6:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 7.2: Success on controlled dribbles around floor markers rises from 60% to 75%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "60",
+        "75",
+        "30"
+      ],
+      "explanation": "Subtract the two percentages: 75 − 60 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:6:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 7.2: A learner makes 27 controlled dribbles in 3 minutes around floor markers. What is the average number of successes per minute?",
+      "choices": [
+        "9",
+        "18",
+        "27",
+        "10"
+      ],
+      "explanation": "Divide 27 successes by 3 minutes: 9 successes per minute."
+    },
+    {
+      "key": "stats:compare:6:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.2: In the same task around floor markers, Pat records 15 of 20 controlled dribbles and Lee records 16 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 15/20 = 75%. Lee: 16/25 = 64%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:6:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.2: The teacher sees 12 successful and 4 unsuccessful attempts around floor markers. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "12/16",
+        "12/19",
+        "15/19",
+        "4/16"
+      ],
+      "explanation": "Use the 16 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:6:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 7.2: A class has 14 of 20 learners meet the criterion for controlled dribbles around floor markers. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "14 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:6:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.2: A student’s counts improve from 10 to 13 controlled dribbles around floor markers, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:6:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.3: A learner records 15, 18, and 21 controlled dribbles across three equally long rounds around floor markers. What is the mean per round?",
+      "choices": [
+        "18",
+        "15",
+        "21",
+        "54"
+      ],
+      "explanation": "Add the three counts and divide by three: 54 ÷ 3 = 18."
+    },
+    {
+      "key": "stats:median:6:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.3: Five students record 18, 15, 24, 19, 16 controlled dribbles around floor markers. What is the median?",
+      "choices": [
+        "18",
+        "19",
+        "16",
+        "24"
+      ],
+      "explanation": "Sort the counts to 15, 16, 18, 19, 24. The middle (third) count is 18."
+    },
+    {
+      "key": "stats:range:6:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.3: Counts of controlled dribbles around floor markers are 18, 26, 15, and 19. What is the range?",
+      "choices": [
+        "11",
+        "26",
+        "8",
+        "27"
+      ],
+      "explanation": "Subtract the smallest count, 15, from the largest, 26."
+    },
+    {
+      "key": "stats:accuracy:6:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.3: A student makes 15 controlled dribbles in 20 comparable opportunities around floor markers. What percentage of opportunities was successful?",
+      "choices": [
+        "75%",
+        "15%",
+        "25%",
+        "80%"
+      ],
+      "explanation": "Divide 15 by 20 and multiply by 100 to get 75%."
+    },
+    {
+      "key": "stats:points:6:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 7.3: Success on controlled dribbles around floor markers rises from 60% to 80%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "60",
+        "80",
+        "40"
+      ],
+      "explanation": "Subtract the two percentages: 80 − 60 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:6:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 7.3: A learner makes 30 controlled dribbles in 3 minutes around floor markers. What is the average number of successes per minute?",
+      "choices": [
+        "10",
+        "20",
+        "30",
+        "11"
+      ],
+      "explanation": "Divide 30 successes by 3 minutes: 10 successes per minute."
+    },
+    {
+      "key": "stats:compare:6:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.3: In the same task around floor markers, Pat records 16 of 20 controlled dribbles and Lee records 17 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 16/20 = 80%. Lee: 17/25 = 68%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:6:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 7.3: The teacher sees 12 successful and 5 unsuccessful attempts around floor markers. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "12/17",
+        "12/21",
+        "16/21",
+        "5/17"
+      ],
+      "explanation": "Use the 17 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:6:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 7.3: A class has 14 of 20 learners meet the criterion for controlled dribbles around floor markers. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "14 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:6:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 7.3: A student’s counts improve from 10 to 14 controlled dribbles around floor markers, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:7:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.1: A learner records 12, 15, and 18 accurate rolls across three equally long rounds toward a floor target. What is the mean per round?",
+      "choices": [
+        "15",
+        "12",
+        "18",
+        "45"
+      ],
+      "explanation": "Add the three counts and divide by three: 45 ÷ 3 = 15."
+    },
+    {
+      "key": "stats:median:7:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.1: Five students record 15, 12, 21, 16, 13 accurate rolls toward a floor target. What is the median?",
+      "choices": [
+        "15",
+        "16",
+        "13",
+        "21"
+      ],
+      "explanation": "Sort the counts to 12, 13, 15, 16, 21. The middle (third) count is 15."
+    },
+    {
+      "key": "stats:range:7:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.1: Counts of accurate rolls toward a floor target are 15, 21, 12, and 16. What is the range?",
+      "choices": [
+        "9",
+        "21",
+        "6",
+        "22"
+      ],
+      "explanation": "Subtract the smallest count, 12, from the largest, 21."
+    },
+    {
+      "key": "stats:accuracy:7:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.1: A student makes 14 accurate rolls in 20 comparable opportunities toward a floor target. What percentage of opportunities was successful?",
+      "choices": [
+        "70%",
+        "14%",
+        "30%",
+        "75%"
+      ],
+      "explanation": "Divide 14 by 20 and multiply by 100 to get 70%."
+    },
+    {
+      "key": "stats:points:7:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 8.1: Success on accurate rolls toward a floor target rises from 65% to 75%. What is the increase in percentage points?",
+      "choices": [
+        "10",
+        "65",
+        "75",
+        "20"
+      ],
+      "explanation": "Subtract the two percentages: 75 − 65 = 10 percentage points."
+    },
+    {
+      "key": "stats:rate:7:0",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 8.1: A learner makes 27 accurate rolls in 3 minutes toward a floor target. What is the average number of successes per minute?",
+      "choices": [
+        "9",
+        "18",
+        "27",
+        "10"
+      ],
+      "explanation": "Divide 27 successes by 3 minutes: 9 successes per minute."
+    },
+    {
+      "key": "stats:compare:7:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.1: In the same task toward a floor target, Pat records 15 of 20 accurate rolls and Lee records 16 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 15/20 = 75%. Lee: 16/25 = 64%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:7:0",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.1: The teacher sees 13 successful and 3 unsuccessful attempts toward a floor target. Another 2 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "13/16",
+        "13/18",
+        "15/18",
+        "3/16"
+      ],
+      "explanation": "Use the 16 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:7:0",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 8.1: A class has 15 of 20 learners meet the criterion for accurate rolls toward a floor target. The teacher’s progression rule requires at least 11 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "15 met the criterion and the rule requires 11. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:7:0",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.1: A student’s counts improve from 11 to 13 accurate rolls toward a floor target, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:7:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.2: A learner records 14, 17, and 20 accurate rolls across three equally long rounds toward a floor target. What is the mean per round?",
+      "choices": [
+        "17",
+        "14",
+        "20",
+        "51"
+      ],
+      "explanation": "Add the three counts and divide by three: 51 ÷ 3 = 17."
+    },
+    {
+      "key": "stats:median:7:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.2: Five students record 17, 14, 23, 18, 15 accurate rolls toward a floor target. What is the median?",
+      "choices": [
+        "17",
+        "18",
+        "15",
+        "23"
+      ],
+      "explanation": "Sort the counts to 14, 15, 17, 18, 23. The middle (third) count is 17."
+    },
+    {
+      "key": "stats:range:7:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.2: Counts of accurate rolls toward a floor target are 17, 24, 14, and 18. What is the range?",
+      "choices": [
+        "10",
+        "24",
+        "7",
+        "25"
+      ],
+      "explanation": "Subtract the smallest count, 14, from the largest, 24."
+    },
+    {
+      "key": "stats:accuracy:7:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.2: A student makes 15 accurate rolls in 20 comparable opportunities toward a floor target. What percentage of opportunities was successful?",
+      "choices": [
+        "75%",
+        "15%",
+        "25%",
+        "80%"
+      ],
+      "explanation": "Divide 15 by 20 and multiply by 100 to get 75%."
+    },
+    {
+      "key": "stats:points:7:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 8.2: Success on accurate rolls toward a floor target rises from 65% to 80%. What is the increase in percentage points?",
+      "choices": [
+        "15",
+        "65",
+        "80",
+        "30"
+      ],
+      "explanation": "Subtract the two percentages: 80 − 65 = 15 percentage points."
+    },
+    {
+      "key": "stats:rate:7:1",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 8.2: A learner makes 30 accurate rolls in 3 minutes toward a floor target. What is the average number of successes per minute?",
+      "choices": [
+        "10",
+        "20",
+        "30",
+        "11"
+      ],
+      "explanation": "Divide 30 successes by 3 minutes: 10 successes per minute."
+    },
+    {
+      "key": "stats:compare:7:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.2: In the same task toward a floor target, Pat records 16 of 20 accurate rolls and Lee records 17 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 16/20 = 80%. Lee: 17/25 = 68%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:7:1",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.2: The teacher sees 13 successful and 4 unsuccessful attempts toward a floor target. Another 3 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "13/17",
+        "13/20",
+        "16/20",
+        "4/17"
+      ],
+      "explanation": "Use the 17 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:7:1",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 8.2: A class has 15 of 20 learners meet the criterion for accurate rolls toward a floor target. The teacher’s progression rule requires at least 12 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "15 met the criterion and the rule requires 12. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:7:1",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.2: A student’s counts improve from 11 to 14 accurate rolls toward a floor target, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    },
+    {
+      "key": "stats:mean:7:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.3: A learner records 16, 19, and 22 accurate rolls across three equally long rounds toward a floor target. What is the mean per round?",
+      "choices": [
+        "19",
+        "16",
+        "22",
+        "57"
+      ],
+      "explanation": "Add the three counts and divide by three: 57 ÷ 3 = 19."
+    },
+    {
+      "key": "stats:median:7:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.3: Five students record 19, 16, 25, 20, 17 accurate rolls toward a floor target. What is the median?",
+      "choices": [
+        "19",
+        "20",
+        "17",
+        "25"
+      ],
+      "explanation": "Sort the counts to 16, 17, 19, 20, 25. The middle (third) count is 19."
+    },
+    {
+      "key": "stats:range:7:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.3: Counts of accurate rolls toward a floor target are 19, 27, 16, and 20. What is the range?",
+      "choices": [
+        "11",
+        "27",
+        "8",
+        "28"
+      ],
+      "explanation": "Subtract the smallest count, 16, from the largest, 27."
+    },
+    {
+      "key": "stats:accuracy:7:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.3: A student makes 16 accurate rolls in 20 comparable opportunities toward a floor target. What percentage of opportunities was successful?",
+      "choices": [
+        "80%",
+        "16%",
+        "20%",
+        "85%"
+      ],
+      "explanation": "Divide 16 by 20 and multiply by 100 to get 80%."
+    },
+    {
+      "key": "stats:points:7:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 8.3: Success on accurate rolls toward a floor target rises from 65% to 85%. What is the increase in percentage points?",
+      "choices": [
+        "20",
+        "65",
+        "85",
+        "40"
+      ],
+      "explanation": "Subtract the two percentages: 85 − 65 = 20 percentage points."
+    },
+    {
+      "key": "stats:rate:7:2",
+      "lesson": "concept-3-b-6",
+      "category": 3,
+      "prompt": "Study case 8.3: A learner makes 33 accurate rolls in 3 minutes toward a floor target. What is the average number of successes per minute?",
+      "choices": [
+        "11",
+        "22",
+        "33",
+        "12"
+      ],
+      "explanation": "Divide 33 successes by 3 minutes: 11 successes per minute."
+    },
+    {
+      "key": "stats:compare:7:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.3: In the same task toward a floor target, Pat records 17 of 20 accurate rolls and Lee records 18 of 25. Who has the higher success percentage?",
+      "choices": [
+        "Pat.",
+        "Lee.",
+        "They are equal.",
+        "The percentages cannot be calculated."
+      ],
+      "explanation": "Pat: 17/20 = 85%. Lee: 18/25 = 72%. Divide by the number of opportunities before comparing."
+    },
+    {
+      "key": "stats:missing:7:2",
+      "lesson": "concept-3-b-1",
+      "category": 3,
+      "prompt": "Study case 8.3: The teacher sees 13 successful and 5 unsuccessful attempts toward a floor target. Another 4 attempts were out of view. Which fraction represents observed success?",
+      "choices": [
+        "13/18",
+        "13/22",
+        "17/22",
+        "5/18"
+      ],
+      "explanation": "Use the 18 observed attempts in the denominator. Unseen trials give no performance evidence."
+    },
+    {
+      "key": "stats:criterion:7:2",
+      "lesson": "concept-3-b-4",
+      "category": 3,
+      "prompt": "Study case 8.3: A class has 15 of 20 learners meet the criterion for accurate rolls toward a floor target. The teacher’s progression rule requires at least 13 learners. What supports the next decision?",
+      "choices": [
+        "Advance under the class rule and provide targeted support.",
+        "Keep the class on the task solely because someone missed.",
+        "Advance or reteach based only on the fastest learner.",
+        "Replace the criterion with a percentile rank."
+      ],
+      "explanation": "15 met the criterion and the rule requires 13. Use that comparison and check individual needs."
+    },
+    {
+      "key": "stats:comparability:7:2",
+      "lesson": "concept-3-b-5",
+      "category": 3,
+      "prompt": "Study case 8.3: A student’s counts improve from 11 to 15 accurate rolls toward a floor target, but later tasks were easier. What would support a stronger growth claim?",
+      "choices": [
+        "Compare performances with matched task demands and opportunities.",
+        "Use the higher total as proof of growth.",
+        "Average the totals without documenting conditions.",
+        "Rank the student against a teammate from the later round."
+      ],
+      "explanation": "Easier conditions can improve counts independently of skill growth. Match difficulty and opportunity or report the change in setup."
+    }
+  ],
   "anatomyPractice": {
     "bones": {
       "title": "Bones",
