@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 266" role="img" aria-labelledby="title desc">
+  <title id="title">Side view of landing, holding and rising</title>
+  <desc id="desc">On landing the knees and hips bend, with quadriceps lengthening under tension. In the hold the angles stay nearly fixed. During the rise the knees extend and quadriceps shorten.</desc>
+  <rect width="720" height="266" rx="18" fill="#eef7f5"/>
+  <path d="M240 22v222M480 22v222" stroke="#b4ccc9"/>
+  <g fill="none" stroke="#173d44" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M128 82l-23 45 41 24-25 39h30m-29-97 35 30 M369 90l-32 48 49 13-25 39h32m-32-88 38 20 M598 78l-3 46 11 31-4 35h26m-31-99 22 23"/>
+    <circle cx="137" cy="62" r="13"/><circle cx="379" cy="70" r="13"/><circle cx="600" cy="57" r="13"/>
+    <path d="M38 195h164m76 0h164m76 0h164" stroke="#628686" stroke-width="3"/>
+    <path d="M109 124l38 22m195-11 44 11m212-22 10 29" stroke="#aa532b"/>
+    <path d="M65 99v48l-8-10m8 10 8-10m478 9V98l-8 10m8-10 8 10" stroke="#386a70" stroke-width="3"/>
+  </g>
+  <g fill="#173d44" text-anchor="middle" font-family="system-ui, sans-serif">
+    <g font-size="22" font-weight="bold"><text x="120" y="224">Absorb</text><text x="360" y="224">Hold</text><text x="600" y="224">Rise</text></g>
+    <g font-size="16"><text x="120" y="247">Eccentric quadriceps</text><text x="360" y="247">Isometric quadriceps</text><text x="600" y="247">Concentric quadriceps</text></g>
+  </g>
+</svg>

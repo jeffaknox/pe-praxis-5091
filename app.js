@@ -282,6 +282,11 @@ const passingUnit = [
 function appliedCase(resource, code) {
   return '<section class="subsection reading-block applied-case"><h2>' + html(resource.title) + '</h2>' +
     resource.sections.map(([heading, body]) => '<h3>' + html(heading) + '</h3><p>' + html(body) + '</p>').join("") +
+    (resource.decisions ?? []).map(decision =>
+      '<aside><h3>' + html(decision.prompt) + '</h3>' +
+      decision.options.map(([label, feedback]) =>
+        '<details><summary>' + html(label) + '</summary><p>' + html(feedback) + '</p></details>').join("") +
+      '</aside>').join("") +
     '<aside><h3>Try it in another situation</h3><p>' + html(resource.transfer.prompt) +
     '</p><details><summary>Compare with a model response</summary><p>' + html(resource.transfer.model) + '</p></details></aside>' +
     '<h3>Watch and apply</h3>' + videoEntry(resource.video) +
@@ -447,6 +452,15 @@ function answerConceptQuestion(button) {
   if (answered.length === questions.length) updatePlan(concept.id, "check", { right, total: questions.length });
   else persist();
 }
+function lessonParagraph(paragraph) {
+  if (typeof paragraph !== "string") {
+    const caption = html(paragraph.caption);
+    return '<figure class="study-figure"><img loading="lazy" src="' + html(paragraph.image) +
+      '" alt="' + caption + '"><figcaption>' + caption + '</figcaption></figure>';
+  }
+  return paragraph.startsWith("### ") ? '<h3>' + html(paragraph.slice(4)) + '</h3>' : '<p>' + html(paragraph) + '</p>';
+}
+
 function lessonPage(lesson) {
   if (!lesson) return notFound();
   const category = categories[lesson.category - 1];
@@ -454,8 +468,7 @@ function lessonPage(lesson) {
     '</a><article class="lesson"><span class="kicker">ETS ' + html(lesson.codes) + '</span><h1>' + html(lesson.title) +
     '</h1>' + (lesson.subpages?.length ? '<section class="subsection"><h2>Related study guides</h2><div class="grid topic-grid">' +
       lesson.subpages.map(id => topicCard(topicById.get(id))).join("") + '</div></section>' : '') +
-    '<section class="subsection"><h2>What to know</h2>' + lesson.reading.map(paragraph => paragraph.startsWith("### ") ?
-      '<h3>' + html(paragraph.slice(4)) + '</h3>' : '<p>' + html(paragraph) + '</p>').join("") +
+    '<section class="subsection"><h2>What to know</h2>' + lesson.reading.map(lessonParagraph).join("") +
     '</section><aside><h2>Apply it in PE</h2><p>' + html(lesson.scenario) + '</p></aside>' +
     (lesson.videos.length ? '<section class="subsection"><h2>Watch and apply</h2>' + lesson.videos.map(videoEntry).join("") + '</section>' : '') +
     '<section class="subsection"><h2>Read further</h2><ul class="refs">' +

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Indoor volleyball six-position rotation">
+  <rect width="720" height="340" rx="18" fill="#eef7f5"/>
+  <rect x="92" y="63" width="536" height="236" rx="8" fill="#fff" stroke="#386a70" stroke-width="3"/>
+  <path d="M92 63h536" stroke="#173d44" stroke-width="7"/>
+  <defs><marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0l6 3-6 3z" fill="#aa532b"/></marker></defs>
+  <g fill="none" stroke="#aa532b" stroke-width="4" marker-end="url(#a)">
+    <path d="M215 124h108"/><path d="M395 124h108"/><path d="M540 157v49"/>
+    <path d="M508 239H399"/><path d="M326 239H219"/><path d="M180 206v-49"/>
+  </g>
+  <g fill="#173d44" text-anchor="middle" font-family="system-ui,sans-serif">
+    <text x="360" y="47" font-size="20" font-weight="bold">Net</text>
+    <g font-size="30" font-weight="bold"><text x="180" y="133">4</text><text x="360" y="133">3</text><text x="540" y="133">2</text><text x="180" y="248">5</text><text x="360" y="248">6</text><text x="540" y="248">1</text></g>
+    <text x="540" y="280" font-size="17">Serving position</text>
+    <text x="360" y="325" font-size="18">Rotate only when your team wins the right to serve.</text>
+  </g>
+</svg>

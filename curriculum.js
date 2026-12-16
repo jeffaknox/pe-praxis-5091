@@ -2829,7 +2829,21 @@ window.PraxisCurriculum = {
       "reading": [
         "A force exists when a runner must advance because a following runner needs that base. With a runner on first and a fair ground ball, a fielder can usually retire the forced runner at second by possessing the ball and touching the base before the runner arrives. When no force exists, an off-base runner generally must be tagged. Situations can change as outs are recorded.",
         "Teach strike and field skills separately before live play. Use a tee or soft toss to improve contact, then add predictable fielding lanes and a throwing decision. For underhand or overhand throwing, connect footwork to the intended target. For a ground ball, lower the body and receive in front where feasible.",
-        "Use short-sided striking games to increase decisions. Specify fair territory, retrieval rules, running direction, and bat control before the ball is live. Assess a rule choice using base-runner diagrams and execution using a small fielding drill."
+        "Use short-sided striking games to increase decisions. Specify fair territory, retrieval rules, running direction, and bat control before the ball is live. Assess a rule choice using base-runner diagrams and execution using a small fielding drill.",
+        "### Basic rules and scoring",
+        "In regulation fastpitch, teams alternate batting and fielding for seven scheduled innings. Each half-inning ends after three outs. Four balls normally award first base. Three strikes generally retire the batter, subject to the uncaught third-strike rule. A caught fly retires the batter. Runners advance around first, second, third, and home in order. Each legal trip home scores one run. Keep an inning-by-inning tally for each team and track the count, outs, and occupied bases separately. If the visitors score 1, 0, and 2 in the first three innings, record a running total of 3 alongside those inning entries.",
+        "With two outs and a runner on third, a run does not count if the batter-runner is retired before reaching first or the third out is a force out. On a third-out tag that is a timing play, the order of the run and the out matters. In a class game, announce shorter innings, tee hitting, or other adaptations before play begins.",
+        "### Batting and overhand throwing",
+        "Start hitting from a tee with a light bat and a clear hitting area. Use a balanced stance, eyes on the ball, and a small stride. Turn the hips and trunk, bring the barrel through the ball, and finish balanced. Cue “turn, then swing.” If the student reaches or pulls off the ball, adjust tee distance and compare contact before adding a moving feed. Progress from tee to a consistent teacher-approved feed and then to placement into open space.",
+        "For an overhand throw, turn slightly sideways, step toward the target with the opposite foot, rotate through the trunk, release toward the receiver, and follow through. Shorten the distance when accuracy falls. Observe whether the stride points toward the target before adding speed.",
+        "### Fielding and baserunning",
+        "On a ground ball, move into its path, lower the hips, present the glove low and in front, and bring the throwing hand toward the glove as the ball is secured. Cue “glove low.” On a fly, move early, call for the ball, and catch with a stable base when possible. Teach runners to run through first on a routine infield hit and to round a base when attempting to advance. Practice tagging up after a caught fly in a controlled simulation.",
+        "### Read the play",
+        {
+          "image": "./praxis-softball-force.svg",
+          "caption": "A softball diamond compares the force at second with a tag play at third when second base is the only occupied base."
+        },
+        "Batter → first forces the runner on first → second. With runners on first and second, a fair grounder also forces the runner on second → third. With only a runner on second, that runner can stay, so a defender usually needs a tag to retire them advancing to third. Freeze a practice play and ask fielders to name the available out before they throw."
       ],
       "questions": [
         {
@@ -2908,6 +2922,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "The cue targets the fielding position needed to intercept a ground ball.",
           "key": "softball-force-plays-tactics-and-skill-cues:7"
+        },
+        {
+          "prompt": "With one out and only first base occupied, a ground ball goes to shortstop. The shortstop's throw reaches a teammate touching second before the runner. What happened?",
+          "choices": [
+            "The teammate recorded a force out.",
+            "The runner is safe because there was no tag.",
+            "The batter was automatically retired instead.",
+            "The play is an appeal for leaving early."
+          ],
+          "explanation": "First base was needed by the batter-runner, so the runner from first had to advance. A tag would matter if the force had been removed.",
+          "key": "softball-force-plays-tactics-and-skill-cues:8"
         }
       ],
       "scenario": "Set one runner at first and one at third in two separate freeze plays. Ask which runner is forced and why before allowing the fielder to act.",
@@ -2919,14 +2944,14 @@ window.PraxisCurriculum = {
         "softball-force-plays-tactics-and-skill-cues:5",
         "softball-force-plays-tactics-and-skill-cues:6",
         "softball-force-plays-tactics-and-skill-cues:7",
+        "softball-force-plays-tactics-and-skill-cues:8",
         "striking-fielding-and-invasion-games:1",
         "teaching-strategies-cues-and-task-progressions:1",
         "concept-1-a-7:1",
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "sports-rules-and-skill-cues:1",
-        "invasion-games-rules-and-cues:1"
+        "sports-rules-and-skill-cues:1"
       ]
     },
     {
@@ -2942,7 +2967,16 @@ window.PraxisCurriculum = {
       "reading": [
         "Teach passing and receiving as a linked decision. An open body position helps a receiver see the next option. Attackers create width and depth and move into playable lanes. Defenders apply pressure and support it with cover rather than all pursuing the ball.",
         "Use the lines to distinguish restarts. A ball wholly crossing a touchline normally produces a throw-in to the opponents of the team that last touched it. Goal-line restarts depend on the last touch and whether a goal was scored. Teach offside as position plus involvement at the relevant moment, using simplified classroom diagrams.",
-        "Use small-sided games that reward movement into space. Add neutral players or preserve numerical superiority at first, then remove support as decisions improve. Avoid grading tactical understanding entirely on successful completion of technically difficult passes."
+        "Use small-sided games that reward movement into space. Add neutral players or preserve numerical superiority at first, then remove support as decisions improve. Avoid grading tactical understanding entirely on successful completion of technically difficult passes.",
+        "### Basic rules and scoring",
+        "In standard outdoor soccer, teams have up to 11 players including a goalkeeper. Adult regulation play has two 45-minute halves plus time added by the referee. A goal counts when the whole ball crosses the goal line between the posts and under the crossbar without an offense by the scoring team. Each goal counts one. Record the running goal tally. A match can end tied unless competition rules require a winner.",
+        "The whole ball must cross a boundary line to be out. A touchline exit gives the opponents of the last toucher a throw-in. Over the goal line outside the goal, use a goal kick after an attacker last touched it and a corner after a defender last touched it. An offside position alone is insufficient for an offense. Check the player's position when a teammate plays or touches the ball and whether the player then becomes involved. There is no offside offense from receiving directly from a goal kick, throw-in, or corner kick.",
+        "### Passing and receiving",
+        "For a short inside-foot pass, place the support foot beside the ball toward the target, turn the kicking foot out, firm the ankle, and push through the center. Aim for the receiver's open side or lead a moving teammate. To receive, scan before the ball comes, open the body toward the next action, and cushion contact to place the ball within playing distance. If the ball rebounds away, reduce feed speed and cue “soft first touch.” Progress from a gate pass to a moving receiver and then a two-option task with a defender.",
+        "### Dribbling, shooting, and defending",
+        "Use small touches with either foot when space is tight, look up between touches, and use a larger touch when there is open space to accelerate. For an instep shot, plant beside the ball, point the kicking toes down, firm the ankle, and strike through the ball with the laces. For defending, close space under control, slow down before reaching the attacker, adopt a staggered stance, and guide the attacker toward a less threatening area. Use controlled shadow defense before allowing challenges.",
+        "### Play away from pressure",
+        "In a three-player attack, the ball carrier needs passing angles. Ask one teammate to offer width and another to provide depth. After a pass, move again to restore the triangle. If all three converge, pause on the visual pattern and restart with one marked wide lane."
       ],
       "questions": [
         {
@@ -3021,6 +3055,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "The task preserves the perceptual demand while allowing manageable execution.",
           "key": "soccer-spacing-restarts-and-decisions:7"
+        },
+        {
+          "prompt": "A student receives cleanly but nearly always plays the next pass into pressure. Which cue best targets the breakdown?",
+          "choices": [
+            "Scan before the ball arrives.",
+            "Cushion the ball more softly.",
+            "Use more force on the pass.",
+            "Stand farther from the ball when striking."
+          ],
+          "explanation": "The first touch is already controlled. Scanning earlier helps identify the available lane before the next pass.",
+          "key": "soccer-spacing-restarts-and-decisions:8"
         }
       ],
       "scenario": "In three-versus-two play, freeze the moment the dribbler is pressured. Have each off-ball player show where they could move to make a pass possible.",
@@ -3032,14 +3077,14 @@ window.PraxisCurriculum = {
         "soccer-spacing-restarts-and-decisions:5",
         "soccer-spacing-restarts-and-decisions:6",
         "soccer-spacing-restarts-and-decisions:7",
+        "soccer-spacing-restarts-and-decisions:8",
         "striking-fielding-and-invasion-games:1",
         "middle-school-lesson-case-invasion-game-tactics:1",
         "concept-1-a-7:1",
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "sports-rules-and-skill-cues:1",
-        "invasion-games-rules-and-cues:1"
+        "sports-rules-and-skill-cues:1"
       ]
     },
     {
@@ -3055,7 +3100,16 @@ window.PraxisCurriculum = {
       "reading": [
         "Identify strokes using position, arm pattern, and kick. Backstroke is performed on the back except as allowed by turn rules. Breaststroke uses simultaneous arm and leg actions with a breaststroke kick. Butterfly features simultaneous arm recovery and a dolphin kick. Front crawl commonly uses alternating arm action and flutter kick.",
         "Know the two medley sequences. Individual medley goes butterfly, backstroke, breaststroke, freestyle. Medley relay goes backstroke, breaststroke, butterfly, freestyle. Competitive starts, touches, and turns depend on stroke and rule details; use official rules for those distinctions.",
-        "Water instruction requires appropriate authorization, staff supervision, and school procedures. Use demonstrated progressions matched to readiness and instructional conditions. Skill assessment can use observation of a particular action, while poolside diagrams can assess stroke and order knowledge without requiring water performance."
+        "Water instruction requires appropriate authorization, staff supervision, and school procedures. Use demonstrated progressions matched to readiness and instructional conditions. Skill assessment can use observation of a particular action, while poolside diagrams can assess stroke and order knowledge without requiring water performance.",
+        "### Basic rules and scoring",
+        "Competitive pool races use a defined distance and stroke. Swimmers use assigned lanes, follow the event's start and turn rules, and finish at the wall. Backstroke starts in the water. Breaststroke and butterfly require a simultaneous separated two-hand touch at turns and finishes. In a relay, the outgoing swimmer's feet must stay in contact with the starting platform until the incoming swimmer touches. Distinguish the individual medley sequence from the medley relay sequence above.",
+        "Record legal finish times and rank swimmers by official time, including across heats for timed finals. A disqualified swim receives no official place or points. In a scored meet, convert eligible places into team points using the published meet schedule and add points across events. Relay and individual scoring schedules can differ. For example, if the meet assigns 6, 4, and 3 team points for the first three places, a team with first and third adds 9 points. Two legal swims of 29.40 and 29.52 seconds place in that order regardless of heat. In PE, record the target skill and any time separately so speed does not stand in for technique.",
+        "### Front crawl and backstroke",
+        "For front crawl, keep the body long, look down, use compact flutter kicks from the hips, and rotate with alternating arm action. Exhale in the water and turn with the body to inhale. If the hips sink when the swimmer breathes, look for a forward head lift and practice a small side turn during a supported progression. For backstroke, look up, keep hips near the surface, flutter kick continuously, and coordinate alternating arms with body roll. A seated or supported rehearsal can isolate hand entry before combining the stroke.",
+        "### Breaststroke and butterfly",
+        "In breaststroke, coordinate a compact arm pull, breath, symmetrical whip kick, and glide. Cue “pull, breathe, kick, glide.” If the student stops after every breath, practice just the kick and streamline, then reconnect the parts. In butterfly, teach the body wave and dolphin kick with a relaxed head before adding simultaneous arm action. A beginner who lifts the head high and stalls may benefit from returning to a supported body-wave drill before trying a full stroke.",
+        "### Starts, turns, and readiness",
+        "Use pool-approved progressions with qualified supervision and assess water readiness before full strokes. Begin with safe entries, breath control, floating and recovery to standing where appropriate, and supported propulsion. Teach approach and touch separately before joining them to a legal turn. Use approved facilities and staffed instruction for starts and diving."
       ],
       "questions": [
         {
@@ -3134,6 +3188,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "Comparable, manageable trials clarify whether the movement pattern is stable.",
           "key": "swimming-stroke-identification-and-sequencing:7"
+        },
+        {
+          "prompt": "A swimmer's front-crawl body position is steady until every breath, when the head rises and the hips drop. What is the best first technique target?",
+          "choices": [
+            "Turn the head to the side with body rotation while keeping it low.",
+            "Kick harder for the whole length.",
+            "Switch to a longer race distance.",
+            "Increase arm turnover during the breath."
+          ],
+          "explanation": "A stronger kick may briefly lift the hips. The observed loss of alignment begins with the head lift.",
+          "key": "swimming-stroke-identification-and-sequencing:8"
         }
       ],
       "scenario": "Use cards showing stroke features and event order. For a pool lesson conducted under approved supervision, observe one movement feature at a time and use appropriate entry tasks based on readiness.",
@@ -3145,14 +3210,14 @@ window.PraxisCurriculum = {
         "swimming-stroke-identification-and-sequencing:5",
         "swimming-stroke-identification-and-sequencing:6",
         "swimming-stroke-identification-and-sequencing:7",
+        "swimming-stroke-identification-and-sequencing:8",
         "net-games-swimming-and-track-and-field:1",
         "safety-injury-prevention-and-emergency-planning:1",
         "concept-1-a-7:1",
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "striking-fielding-and-invasion-games:1",
-        "sports-rules-and-skill-cues:1"
+        "striking-fielding-and-invasion-games:1"
       ]
     },
     {
@@ -3168,7 +3233,16 @@ window.PraxisCurriculum = {
       "reading": [
         "A conventional point begins with a serve into the diagonal service box. A first service fault usually gives a second attempt. Know court markings: a singles rally uses the inner sidelines and doubles uses the outer sidelines, while service-box rules still apply. Differentiate common tennis scoring and a local modified scoring system in PE.",
         "Teach a ready position, controlled contact in front where appropriate, and recovery toward a position that covers likely returns. A cooperative rally can precede a tactical problem such as moving an opponent into space or placing a ball away from an opponent.",
-        "Use low-compression balls, shorter distances, or marked smaller courts to increase successful contacts. Set the assessment target before choosing modifications. Measure contact control separately from a placement decision when that distinction matters."
+        "Use low-compression balls, shorter distances, or marked smaller courts to increase successful contacts. Set the assessment target before choosing modifications. Measure contact control separately from a placement decision when that distinction matters.",
+        "### Basic rules and scoring",
+        "Serve diagonally, starting from the right side for the first point of a normal game and alternating sides. A second service fault loses the point. A standard service let is replayed. During a rally a ball touching the applicable boundary line is in. Singles uses the inner sidelines for rallies and doubles includes the alleys. The diagonal service boxes govern serves in both formats.",
+        "Call the server's score first. Points go love, 15, 30, 40, game. At 40–40 the score is deuce under advantage scoring. The next point gives advantage, and the following point wins the game if won by the same side. Otherwise return to deuce. A conventional tiebreak set is won at six games with a two-game margin, or 7–6 after a tiebreak at 6–6. A standard set tiebreak goes to at least seven points with a two-point margin. A best-of-three match goes to the first side to win two sets. Announce any class use of short sets or no-ad scoring in advance.",
+        "### Groundstrokes and recovery",
+        "Begin in a ready position with the racket in front. For a forehand, turn the shoulders, find spacing with footwork, meet the ball in front, and swing from low to high for a controlled topspin stroke. For a backhand, turn the shoulders early, stabilize the racket face through contact, and recover after the shot. A two-handed grip can help beginners control the racket. Start with a drop hit, then a cooperative feed, then a recovering rally. If contact is beside or behind the body, simplify the feed and cue “meet it early.”",
+        "### Serve and volley",
+        "For an overhand serve, rehearse a repeatable toss, reach up to contact, and finish balanced. Have students practice a toss that lands slightly in front of the hitting side before integrating the swing. For a volley, read the ball early, use a short punch with the racket in front, and stabilize the face instead of using a full backswing. Start near the net with a soft feed and a shorter court.",
+        "### Choose placement",
+        "Recover toward a position that covers likely returns. In a controlled rally, use a deeper crosscourt ball to move the opponent before testing a ball into open space. Score cooperative rally length separately from tactical placement so a missed shot can still reveal a sound decision."
       ],
       "questions": [
         {
@@ -3335,6 +3409,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "The evidence should match controlled placement across comparable opportunities.",
           "key": "tennis-serving-boundaries-and-opening-space:15"
+        },
+        {
+          "prompt": "At deuce, the server wins a point and then loses the next point. What score should be called?",
+          "choices": [
+            "Deuce",
+            "Advantage receiver",
+            "Game server",
+            "40–30"
+          ],
+          "explanation": "The first point earned advantage. Losing the next point returns the game to deuce.",
+          "key": "tennis-serving-boundaries-and-opening-space:16"
         }
       ],
       "scenario": "Begin with cooperative rallies across a short court. Then create two floor targets and have learners choose one when a partner shifts to the opposite side.",
@@ -3353,7 +3438,8 @@ window.PraxisCurriculum = {
         "tennis-serving-boundaries-and-opening-space:12",
         "tennis-serving-boundaries-and-opening-space:13",
         "tennis-serving-boundaries-and-opening-space:14",
-        "tennis-serving-boundaries-and-opening-space:15"
+        "tennis-serving-boundaries-and-opening-space:15",
+        "tennis-serving-boundaries-and-opening-space:16"
       ]
     },
     {
@@ -3369,7 +3455,16 @@ window.PraxisCurriculum = {
       "reading": [
         "Sprinting emphasizes acceleration and fast, coordinated movement. Distance running requires sustainable pacing appropriate to the activity duration and learner. Students can compare splits or perceived effort to see whether starting pace allows them to maintain the target over time.",
         "A relay exchange is a timing and communication problem. Teach a consistent communication cue and clear receiving action at controlled speed, then add acceleration and exchange-zone constraints. Competitive zone dimensions and event rules depend on the race and governing body.",
-        "In field events, distinguish jumps from throws and emphasize controlled landings, clear approach routes, and marked throw and retrieval zones. Teach learners to wait for the teacher’s retrieval signal when implements are in use. Adapt implement and approach demands to observed readiness."
+        "In field events, distinguish jumps from throws and emphasize controlled landings, clear approach routes, and marked throw and retrieval zones. Teach learners to wait for the teacher’s retrieval signal when implements are in use. Adapt implement and approach demands to observed readiness.",
+        "### Basic rules and scoring",
+        "Track races rank athletes by finish order and official time. The torso reaching the finish plane determines the finish, rather than a hand or head. Follow lane requirements for the event and complete relay handoffs within the designated exchange zone. In horizontal jumps and throws, record the best legal distance from the available trials. In vertical jumps, the result is the highest cleared height, with missed attempts used in tie procedures under the applicable rules.",
+        "Keep marks, faults, and places on the event sheet. For a team meet, award place points according to the meet's published schedule and total points across events. A classroom example might use 5–3–1 for the top three. Label that schedule as a class convention. Teach students to record personal progress alongside competitive place.",
+        "### Sprinting and pacing",
+        "For a sprint start, set a stable position, push into the track, drive the arms front to back, and rise gradually during acceleration. Cues include “push back” and “run through” at the finish. For distance running, start at a sustainable effort and use lap splits to monitor pacing. If a learner starts fast and fades, set an attainable opening split and compare later splits with it. Use standing starts and short practice bouts before adding competition.",
+        "### Relays and hurdles",
+        "Begin baton exchanges with stationary pairs, progress to walking and jogging, and increase speed when hand targets and timing are reliable. Mark zone boundaries and observe the baton exchange location as well as continuity of movement. Teach hurdle rhythm over low, appropriate barriers. Cue “run over” and use spacing that allows a repeatable stride pattern before increasing height or speed.",
+        "### Jumps and throws",
+        "For long jump, build a consistent approach, take off from one foot, and land with both feet under control in an approved landing area. Observe where the takeoff foot contacts across several attempts before moving the start marker. For high jump, start with an approved low scissor progression and suitable landing equipment. For shot put, keep the implement near the neck, drive from legs and trunk, and push it outward with one hand. Begin with a light training implement and a standing put. Send implements only on signal and retrieve them together after the sector is clear."
       ],
       "questions": [
         {
@@ -3448,6 +3543,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "The target is regulation within a learner’s own movement, not relative speed.",
           "key": "track-and-field-pacing-relays-and-safe-progressions:7"
+        },
+        {
+          "prompt": "A runner's hand crosses the line first, but another runner's torso crosses first. Who finishes first under standard rules?",
+          "choices": [
+            "The runner whose torso crosses first.",
+            "The runner whose hand crosses first.",
+            "The runner whose lead foot crosses first.",
+            "Both runners must receive the same place."
+          ],
+          "explanation": "Competitive finish position is judged using the torso. Hand position can make the finish look different from the official result.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:8"
         }
       ],
       "scenario": "During relays, handoffs fail because outgoing runners leave before partners are within reach. Compare walking and jogging exchanges and establish one timing cue before increasing speed.",
@@ -3459,14 +3565,14 @@ window.PraxisCurriculum = {
         "track-and-field-pacing-relays-and-safe-progressions:5",
         "track-and-field-pacing-relays-and-safe-progressions:6",
         "track-and-field-pacing-relays-and-safe-progressions:7",
+        "track-and-field-pacing-relays-and-safe-progressions:8",
         "net-games-swimming-and-track-and-field:1",
         "safety-injury-prevention-and-emergency-planning:1",
         "concept-1-a-7:1",
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "striking-fielding-and-invasion-games:1",
-        "sports-rules-and-skill-cues:1"
+        "striking-fielding-and-invasion-games:1"
       ]
     },
     {
@@ -3476,6 +3582,7 @@ window.PraxisCurriculum = {
       "codes": "I.A.7, III.A.2",
       "sources": [
         "volley",
+        "fivb",
         "open"
       ],
       "videos": [
@@ -3484,7 +3591,21 @@ window.PraxisCurriculum = {
       "reading": [
         "With a forearm pass, present a stable platform and angle it toward the target. For early tasks, teach ready position and controlled contact with predictable tosses. Progress to receiving from different angles and then applying the pass in a team pattern.",
         "Indoor teams generally may use up to three hits in addition to a block contact under USA Volleyball rules. A receiving team rotates when it wins the right to serve. Learn to identify first contact, set or second contact, and an attack or controlled return before adding scoring and positional complexity.",
-        "Give students a reason to communicate and share court space. Use smaller teams, lower nets or a marked rope where appropriate, lighter balls, and possible temporary catch-and-release constraints when the purpose is positioning. Reassess with consistent rules once the target is control of an actual contact."
+        "Give students a reason to communicate and share court space. Use smaller teams, lower nets or a marked rope where appropriate, lighter balls, and possible temporary catch-and-release constraints when the purpose is positioning. Reassess with consistent rules once the target is control of an actual contact.",
+        "### Basic rules and scoring",
+        "Standard indoor volleyball uses six players per side. The serving team starts the rally from behind the end line. A team has up to three hits to return the ball, with a block contact excluded from that count. A ball touching a boundary line is in. A caught or thrown ball and a fourth team hit are common faults. Under rally scoring, every rally awards a point. FIVB best-of-five indoor play uses 25-point sets and a 15-point deciding fifth set, each won by two. The first team to win three sets wins the match. Record each team's points, current server, and sets won separately. At 24–24 in an opening set, the next rally makes it 25–24 and another point for the leading side closes the set at 26–24.",
+        "### Rotation and coverage",
+        {
+          "image": "./praxis-volleyball-rotation.svg",
+          "caption": "The serving team faces the net. The rotation runs from right front, position 2, to right back, position 1, and continues clockwise through the other positions."
+        },
+        "Facing the net, the front row is 4–3–2 from left to right and the back row is 5–6–1. When the receiving team wins the rally and gains the serve, it rotates clockwise. The player at 2 moves to 1 to serve. Winning a rally while already serving earns a point and keeps the same server. After service contact, players can move to tactical coverage while retaining relevant front-row or back-row restrictions.",
+        "### Forearm pass and overhead set",
+        "For a forearm pass, get behind the incoming ball, join the hands, extend the elbows, and angle a stable platform toward the target. Contact in front on the forearms. If the ball flies sideways, freeze the platform after contact to check angle before adding force. For an overhead set, move under the ball, form relaxed hands above the forehead, and extend toward the target through fingers, arms, and legs. Progress from predictable partner feeds to movement and a designated target.",
+        "### Serve, attack, and defend",
+        "Teach an underhand serve with an opposite-foot step, steady ball position, and firm-hand contact. For an overhand serve, use a small repeatable toss, contact high and in front, and finish toward the target. For attack, rehearse controlled footwork and a balanced two-foot takeoff before adding a light ball and aiming into open court. For blocking, prioritize footwork, vertical reach and controlled landing. For floor defense, use a low ready position and call seams early.",
+        "### Build three contacts",
+        "Start with cooperative toss–pass–catch, then add a controlled set and a standing send. In small-sided play, track how often the first pass reaches a setting target. If players keep returning the first ball, use a bonus for a playable first pass or second contact while keeping the regulation scoring lesson separate."
       ],
       "questions": [
         {
@@ -3563,6 +3684,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "A manageable constraint allows practice of the second-contact decision.",
           "key": "volleyball-controlled-contacts-rotation-and-team-play:7"
+        },
+        {
+          "prompt": "The receiving team wins a rally, and its right-front player prepares to serve. What should happen?",
+          "choices": [
+            "Rotate clockwise, with the right-front player moving to right back to serve.",
+            "Keep positions because the team just earned a point.",
+            "Rotate counterclockwise, with the left-front player serving.",
+            "Move the libero to serve regardless of the rotation."
+          ],
+          "explanation": "A point by the receiving team also gains service and triggers rotation. The team would hold its rotation after winning a rally it had already served.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:8"
         }
       ],
       "scenario": "A group leaves most balls to its strongest player. Create short-sided courts and teach a clear calling-and-spacing routine. Count first contacts by student and observe whether the new groups improve control.",
@@ -3574,14 +3706,14 @@ window.PraxisCurriculum = {
         "volleyball-controlled-contacts-rotation-and-team-play:5",
         "volleyball-controlled-contacts-rotation-and-team-play:6",
         "volleyball-controlled-contacts-rotation-and-team-play:7",
+        "volleyball-controlled-contacts-rotation-and-team-play:8",
         "net-games-swimming-and-track-and-field:1",
         "teaching-strategies-cues-and-task-progressions:1",
         "concept-1-a-7:1",
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "striking-fielding-and-invasion-games:1",
-        "sports-rules-and-skill-cues:1"
+        "striking-fielding-and-invasion-games:1"
       ]
     },
     {
@@ -4040,6 +4172,12 @@ window.PraxisCurriculum = {
         "net-and-wall-games-rules-and-cues",
         "striking-and-fielding-games-rules-and-cues",
         "target-games-and-outdoor-events-rules-and-cues",
+        "softball-force-plays-tactics-and-skill-cues",
+        "soccer-spacing-restarts-and-decisions",
+        "swimming-stroke-identification-and-sequencing",
+        "tennis-serving-boundaries-and-opening-space",
+        "track-and-field-pacing-relays-and-safe-progressions",
+        "volleyball-controlled-contacts-rotation-and-team-play",
         "dance-fitness-and-tumbling-cues"
       ],
       "scenario": "During modified tennis, students serve underhand from a shortened distance, but the serve still travels diagonally. Ask the server to name the rule and the teacher to identify the modification.",
@@ -6383,6 +6521,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "Controlled flexion can distribute deceleration across a longer interval.",
           "key": "concept-1-a-2:14"
+        },
+        {
+          "prompt": "In a slow step-down, the supporting knee flexes as the body descends under control. What is the primary role of the supporting quadriceps?",
+          "choices": [
+            "They lengthen under tension to control knee flexion.",
+            "They shorten to produce knee flexion.",
+            "They hold a fixed length throughout the lowering phase.",
+            "They relax because gravity controls the whole task."
+          ],
+          "explanation": "Gravity drives the descent. The quadriceps generate an internal extension moment while lengthening, so knee flexion can be controlled.",
+          "key": "concept-1-a-2:15"
         }
       ],
       "example": "Compare catching a ball with stiff arms and catching while bringing it toward the body. Ask candidates to explain the same change in momentum over different stopping times.",
@@ -6427,7 +6576,7 @@ window.PraxisCurriculum = {
         "concept-1-a-2:12",
         "concept-1-a-2:13",
         "concept-1-a-2:14",
-        "biomechanics-and-kinesiology:1"
+        "concept-1-a-2:15"
       ]
     },
     {
@@ -7040,6 +7189,12 @@ window.PraxisCurriculum = {
       "workedReferences": [
         {
           "title": "Planes, joint actions, and an exercise example",
+          "figures": [
+            [
+              "./praxis-landing-phases.svg",
+              "Three landing phases from the side. The highlighted front thigh shows the quadriceps controlling knee flexion, holding the angle, and extending the knee during the rise."
+            ]
+          ],
           "headers": [
             "Plane",
             "Common actions",
@@ -7062,7 +7217,7 @@ window.PraxisCurriculum = {
               "The trunk rotates during a throw."
             ]
           ],
-          "after": "A joint action describes movement; a contraction describes what the muscle is doing under tension. Holding a squat position is an isometric example. Blood flow during activity follows this loop: body → right heart → lungs → left heart → body. The lungs exchange gases and the heart pumps blood to deliver oxygen.",
+          "after": "Analyze a two-foot landing from the side. As the body lowers, hip and knee flexion and ankle dorsiflexion occur mainly in the sagittal plane. The gluteus maximus, quadriceps, and calf muscles can lengthen under tension to control those actions. In a brief hold, the joint angles stay nearly fixed and active muscles work largely isometrically. During the rise, the quadriceps shorten to extend the knee. Ask what changes during a slow step-down: the supporting knee still flexes while the quadriceps control descent. In a lateral landing, also view from the front and check control in the frontal plane. Blood flow during activity follows this loop: body → right heart → lungs → left heart → body. The lungs exchange gases and the heart pumps blood to deliver oxygen.",
           "flow": [
             "Body",
             "Right heart",
@@ -7945,7 +8100,8 @@ window.PraxisCurriculum = {
         "openModules",
         "openGym",
         "swim",
-        "shapeGrid"
+        "shapeGrid",
+        "fivb"
       ],
       "related": [
         "striking-fielding-and-invasion-games",
@@ -10267,6 +10423,21 @@ window.PraxisCurriculum = {
             "Compare crowding, waiting time, and premature equipment use across rotations. If most students improve and one group still struggles, check whether its route is unclear or its equipment bin is in the wrong place. Use individual prompts or environmental changes when appropriate. Persistent behavior may require coordinated follow-up through school procedures."
           ]
         ],
+        "decisions": [
+          {
+            "prompt": "Students crowd the equipment area every time groups switch. What change addresses the pattern?",
+            "options": [
+              [
+                "Practice a staggered release and give a reminder just before switching.",
+                "The issue is predictable and tied to access. Rehearse who moves first, where equipment goes, and when the rest of the group moves. Observe the next two transitions for crowding and wait time."
+              ],
+              [
+                "Repeat the expectations from across the gym after crowding begins.",
+                "A reminder can interrupt the current problem. This arrangement still sends groups through the same space simultaneously. Change and rehearse the routine before the next switch."
+              ]
+            ]
+          }
+        ],
         "transfer": {
           "prompt": "A teacher reminds students of the routine only after the crowd has formed. Where should the reminder move?",
           "model": "Place the brief reminder just before the station-change signal, then monitor the transition and reinforce the action."
@@ -11451,6 +11622,25 @@ window.PraxisCurriculum = {
             "Fade help after a useful change",
             "An immediate stop is appropriate when an action creates a safety hazard. When practice is safe, give students a moment to notice the result, then offer feedback on the next attempt or after a few repetitions. Reduce feedback as students learn to detect their own errors. If feedback is given on every attempt indefinitely, students have less practice making their own adjustments."
           ]
+        ],
+        "decisions": [
+          {
+            "prompt": "Three learners miss the serve. What would you do next in each situation?",
+            "options": [
+              [
+                "The learner says the toss went behind their head and can describe the fix.",
+                "Ask for one comparable retry and a brief self-check. Their observation already identifies the movement problem. Add a cue if the adjustment fails."
+              ],
+              [
+                "The learner repeats a backward toss and cannot tell why contact is late.",
+                "Describe the toss and offer one cue such as “toss slightly forward.” Watch the next attempt from the side. “It missed again” gives the result but leaves the adjustment unspecified."
+              ],
+              [
+                "The learner keeps serving while a classmate is retrieving a ball across the lane.",
+                "Stop the attempt immediately and reset the retrieval routine. Resume skill feedback once the space is clear."
+              ]
+            ]
+          }
         ],
         "transfer": {
           "prompt": "A pass goes straight to a defender even though the passer consistently points the plant foot toward the intended receiver. What should the next cue address?",
@@ -13583,6 +13773,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "Easier conditions can change scores independently of skill growth.",
           "key": "concept-3-b-4:5"
+        },
+        {
+          "prompt": "A class's final passing scores were collected with a defender for one group and without a defender for another. The objective is to choose an unblocked lane under pressure. Which response best supports a fair interpretation?",
+          "choices": [
+            "Document the difference and sample choices under comparable opposition.",
+            "Keep the scores and subtract one point from undefended trials.",
+            "Rank the class based on passing accuracy in both conditions.",
+            "Replace the task with a diagram and use it as direct evidence of game decisions."
+          ],
+          "explanation": "A diagram could add cognitive evidence. The objective still requires decisions under pressure, and an arbitrary score adjustment cannot establish comparability.",
+          "key": "concept-3-b-4:6"
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
@@ -13670,6 +13871,55 @@ window.PraxisCurriculum = {
             "A criterion-referenced result compares performance with a preannounced standard such as making four of five appropriate lane choices. A norm-referenced interpretation compares performance with a reference group. A student can meet the criterion even when classmates score higher. Give students a clear description of the skill and the evidence rather than relying only on rank."
           ]
         ],
+        "decisions": [
+          {
+            "prompt": "Your objective is to choose an open passing lane on four of five observed possessions. What evidence would you collect?",
+            "options": [
+              [
+                "Use a wall-pass accuracy test.",
+                "A wall test gives useful evidence of execution. The wall never closes a lane, so the scores cannot show tactical choice. Use this test if you still need to isolate the mechanics."
+              ],
+              [
+                "Use a five-possession checklist in a two-lane game.",
+                "This measures the stated objective. Give each learner five opportunities with a defender who closes one lane. Mark whether each choice went to the open lane. Record ball control separately so a correctly chosen but inaccurate pass still counts as a sound decision."
+              ],
+              [
+                "Use a diagram exit ticket.",
+                "A diagram checks recognition of an opening and can help explain the game result. By itself it leaves the in-play decision unobserved."
+              ]
+            ]
+          },
+          {
+            "prompt": "Three results are in. Which follow-up fits each learner?",
+            "options": [
+              [
+                "Jordan finds the open lane 5 of 5 times but delivers only 2 playable passes.",
+                "Keep the successful tactical decision. Use a predictable moving receiver to practice timing and direction, then recheck pass execution in the game."
+              ],
+              [
+                "Casey delivers 4 playable passes but chooses the open lane only twice.",
+                "Keep the pass distance manageable. Make the blocked lane more visible, teach a scan before contact, and recheck the choice with a defender."
+              ],
+              [
+                "Morgan records 3 good decisions in 3 opportunities before play ends.",
+                "Collect two more comparable opportunities before deciding if Morgan meets four of five. Three recorded successes provide partial evidence."
+              ]
+            ]
+          },
+          {
+            "prompt": "The defender was absent during one group's test. What does that change?",
+            "options": [
+              [
+                "Compare scores as though the tasks were identical.",
+                "The absence changes the tactical demand. A pass through an open gate shows accuracy or target selection under predictable conditions."
+              ],
+              [
+                "Keep the records and collect a comparable sample with defense.",
+                "Document both conditions. For a classwide inference about the unit objective, resample with the lane-closing defender under comparable conditions."
+              ]
+            ]
+          }
+        ],
         "transfer": {
           "prompt": "The teacher uses a final rubric to assign a unit grade and notices that almost every student loses an open support position. Can that information guide instruction too?",
           "model": "Yes. It documents achievement for the completed unit and can also inform planning for a future unit. State which interpretation you are making."
@@ -13681,6 +13931,7 @@ window.PraxisCurriculum = {
         "concept-3-b-4:3",
         "concept-3-b-4:4",
         "concept-3-b-4:5",
+        "concept-3-b-4:6",
         "assessment-design-and-instructional-decisions:1",
         "assessment-in-physical-education:1",
         "physical-education-acronyms-and-terms:1",
@@ -13689,8 +13940,7 @@ window.PraxisCurriculum = {
         "concept-3-b-1:1",
         "concept-3-b-2:1",
         "concept-3-b-5:1",
-        "concept-3-b-6:1",
-        "concept-3-b-7:1"
+        "concept-3-b-6:1"
       ]
     },
     {
@@ -15229,6 +15479,17 @@ window.PraxisCurriculum = {
           ],
           "explanation": "A focused question names an observable outcome and a specific intervention.",
           "key": "concept-4-b-1:5"
+        },
+        {
+          "prompt": "A task change increases the number of passes previously underinvolved students receive, while their lane choices remain inconsistent. Which result should the teacher report?",
+          "choices": [
+            "Access improved in the observed task and tactical choices need another check after targeted practice.",
+            "Tactical learning improved because the learners received more passes.",
+            "The intervention failed because the choices stayed inconsistent.",
+            "The new routine should be dropped before collecting any more evidence."
+          ],
+          "explanation": "Receiving the ball is evidence of opportunity. Lane choice measures a distinct tactical outcome and needs its own recheck.",
+          "key": "concept-4-b-1:6"
         }
       ],
       "example": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
@@ -15256,6 +15517,34 @@ window.PraxisCurriculum = {
             "Give every learner a scheduled turn to start play, then repeat the observation under similar conditions. Record any new issue, such as extra waiting during transitions. If opportunities increase but decision quality falls, keep the participation improvement and simplify one tactical demand. A useful reflection names the evidence, the change, the follow-up evidence, and the next question."
           ]
         ],
+        "decisions": [
+          {
+            "prompt": "After lesson one, six learners rarely receive a pass. Two students say teammates cannot see where they are available. What should the teacher do before lesson two?",
+            "options": [
+              [
+                "Map opportunities across roles with a colleague and try one change.",
+                "Review where passes went in a few possessions and ask students what makes an opening visible. Bring a de-identified tally to a colleague to check the observation method. In lesson two, try one wide support lane and teach the group to look for an available player there."
+              ],
+              [
+                "Send a classwide message naming the learners who rarely received the ball.",
+                "The contact would disclose learner-specific evidence and does not test the task design. Discuss individual access needs privately through an approved channel when family input would help."
+              ]
+            ]
+          },
+          {
+            "prompt": "After lesson two, those six learners receive more passes but still have difficulty choosing an open teammate. What would you recheck in lesson three?",
+            "options": [
+              [
+                "Track opportunities received and successful choices on comparable possessions.",
+                "More receptions suggest improved access. Check whether a brief scanning cue improves decisions while keeping game size and opportunity counts comparable. A tally may be sufficient, or use a school-approved recording if movement position is hard to see live."
+              ],
+              [
+                "Use the final score to decide whether the change worked.",
+                "A team score can rise without distributing meaningful decisions across learners. Use evidence from the six learners and check how the change affected the rest of the class."
+              ]
+            ]
+          }
+        ],
         "transfer": {
           "prompt": "Your first observation shows some students get few touches. Your second uses a different activity, class size, and rule set. What should you conclude?",
           "model": "Treat the comparison cautiously. Repeat the revised routine with a more comparable task, or state the other changes when describing the result."
@@ -15267,6 +15556,7 @@ window.PraxisCurriculum = {
         "concept-4-b-1:3",
         "concept-4-b-1:4",
         "concept-4-b-1:5",
+        "concept-4-b-1:6",
         "reflection-and-professional-growth:1",
         "professional-development-for-pe-teachers:1",
         "video-feedback-and-reflective-improvement:1",
@@ -15275,8 +15565,7 @@ window.PraxisCurriculum = {
         "concept-4-a-3:1",
         "concept-4-a-4:1",
         "concept-4-b-2:1",
-        "concept-3-b-6:1",
-        "concept-4-c-1:1"
+        "concept-3-b-6:1"
       ]
     },
     {
@@ -15874,6 +16163,10 @@ window.PraxisCurriculum = {
     "usta": [
       "USTA Friend at Court",
       "https://www.usta.com/en/home/rules-and-regulations.html"
+    ],
+    "fivb": [
+      "FIVB Official Volleyball Rules",
+      "https://www.fivb.com/volleyball/the-game/official-volleyball-rules/"
     ],
     "volley": [
       "USA Volleyball Rulebooks",

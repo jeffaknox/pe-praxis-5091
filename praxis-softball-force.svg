@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 310" role="img" aria-label="Softball force play and tag play compared">
+  <rect width="720" height="310" rx="18" fill="#eef7f5"/>
+  <defs>
+    <marker id="a" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0l6 3-6 3z" fill="#aa532b"/></marker>
+    <g id="diamond" fill="#fff" stroke="#386a70" stroke-width="3">
+      <path d="M180 62l84 84-84 84-84-84z"/>
+      <circle cx="180" cy="62" r="7"/><circle cx="264" cy="146" r="7"/><circle cx="180" cy="230" r="7"/><circle cx="96" cy="146" r="7"/>
+    </g>
+  </defs>
+  <use href="#diamond"/><use href="#diamond" x="360"/>
+  <g stroke="#aa532b" stroke-width="5" fill="none" marker-end="url(#a)">
+    <path d="M179 211l69-70"/><path d="M249 135l-64-65"/><path d="M530 72l-65 65"/>
+  </g>
+  <g fill="#173d44" font-family="system-ui,sans-serif" text-anchor="middle" font-size="18">
+    <text x="180" y="32" font-weight="bold">Runner on first</text><text x="540" y="32" font-weight="bold">Runner on second only</text>
+    <text x="180" y="273">Force at second</text><text x="540" y="273">Tag the runner going to third</text>
+    <text x="180" y="295" font-size="15">A fair grounder forces the runner to advance.</text>
+    <text x="540" y="295" font-size="15">The runner on second can stay.</text>
+  </g>
+</svg>
