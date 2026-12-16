@@ -215,13 +215,24 @@ window.PraxisCurriculum = {
       "codes": "I.A.3, I.B.1",
       "sources": [
         "fms",
-        "open"
+        "open",
+        "pecatSkills",
+        "openModules"
       ],
-      "videos": [],
+      "videos": [
+        "locomotor",
+        "nonlocomotor"
+      ],
       "reading": [
         "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
         "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts.",
-        "Teach an identifiable cue and offer several opportunities to use it. Progress from a predictable setting to changing conditions: toss to self, catch a partner’s predictable toss, then receive a pass while moving. Make success criteria clear before raising complexity."
+        "Teach an identifiable cue and offer several opportunities to use it. Progress from a predictable setting to changing conditions: toss to self, catch a partner’s predictable toss, then receive a pass while moving. Make success criteria clear before raising complexity.",
+        "### Locomotor, non-locomotor, and object-control actions",
+        "Locomotor skills carry the body through space. Walking and running alternate steps, but running has a flight phase. A hop takes off and lands on the same foot, a leap transfers from one foot to the other with flight, and a two-foot jump in a beginner task lands on both feet. Galloping has a rhythmic lead-and-close pattern with the same foot leading, sliding travels sideways in a lead-and-close pattern, and skipping alternates a step-hop from one foot to the other.",
+        "Non-locomotor actions occur around a relatively stable base. In personal space, bend by folding at a joint, stretch by reaching and lengthening the shape, twist around the body's axis, sway through a controlled side-to-side weight shift, or swing an arm through an arc. Balance by holding a stable shape. An action can combine categories: walking while swinging the arms includes travel and a non-locomotor action. Throwing a beanbag includes object control even if the thrower stays on a floor spot.",
+        "### Teach and assess a contrast",
+        "Begin with contrast pairs. Ask students to walk between two floor spots, then bend or twist on the second spot. Ask which action carried them through general space and which changed the shape while they stayed there. Next, build a phrase with “slide, slide, reach, hold,” change the pathway while retaining the actions, and repeat from a different starting point. Provide a seated or supported version of the shape sequence if needed, keeping the intended distinction clear.",
+        "Observe each learner on both parts. For the slide, check whether the learner travels laterally with the intended lead-and-close pattern. For the reach and hold, check whether they stay within their personal space and maintain a stable finish. If students confuse a bend with a downward travel direction, have them demonstrate a standing bend on a spot and then travel while lowering level. The comparison reveals whether they can identify the action and the spatial concept independently."
       ],
       "questions": [
         {
@@ -273,6 +284,26 @@ window.PraxisCurriculum = {
             "Throwing at a target"
           ],
           "explanation": "The central demand is controlling body position over the base of support."
+        },
+        {
+          "prompt": "Which part of “walk to a marker, sway without leaving it, then skip away” is non-locomotor?",
+          "choices": [
+            "Swaying on the marker.",
+            "Walking toward the marker.",
+            "Skipping away.",
+            "All three actions because they form one sequence."
+          ],
+          "explanation": "The sway changes weight or body shape around a relatively stable base. Walking and skipping carry the body through space."
+        },
+        {
+          "prompt": "What separates a skip from a gallop in an observable trial?",
+          "choices": [
+            "A skip alternates step-hops; a gallop repeats a lead-and-close pattern with the same foot leading.",
+            "A skip can occur only in a curved pathway.",
+            "A gallop requires both feet to land together on every count.",
+            "A skip must be performed without arm motion."
+          ],
+          "explanation": "Foot pattern and lead changes distinguish the two skills; pathway and arm use can vary."
         }
       ],
       "scenario": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant."
@@ -2507,16 +2538,26 @@ window.PraxisCurriculum = {
       "codes": "1.A.3, 1.A.7, 3.A.2",
       "sources": [
         "shape",
-        "tn"
+        "tn",
+        "openGym",
+        "openModules"
       ],
       "videos": [
+        "rhythmfit",
         "onenote-xGM9YSF7uys",
         "onenote-fBFPp78BHK4"
       ],
       "reading": [
         "Educational gymnastics uses developmentally appropriate tasks involving body shapes, balance, weight transfer, travel, and controlled landings. A simple sequence might combine a low shape, a weight transfer, a controlled travel action, and a balanced finish. Keep floor space clear and choose tasks that match students’ readiness, curriculum, and local safety procedures. Begin with floor-level challenges and defer more complex work until students demonstrate prerequisites.",
         "Rhythmic movement uses timing, effort, pathways, and relationships with a beat or with other people. A beginner can step or clap to a steady beat, then change direction or level while keeping time. Progress from a short repeatable pattern to a longer sequence, or from an individual task to mirroring a partner. Change tempo, length, or complexity one at a time.",
-        "Assess movement quality and choices rather than familiarity with a named dance or precision on the first attempt. For gymnastics, observe a stable base, control of transfer, and a balanced finish. For rhythm, observe whether students keep time during a change of direction or level. Provide visible, audible, or other accessible cues that support the same learning target."
+        "Assess movement quality and choices rather than familiarity with a named dance or precision on the first attempt. For gymnastics, observe a stable base, control of transfer, and a balanced finish. For rhythm, observe whether students keep time during a change of direction or level. Provide visible, audible, or other accessible cues that support the same learning target.",
+        "### Educational gymnastics: shapes, transfers, and a sequence",
+        "In a floor-level gymnastics progression, begin with a two-count hold in a wide, stable shape. Add a slow transfer between two supported shapes, then controlled travel to a floor marking. When each component is consistent, combine an opening shape, a transfer, a travel action, and a balanced finish. Provide marked personal spaces and an agreed stop response. Use an accessible starting shape, reduced travel, or school-approved supports while retaining the objective of controlled transitions.",
+        "A sample assessment asks students to build a four-action sequence and perform it twice in their assigned space. Record one observation for the initial hold, one for smooth transfer, and one for a stable final position. If balances are stable but learners lose control during the transfer, return to two adjacent shapes and rehearse the transition before rebuilding the full sequence. Keep movement tasks within the approved instructional setting and school procedures.",
+        "### Rhythmic movement: timing, sequence, and coordination",
+        "Rhythm supports timing, coordination, and sequencing because a predictable beat gives learners a reference for when to initiate and finish an action. Adding a pathway asks learners to manage space while maintaining time. Mirroring or performing in unison adds anticipation and shared timing. Collect evidence for the particular benefit you intend to teach: timing accuracy, order of actions, pathway control, or partner coordination.",
+        "Teach the beat apart from the sequence first. Use a comfortable repeated count and ask learners to mark it with a clap, tap, step, or other accessible action. Build an eight-count phrase: travel or mark time for counts 1–4, reach or change level on 5–6, and hold the finish on 7–8. Repeat with a visible count, then add one direction change while preserving tempo. Finally, try a partner version at the same tempo with one student leading and the other matching the timing.",
+        "If a student remains on the beat while marking time but loses it during travel, shorten the travel or reduce the direction changes while retaining the timing target. If students can perform alone but drift when mirroring, rehearse a shared start and assign a visible leader. Observe individual timing in at least two phrases and partner alignment separately. An interesting sequence can still miss the beat, and a well-timed sequence can still have unsafe spacing."
       ],
       "questions": [
         {
@@ -2558,6 +2599,36 @@ window.PraxisCurriculum = {
             "Ask students to memorize movement names without trying them"
           ],
           "explanation": "Combining manageable actions after prerequisite practice supports safety and learning."
+        },
+        {
+          "prompt": "A learner holds both floor-level shapes independently but loses balance when moving between them. What should the teacher emphasize next?",
+          "choices": [
+            "A slow controlled transition between the two shapes before rebuilding the full sequence.",
+            "A higher apparatus to force a stronger balance.",
+            "A longer sequence that adds flight.",
+            "A timed competition based on finishing first."
+          ],
+          "explanation": "The observation identifies the transition as the missing prerequisite."
+        },
+        {
+          "prompt": "Which observation best demonstrates that a rhythmic task is developing shared timing?",
+          "choices": [
+            "Partners begin together and maintain matched actions through repeated eight-count phrases.",
+            "Both students select the same song title.",
+            "One partner performs more moves than the other.",
+            "Both students complete a static balance on separate counts."
+          ],
+          "explanation": "Matched starts and repeated synchronization show coordination with another person."
+        },
+        {
+          "prompt": "A student maintains the beat while tapping but loses it when the group adds a turn and a level change together. Which adjustment best preserves the target?",
+          "choices": [
+            "Keep the tempo and add only one of the two movement demands.",
+            "Increase the tempo and extend the phrase.",
+            "Remove the beat and assess speed.",
+            "Give a rhythm score based only on finishing with the group."
+          ],
+          "explanation": "A single added demand lets the teacher determine where the timing breaks down while preserving the beat."
         }
       ],
       "scenario": "Plan a four-action sequence with a low balance, a travel movement, a change of level, and a controlled finish. Then use the same actions in an eight-count rhythm task and compare what you assess."
@@ -2847,7 +2918,9 @@ window.PraxisCurriculum = {
       ],
       "sources": [
         "fms",
-        "open"
+        "open",
+        "pecatSkills",
+        "openModules"
       ],
       "related": [
         "movement-concepts-and-fundamental-skills",
@@ -3710,6 +3783,8 @@ window.PraxisCurriculum = {
       "sources": [
         "fms",
         "open",
+        "pecatSkills",
+        "openModules",
         "motor",
         "shape",
         "unified"
@@ -5490,14 +5565,18 @@ window.PraxisCurriculum = {
       "sources": [
         "fms",
         "open",
+        "pecatSkills",
+        "openModules",
         "shapeGrid",
         "tn",
-        "ifab"
+        "ifab",
+        "openModules"
       ],
       "related": [
         "movement-concepts-and-fundamental-skills",
         "teaching-strategies-cues-and-task-progressions",
-        "middle-school-lesson-case-invasion-game-tactics"
+        "middle-school-lesson-case-invasion-game-tactics",
+        "educational-gymnastics-and-rhythmic-movement"
       ],
       "prompts": [
         "What are the sequences of motor-skill development for different movements?",
@@ -5516,6 +5595,22 @@ window.PraxisCurriculum = {
         [
           "Plan a bridge and a check",
           "Practice a predictable pass, then receive on a slow move to marked space, then add a defender walking in one area. Observe whether learners adjust their position and maintain the target cue. Return to an earlier task when one constraint blocks learning and then reintroduce it gradually."
+        ],
+        [
+          "A skill theme is the action students return to",
+          "Your elementary unit can revisit striking in different activities while the movement concepts describe how it is performed. Changing from a light strike to a firmer strike changes effort. Sending the ball along a different route changes pathway. Striking to a partner adds a relationship. Keep the contact action visible as you vary the context."
+        ],
+        [
+          "Lessons 1–2: Learn the contact, then vary it",
+          "Begin with a large foam ball on a tee and a broad marked target. Model contact in front using a short cue. Give each student five opportunities and record whether contact occurs in front and the object travels toward the target. Once the student can produce a repeatable contact, keep the tee and ask for a lighter strike to a near zone and a firmer strike to a farther zone. Judge control relative to the intended zone."
+        ],
+        [
+          "Lessons 3–4: Combine the skill with a decision",
+          "Use two safe target zones and show a signal indicating which zone is open before each trial. When contact remains consistent, introduce a predictable slow feed. End with a simple game in which students select an open zone and reset quickly for the next attempt. Record zone choice separately from contact and direction. If contact drops with a moving feed, return to the tee without removing the placement decision. If the decision breaks down, hold the feed steady and practice reading the signal."
+        ],
+        [
+          "Use the same theme across content areas",
+          "A unit on balance can use shapes in educational gymnastics, held poses in rhythm, and a controlled finish after receiving a ball. The stability theme remains, while setting and criteria change. Reuse the term and an observable feature so learners can recognize the connection. See whether a learner who controls a finish in one context can use it in another."
         ],
         [
           "Sequence by demands, not by grade or calendar",
@@ -5548,6 +5643,26 @@ window.PraxisCurriculum = {
           "explanation": "The repeated breakdown identifies an appropriate variable to scale."
         },
         {
+          "prompt": "A student consistently strikes from a tee but loses contact when both feed speed and target choice vary. What should the teacher change first?",
+          "choices": [
+            "Make the feed predictable and preserve a simple target choice.",
+            "Add an opponent while maintaining the variable feed.",
+            "Remove the target and grade only total distance.",
+            "Replace striking practice with a written rules quiz."
+          ],
+          "explanation": "A predictable feed reduces the contact demand while retaining a decision about placement."
+        },
+        {
+          "prompt": "Which instruction varies a movement concept while keeping the striking skill constant?",
+          "choices": [
+            "Use the same paddle and tee, sending the ball lightly to a near zone and more firmly to a farther zone.",
+            "Replace paddle striking with catching.",
+            "Switch from striking to a run around the gym.",
+            "Choose a different sport each day without a shared skill."
+          ],
+          "explanation": "The action remains striking while the force demand changes."
+        },
+        {
           "prompt": "In a passing task, students reach the accuracy criterion with a stationary partner but often miss a partner jogging into space. What change best isolates the next learning demand?",
           "choices": [
             "Use the same distance and a receiver who walks along a predictable path.",
@@ -5562,6 +5677,9 @@ window.PraxisCurriculum = {
       "context": [
         "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
         "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
+      ],
+      "supplements": [
+        "educational-gymnastics-and-rhythmic-movement"
       ],
       "workedReferences": [
         {
@@ -6277,6 +6395,7 @@ window.PraxisCurriculum = {
       "videoIds": [
         "supervision",
         "reciprocal",
+        "spectrumstyles",
         "onenote-sz30rjZ0f9k",
         "onenote-8kT-dHuqAO8",
         "onenote-JNNBv8g-SVk"
@@ -6284,7 +6403,8 @@ window.PraxisCurriculum = {
       "sources": [
         "open",
         "shapeGrid",
-        "cdcSafety"
+        "cdcSafety",
+        "spectrum"
       ],
       "related": [
         "teaching-strategies-cues-and-task-progressions",
@@ -6308,6 +6428,22 @@ window.PraxisCurriculum = {
         [
           "Test the design",
           "Watch who practices, whether they can apply the cue, and whether safe routines hold. Shift to smaller groups when learners need more decisions, or slow a task when execution breaks under added pressure. Modify the condition causing the difficulty, then reassess."
+        ],
+        [
+          "Identify the style by who makes the decision",
+          "Look at who selects the task, sets the pace, evaluates the attempt, or generates the solution. Using a partner does not automatically make the task reciprocal. In reciprocal practice, a peer uses teacher-provided criteria to observe and give feedback. In self-check, the performer applies those criteria to their own attempt."
+        ],
+        [
+          "Teach striking with six different decision patterns",
+          "For command, cue everyone when to set equipment down and wait for the retrieval signal. In practice style, assign the tee task and allow individuals to start and repeat at their own pace within clear boundaries. In reciprocal style, one student strikes while the other observes contact in front and gives one cue, then they switch. In self-check, the striker records their own evidence. In inclusion, provide levels such as a stationary ball or a predictable slow feed and let learners choose an entry point and reconsider it after practice. In guided discovery, use a sequence of questions that leads students toward the principle that changing force can control which zone the ball reaches."
+        ],
+        [
+          "Distinguish one intended discovery from several solutions",
+          "For guided discovery, ask which of two strikes reached the farther target, then what changed and what adjustment should work on the next trial. The prompts lead toward an intended relationship. For divergent discovery, ask groups to generate several different ways to send a ball to the same zone within the safety and equipment constraints. Evaluate whether the solutions meet the agreed conditions."
+        ],
+        [
+          "Choose a style for each lesson phase",
+          "A teacher can direct safe setup, use reciprocal practice to develop criterion-based feedback, and finish with self-check or a discovery task. The style depends on which decision students are ready to make. A curriculum model like Skill Themes organizes the unit, while an instruction style organizes decisions in a particular task."
         ]
       ],
       "questions": [
@@ -6330,6 +6466,26 @@ window.PraxisCurriculum = {
             "Remove all decisions without a route back to application"
           ],
           "explanation": "A smaller representative game retains the decision and fits available space."
+        },
+        {
+          "prompt": "A teacher specifies three challenge levels and the same striking criterion. Each learner chooses a level, checks performance, and revises their choice. Which style is most evident?",
+          "choices": [
+            "Inclusion.",
+            "Command.",
+            "Reciprocal.",
+            "Guided discovery."
+          ],
+          "explanation": "The teacher plans the range of difficulty and the learner chooses an appropriate entry point."
+        },
+        {
+          "prompt": "Both partners have a criterion card, but each performer judges only their own trial. Which style describes the assessment decision?",
+          "choices": [
+            "Self-check.",
+            "Reciprocal.",
+            "Command.",
+            "Divergent discovery."
+          ],
+          "explanation": "The assessment decision belongs to the performer. Sharing materials or space with a partner does not make the assessment reciprocal."
         },
         {
           "prompt": "What adaptation preserves a step-and-release objective in a smaller gym?",
@@ -8863,6 +9019,22 @@ window.PraxisCurriculum = {
       "National Educational Technology Plan",
       "https://eric.ed.gov/?id=ED641164"
     ],
+    "openModules": [
+      "OPEN K–2 PE modules: dance, Rhythm Fit, and movement skills",
+      "https://open.varsityuniversity.org/k-2-primary-modules/"
+    ],
+    "openGym": [
+      "OPEN educational gymnastics module: floor-level tasks and assessment",
+      "https://openphysed.org/wp-content/uploads/2022/02/E-08-00-EdGymnastics-FullModule.pdf"
+    ],
+    "pecatSkills": [
+      "CDC PECAT teacher preparation guide: movement skill definitions",
+      "https://archive.cdc.gov/www_cdc_gov/healthyschools/pecat/pdf/pecat-web_1733162513.pdf#page=35"
+    ],
+    "spectrum": [
+      "New Zealand Ministry of Education: Mosston’s Spectrum of Teaching Styles",
+      "https://newzealandcurriculum.tahurangi.education.govt.nz/mosston-s-spectrum-of-teaching-styles/5637166583.p"
+    ],
     "at": [
       "U.S. Department of Education guidance on assistive technology under IDEA",
       "https://sites.ed.gov/idea/idea-files/at-guidance/"
@@ -9126,6 +9298,24 @@ window.PraxisCurriculum = {
       "PE with Coach Smith",
       "Vo_bQMA1WDk",
       "Identify a math action and a movement action, then suggest observable criteria for each."
+    ],
+    "nonlocomotor": [
+      "Non-locomotor bending and twisting",
+      "Elementary PE demonstration",
+      "V6GiZAW5qMg",
+      "Use the movement demonstration to distinguish bending and twisting. Then add an example that travels and explain what changed."
+    ],
+    "spectrumstyles": [
+      "Mosston’s Styles of Teaching",
+      "Brad Stephenson",
+      "TVu9212kyQc",
+      "Compare the reciprocal and inclusion examples. Identify who evaluates the attempt and who chooses the challenge."
+    ],
+    "rhythmfit": [
+      "Hip Hop Feet: OPEN Rhythm Fit routine",
+      "OPENPhysEd.org",
+      "Yg08myJl7Yg",
+      "Mark the pulse before copying the steps. Identify a short phrase you could simplify while keeping the same timing."
     ],
     "onenote-dbInItVPjk8": [
       "Management and Discipline",

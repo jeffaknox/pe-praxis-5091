@@ -338,7 +338,8 @@ function lessonPage(lesson) {
   const category = categories[lesson.category - 1];
   return '<div class="narrow"><a class="breadcrumb" href="#study/' + lesson.category + '">' + html(category.short) +
     '</a><article class="lesson"><span class="kicker">ETS ' + html(lesson.codes) + '</span><h1>' + html(lesson.title) +
-    '</h1><section class="subsection"><h2>What to know</h2>' + lesson.reading.map(p => '<p>' + html(p) + '</p>').join("") +
+    '</h1><section class="subsection"><h2>What to know</h2>' + lesson.reading.map(paragraph => paragraph.startsWith("### ") ?
+      '<h3>' + html(paragraph.slice(4)) + '</h3>' : '<p>' + html(paragraph) + '</p>').join("") +
     '</section><aside><h2>Apply it in PE</h2><p>' + html(lesson.scenario) + '</p></aside>' +
     (lesson.videos.length ? '<section class="subsection"><h2>Watch and apply</h2>' + lesson.videos.map(videoEntry).join("") + '</section>' : '') +
     '<section class="subsection"><h2>Read further</h2><ul class="refs">' +
