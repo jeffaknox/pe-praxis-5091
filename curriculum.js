@@ -3230,6 +3230,36 @@ window.PraxisCurriculum = {
           "explanation": "Oxygenated blood returns to the left heart before systemic delivery."
         },
         {
+          "prompt": "In a controlled lowering after a jump, the knee bends. Which muscle group can lengthen under tension to control this motion?",
+          "choices": [
+            "Quadriceps.",
+            "Rotator cuff.",
+            "Biceps brachii.",
+            "Latissimus dorsi."
+          ],
+          "explanation": "The quadriceps can work eccentrically as the knee flexes under load."
+        },
+        {
+          "prompt": "Which pair primarily contributes to external rotation of the arm at the shoulder?",
+          "choices": [
+            "Infraspinatus and teres minor.",
+            "Pectoralis major and latissimus dorsi.",
+            "Rectus femoris and vastus lateralis.",
+            "Upper and lower trapezius."
+          ],
+          "explanation": "Infraspinatus and teres minor are external rotators of the humerus. Trapezius acts on the scapula."
+        },
+        {
+          "prompt": "Which action distinguishes rectus femoris from the three vasti?",
+          "choices": [
+            "It can flex the hip as well as extend the knee.",
+            "It only flexes the knee.",
+            "It externally rotates the shoulder.",
+            "It plantarflexes the ankle."
+          ],
+          "explanation": "Rectus femoris crosses both hip and knee. The vasti cross the knee and extend it."
+        },
+        {
           "prompt": "Which explanation correctly connects lungs, blood, and the active muscles?",
           "choices": [
             "Gas exchange supplies oxygen to blood, and circulation transports it to the muscles.",
@@ -3277,6 +3307,327 @@ window.PraxisCurriculum = {
             "Lungs",
             "Left heart",
             "Body"
+          ]
+        },
+        {
+          "title": "Primary muscle groups: shoulder blade and shoulder",
+          "headers": [
+            "Muscle or group",
+            "Location",
+            "Actions to learn"
+          ],
+          "rows": [
+            [
+              "Upper trapezius",
+              "Back of neck and top of shoulder, toward the clavicle",
+              "Elevates and helps upwardly rotate and retract (adduct) the scapula."
+            ],
+            [
+              "Middle trapezius",
+              "Across the upper back, toward the spine of the scapula",
+              "Retracts (adducts) the scapula."
+            ],
+            [
+              "Lower trapezius",
+              "Mid-back fibers running up toward the spine of the scapula",
+              "Depresses, retracts, and helps upwardly rotate the scapula."
+            ],
+            [
+              "Pectoralis major",
+              "Superficial front of the chest, crossing to the upper humerus",
+              "Horizontally adducts, medially rotates, and adducts the arm at the shoulder."
+            ],
+            [
+              "Latissimus dorsi",
+              "Broad superficial muscle on the middle and lower back, attaching to the humerus",
+              "Extends, adducts, and medially rotates the arm at the glenohumeral joint."
+            ],
+            [
+              "Rotator cuff",
+              "Four muscles from the scapula to the upper humerus",
+              "Their tendons help center and stabilize the humeral head during shoulder motion."
+            ],
+            [
+              "Supraspinatus",
+              "Above the spine of the scapula",
+              "Assists shoulder abduction."
+            ],
+            [
+              "Infraspinatus",
+              "Below the spine on the back of the scapula",
+              "Laterally (externally) rotates the arm."
+            ],
+            [
+              "Subscapularis",
+              "Front of the scapula, facing the rib cage",
+              "Medially (internally) rotates the arm."
+            ],
+            [
+              "Teres minor",
+              "Along the lateral border on the back of the scapula",
+              "Laterally (externally) rotates the arm."
+            ],
+            [
+              "Anterior deltoid",
+              "Front of the shoulder, from the lateral clavicle",
+              "Flexes, horizontally adducts, and medially rotates the arm. Can contribute to abduction depending on arm position."
+            ],
+            [
+              "Middle deltoid",
+              "Outer shoulder, below the acromion",
+              "Abducts the arm. Its contribution to flexion depends on arm position."
+            ],
+            [
+              "Posterior deltoid",
+              "Back of the shoulder, below the spine of the scapula",
+              "Horizontally abducts the arm and assists extension and external rotation."
+            ]
+          ],
+          "after": "Name the moving structure first. The trapezius moves the scapula. The deltoid, pectoralis major, latissimus dorsi, and rotator cuff act at the glenohumeral joint. In an overhead reach, the arm elevates while the scapula rotates upward. Remember SITS for the four cuff muscles. At a smaller scale, a muscle contains fascicles, which are bundles of muscle fibers. A fiber is one muscle cell and contains myofibrils. Connective tissue transmits force to tendons; blood vessels and nerves support muscle function.",
+          "links": [
+            [
+              "Trapezius",
+              "https://www.physio-pedia.com/Trapezius"
+            ],
+            [
+              "Pectoralis major",
+              "https://www.physio-pedia.com/Pectoralis_major"
+            ],
+            [
+              "Latissimus dorsi",
+              "https://www.physio-pedia.com/Latissimus_Dorsi_Muscle"
+            ],
+            [
+              "Rotator cuff",
+              "https://www.physio-pedia.com/Rotator_Cuff"
+            ],
+            [
+              "Supraspinatus",
+              "https://www.physio-pedia.com/Supraspinatus"
+            ],
+            [
+              "Infraspinatus",
+              "https://www.physio-pedia.com/Infraspinatus"
+            ],
+            [
+              "Subscapularis",
+              "https://www.physio-pedia.com/Subscapularis"
+            ],
+            [
+              "Teres minor",
+              "https://www.physio-pedia.com/Teres_Minor"
+            ],
+            [
+              "Deltoid",
+              "https://www.physio-pedia.com/Deltoid"
+            ],
+            [
+              "Latissimus dorsi motion diagrams",
+              "https://www.getbodysmart.com/arm-muscles/latissimus-dorsi-muscle#slideshow-09"
+            ],
+            [
+              "Deltoid motion diagrams",
+              "https://www.getbodysmart.com/arm-muscles/deltoid-muscle-anterior-middle-heads#slideshow-05"
+            ],
+            [
+              "Glenohumeral joint",
+              "https://www.kenhub.com/en/library/anatomy/the-shoulder-joint"
+            ],
+            [
+              "OpenStax shoulder girdle and upper-limb anatomy",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+            ],
+            [
+              "Skeletal muscle structure: whole muscle, fascicle, fiber, and myofibril",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
+            ],
+            [
+              "Muscle structure illustration with the dumbbell example",
+              "https://uomus.edu.iq/img/lectures21/MUCLecture_2024_5142483.pdf#page=11"
+            ],
+            [
+              "Front and back musculature anatomy chart",
+              "https://pics.unipma.ac.id/content/pengumuman/04_17_01_2024_12_50_37Pedoman%20Skripsi%20revisi%20tahun%202022_compressed.pdf#page=98"
+            ]
+          ],
+          "download": [
+            "Muscular System Anatomy.pptx",
+            "./muscular-system-anatomy.pptx"
+          ]
+        },
+        {
+          "title": "Primary muscle groups: arm and trunk",
+          "headers": [
+            "Muscle or group",
+            "Location",
+            "Actions to learn"
+          ],
+          "rows": [
+            [
+              "Biceps brachii",
+              "Front of the upper arm",
+              "Flexes the elbow, supinates the forearm, and assists shoulder flexion."
+            ],
+            [
+              "Triceps brachii",
+              "Back of the upper arm",
+              "Extends the elbow. The long head also crosses the shoulder and assists shoulder extension."
+            ],
+            [
+              "Rectus abdominis",
+              "Vertical muscle along the front of the abdomen",
+              "Flexes the trunk and can posteriorly tilt the pelvis when the upper trunk is fixed."
+            ],
+            [
+              "External abdominal oblique",
+              "Superficial sides of the abdomen",
+              "Working together, the left and right muscles help flex the trunk and posteriorly tilt the pelvis. One side bends the trunk toward the same side and rotates it toward the opposite side."
+            ]
+          ],
+          "after": "During the lift phase of a curl, the elbow flexors shorten. During a controlled lowering, those same muscles can work eccentrically as the elbow extends. The joint direction alone does not tell you which muscles are controlling the load.",
+          "links": [
+            [
+              "Biceps brachii",
+              "https://www.physio-pedia.com/Biceps_brachii"
+            ],
+            [
+              "Triceps brachii",
+              "https://www.physio-pedia.com/Triceps_brachii"
+            ],
+            [
+              "Rectus abdominis",
+              "https://www.physio-pedia.com/Rectus_Abdominis"
+            ],
+            [
+              "External abdominal oblique",
+              "https://www.physio-pedia.com/External_Abdominal_Oblique"
+            ]
+          ]
+        },
+        {
+          "title": "Primary muscle groups: hip, thigh, and calf",
+          "headers": [
+            "Muscle or group",
+            "Location",
+            "Actions to learn"
+          ],
+          "rows": [
+            [
+              "Gluteus maximus",
+              "Superficial posterior hip and buttock",
+              "Extends and externally rotates the hip. Can contribute to posterior pelvic tilt with the legs fixed. Its connection to the iliotibial band helps stabilize the lateral knee."
+            ],
+            [
+              "Semimembranosus",
+              "Deep medial posterior thigh",
+              "Extends the hip and flexes the knee."
+            ],
+            [
+              "Semitendinosus",
+              "Superficial medial posterior thigh",
+              "Extends the hip and flexes the knee."
+            ],
+            [
+              "Biceps femoris",
+              "Lateral posterior thigh",
+              "Both heads flex the knee. The long head also extends the hip; the short head does not cross it."
+            ],
+            [
+              "Vastus lateralis",
+              "Outer front thigh",
+              "Extends the knee."
+            ],
+            [
+              "Vastus medialis",
+              "Inner front thigh",
+              "Extends the knee."
+            ],
+            [
+              "Vastus intermedius",
+              "Deep front thigh underneath the rectus femoris",
+              "Extends the knee."
+            ],
+            [
+              "Rectus femoris",
+              "Superficial center of the front thigh",
+              "Extends the knee and also flexes the hip."
+            ],
+            [
+              "Gastrocnemius",
+              "Superficial back of the calf, crossing the knee and ankle",
+              "Plantarflexes the ankle and can assist knee flexion."
+            ]
+          ],
+          "after": "The hamstrings occupy the back of the thigh and the quadriceps occupy the front. During takeoff from a jump, the hip and knee extend and the ankle plantarflexes. During a controlled landing, knee flexion can occur while the quadriceps lengthen under tension to help slow the motion.",
+          "links": [
+            [
+              "Gluteus maximus",
+              "https://www.physio-pedia.com/Gluteus_Maximus"
+            ],
+            [
+              "Hamstrings",
+              "https://www.physio-pedia.com/Hamstrings"
+            ],
+            [
+              "Semimembranosus",
+              "https://www.physio-pedia.com/Semimembranosus"
+            ],
+            [
+              "Semitendinosus",
+              "https://www.physio-pedia.com/Semitendinosus"
+            ],
+            [
+              "Biceps femoris",
+              "https://www.physio-pedia.com/Biceps_Femoris"
+            ],
+            [
+              "Quadriceps",
+              "https://www.physio-pedia.com/Quadriceps_Muscle"
+            ],
+            [
+              "Vastus lateralis",
+              "https://www.physio-pedia.com/Vastus_Lateralis"
+            ],
+            [
+              "Vastus medialis",
+              "https://www.physio-pedia.com/Vastus_Medialis"
+            ],
+            [
+              "Vastus intermedius",
+              "https://www.physio-pedia.com/Vastus_Intermedius"
+            ],
+            [
+              "Rectus femoris",
+              "https://www.physio-pedia.com/Rectus_Femoris"
+            ],
+            [
+              "Gastrocnemius",
+              "https://www.physio-pedia.com/Gastrocnemius"
+            ],
+            [
+              "OpenStax lower-limb anatomy",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-appendicular-muscles-of-the-pelvic-girdle-and-lower-limbs"
+            ],
+            [
+              "MuscleCharts.net",
+              "https://musclecharts.net"
+            ],
+            [
+              "McGraw Hill muscular anatomy labeling exercises (legacy link)",
+              "http://highered.mheducation.com/sites/0072907932/student_view0/chapter_9/labeling_exercises.html#"
+            ],
+            [
+              "Loyola University Medical Education Network muscle actions (legacy link)",
+              "http://webanatomy.net/anatomy/muscle_actions.htm"
+            ],
+            [
+              "ExRx Exercise and Muscle Directory",
+              "https://exrx.net/Lists/Directory"
+            ],
+            [
+              "University of Michigan HyperMuscle (legacy link)",
+              "http://www.med.umich.edu/lrc/hypermuscle/hyper.html"
+            ]
           ]
         }
       ],

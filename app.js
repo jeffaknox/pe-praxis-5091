@@ -241,8 +241,10 @@ function workedReference(resource) {
     resource.flow.map(stop => '<li>' + html(stop) + '</li>').join("") + '</ol>' : '';
   const references = resource.links ? '<ul class="refs">' +
     resource.links.map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul>' : '';
+  const download = resource.download ? '<p><a class="button" download href="' + html(resource.download[1]) + '">' +
+    html(resource.download[0]) + '</a></p>' : '';
   return '<section class="subsection reading-block"><h2>' + html(resource.title) + '</h2>' +
-    referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + references + '</section>';
+    referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
 }
 
 const passingUnit = [
