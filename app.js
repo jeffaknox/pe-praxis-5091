@@ -23,23 +23,50 @@ const questionByKey = new Map(bank.map(question => [question.key, question]));
 const reviewQuestions = topic => topic.reviewKeys.map(key => questionByKey.get(key));
 const storageKey = "pe-praxis-5091-v1";
 let storageEnabled = true;
-let saved = { plan: {}, attempts: [], missed: [], seenPractice: [] };
-try {
-  const previous = localStorage.getItem(storageKey);
-  if (previous) saved = { ...saved, ...JSON.parse(previous) };
-} catch { storageEnabled = false; }
-
-const main = document.querySelector("main");
-let quiz;
-let results = saved.lastAssessmentResult;
+let profileKey = storageKey;
 const sessionKey = storageKey + "-session";
-try { quiz = JSON.parse(localStorage.getItem(sessionKey) || sessionStorage.getItem(sessionKey)); } catch {}
-function saveSession() {
+const emptyProgress = () => ({ plan: {}, attempts: [], missed: [], seenPractice: [] });
+function stored(key) {
+  try { return JSON.parse(localStorage.getItem(key)); }
+  catch { storageEnabled = false; return null; }
+}
+let saved = { ...emptyProgress(), ...stored(profileKey) };
+const main = document.querySelector("main");
+let quiz = stored(sessionKey);
+let results = saved.lastAssessmentResult;
+try { quiz ??= JSON.parse(sessionStorage.getItem(sessionKey)); } catch {}
+
+const account = window.createPraxisAccount?.({
+  readProgress: () => ({ saved, quiz }),
+  guestProgress: () => {
+    const guest = stored(storageKey);
+    const activeQuiz = stored(sessionKey);
+    return guest || activeQuiz ? { saved: guest || emptyProgress(), quiz: activeQuiz } : null;
+  },
+  switchProgress: (id, snapshot) => {
+    profileKey = id ? storageKey + ":" + id : storageKey;
+    saved = { ...emptyProgress(), ...(snapshot ? snapshot.saved : stored(profileKey)) };
+    quiz = snapshot ? snapshot.quiz || null : stored(profileKey + "-session");
+    results = saved.lastAssessmentResult;
+    writeProgress();
+    render();
+  },
+  refreshView: () => {
+    if (["#account", "#plan"].includes(location.hash)) render();
+  },
+});
+
+function writeProgress() {
   try {
-    if (quiz) localStorage.setItem(sessionKey, JSON.stringify(quiz));
-    else localStorage.removeItem(sessionKey);
-    sessionStorage.removeItem(sessionKey);
-  } catch {}
+    localStorage.setItem(profileKey, JSON.stringify(saved));
+    if (quiz) localStorage.setItem(profileKey + "-session", JSON.stringify(quiz));
+    else localStorage.removeItem(profileKey + "-session");
+    if (profileKey === storageKey) sessionStorage.removeItem(sessionKey);
+  } catch { storageEnabled = false; }
+}
+function saveSession() {
+  writeProgress();
+  account?.changed();
 }
 let clock;
 let search = "";
@@ -57,8 +84,8 @@ const startButton = (label, mode, primary = false) => '<button type="button" cla
   (primary ? ' primary' : '') + '" data-start="' + html(mode) + '">' + html(label) + '</button>';
 const completedCount = () => concepts.filter(concept => saved.plan[concept.id]?.done).length;
 function persist() {
-  try { localStorage.setItem(storageKey, JSON.stringify(saved)); }
-  catch { storageEnabled = false; }
+  writeProgress();
+  account?.changed();
 }
 function shuffled(values) {
   const copy = [...values];
@@ -577,10 +604,48 @@ function assessmentProgress() {
     '<div class="actions">' + (revised ? startButton("Start timed practice", "timed", true) : button("Continue to the full-length exam", "exam-practice", true)) +
     '</div></section>';
 }
+function accountPage() {
+  const state = account?.state() || {};
+  const benefits = '<p>An optional account keeps your diagnostic and full-length exam results, personalized study plan, lesson progress, and in-progress answers available when you switch devices. You can use every lesson and practice activity as a guest.</p>';
+  const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
+  const guest = '<div class="actions">' + button("Continue to My Study Plan", "plan") + '</div>';
+  let controls;
+  if (!state.configured) {
+    controls = '<p>Account sign-in is awaiting setup. You can keep studying as a guest, with progress saved in this browser.</p>';
+  } else if (!state.ready) {
+    controls = status;
+  } else if (state.recovery) {
+    controls = '<form data-account-form="new-password"><label>New password <input type="password" name="password" autocomplete="new-password" minlength="8" required></label>' +
+      '<div class="actions"><button class="button primary">Update password</button></div></form>' + status;
+  } else if (state.user) {
+    controls = '<p>Signed in as <strong>' + html(state.user.email) + '</strong>.</p>' + status +
+      '<div class="actions">' + (state.conflict
+        ? '<button type="button" class="button" data-account-action="keep-account">Use account progress</button>' +
+          '<button type="button" class="button" data-account-action="keep-device">Keep this device’s progress</button>'
+        : '<button type="button" class="button" data-account-action="retry">Retry sync</button>') +
+      (state.canImport ? '<button type="button" class="button" data-account-action="import-guest">Copy guest progress to this account</button>' : '') +
+      '<button type="button" class="button" data-account-action="sign-out">Sign out</button></div>';
+  } else {
+    const email = '<label>Email <input type="email" name="email" autocomplete="email" required></label>';
+    const password = (type, length) => '<label>Password <input type="password" name="password" autocomplete="' + type +
+      '" minlength="' + length + '" required></label>';
+    controls = status + '<h2>Sign in</h2><form data-account-form="sign-in">' + email + password("current-password", 1) +
+      '<div class="actions"><button class="button primary">Sign in</button></div></form>' +
+      '<section class="subsection"><h2>Create an optional account</h2><p>Use the same email and password on each device to pick up where you left off.</p>' +
+      '<form data-account-form="create">' + email + password("new-password", 8) +
+      '<div class="actions"><button class="button">Create account</button></div></form></section>' +
+      '<details class="subsection"><summary>Forgot your password?</summary><form data-account-form="reset">' + email +
+      '<div class="actions"><button class="button">Send reset link</button></div></form></details>';
+  }
+  return '<div class="narrow">' + intro("Study guide account", "Sign in or continue as a guest.") +
+    '<section class="panel reading-block">' + benefits + controls + guest + '</section></div>';
+}
 function plan() {
   return intro("My Study Plan", "Take the pre-test, work through your priorities, and take the full-length exam to get a revised plan.") +
     '<div class="panel plan-summary"><strong>' + completedCount() + ' of ' + concepts.length + ' concepts complete.</strong>' +
-    '<p class="meta">' + (storageEnabled ? 'Progress and assessment results are saved in this browser on this device.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p></div>' +
+    '<p class="meta">' + (account?.state().user ? html(account.state().status) :
+      storageEnabled ? 'Guest progress and results are saved in this browser.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p>' +
+    '<div class="actions">' + button(account?.state().user ? "Manage account" : "Optional sign-in for cross-device progress", "account") + '</div></div>' +
     assessmentProgress() +
     categories.map(category => '<section class="panel group"><h2>' + html(category.short) + '</h2>' +
       concepts.filter(lesson => lesson.category === category.id).map(lesson => {
@@ -886,7 +951,7 @@ function render() {
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { home, study, practice, plan, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
+  const pages = { home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
   main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
@@ -929,6 +994,13 @@ main.addEventListener("change", event => {
 main.addEventListener("click", event => {
   const trigger = event.target.closest("button");
   if (!trigger) return;
+  if (trigger.dataset.accountAction) {
+    account?.action(trigger.dataset.accountAction).catch(() => {
+      const status = main.querySelector('[role="status"]');
+      if (status) status.textContent = "Could not reach the account service. Try again.";
+    });
+    return;
+  }
   if (trigger.dataset.checkAnswer !== undefined) answerConceptQuestion(trigger);
   if (trigger.hasAttribute("data-anatomy-open")) main.querySelector("#anatomy-prompt")?.focus();
   if (trigger.dataset.anatomyPlate) {
@@ -986,6 +1058,11 @@ function answerPracticeQuestion() {
 }
 
 main.addEventListener("submit", event => {
+  if (event.target.dataset.accountForm) {
+    event.preventDefault();
+    account?.submit(event.target);
+    return;
+  }
   if (event.target.dataset.ranking !== undefined) {
     event.preventDefault();
     scoreRanking(event.target);
@@ -1022,3 +1099,4 @@ window.addEventListener("hashchange", () => {
   main.focus({ preventScroll: true });
 });
 render();
+account?.connect();
