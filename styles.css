@@ -182,3 +182,6 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .anatomy-marker.missed {background:#a13532;box-shadow:0 0 0 2px #a13532}
 .anatomy-marker:disabled {opacity:1;cursor:default}
 [data-anatomy-plate][aria-pressed="true"] {background:#185c57;color:#fff}
+.concept-answer {width:100%;text-align:left;font:inherit;color:inherit;background:white;cursor:pointer}
+.concept-answer:hover:not([aria-disabled="true"]) {border-color:#357e71;background:#edf6f3}
+.concept-answer[aria-disabled="true"] {cursor:default;opacity:1}

@@ -23,7 +23,7 @@ const questionByKey = new Map(bank.map(question => [question.key, question]));
 const reviewQuestions = topic => topic.reviewKeys.map(key => questionByKey.get(key));
 const storageKey = "pe-praxis-5091-v1";
 let storageEnabled = true;
-let saved = { plan: {}, attempts: [], missed: [] };
+let saved = { plan: {}, attempts: [], missed: [], seenPractice: [] };
 try {
   const previous = localStorage.getItem(storageKey);
   if (previous) saved = { ...saved, ...JSON.parse(previous) };
@@ -385,45 +385,61 @@ function conceptPage(concept) {
       concept.related.map(id => '<li><a href="#lesson/' + id + '">' + html(topicById.get(id).title) + '</a></li>').join("") +
     '</ul></details>' +
     '<section class="subsection concept-check" aria-labelledby="check-heading"><h2 id="check-heading">Check your understanding</h2>' +
-    '<p>' + concept.reviewKeys.length + ' questions, including related applications. Review any misses, then try mixed or timed practice to see if you can apply the ideas across topics.</p>' +
+    '<p>' + concept.reviewKeys.length + ' questions. Select an answer to see its explanation immediately. Try mixed or timed practice to check your understanding across topics.</p>' +
     (prior ? '<p class="meta">Last check: ' + prior.right + ' of ' + prior.total + ' correct.' +
       (prior.total !== concept.reviewKeys.length ? ' This lesson now has a longer review.' : '') + '</p>' : '') +
     '<form id="concept-check" data-concept="' + concept.id + '">' +
     reviewQuestions(concept).map((question, index) => {
       const choices = shuffled([0, 1, 2, 3]);
-      return '<fieldset><legend>' + html(question.prompt) + '</legend>' + choices.map(choice =>
-        '<label class="choice"><input type="radio" name="check-' + index + '" value="' + choice +
-        '" required><span>' + html(question.choices[choice]) + '</span></label>').join("") + '</fieldset>';
-    }).join("") + '<button class="button primary" type="submit">Check my answers</button>' +
+      return '<fieldset data-check-index="' + index + '"><legend>' + html(question.prompt) + '</legend>' + choices.map(choice =>
+        '<button class="choice concept-answer" type="button" data-check-answer="' + choice + '">' +
+        html(question.choices[choice]) + '</button>').join("") +
+        '<div data-answer-feedback aria-live="polite"></div></fieldset>';
+    }).join("") +
     '<div id="check-feedback" aria-live="polite"></div></form></section>' +
     '<div class="actions">' + completeButton(concept) +
     (previous ? button("Previous concept", topicRoute(previous)) : '') +
     (next ? button("Next concept", topicRoute(next)) : '') + '</div></article></div>';
 }
-function scoreConcept(form) {
-  const concept = topicById.get(form.dataset.concept);
-  if (!concept?.group) return;
+function explainAnswer(question, correct) {
+  return '<strong>' + (correct ? 'Correct.' : 'Correct answer: ' + sentence(question.choices[0])) +
+    '</strong> ' + html(question.explanation);
+}
+function recordPracticeAnswer(question, correct) {
   const missed = new Set(saved.missed);
-  let right = 0;
-  const questions = reviewQuestions(concept);
-  const feedback = questions.map((question, index) => {
-    const choice = form.elements.namedItem("check-" + index).value;
-    const correct = choice === "0";
-    const key = question.key;
-    if (correct) {
-      right++;
-      missed.delete(key);
-    } else missed.add(key);
-    const related = question.lesson !== concept.id ? topicById.get(question.lesson) : null;
-    return '<li><p><strong>' + html(question.prompt) + '</strong></p><p><strong>' +
-      (correct ? 'Correct. ' : 'Correct answer: ' + sentence(question.choices[0]) + ' ') +
-      '</strong>' + html(question.explanation) + '</p>' +
-      (related && !correct ? '<p><a href="#' + topicRoute(related) + '">Review ' + html(related.title) + '</a></p>' : '') + '</li>';
-  });
+  if (correct) missed.delete(question.key);
+  else missed.add(question.key);
   saved.missed = [...missed];
-  updatePlan(concept.id, "check", { right, total: questions.length });
-  form.querySelector("#check-feedback").innerHTML = '<div class="feedback"><strong>' + right + ' of ' +
-    questions.length + ' correct</strong><ol class="refs">' + feedback.join("") + '</ol></div>';
+}
+function answerConceptQuestion(button) {
+  const fieldset = button.closest("[data-check-index]");
+  const form = button.form;
+  const concept = topicById.get(form.dataset.concept);
+  const questions = reviewQuestions(concept);
+  const question = questions[Number(fieldset.dataset.checkIndex)];
+  const correct = button.dataset.checkAnswer === "0";
+  if (fieldset.dataset.answered !== undefined) return;
+  fieldset.dataset.answered = correct ? "correct" : "incorrect";
+  recordPracticeAnswer(question, correct);
+  for (const option of fieldset.querySelectorAll("[data-check-answer]")) {
+    option.disabled = option !== button;
+    option.setAttribute("aria-disabled", "true");
+    option.classList.toggle("correct", option.dataset.checkAnswer === "0");
+    option.classList.toggle("missed", option === button && !correct);
+  }
+  button.setAttribute("aria-describedby", concept.id + "-feedback-" + fieldset.dataset.checkIndex);
+  const related = topicById.get(question.lesson);
+  const feedback = fieldset.querySelector("[data-answer-feedback]");
+  feedback.id = concept.id + "-feedback-" + fieldset.dataset.checkIndex;
+  feedback.innerHTML = '<p class="feedback">' + explainAnswer(question, correct) +
+    (!correct && related !== concept ? ' <a href="#' + topicRoute(related) + '">Review ' + html(related.title) + '</a>' : '') + '</p>';
+  const answered = form.querySelectorAll("[data-answered]");
+  const right = [...answered].filter(item => item.dataset.answered === "correct").length;
+  form.querySelector("#check-feedback").textContent = answered.length === questions.length ?
+    right + ' of ' + questions.length + ' correct. Review any explanations and retry missed questions from Practice.' :
+    answered.length + ' of ' + questions.length + ' answered';
+  if (answered.length === questions.length) updatePlan(concept.id, "check", { right, total: questions.length });
+  else persist();
 }
 function lessonPage(lesson) {
   if (!lesson) return notFound();
@@ -586,6 +602,15 @@ const sessionModes = {
   timed: { title: "Timed practice", quotas: [12, 10, 10, 8], minutes: 40, deferred: true },
   mixed: { title: "Mixed review", quotas: [5, 4, 4, 3] },
 };
+function freshPracticeQuestions(pool, count, seen) {
+  const fresh = shuffled(pool.filter(question => !seen.has(question.key)));
+  const used = shuffled(pool.filter(question => seen.has(question.key)));
+  // Restart this category’s cycle only after using its remaining unseen items.
+  if (fresh.length < count) for (const question of pool) seen.delete(question.key);
+  const selected = [...fresh, ...used].slice(0, count);
+  for (const question of selected) seen.add(question.key);
+  return selected;
+}
 function begin(mode) {
   let chosen;
   let settings = sessionModes[mode];
@@ -593,8 +618,11 @@ function begin(mode) {
     settings = { title: "Full-length exam", minutes: 120, deferred: true, full: true };
     chosen = shuffled(mock);
   } else if (settings) {
+    const seen = new Set(saved.seenPractice);
     chosen = shuffled(settings.quotas.flatMap((count, index) =>
-      shuffled(bank.filter(q => q.category === index + 1)).slice(0, count)));
+      freshPracticeQuestions(bank.filter(q => q.category === index + 1), count, seen)));
+    saved.seenPractice = [...seen];
+    persist();
   } else if (mode === "missed") {
     settings = { title: "Missed questions" };
     chosen = shuffled([...bank, ...mock].filter(question => saved.missed.includes(question.key)));
@@ -636,8 +664,7 @@ function quizPage() {
         '"' + ((quiz.full ? response === option : reviewed ? response === option : quiz.selected === index) ? ' checked' : '') +
         (reviewed ? ' disabled' : quiz.full ? '' : ' required') + '><span>' + html(option) + '</span></label>';
     }).join("") + '</fieldset>' +
-    (showFeedback ? '<p class="feedback" role="status"><strong>' + (response === correct ? 'Correct. ' : 'Correct answer: ' +
-      sentence(correct) + ' ') + '</strong>' + html(item.explanation) + '</p>' : '') +
+    (showFeedback ? '<p class="feedback" role="status">' + explainAnswer(item, response === correct) + '</p>' : '') +
     (quiz.full ? '<div class="actions"><button type="button" class="button" data-jump="' +
       (quiz.index - 1) + '"' + (quiz.index === 0 ? ' disabled' : '') + '>Previous</button>' +
       '<button type="button" class="button" data-flag aria-pressed="' + Boolean(quiz.flags[quiz.index]) + '">' +
@@ -784,6 +811,7 @@ main.addEventListener("change", event => {
 main.addEventListener("click", event => {
   const trigger = event.target.closest("button");
   if (!trigger) return;
+  if (trigger.dataset.checkAnswer !== undefined) answerConceptQuestion(trigger);
   if (trigger.hasAttribute("data-anatomy-open")) main.querySelector("#anatomy-prompt")?.focus();
   if (trigger.dataset.anatomyPlate) {
     startAnatomyRound(trigger.dataset.anatomyPlate);
@@ -822,6 +850,23 @@ main.addEventListener("click", event => {
     trigger.setAttribute("aria-pressed", String(done));
   }
 });
+function answerPracticeQuestion() {
+  if (!quiz || quiz.full || quiz.answers[quiz.index] !== undefined || !Number.isInteger(quiz.selected)) return;
+  const item = quiz.questions[quiz.index];
+  const response = item.options[quiz.selected];
+  quiz.answers[quiz.index] = response;
+  if (!quiz.deferred) {
+    recordPracticeAnswer(item, response === item.choices[0]);
+    persist();
+  }
+  saveSession();
+  if (quiz.deferred) advance();
+  else {
+    render();
+    main.querySelector("[data-next]")?.focus();
+  }
+}
+
 main.addEventListener("submit", event => {
   if (event.target.dataset.ranking !== undefined) {
     event.preventDefault();
@@ -830,21 +875,11 @@ main.addEventListener("submit", event => {
   }
   if (event.target.id === "concept-check") {
     event.preventDefault();
-    scoreConcept(event.target);
     return;
   }
   if (event.target.id !== "answer-form" || !quiz) return;
   event.preventDefault();
-  if (quiz.full) return;
-  const value = quiz.selected;
-  if (!Number.isInteger(value)) return;
-  quiz.answers[quiz.index] = quiz.questions[quiz.index].options[value];
-  saveSession();
-  if (quiz.deferred) advance();
-  else {
-    render();
-    document.querySelector("[data-next]")?.focus();
-  }
+  answerPracticeQuestion();
 });
 main.addEventListener("toggle", event => {
   const details = event.target;
