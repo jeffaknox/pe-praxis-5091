@@ -204,6 +204,22 @@ function scoreRanking(form) {
       '<li><strong>' + html(option) + '</strong> ' + html(reason) + '</li>').join("") + '</ol></div>';
 }
 
+function referenceTable(headers, rows) {
+  return '<div class="study-table-wrap"><table class="study-table"><thead><tr>' +
+    headers.map(value => '<th scope="col">' + html(value) + '</th>').join("") + '</tr></thead><tbody>' +
+    rows.map(([name, ...cells]) => '<tr><th scope="row">' + html(name) + '</th>' +
+      cells.map(value => '<td>' + html(value) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div>';
+}
+
+function workedReference(resource) {
+  const flow = resource.flow ? '<h3>Blood flow through the body</h3><ol class="circulation-flow">' +
+    resource.flow.map(stop => '<li>' + html(stop) + '</li>').join("") + '</ol>' : '';
+  const references = resource.links ? '<ul class="refs">' +
+    resource.links.map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul>' : '';
+  return '<section class="subsection reading-block"><h2>' + html(resource.title) + '</h2>' +
+    referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + references + '</section>';
+}
+
 function conceptPage(concept) {
   if (!concept) return notFound();
   const category = categories[concept.category - 1];
@@ -219,6 +235,7 @@ function conceptPage(concept) {
     '<div class="concept-objective"><strong>Study focus</strong><p>' + html(concept.topic) + '</p></div>' +
     concept.sections.map(([heading, body]) => '<section class="subsection reading-block"><h2>' + html(heading) +
       '</h2><p>' + html(body) + '</p></section>').join("") +
+    (concept.workedReference ? workedReference(concept.workedReference) : '') +
     '<aside><h2>Apply it in PE</h2><p>' + html(concept.example) + '</p></aside>' +
     '<section class="subsection reading-block"><h2>Background and connections</h2>' +
     concept.context.map(p => '<p>' + html(p) + '</p>').join("") + '</section>' +
@@ -325,6 +342,66 @@ function plan() {
           '" data-field="done"' + (record.done ? ' checked' : '') + '> Complete</label></div>';
       }).join("") + '</section>').join("");
 }
+const examResources = {
+  praxis: "https://praxis.ets.org/test/physical-education-content-knowledge-5091.html",
+  register: "https://praxis.ets.org/test-taker/register-process.html",
+  state: "https://www.tn.gov/education/educators/licensing/educator-licensure/praxis-requirements.html",
+  tnEts: "https://praxis.ets.org/state-requirements/tennessee-tests.html",
+  tnNes: "https://www.memphis.edu/tep/praxis/2026docs/nesexamsfortennessee.pdf",
+  nes: "https://www.nestest.com/test/516",
+  waiver: "https://praxis.ets.org/test/takers/register-waivers.html",
+  accommodations: "https://praxis.ets.org/test-takers/disability-accommodations.html",
+  anxiety: "https://praxis.ets.org/tomorrows-teacher/overcoming-test-anxiety.html",
+  cnu: "https://study.240tutoring.com/subscribe/CNU",
+  guide240: "https://www.240tutoring.com/praxis/praxis-physical-education/",
+  terms240: "https://www.240tutoring.com/240-tutoring-guarantee/",
+  price240: "https://www.240tutoring.com/how-much-does-240-tutoring-cost/",
+  studyCom: "https://study.com/buy/course/praxis-ii-physical-education-practice-and-study-guide.html",
+  mometrix: "https://www.mometrix.com/academy/?s=5091",
+};
+
+function registrationPage() {
+  return '<div class="narrow"><article class="lesson exam-guide"><h1>Registration and Study Strategies</h1>' +
+    '<p class="subsection">For Tennessee Physical Education K–12 candidates, choose the content exam with your educator preparation program before paying.</p>' +
+    '<section class="subsection reading-block"><h2>Tennessee qualifying scores</h2>' +
+    referenceTable(["Content exam","Test code","Required scaled score"], [
+      ["Praxis Physical Education: Content Knowledge","5091","152"],
+      ["NES Physical Education","516","220"],
+    ]) +
+    '<p>Tennessee accepts either listed exam for the Physical Education K–12 content assessment when applicable to your licensure pathway. Both satisfy the same content requirement. The scales differ, so the numbers do not compare exam difficulty. Initial licensure, other endorsements, and Carson-Newman program deadlines may involve additional requirements.</p>' +
+    '<p>This guide follows the <strong>Praxis 5091</strong> blueprint. Praxis has a larger pool of long-standing prep resources. Some candidates describe NES questions as more straightforward or classroom-focused. That is personal experience, not an official difficulty rating. Compare each provider’s sample questions and choose based on your preparation and scheduling needs.</p>' +
+    '<p>' + [link(examResources.state,"Tennessee assessment requirements"), link(examResources.tnEts,"ETS Tennessee requirements"),
+      link(examResources.tnNes,"Tennessee NES score table"), link(examResources.nes,"Pearson NES 516 test details and registration")].join(" · ") + '</p></section>' +
+    '<section class="subsection reading-block"><h2>How to register for Praxis 5091</h2><ol class="refs">' +
+    '<li>Open the ETS 5091 test page, sign in or create a Praxis account, and select <strong>Physical Education: Content Knowledge (5091)</strong>. Enter your name as it appears on your required test-day ID.</li>' +
+    '<li>Choose a test center or at-home testing if offered. Pick a date that gives you time to prepare and receive scores by your program deadline. For at-home testing, review the equipment, room, and check-in requirements first.</li>' +
+    '<li>Follow ETS Tennessee score-reporting instructions. Select the Tennessee Department of Education, recipient <strong>8190</strong>, and confirm the correct Carson-Newman recipient with your program if it needs a copy.</li>' +
+    '<li>Review the total fee and test date, then submit. Save the confirmation and review the ID, arrival, and score reporting instructions in your account.</li></ol>' +
+    '<p>' + link(examResources.praxis,"ETS Praxis 5091 test and scheduling page") + ' · ' + link(examResources.register,"ETS registration steps") + '</p>' +
+    '<h3>Fee waivers and accommodations</h3><p>Eligible candidates may have the fee waived for one Praxis Subject Test. ETS limits waivers and lists the financial aid, enrollment, and documentation requirements. Apply early and review the instructions before paying.</p>' +
+    '<p>For disability or health-related accommodations, apply through ETS Disability Services and wait for approval before scheduling. Allow time to gather documentation and receive a decision. For NES, use Pearson’s accommodations process.</p>' +
+    '<p>' + link(examResources.waiver,"ETS fee waiver criteria and application") + ' · ' + link(examResources.accommodations,"ETS accommodations") + '</p></section>' +
+    '<section class="subsection reading-block"><h2>How to study</h2><ol class="refs">' +
+    '<li><strong>Start with a diagnostic.</strong> Take it without notes and list the concepts you missed or guessed. Use the four ETS categories and their weights to set priorities.</li>' +
+    '<li><strong>Study in short, spaced sessions.</strong> Read a weak topic, use its video prompt, then explain the idea without notes. End with the lesson quiz and revisit missed concepts several days later.</li>' +
+    '<li><strong>Practice PE decisions.</strong> Explain why your choice fits the grade band, learning target, and evidence. In ranking questions, identify the barrier and compare how well each choice addresses it.</li>' +
+    '<li><strong>Rehearse the real format.</strong> Set aside two hours for a 120-question simulation. Use the results to revisit errors by topic. Practice percentages are useful for setting priorities, while Tennessee’s qualifying scores are scaled official scores.</li></ol>' +
+    '<p>For test anxiety, rehearse your testing routine, practice pacing, and prepare your ID and test environment in advance. If you get stuck during practice, flag the question, keep moving, and return when time allows.</p>' +
+    '<div class="actions">' + startButton("Take the diagnostic", "diagnostic", true) + button("Open My Study Plan", "plan") + button("Practice a timed exam", "practice") + '</div>' +
+    '<p>' + link(sources.ets[1],sources.ets[0]) + ' · ' + link(examResources.anxiety,"ETS guide to reducing test anxiety") + '</p></section>' +
+    '<section class="subsection reading-block"><h2>240 Tutoring with the Carson-Newman discount</h2>' +
+    '<p>Carson-Newman’s instructions advertise <strong>at least 50% off</strong> through the CNU link. Confirm the current checkout price, eligibility, and test coverage before paying. 240 Tutoring lists Praxis 5091. The Praxis subscription includes access to the available Praxis guides in that series, with no separate subscription for each included test.</p>' +
+    '<p>Subscribe when you are ready to start. The subscription bills when you enroll and renews monthly until you cancel. Review the renewal date and cancellation instructions when signing up.</p>' +
+    '<p>Take the diagnostic and use the personalized study plan. Work through the lessons in the recommended order before jumping into flashcards and quizzes. Use the three included practice-test attempts to check readiness after working through the material.</p>' +
+    '<p><strong>Refund terms.</strong> The provider requires at least 90% on one of the three matching practice-test attempts before the official exam. If you fail the matching official exam, you may qualify for a refund of up to two months of subscription payments. The provider also requires you to take the exam within 30 days after the qualifying subscription ends and submit an unaltered official score report and request within three months of the failed attempt. Read the full terms before relying on the offer.</p>' +
+    '<div class="actions"><a class="button primary" href="' + html(examResources.cnu) + '" target="_blank" rel="noopener noreferrer">Open the CNU discount</a></div>' +
+    '<p>' + link(examResources.guide240,"240 Tutoring 5091 guide") + ' · ' + link(examResources.price240,"Billing and cancellation") + ' · ' + link(examResources.terms240,"Full refund terms") + '</p></section>' +
+    '<section class="subsection reading-block"><h2>Other commercial prep options</h2><ul class="refs"><li>' +
+    link(examResources.studyCom,"Study.com Praxis Physical Education 5091 course") + '</li><li>' +
+    link(examResources.mometrix,"Mometrix Praxis Physical Education 5091 resources") + '</li></ul>' +
+    '<p>Compare what each option includes, the cost, and any renewal terms before subscribing.</p></section></article></div>';
+}
+
 function sourcesPage() {
   return '<div class="narrow">' + intro("Sources and exam information", "ETS sets the exam blueprint. The teaching explanations and practice items here were written for this study guide.") +
     '<section class="panel"><h2>Official exam information</h2><ul class="refs"><li>' +
@@ -490,7 +567,7 @@ function render() {
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { home, study, practice, plan, sa: saPage, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
+  const pages = { home, study, practice, plan, register: registrationPage, sa: saPage, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
   main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();

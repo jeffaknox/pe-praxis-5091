@@ -140,3 +140,10 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .sa-intro p,.sa-feature p,.sa-topics h2 {margin-top:.55rem}
 .sa-topics .grid {margin-top:.85rem}
 .sa-feature {border-left:4px solid #ad6482}
+.study-table-wrap {overflow-x:auto;margin:.9rem 0}
+.study-table {border-collapse:collapse;width:100%;font-size:.94rem}
+.study-table th,.study-table td {padding:.55rem .65rem;border:1px solid #d6e4e2;text-align:left;vertical-align:top}
+.study-table thead th {background:#eef6f5}
+.study-table tbody th {min-width:7rem}
+.circulation-flow {display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin:.75rem 0;padding-left:1.4rem}
+.exam-guide h3 {margin-top:1rem}
