@@ -3538,8 +3538,8 @@ window.PraxisCurriculum = {
             "./muscular-system-anatomy.pptx"
           ],
           "figure": [
-            "./praxis-muscle-structure.svg",
-            "Original schematic showing whole muscle, a fascicle, one muscle fiber, and a myofibril."
+            "./praxis-muscle-structure.svg?v=cutaway-1",
+            "Original biceps cutaway showing a whole muscle, one fascicle, one muscle fiber, and one myofibril."
           ]
         },
         {

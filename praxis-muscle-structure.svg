@@ -1,71 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="485" viewBox="0 0 960 485" role="img" aria-labelledby="title desc">
-  <title id="title">Organization of skeletal muscle</title>
-  <desc id="desc">Four magnifications show a whole muscle made of fascicles, a fascicle made of muscle fibers, a muscle fiber made of myofibrils, and a banded myofibril made of repeating sarcomeres.</desc>
-  <defs>
-    <linearGradient id="muscle" x2="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#faafa5"/><stop offset=".48" stop-color="#b94e52"/><stop offset="1" stop-color="#732830"/>
-    </linearGradient>
-    <linearGradient id="tendon" x2="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#f7e9d2"/><stop offset="1" stop-color="#bea890"/>
-    </linearGradient>
-    <pattern id="bands" width="19" height="16" patternUnits="userSpaceOnUse">
-      <path fill="#743143" d="M0 0h4v16H0zm13 0h3v16h-3z"/><path fill="#e88f91" d="M4 0h3v16H4zm12 0h3v16h-3z"/>
-    </pattern>
-    <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto">
-      <path d="m0 0 8 4-8 4Z" fill="#496362"/>
-    </marker>
-    <g id="bundle">
-      <ellipse rx="8" ry="9" fill="#f5a19b" stroke="#963b47" stroke-width="1.2"/>
-      <circle cx="-2.5" cy="-2.8" r="1.8" fill="#ad4a53"/><circle cx="2.5" cy="2.5" r="1.8" fill="#ad4a53"/>
-    </g>
-    <style>
-      text{font-family:system-ui,sans-serif;fill:#143439}.title{font-size:30px;font-weight:720}.sub{font-size:17px;fill:#486568}
-      .head{font-size:22px;font-weight:700}.copy{font-size:16px;fill:#486568}
-      .leader{fill:none;stroke:#496362;stroke-width:1.6}
-    </style>
-  </defs>
-  <rect width="960" height="485" rx="18" fill="#f3f8f7"/>
-  <text class="title" x="32" y="54">Organization of skeletal muscle</text>
-  <text class="sub" x="32" y="84">Each view magnifies one structure in the preceding view.</text>
-  <path d="M32 106H928" stroke="#cadad7"/>
-  <g transform="translate(28 146)">
-    <text class="head" x="8" y="0">Whole muscle</text>
-    <path d="M0 112H52L61 132H0Z" fill="url(#tendon)" stroke="#9a8470"/>
-    <path d="M28 113C75 95 80 58 133 63C162 65 174 90 174 121C174 151 158 174 132 177C83 177 74 147 28 130Z" fill="url(#muscle)" stroke="#833740" stroke-width="2"/>
-    <path d="M38 118C85 102 101 75 142 79M41 123C85 117 114 104 144 104M40 127C82 135 106 151 144 149" fill="none" stroke="#f7a9a3" stroke-width="2" opacity=".8"/>
-    <ellipse cx="152" cy="121" rx="27" ry="48" fill="#fee0d4" stroke="#833740" stroke-width="2"/>
-    <g transform="translate(152 121)">
-      <use href="#bundle" y="-32"/><use href="#bundle" x="-11" y="-16"/><use href="#bundle" x="11" y="-16"/>
-      <use href="#bundle" x="-11" y="4"/><use href="#bundle" x="11" y="4"/><use href="#bundle" y="23"/>
-    </g>
-    <path class="leader" d="M20 136v66h12"/><text class="copy" x="37" y="207">Tendon</text>
-    <text class="copy" x="8" y="252">Connective tissue surrounds</text><text class="copy" x="8" y="274">bundles of muscle fibers.</text>
-  </g>
-  <path class="leader" d="M216 267h38" marker-end="url(#arrow)"/>
-  <g transform="translate(258 146)">
-    <text class="head" x="8" y="0">Fascicle</text>
-    <path d="M21 91h120v60H21c-24 0-24-60 0-60z" fill="url(#muscle)" stroke="#833740"/>
-    <path d="M13 103h121M9 113h122M9 124h122M12 136h121" stroke="#ffd0c2" stroke-width="2"/>
-    <ellipse cx="143" cy="121" rx="24" ry="30" fill="#fee0d4" stroke="#833740" stroke-width="2"/>
-    <g fill="#c05e65" stroke="#9c3945"><circle cx="142" cy="103" r="5"/><circle cx="133" cy="115" r="5"/><circle cx="151" cy="116" r="5"/><circle cx="142" cy="127" r="5"/><circle cx="150" cy="138" r="5"/><circle cx="132" cy="135" r="4"/></g>
-    <path class="leader" d="M147 134v65h-25"/><text class="copy" x="15" y="205">Individual fibers</text>
-    <text class="copy" x="8" y="252">A fascicle is a bundle</text><text class="copy" x="8" y="274">of muscle cells.</text>
-  </g>
-  <path class="leader" d="M437 267h43" marker-end="url(#arrow)"/>
-  <g transform="translate(486 146)">
-    <text class="head" x="8" y="0">Muscle fiber</text>
-    <path d="M22 99h125v44H22c-19 0-19-44 0-44z" fill="url(#muscle)" stroke="#833740"/>
-    <path d="M29 101v40m15-40v40m15-40v40m15-40v40m15-40v40m15-40v40m15-40v40" stroke="#f8b2ac" stroke-width="3" opacity=".7"/>
-    <ellipse cx="147" cy="121" rx="17" ry="22" fill="#fcd6cb" stroke="#833740"/>
-    <g fill="#a13b51"><circle cx="147" cy="107" r="2.6"/><circle cx="151" cy="115" r="2.6"/><circle cx="142" cy="115" r="2.6"/><circle cx="139" cy="123" r="2.6"/><circle cx="147" cy="123" r="2.6"/><circle cx="155" cy="124" r="2.6"/><circle cx="143" cy="132" r="2.6"/><circle cx="152" cy="133" r="2.6"/></g>
-    <path class="leader" d="M149 135v64h-19"/><text class="copy" x="34" y="205">Myofibrils</text>
-    <text class="copy" x="8" y="252">One muscle cell contains</text><text class="copy" x="8" y="274">many myofibrils.</text>
-  </g>
-  <path class="leader" d="M669 267h43" marker-end="url(#arrow)"/>
-  <g transform="translate(719 146)">
-    <text class="head" x="8" y="0">Myofibril</text>
-    <rect x="11" y="113" width="171" height="16" rx="4" fill="url(#bands)" stroke="#833740"/>
-    <path class="leader" d="M57 138v10h19v-10m-9 10v51h12"/><text class="copy" x="84" y="205">Sarcomere</text>
-    <text class="copy" x="8" y="252">Sarcomeres repeat along</text><text class="copy" x="8" y="274">each myofibril.</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 595" width="1160" height="595" role="img" aria-labelledby="title desc">
+<title id="title">Inside a skeletal muscle</title>
+<desc id="desc">A bent arm locates the biceps. A single continuous cutaway pulls one fascicle from the whole muscle, one muscle fiber from the fascicle, and one myofibril from the fiber.</desc>
+<defs>
+  <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f9e6d4"/><stop offset=".65" stop-color="#dfa88e"/><stop offset="1" stop-color="#c38573"/></linearGradient>
+  <linearGradient id="muscle" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f5aaa0"/><stop offset=".42" stop-color="#b83f49"/><stop offset=".77" stop-color="#922839"/><stop offset="1" stop-color="#6b1e31"/></linearGradient>
+  <linearGradient id="fascicle" x1="0" y1="0" x2=".5" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe2ce"/><stop offset=".34" stop-color="#e47f73"/><stop offset=".72" stop-color="#b84850"/><stop offset="1" stop-color="#833343"/></linearGradient>
+  <linearGradient id="tendon"><stop stop-color="#faf0db"/><stop offset="1" stop-color="#c8a484"/></linearGradient>
+  <radialGradient id="face"><stop stop-color="#f6b1a8"/><stop offset="1" stop-color="#ffdcd0"/></radialGradient>
+  <pattern id="bands" width="11" height="12" patternUnits="userSpaceOnUse"><rect width="11" height="12" fill="#c66073"/><path d="M2 0v12M7 0v12" stroke="#753047" stroke-width="2"/><path d="M4 0v12" stroke="#f9b6b1"/></pattern>
+  <style>
+  text{font-family:system-ui,sans-serif;fill:#18383c}
+  .lead{fill:none;stroke:#597375;stroke-width:1.6;stroke-linejoin:round}
+  .dot{fill:#597375} .label{font-size:20px;font-weight:700} .note{font-size:16px;fill:#496468}
+  .bundle{fill:#e58e85;stroke:#a44952;stroke-width:1.5} .selected{fill:#ffe5d2;stroke:#88424c;stroke-width:2}
+  .seed{fill:#a53c4d} .pale{fill:#af5161;stroke:#f7b9af;stroke-width:1}
+  .myofibril{fill:#a95266;stroke:#ec9f9f;stroke-width:1} .faint{fill:none;stroke:#ffd5c2;stroke-width:2.5;opacity:.58}
+  </style>
+</defs>
+<rect width="1160" height="595" rx="20" fill="#fbfaf6"/>
+<path d="M28 102H1132" stroke="#d5e1dc"/>
+<text x="29" y="49" font-size="32" font-weight="760">Inside a skeletal muscle</text>
+<text x="30" y="77" class="note">Follow the cutaway from the biceps to the structures inside a single muscle cell.</text>
+
+<!-- Bent arm with biceps highlighted -->
+<path d="M30 237 C47 218 73 222 108 246 C126 259 142 276 151 303 L169 392 Q176 415 189 398 L227 302 Q230 291 235 281 L248 270 Q263 262 276 274 Q283 283 277 297 L266 326 Q256 382 231 424 Q216 459 191 469 Q163 478 141 462 Q118 443 108 404 Q96 345 76 324 Q52 308 30 313Z" fill="url(#skin)" stroke="#a97664" stroke-width="2"/>
+<path d="M48 260 C82 243 113 283 128 315 C144 350 144 388 164 416 C139 414 121 398 110 374 C96 341 80 314 63 304 C44 292 39 274 48 260Z" fill="url(#muscle)" stroke="#8d3d46" stroke-width="2"/>
+<path d="M61 263 Q110 296 146 403 M53 274 Q95 310 130 392" class="faint"/>
+<path d="M120 369 L158 410 Q168 417 173 424 L167 433 Q150 426 142 414 L114 379Z" fill="url(#tendon)" stroke="#b89277"/>
+<path d="M264 281q10 4 4 17m-14-15q9 4 3 18m-13-13q9 4 3 16" fill="none" stroke="#ab796b" stroke-width="1.5"/>
+<path d="M99 332 C149 321 188 340 227 361" fill="none" stroke="#6d8581" stroke-width="2" stroke-dasharray="4 6"/>
+<circle cx="100" cy="332" r="5" fill="#fff" stroke="#597375" stroke-width="2"/>
+
+<!-- Whole muscle and cut face -->
+<path d="M189 374 C220 374 241 365 264 349 L279 373 C250 388 226 389 193 389Z" fill="url(#tendon)" stroke="#ae8873"/>
+<path d="M243 361 C297 347 317 315 369 300 C409 289 441 290 466 300 L491 414 C450 439 398 441 352 426 C313 414 285 390 242 385Z" fill="url(#muscle)" stroke="#883441" stroke-width="2"/>
+<path d="M254 364 C330 352 359 306 448 307 M250 369 C333 364 377 335 453 330 M250 375 C333 381 382 377 455 361 M253 380 C337 407 390 414 460 386" class="faint"/>
+<ellipse cx="468" cy="357" rx="58" ry="66" fill="url(#face)" stroke="#944552" stroke-width="3"/>
+<ellipse cx="468" cy="357" rx="54" ry="62" fill="none" stroke="#f9eee0" stroke-width="3"/>
+<ellipse cx="468" cy="320" rx="14" ry="17" class="bundle "/><ellipse cx="475.0" cy="320.0" rx="1.8" ry="2" class="seed"/><ellipse cx="470.16" cy="327.61" rx="1.8" ry="2" class="seed"/><ellipse cx="462.34" cy="324.7" rx="1.8" ry="2" class="seed"/><ellipse cx="462.34" cy="315.3" rx="1.8" ry="2" class="seed"/><ellipse cx="470.16" cy="312.39" rx="1.8" ry="2" class="seed"/><ellipse cx="468" cy="320" rx="1.8" ry="2" class="seed"/><ellipse cx="495" cy="333" rx="14" ry="17" class="bundle selected"/><ellipse cx="502" cy="361" rx="14" ry="17" class="bundle "/><ellipse cx="509.0" cy="361.0" rx="1.8" ry="2" class="seed"/><ellipse cx="504.16" cy="368.61" rx="1.8" ry="2" class="seed"/><ellipse cx="496.34" cy="365.7" rx="1.8" ry="2" class="seed"/><ellipse cx="496.34" cy="356.3" rx="1.8" ry="2" class="seed"/><ellipse cx="504.16" cy="353.39" rx="1.8" ry="2" class="seed"/><ellipse cx="502" cy="361" rx="1.8" ry="2" class="seed"/><ellipse cx="488" cy="388" rx="14" ry="17" class="bundle "/><ellipse cx="495.0" cy="388.0" rx="1.8" ry="2" class="seed"/><ellipse cx="490.16" cy="395.61" rx="1.8" ry="2" class="seed"/><ellipse cx="482.34" cy="392.7" rx="1.8" ry="2" class="seed"/><ellipse cx="482.34" cy="383.3" rx="1.8" ry="2" class="seed"/><ellipse cx="490.16" cy="380.39" rx="1.8" ry="2" class="seed"/><ellipse cx="488" cy="388" rx="1.8" ry="2" class="seed"/><ellipse cx="461" cy="393" rx="14" ry="17" class="bundle "/><ellipse cx="468.0" cy="393.0" rx="1.8" ry="2" class="seed"/><ellipse cx="463.16" cy="400.61" rx="1.8" ry="2" class="seed"/><ellipse cx="455.34" cy="397.7" rx="1.8" ry="2" class="seed"/><ellipse cx="455.34" cy="388.3" rx="1.8" ry="2" class="seed"/><ellipse cx="463.16" cy="385.39" rx="1.8" ry="2" class="seed"/><ellipse cx="461" cy="393" rx="1.8" ry="2" class="seed"/><ellipse cx="439" cy="376" rx="14" ry="17" class="bundle "/><ellipse cx="446.0" cy="376.0" rx="1.8" ry="2" class="seed"/><ellipse cx="441.16" cy="383.61" rx="1.8" ry="2" class="seed"/><ellipse cx="433.34" cy="380.7" rx="1.8" ry="2" class="seed"/><ellipse cx="433.34" cy="371.3" rx="1.8" ry="2" class="seed"/><ellipse cx="441.16" cy="368.39" rx="1.8" ry="2" class="seed"/><ellipse cx="439" cy="376" rx="1.8" ry="2" class="seed"/><ellipse cx="437" cy="346" rx="14" ry="17" class="bundle "/><ellipse cx="444.0" cy="346.0" rx="1.8" ry="2" class="seed"/><ellipse cx="439.16" cy="353.61" rx="1.8" ry="2" class="seed"/><ellipse cx="431.34" cy="350.7" rx="1.8" ry="2" class="seed"/><ellipse cx="431.34" cy="341.3" rx="1.8" ry="2" class="seed"/><ellipse cx="439.16" cy="338.39" rx="1.8" ry="2" class="seed"/><ellipse cx="437" cy="346" rx="1.8" ry="2" class="seed"/><ellipse cx="468" cy="357" rx="14" ry="17" class="bundle "/><ellipse cx="475.0" cy="357.0" rx="1.8" ry="2" class="seed"/><ellipse cx="470.16" cy="364.61" rx="1.8" ry="2" class="seed"/><ellipse cx="462.34" cy="361.7" rx="1.8" ry="2" class="seed"/><ellipse cx="462.34" cy="352.3" rx="1.8" ry="2" class="seed"/><ellipse cx="470.16" cy="349.39" rx="1.8" ry="2" class="seed"/><ellipse cx="468" cy="357" rx="1.8" ry="2" class="seed"/>
+<g stroke="#f9e6d9" stroke-width="1.2"><circle cx="451" cy="320" r="3.7" fill="#386e86"/><circle cx="456" cy="322" r="3.3" fill="#a23d52"/><circle cx="478" cy="381" r="3.9" fill="#386e86"/><circle cx="482" cy="386" r="2.9" fill="#a23d52"/><circle cx="494" cy="367" r="3.3" fill="#c78741"/></g>
+
+<!-- The selected fascicle, pulled out of the cut surface -->
+<path d="M486 321 C533 304 546 272 581 240 C639 188 706 188 792 198 L807 307 C735 292 671 289 630 312 C574 344 546 360 502 344Z" fill="url(#fascicle)" stroke="#9c4c54" stroke-width="2.2"/>
+<path d="M502 327 C547 309 568 270 616 245 C665 220 724 222 781 227 M505 334 C554 328 576 298 626 275 C674 253 724 253 790 262" class="faint"/>
+<ellipse cx="798" cy="252" rx="48" ry="55" fill="url(#face)" stroke="#9c4c54" stroke-width="3"/>
+<ellipse cx="798" cy="252" rx="44" ry="51" fill="none" stroke="#fff0e2" stroke-width="2.5"/>
+<ellipse cx="830.86" cy="262.28" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="819.44" cy="283.04" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="799.84" cy="291.94" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="779.53" cy="285.59000000000003" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="766.28" cy="266.4" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="765.14" cy="241.72" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="776.56" cy="220.96" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="796.16" cy="212.06" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="816.47" cy="218.41" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="829.72" cy="237.6" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="817.71" cy="263.99" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="802.65" cy="278.39" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="784.09" cy="272.92" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="776.0" cy="251.7" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="784.48" cy="230.7" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="803.14" cy="225.75" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="817.93" cy="240.56" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="809.0" cy="252.0" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="801.4" cy="264.36" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="789.1" cy="259.64" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="789.1" cy="244.36" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="801.4" cy="239.64" rx="4.6" ry="5.3" class="seed pale"/><ellipse cx="798" cy="252" rx="4.6" ry="5.3" class="seed pale"/>
+
+<!-- One fiber comes out of a single spot in the fascicle -->
+<circle cx="826" cy="264" r="9" fill="#f8d4bd" stroke="#934554" stroke-width="2"/>
+<path d="M824 255 C881 252 950 258 998 285 Q1060 318 1081 366 L1023 399 C1007 352 960 314 924 304 Q871 284 826 273Z" fill="url(#muscle)" stroke="#924252" stroke-width="2"/>
+<path d="M838 264 Q987 271 1058 372" class="faint"/>
+<path d="M853 258l-2 18m16-17-3 19m18-17-4 21m19-18-5 22m21-18-6 23m21-18-8 23m24-16-8 23m22-16-10 21m23-13-11 21m25-10-14 19m26-8-15 18m28-5-19 16m29-3-20 15m31 1-22 13" fill="none" stroke="#fbd1c7" stroke-width="2" opacity=".37"/>
+<ellipse cx="1040" cy="382" rx="55" ry="62" fill="url(#face)" stroke="#923f50" stroke-width="3"/>
+<ellipse cx="1040" cy="382" rx="50" ry="57" fill="#e89a99" stroke="#ffe7d6" stroke-width="2"/>
+<ellipse cx="1081.53" cy="389.32" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1072.83" cy="412.57" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1055.33" cy="427.62" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1033.72" cy="430.45" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1013.8" cy="420.3" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1000.9" cy="399.88" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="998.47" cy="374.68" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1007.17" cy="351.43" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1024.67" cy="336.38" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1046.28" cy="333.55" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1066.2" cy="343.7" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1079.1" cy="364.12" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1069.0" cy="382.0" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1062.22" cy="403.85" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1045.04" cy="415.48" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1025.5" cy="411.44" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1012.75" cy="393.63" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1012.75" cy="370.37" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1025.5" cy="352.56" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1045.04" cy="348.52" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1062.22" cy="360.15" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1054.74" cy="389.79" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1041.97" cy="401.85" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1027.24" cy="394.06" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1025.26" cy="374.21" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1038.03" cy="362.15" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1052.76" cy="369.94" rx="3.7" ry="4.4" class="myofibril"/><ellipse cx="1040" cy="382" rx="3.7" ry="4.4" class="myofibril"/>
+<ellipse cx="999" cy="359" rx="3" ry="8" fill="#75527c" transform="rotate(27 999 359)"/>
+<ellipse cx="1066" cy="423" rx="3" ry="8" fill="#75527c" transform="rotate(44 1066 423)"/>
+
+<!-- One myofibril projects from the single fiber cut face -->
+<path d="M1026 423 Q1010 445 983 460 L913 486 918 497 L990 471 Q1017 458 1037 431Z" fill="url(#bands)" stroke="#883545" stroke-width="1.5"/>
+<ellipse cx="916" cy="491" rx="4" ry="6" transform="rotate(-22 916 491)" fill="#da8390" stroke="#883545"/>
+
+<!-- Labels and callouts -->
+<path class="lead" d="M76 189V217L106 266"/><circle class="dot" cx="106" cy="266" r="3"/><text class="label" x="33" y="175">Biceps</text>
+<path class="lead" d="M80 491H122L163 429"/><circle class="dot" cx="163" cy="429" r="3"/><text class="label" x="33" y="516">Tendon</text>
+<path class="lead" d="M327 467V439L358 423"/><circle class="dot" cx="358" cy="423" r="3"/><text class="label" x="294" y="492">Whole muscle</text>
+<path class="lead" d="M482 386L517 436H591"/><circle class="dot" cx="482" cy="386" r="3"/><text class="label" x="603" y="442">Blood vessels and nerves</text>
+<path class="lead" d="M537 165H610L638 219"/><circle class="dot" cx="638" cy="219" r="3"/><text class="label" x="404" y="170">One fascicle</text><text class="note" x="404" y="193">A bundle of muscle fibers</text>
+<path class="lead" d="M759 176V196L771 211"/><circle class="dot" cx="771" cy="211" r="3"/><text class="label" x="690" y="159">Connective tissue</text>
+<path class="lead" d="M1007 213V246L978 280"/><circle class="dot" cx="978" cy="280" r="3"/><text class="label" x="922" y="173">One muscle fiber</text><text class="note" x="922" y="196">A single muscle cell</text>
+<path class="lead" d="M966 495L978 520H1003"/><circle class="dot" cx="966" cy="495" r="3"/><text class="label" x="1014" y="527">Myofibril</text>
+<path d="M28 554H1132" stroke="#d5e1dc"/><text class="note" x="30" y="579">Magnifications are schematic and not to scale.</text>
 </svg>
