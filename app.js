@@ -174,12 +174,31 @@ const rankings = [
       ["Use the audible ball in the quiet lane and verify controlled receiving.", "The audible ball provides continuous information about the moving object under the observed conditions."],
     ],
   },
+  {
+    title: "Reconsider the rolling-ball support in a noisy gym",
+    scenario: "The same student now practices in a busy gym. Trials show that the bell is masked by noise and the student reliably tracks a bright ball against the dark floor. A nearby partner can give occasional verbal direction, but the cues are too intermittent for continuous tracking. Rank the choices for independent receiving in this setting.",
+    choices: [
+      ["Use the audible ball alone.", "The trial showed that background noise masks the cue the student needs."],
+      ["Ask a partner to call out the ball’s direction during the roll.", "The calls supply some information, but the trial showed that they are intermittent and require an extra partner."],
+      ["Use a high-contrast ball that the student tracked reliably during the trial.", "The visible ball provides continuous information about its path in the actual setting."],
+    ],
+  },
 ];
 
 function rankingPage() {
   return '<div class="narrow"><a class="breadcrumb" href="#study/4">Collaboration &amp; technology</a>' +
     '<article class="lesson"><span class="kicker">ETS IV.C · Assistive technology</span><h1>Rank the supports</h1>' +
-    '<p class="subsection">Rank the options from least to most effective for the stated goal. First identify the barrier, then check which option removes it while preserving the learning target. Use evidence about the student and the setting. There is no universal low-tech-to-high-tech order.</p>' +
+    '<section class="subsection reading-block"><h2>Choose a support that preserves the learning goal</h2>' +
+    '<p>Assistive technology supports a student’s access and participation. In a rolling-ball drill, start with what the student must still do: track the ball, move into its path, and receive it with control. Identify which information is hard to perceive. Ask the student what works and compare options in the conditions where the skill will be performed.</p>' +
+    '<p>A cue can help a student find the lane or anticipate release. Tracking requires information during the roll. Assess the same receiving skill with the selected support, and note how consistently the student performs it and how much prompting is needed. If the environment changes, check whether the support still works.</p>' +
+    referenceTable(["Support","What it adds","What to check"], [
+      ["High-contrast ball","A visual cue that moves with the ball","Can the student see the ball against this floor and under this lighting?"],
+      ["Audible ball","A sound cue that moves with the ball","Can the student hear and locate it across the full roll?"],
+      ["Verbal cue","Information about release or direction","Does it arrive early enough and provide enough information for this goal?"],
+      ["Peer assistance","Orientation, setup, or supplemental cueing","Can the student still track and receive the ball independently?"],
+    ]) + '<p>' + link("https://aphconnectcenter.org/familyconnect/education/ecc/recreation-and-leisure/physical-education-and-sports/", "APH ConnectCenter adapted PE examples") +
+    '</p></section><section class="subsection"><h2>Watch and apply</h2>' + videoEntry("adaptPE") +
+    '</section><section class="subsection"><h2>Check your understanding</h2><p>Rank the options from least to most effective for the stated goal. Use the trial evidence in each scenario.</p></section>' +
     rankings.map((item, index) => '<section class="subsection concept-check"><h2>' + html(item.title) + '</h2><p>' +
       html(item.scenario) + '</p><form data-ranking="' + index + '">' +
       shuffled([0, 1, 2]).map(choice => '<label class="choice ranking-option"><span>' + html(item.choices[choice][0]) +
@@ -244,7 +263,7 @@ function conceptPage(concept) {
     (concept.supplements?.length ? '<section class="subsection"><h2>Applied lessons</h2><div class="grid">' +
       concept.supplements.map(id => topicCard(topicById.get(id))).join("") + '</div></section>' : '') +
     (["3.B.8", "4.C.1", "4.C.2"].includes(concept.codes) ?
-      '<aside><h2>Assistive technology practice</h2><p>Compare supports from least to most effective for two different student needs.</p><div class="actions">' +
+      '<aside><h2>Assistive technology practice</h2><p>Compare supports from least to most effective across three scenarios, including a change in gym conditions.</p><div class="actions">' +
       button("Try the ranking exercises", "assistive-technology", true) + '</div></aside>' : '') +
     (concept.prompts.length ? '<section class="subsection"><h2>Workbook discussion prompts</h2><ul class="refs">' +
       concept.prompts.map(prompt => '<li>' + html(prompt) + '</li>').join("") + '</ul></section>' : '') +
@@ -318,11 +337,23 @@ function practice() {
     practiceCard("Timed practice", "40 questions in 40 minutes. Check answers and explanations at the end.", "timed") +
     practiceCard("Mixed review", "16 questions with feedback after each response.", "mixed") +
     practiceCard("Missed questions", saved.missed.length + " questions in your review queue. Correct answers clear questions from the queue.", "missed", !saved.missed.length) +
-    '<section class="card practice-card"><h2>Assistive technology ranking</h2><p>Compare supports from least to most effective for two PE scenarios, then see the rationale for each choice.</p><div class="actions">' +
+    '<section class="card practice-card"><h2>Assistive technology ranking</h2><p>Compare supports from least to most effective for three PE scenarios, then see the rationale for each choice.</p><div class="actions">' +
     button("Try the ranking exercises", "assistive-technology") + '</div></section>' +
     '</div><section class="subsection"><h2>Practice by category</h2><div class="actions">' +
     categories.map(category => startButton(category.short, "category:" + category.id)).join("") + '</div></section>';
 }
+function diagnosticRecommendations() {
+  const ids = saved.diagnosticReview;
+  if (!ids) return '<section class="panel subsection"><h2>Find your starting topics</h2><p>Finish the diagnostic to get lesson links based on your missed questions.</p>' +
+    startButton("Take the diagnostic", "diagnostic", true) + '</section>';
+  if (!ids.length) return '<section class="panel subsection"><h2>Next after the diagnostic</h2><p>You answered every diagnostic question correctly. Try a timed set to check pacing and uncover other topics to review.</p>' +
+    startButton("Start timed practice", "timed", true) + '</section>';
+  return '<section class="panel subsection"><h2>Lessons to revisit from your diagnostic</h2><ol class="refs">' +
+    ids.map(id => topicById.get(id)).filter(Boolean).map(topic => '<li><a href="#' + topicRoute(topic) + '">' +
+      html(topic.title) + '</a>' + (saved.plan[topic.id]?.done ? ' · Marked complete' : '') + '</li>').join("") +
+    '</ol></section>';
+}
+
 function plan() {
   const last = saved.attempts.at(-1);
   const report = last ? ' Most recent result: ' + last.right + ' of ' + last.total + ' correct.' : '';
@@ -330,6 +361,13 @@ function plan() {
     '<div class="panel plan-summary"><strong>' + completedCount() + ' of ' + concepts.length + ' concepts complete.</strong>' +
     '<p>' + html(report.trim() || "Take the diagnostic to choose your first review topics.") + '</p>' +
     '<p class="meta">' + (storageEnabled ? 'Progress is stored in this browser.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p></div>' +
+    diagnosticRecommendations() +
+    '<section class="panel subsection"><h2>Your first study week</h2><ol class="refs">' +
+    '<li><strong>Day 1.</strong> Finish the diagnostic and schedule two priority lessons below.</li>' +
+    '<li><strong>Days 2–3.</strong> Read those lessons, respond to the video prompts, and finish each check. Write down why you missed any item.</li>' +
+    '<li><strong>Days 4–5.</strong> Explain each missed concept from memory before reviewing your notes. Then redo the missed questions.</li>' +
+    '<li><strong>Day 6 or 7.</strong> Try mixed practice. Carry persistent errors into your next week and set a date for timed practice.</li></ol>' +
+    '<div class="actions">' + button("Open practice and missed questions", "practice") + '</div></section>' +
     categories.map(category => '<section class="panel group"><h2>' + html(category.short) + '</h2>' +
       concepts.filter(lesson => lesson.category === category.id).map(lesson => {
         const record = saved.plan[lesson.id] || {};
@@ -363,6 +401,12 @@ const examResources = {
 function registrationPage() {
   return '<div class="narrow"><article class="lesson exam-guide"><h1>Registration and Study Strategies</h1>' +
     '<p class="subsection">For Tennessee Physical Education K–12 candidates, choose the content exam with your educator preparation program before paying.</p>' +
+    '<section class="subsection reading-block"><h2>Before you book</h2><ol class="refs">' +
+    '<li>Confirm your exam and score deadline with Carson-Newman.</li>' +
+    '<li>Review the fee-waiver criteria and request any accommodations before scheduling or paying.</li>' +
+    '<li>Check your ID, testing location, and score recipients before confirming your appointment.</li></ol>' +
+    '<div class="actions">' + link(examResources.praxis,"Open ETS Praxis 5091 registration") + ' · ' +
+    link(examResources.nes,"Open Pearson NES 516 registration") + '</div></section>' +
     '<section class="subsection reading-block"><h2>Tennessee qualifying scores</h2>' +
     referenceTable(["Content exam","Test code","Required scaled score"], [
       ["Praxis Physical Education: Content Knowledge","5091","152"],
@@ -441,7 +485,7 @@ function begin(mode) {
   }
   if (!chosen.length) return;
   quiz = {
-    ...settings, questions: chosen.map(q => ({ ...q, options: shuffled(q.choices) })),
+    ...settings, mode, questions: chosen.map(q => ({ ...q, options: shuffled(q.choices) })),
     index: 0, answers: [], selected: null, flags: {},
     deadline: settings.minutes ? Date.now() + settings.minutes * 60_000 : null,
   };
@@ -526,6 +570,13 @@ function finish() {
     total: scored.length,
     timedOut: quiz.deadline !== null && Date.now() >= quiz.deadline && quiz.answers.filter(value => typeof value === "string").length < scored.length,
   };
+  if (quiz.mode === "diagnostic" || quiz.title === sessionModes.diagnostic.title) {
+    const counts = new Map();
+    for (const item of scored) {
+      if (!item.correct) counts.set(item.lesson, (counts.get(item.lesson) || 0) + 1);
+    }
+    saved.diagnosticReview = [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a));
+  }
   saved.attempts = [...saved.attempts, { right: results.right, total: results.total }].slice(-25);
   persist();
   quiz = null;

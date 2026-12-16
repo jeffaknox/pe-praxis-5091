@@ -6931,6 +6931,12 @@ window.PraxisCurriculum = {
     ]
   },
   "videos": {
+    "adaptPE": [
+      "How to Adapt PE Activities for Students with Disabilities",
+      "Easy Adapted PE",
+      "K-q9nDt6na4",
+      "Watch the example of adapting a throwing and target activity for a student with limited upper-body function. Identify the movement goal and the change to the task. Then name the receiving goal and one equipment change in the rolling-ball case above."
+    ],
     "muscles": [
       "Muscles, Part 1: Muscle Cells",
       "Crash Course Anatomy & Physiology",
