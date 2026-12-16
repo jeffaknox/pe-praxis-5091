@@ -664,6 +664,8 @@ const examResources = {
   tnEts: "https://praxis.ets.org/state-requirements/tennessee-tests.html",
   tnNes: "https://www.memphis.edu/tep/praxis/2026docs/nesexamsfortennessee.pdf",
   nes: "https://www.nestest.com/test/516",
+  nesPrepare: "https://www.nestest.com/prepare/516",
+  tnProgram: "https://www.apsu.edu/education/currentstudents/assessments.php",
   waiver: "https://praxis.ets.org/test/takers/register-waivers.html",
   accommodations: "https://praxis.ets.org/test-takers/disability-accommodations.html",
   anxiety: "https://praxis.ets.org/tomorrows-teacher/overcoming-test-anxiety.html",
@@ -677,22 +679,33 @@ const examResources = {
 
 function registrationPage() {
   return '<div class="narrow"><article class="lesson exam-guide"><h1>Registration and Study Strategies</h1>' +
-    '<p class="subsection">For Tennessee Physical Education K–12 candidates, choose the content exam with your educator preparation program before paying.</p>' +
-    '<section class="subsection reading-block"><h2>Before you book</h2><ol class="refs">' +
-    '<li>Confirm your exam and score deadline with Carson-Newman.</li>' +
-    '<li>Review the fee-waiver criteria and request any accommodations before scheduling or paying.</li>' +
-    '<li>Check your ID, testing location, and score recipients before confirming your appointment.</li></ol>' +
+    '<p class="subsection"><strong>This website is designed for ETS Praxis 5091.</strong> The lessons, diagnostic, personalized study plan, and full-length practice exam follow the Praxis blueprint. If you choose Pearson’s National Evaluation Series (NES) Physical Education 516, use this site for overlapping PE concepts and Pearson’s framework and practice materials for exam-specific preparation.</p>' +
+    '<section class="subsection reading-block"><h2>Compare Praxis 5091 and NES 516</h2>' +
+    '<p>Tennessee educator preparation programs list both assessments for the K–12 PE content requirement when an exam is required. Confirm the test code, score deadline, and any other requirements with your preparation program before paying. If you seek licensure in another state, check that state’s requirements separately.</p>' +
+    referenceTable(["Feature", "ETS Praxis 5091", "Pearson NES 516"], [
+      ["Tennessee qualifying score", "152 (scaled)", "220 (scaled)"],
+      ["Questions and format", "120 selected-response questions", "100 multiple-choice questions"],
+      ["Testing time and average pace", "2 hours · about 60 seconds per question", "2 hours · about 72 seconds per question, plus 15 minutes of appointment time for the tutorial and agreement"],
+      ["Listed exam fee", "$130", "$119"],
+      ["Where to test", "Test center or online at home, subject to appointment availability", "Test center by appointment year-round. Online appointments are offered during one-week windows each month."],
+      ["Prep aligned to the exam", "This site’s diagnostic, study plan, and full-length practice plus the ETS Study Companion", "Pearson’s framework and sample items. Pearson includes an interactive practice test when you register."],
+    ]) +
+    '<p class="meta">Fees and delivery details checked December 16, 2026. Confirm them when you register. The two scaled scores use different scales. The question counts and score cutoffs do not establish which exam is easier.</p>' +
+    '<p>' + [link(examResources.state,"Tennessee candidate assessment guidance"), link(examResources.tnProgram,"Tennessee K–12 PE exam codes and scores"),
+      link(examResources.praxis,"ETS 5091 test details"), link(examResources.nes,"Pearson 516 test details")].join(" · ") + '</p>' +
+    '<h3>What each exam emphasizes</h3>' +
+    '<p><strong>Praxis 5091.</strong> About 30% covers content knowledge and student development, 25% management, motivation, and communication, 25% planning, instruction, and assessment, and 20% collaboration, reflection, and technology.</p>' +
+    '<p><strong>NES 516.</strong> About 37% covers physical literacy and movement skills, 26% lifelong health-related fitness, and 37% the PE program, including instruction, assessment, and professional responsibilities. Both exams cover movement, fitness, and teaching. Their frameworks group and weight those topics differently.</p>' +
+    '<p>' + link(sources.ets[1],"ETS 5091 Study Companion") + ' · ' + link(examResources.nesPrepare,"Pearson 516 framework, sample questions, and practice") + '</p>' +
+    '<h3>Advantages and trade-offs</h3><ul class="refs">' +
+    '<li><strong>Praxis 5091.</strong> Choose it if you want your practice to match the diagnostic, pacing, and full-length exam on this site. The trade-offs are more questions in the same testing time and a slightly higher listed fee. Eligible candidates can check the ETS fee waiver below.</li>' +
+    '<li><strong>NES 516.</strong> Consider it if you prefer fewer questions in the same testing time, a lower listed fee, or the included Pearson practice test. Check at-home testing dates early. Use Pearson’s samples and framework to check readiness, since this site’s full-length practice follows Praxis pacing and coverage.</li></ul></section>' +
+    '<section class="subsection reading-block"><h2>Before you book either exam</h2><ol class="refs">' +
+    '<li>Confirm the exam, qualifying score, and score deadline with your program. Carson-Newman candidates should check their program instructions.</li>' +
+    '<li>Review accommodations and any available fee assistance before scheduling or paying.</li>' +
+    '<li>Check your ID, testing location, official score-report date, and score recipients before confirming.</li></ol>' +
     '<div class="actions">' + link(examResources.praxis,"Open ETS Praxis 5091 registration") + ' · ' +
     link(examResources.nes,"Open Pearson NES 516 registration") + '</div></section>' +
-    '<section class="subsection reading-block"><h2>Tennessee qualifying scores</h2>' +
-    referenceTable(["Content exam","Test code","Required scaled score"], [
-      ["Praxis Physical Education: Content Knowledge","5091","152"],
-      ["NES Physical Education","516","220"],
-    ]) +
-    '<p>Tennessee accepts either listed exam for the Physical Education K–12 content assessment when applicable to your licensure pathway. Both satisfy the same content requirement. The scales differ, so the numbers do not compare exam difficulty. Initial licensure, other endorsements, and Carson-Newman program deadlines may involve additional requirements.</p>' +
-    '<p>This guide follows the <strong>Praxis 5091</strong> blueprint. Praxis has a larger pool of long-standing prep resources. Some candidates describe NES questions as more straightforward or classroom-focused. That is personal experience, not an official difficulty rating. Compare each provider’s sample questions and choose based on your preparation and scheduling needs.</p>' +
-    '<p>' + [link(examResources.state,"Tennessee assessment requirements"), link(examResources.tnEts,"ETS Tennessee requirements"),
-      link(examResources.tnNes,"Tennessee NES score table"), link(examResources.nes,"Pearson NES 516 test details and registration")].join(" · ") + '</p></section>' +
     '<section class="subsection reading-block"><h2>How to register for Praxis 5091</h2><ol class="refs">' +
     '<li>Open the ETS 5091 test page, sign in or create a Praxis account, and select <strong>Physical Education: Content Knowledge (5091)</strong>. Enter your name as it appears on your required test-day ID.</li>' +
     '<li>Choose a test center or at-home testing if offered. Pick a date that gives you time to prepare and receive scores by your program deadline. For at-home testing, review the equipment, room, and check-in requirements first.</li>' +
@@ -702,7 +715,13 @@ function registrationPage() {
     '<h3>Fee waivers and accommodations</h3><p>Eligible candidates may have the fee waived for one Praxis Subject Test. ETS limits waivers and lists the financial aid, enrollment, and documentation requirements. Apply early and review the instructions before paying.</p>' +
     '<p>For disability or health-related accommodations, apply through ETS Disability Services and wait for approval before scheduling. Allow time to gather documentation and receive a decision. For NES, use Pearson’s accommodations process.</p>' +
     '<p>' + link(examResources.waiver,"ETS fee waiver criteria and application") + ' · ' + link(examResources.accommodations,"ETS accommodations") + '</p></section>' +
-    '<section class="subsection reading-block"><h2>How to study</h2><ol class="refs">' +
+    '<section class="subsection reading-block"><h2>How to register for NES 516</h2><ol class="refs">' +
+    '<li>Open Pearson’s Physical Education (516) page and choose Register Now. Confirm your state accepts this exam for the endorsement you’re pursuing.</li>' +
+    '<li>Choose a test center or an available online testing window. Check Pearson’s score-report schedule and alternative testing arrangements before booking.</li>' +
+    '<li>Follow Pearson’s score-reporting instructions and confirm the recipients with your program. Use the included Pearson practice test to rehearse the 100-question format.</li></ol>' +
+    '<p>' + link(examResources.nes,"Pearson NES 516 registration and score reporting") + ' · ' +
+    link(examResources.nesPrepare,"Pearson NES 516 preparation materials") + '</p></section>' +
+    '<section class="subsection reading-block"><h2>How to study for Praxis 5091</h2><ol class="refs">' +
     '<li><strong>Start with a diagnostic.</strong> Take it without notes and list the concepts you missed or guessed. Use the four ETS categories and their weights to set priorities.</li>' +
     '<li><strong>Study in short, spaced sessions.</strong> Read a weak topic, use its video prompt, then explain the idea without notes. End with the lesson quiz and revisit missed concepts several days later.</li>' +
     '<li><strong>Practice PE decisions.</strong> Explain why your choice fits the grade band, learning target, and evidence. In ranking questions, identify the barrier and compare how well each choice addresses it.</li>' +
