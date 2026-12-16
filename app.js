@@ -135,20 +135,26 @@ function topicRows() {
   const query = search.trim().toLowerCase();
   const matches = concepts.filter(concept => (!selectedCategory || concept.category === selectedCategory) &&
     (!query || [concept.title, concept.codes, concept.topic, ...concept.sections.flat(), ...concept.prompts].join(" ").toLowerCase().includes(query)));
-  if (!matches.length) return '<p class="panel">No concept pages match your search.</p>';
+  const guides = query ? lessons.filter(lesson => lesson.studyGuide &&
+    (!selectedCategory || lesson.category === selectedCategory) &&
+    [lesson.title, lesson.codes, ...lesson.reading].join(" ").toLowerCase().includes(query)) : [];
+  if (!matches.length && !guides.length) return '<p class="panel">No study topics match your search.</p>';
   return categories.map(category => {
     const listed = matches.filter(concept => concept.category === category.id);
-    if (!listed.length) return "";
+    const matchingGuides = guides.filter(lesson => lesson.category === category.id);
+    if (!listed.length && !matchingGuides.length) return "";
     const groups = [...new Set(listed.map(concept => concept.group))];
     return '<section class="group"><h2>' + category.roman + '. ' + html(category.title) + '</h2>' +
       groups.map(group => '<section class="concept-group"><h3>' + html(group.slice(2)) + '. ' +
         html(conceptGroups[group]) + '</h3><div class="grid topic-grid">' +
-        listed.filter(concept => concept.group === group).map(topicCard).join("") + '</div></section>').join("") + '</section>';
+        listed.filter(concept => concept.group === group).map(topicCard).join("") + '</div></section>').join("") +
+      (matchingGuides.length ? '<section class="concept-group"><h3>Study guides</h3><div class="grid topic-grid">' +
+        matchingGuides.map(topicCard).join("") + '</div></section>' : '') + '</section>';
   }).join("");
 }
 function study() {
   return intro("Study by Category", "Work through the 53 concepts in the study-topics workbook. Every page includes a reading, a video with a focus question, and a quiz.") +
-    '<div class="filters"><label>Search concepts<input type="search" id="lesson-search" placeholder="Try 3.B.5, biomechanics, or FitnessGram" value="' + html(search) +
+    '<div class="filters"><label>Search study topics<input type="search" id="lesson-search" placeholder="Try 3.B.5, biomechanics, or FitnessGram" value="' + html(search) +
     '"></label><label>Category<select id="category-filter"><option value="0">All categories</option>' +
     categories.map(category => '<option value="' + category.id + '"' + (selectedCategory === category.id ? ' selected' : '') + '>' +
       html(category.short) + '</option>').join("") + '</select></label></div><div id="topic-results" aria-live="polite">' + topicRows() + '</div>';
@@ -446,7 +452,9 @@ function lessonPage(lesson) {
   const category = categories[lesson.category - 1];
   return '<div class="narrow"><a class="breadcrumb" href="#study/' + lesson.category + '">' + html(category.short) +
     '</a><article class="lesson"><span class="kicker">ETS ' + html(lesson.codes) + '</span><h1>' + html(lesson.title) +
-    '</h1><section class="subsection"><h2>What to know</h2>' + lesson.reading.map(paragraph => paragraph.startsWith("### ") ?
+    '</h1>' + (lesson.subpages?.length ? '<section class="subsection"><h2>Related study guides</h2><div class="grid topic-grid">' +
+      lesson.subpages.map(id => topicCard(topicById.get(id))).join("") + '</div></section>' : '') +
+    '<section class="subsection"><h2>What to know</h2>' + lesson.reading.map(paragraph => paragraph.startsWith("### ") ?
       '<h3>' + html(paragraph.slice(4)) + '</h3>' : '<p>' + html(paragraph) + '</p>').join("") +
     '</section><aside><h2>Apply it in PE</h2><p>' + html(lesson.scenario) + '</p></aside>' +
     (lesson.videos.length ? '<section class="subsection"><h2>Watch and apply</h2>' + lesson.videos.map(videoEntry).join("") + '</section>' : '') +

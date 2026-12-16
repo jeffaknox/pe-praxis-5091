@@ -395,7 +395,7 @@ window.PraxisCurriculum = {
         "concept-3-a-8:1",
         "concept-3-a-10:1",
         "concept-1-a-7:1",
-        "educational-gymnastics-and-rhythmic-movement:1"
+        "dance-fitness-and-tumbling-cues:1"
       ]
     },
     {
@@ -664,12 +664,12 @@ window.PraxisCurriculum = {
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "net-games-swimming-and-track-and-field:1",
-        "softball-force-plays-tactics-and-skill-cues:1",
-        "soccer-spacing-restarts-and-decisions:1",
-        "swimming-stroke-identification-and-sequencing:1",
-        "tennis-serving-boundaries-and-opening-space:1",
-        "track-and-field-pacing-relays-and-safe-progressions:1"
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:1",
+        "target-games-and-outdoor-events-rules-and-cues:1",
+        "dance-fitness-and-tumbling-cues:1"
       ]
     },
     {
@@ -760,11 +760,11 @@ window.PraxisCurriculum = {
         "concept-3-a-8:1",
         "concept-3-a-10:1",
         "striking-fielding-and-invasion-games:1",
-        "softball-force-plays-tactics-and-skill-cues:1",
-        "soccer-spacing-restarts-and-decisions:1",
-        "swimming-stroke-identification-and-sequencing:1",
-        "tennis-serving-boundaries-and-opening-space:1",
-        "track-and-field-pacing-relays-and-safe-progressions:1"
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:1",
+        "target-games-and-outdoor-events-rules-and-cues:1"
       ]
     },
     {
@@ -855,8 +855,8 @@ window.PraxisCurriculum = {
         "concept-3-a-7:1",
         "concept-3-a-9:1",
         "concept-2-a-3:1",
-        "standards-objectives-and-lesson-design:1",
-        "safety-injury-prevention-and-emergency-planning:1"
+        "physical-education-and-physical-activity:1",
+        "standards-objectives-and-lesson-design:1"
       ]
     },
     {
@@ -1016,11 +1016,11 @@ window.PraxisCurriculum = {
         "concept-2-a-6:1",
         "concept-4-a-4:1",
         "motivation-belonging-and-individual-behavior-support:1",
+        "affective-learning-in-physical-education:1",
+        "adapted-pe-instruction-safety-and-inclusion:1",
         "evaluate-a-schoolwide-activity-initiative:1",
         "partner-with-families-and-school-specialists:1",
-        "concept-2-a-2:2",
-        "concept-2-a-4:2",
-        "concept-2-a-5:2"
+        "concept-2-a-2:2"
       ]
     },
     {
@@ -2076,8 +2076,8 @@ window.PraxisCurriculum = {
         "concept-2-b-1:1",
         "concept-4-a-4:1",
         "motivation-cooperation-and-behavior-support:1",
-        "evaluate-a-schoolwide-activity-initiative:1",
-        "partner-with-families-and-school-specialists:1"
+        "affective-learning-in-physical-education:1",
+        "adapted-pe-instruction-safety-and-inclusion:1"
       ]
     },
     {
@@ -2483,9 +2483,9 @@ window.PraxisCurriculum = {
         "concept-3-b-6:1",
         "concept-3-b-7:1",
         "development-readiness-and-the-three-domains:1",
-        "assessment-design-and-instructional-decisions:1",
-        "concept-1-b-2:2",
-        "concept-3-b-2:2"
+        "the-three-learning-domains-in-physical-education:1",
+        "cognitive-learning-in-physical-education:1",
+        "psychomotor-learning-in-physical-education:1"
       ]
     },
     {
@@ -2564,9 +2564,9 @@ window.PraxisCurriculum = {
         "concept-3-b-2:1",
         "concept-3-b-6:1",
         "assessment-design-and-instructional-decisions:1",
-        "video-feedback-and-reflective-improvement:1",
-        "concept-3-b-4:2",
-        "concept-3-b-5:2"
+        "assessment-in-physical-education:1",
+        "physical-education-acronyms-and-terms:1",
+        "video-feedback-and-reflective-improvement:1"
       ]
     },
     {
@@ -2730,7 +2730,7 @@ window.PraxisCurriculum = {
         "concept-4-a-3:1",
         "concept-4-b-1:1",
         "motivation-cooperation-and-behavior-support:1",
-        "motivation-belonging-and-individual-behavior-support:1"
+        "affective-learning-in-physical-education:1"
       ]
     },
     {
@@ -2925,8 +2925,8 @@ window.PraxisCurriculum = {
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "net-games-swimming-and-track-and-field:1",
-        "soccer-spacing-restarts-and-decisions:1"
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1"
       ]
     },
     {
@@ -3038,8 +3038,8 @@ window.PraxisCurriculum = {
         "concept-3-a-2:1",
         "concept-3-a-8:1",
         "concept-3-a-10:1",
-        "net-games-swimming-and-track-and-field:1",
-        "softball-force-plays-tactics-and-skill-cues:1"
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1"
       ]
     },
     {
@@ -3152,7 +3152,7 @@ window.PraxisCurriculum = {
         "concept-3-a-8:1",
         "concept-3-a-10:1",
         "striking-fielding-and-invasion-games:1",
-        "softball-force-plays-tactics-and-skill-cues:1"
+        "sports-rules-and-skill-cues:1"
       ]
     },
     {
@@ -3466,7 +3466,7 @@ window.PraxisCurriculum = {
         "concept-3-a-8:1",
         "concept-3-a-10:1",
         "striking-fielding-and-invasion-games:1",
-        "softball-force-plays-tactics-and-skill-cues:1"
+        "sports-rules-and-skill-cues:1"
       ]
     },
     {
@@ -3581,7 +3581,7 @@ window.PraxisCurriculum = {
         "concept-3-a-8:1",
         "concept-3-a-10:1",
         "striking-fielding-and-invasion-games:1",
-        "softball-force-plays-tactics-and-skill-cues:1"
+        "sports-rules-and-skill-cues:1"
       ]
     },
     {
@@ -3662,10 +3662,10 @@ window.PraxisCurriculum = {
         "concept-3-a-6:1",
         "concept-4-a-2:1",
         "standards-objectives-and-lesson-design:1",
+        "shape-america-national-and-state-pe-standards:1",
         "inclusive-assessment-idea-and-section-504:1",
         "safety-injury-prevention-and-emergency-planning:1",
-        "elementary-lesson-case-controlled-landing:1",
-        "middle-school-lesson-case-invasion-game-tactics:1"
+        "elementary-lesson-case-controlled-landing:1"
       ]
     },
     {
@@ -3966,8 +3966,2082 @@ window.PraxisCurriculum = {
         "concept-1-b-3:1",
         "concept-3-a-2:1",
         "concept-3-a-10:1",
-        "net-games-swimming-and-track-and-field:1",
-        "softball-force-plays-tactics-and-skill-cues:1"
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1"
+      ]
+    },
+    {
+      "id": "sports-rules-and-skill-cues",
+      "category": 1,
+      "title": "Sports rules and skill cues",
+      "codes": "1.A.7, 3.A.2",
+      "sources": [
+        "ets",
+        "shape"
+      ],
+      "videos": [],
+      "reading": [
+        "### Study rules, techniques, and decisions",
+        "A rule determines legal play or scoring. A skill cue is a short reminder about how to move. A tactical cue directs attention to a decision in play. Start by identifying the game family, then name a rule, one movement cue, and the decision the player must make.",
+        "### Know the game families",
+        "Invasion games reward creating and denying space. Net and wall games reward placement and recovery. Striking and fielding games reward advancing runners and choosing efficient outs. Target games reward accuracy and control of force.",
+        "### Competition and school versions",
+        "The linked pages use common rules or identify a specific variant. Youth, school, and adult formats can differ. For class, explain any boundaries, scoring changes, contact limits, equipment changes, and restarts before play."
+      ],
+      "questions": [
+        {
+          "prompt": "In a modified net game, what does “recover to base” cue?",
+          "choices": [
+            "Return to a useful position for the next shot",
+            "Change ends after each point",
+            "Replay every serve",
+            "Call a ball out"
+          ],
+          "explanation": "Recovery helps the player cover likely returns.",
+          "key": "sports-rules-and-skill-cues:1"
+        },
+        {
+          "prompt": "In a game lesson, what is a movement cue?",
+          "choices": [
+            "A short reminder about how to execute a skill",
+            "A regulation score limit",
+            "A record of wins",
+            "A league eligibility criterion"
+          ],
+          "explanation": "A movement cue directs attention to execution.",
+          "key": "sports-rules-and-skill-cues:2"
+        },
+        {
+          "prompt": "Which game family emphasizes advancing runners and choosing outs?",
+          "choices": [
+            "Striking and fielding",
+            "Target",
+            "Net and wall",
+            "Rhythmic movement"
+          ],
+          "explanation": "Batting and fielding decisions revolve around runners and outs.",
+          "key": "sports-rules-and-skill-cues:3"
+        },
+        {
+          "prompt": "How should a teacher introduce a modified school game?",
+          "choices": [
+            "State the local rule and demonstrate how play restarts",
+            "Assume learners know the modification",
+            "Wait until scoring is disputed",
+            "Use official rules and silently waive some"
+          ],
+          "explanation": "Explicit instruction gives players a shared understanding.",
+          "key": "sports-rules-and-skill-cues:4"
+        }
+      ],
+      "studyGuide": true,
+      "subpages": [
+        "invasion-games-rules-and-cues",
+        "net-and-wall-games-rules-and-cues",
+        "striking-and-fielding-games-rules-and-cues",
+        "target-games-and-outdoor-events-rules-and-cues",
+        "dance-fitness-and-tumbling-cues"
+      ],
+      "scenario": "During modified tennis, students serve underhand from a shortened distance, but the serve still travels diagonally. Ask the server to name the rule and the teacher to identify the modification.",
+      "reviewKeys": [
+        "sports-rules-and-skill-cues:1",
+        "sports-rules-and-skill-cues:2",
+        "sports-rules-and-skill-cues:3",
+        "sports-rules-and-skill-cues:4",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "invasion-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:1"
+      ]
+    },
+    {
+      "id": "invasion-games-rules-and-cues",
+      "category": 1,
+      "title": "Invasion games rules and cues",
+      "codes": "1.A.7, 3.A.2",
+      "sources": [
+        "ifab",
+        "fiba",
+        "nfhs",
+        "nfl",
+        "ultimate",
+        "ihf",
+        "wl"
+      ],
+      "videos": [],
+      "reading": [
+        "### Basketball",
+        "Rules. Teams score by putting the ball through the basket. A free throw is one point, a field goal inside the arc is two, and a field goal from beyond it is three. Traveling involves illegal foot movement while holding the ball. After ending a dribble, a player generally must pass or shoot rather than start dribbling again. Cues. Dribble: “Finger pads,” “Eyes up.” Chest pass: “Step,” “Thumbs down.” Shoot: “Elbow under,” “Hold finish.”",
+        "### Hockey",
+        "Rules. A goal counts when the puck or ball legally crosses the goal line between the posts and below the crossbar. In ice hockey, offside generally involves entering the attacking zone before the puck. In school floor hockey use a soft puck or ball, prohibit checking, and set a clear stick-height limit. Cues. Control: “Soft hands,” “Head up.” Push pass: “Sweep through,” “Point to target.”",
+        "### Football",
+        "Rules. In American tackle football, the offense generally has four downs to gain ten yards for a first down. A touchdown is six points. A legal forward pass must be thrown from behind the line of scrimmage and only one is allowed per down. Flag formats may use different downs and line-to-gain systems. Cues. Throw: “Opposite step,” “Follow through.” Catch: “Show hands,” “Tuck ball.” Flag pull: “Track hips.”",
+        "### Soccer",
+        "Rules. The entire ball must cross a boundary line for it to be out. A throw-in follows a touchline exit. At the goal line without a goal, use a goal kick when an attacker last touched it or a corner kick when a defender last touched it. Offside position alone is permitted until the player becomes involved in active play. Cues. Pass: “Plant beside,” “Inside foot.” Receive: “Cushion touch.” Off ball: “Move wide.”",
+        "### Ultimate Frisbee",
+        "Rules. A point is scored by catching a legal pass in the attacking end zone. The thrower establishes a pivot and may not run with the disc. An incomplete pass or interception changes possession. In standard USA Ultimate play the marker can count a stall to ten. Spirit of the Game supports self-officiation. Cues. Backhand: “Side-on,” “Snap wrist.” Catch: “Pancake catch.” Off ball: “Cut then clear.”",
+        "### Lacrosse",
+        "Rules. Score by sending the ball legally into the opponent's goal. Contact, equipment, and restart rules depend on the discipline. Keep players out of the goal crease in introductory PE and use a soft ball, controlled sticks, and no checking. Cues. Cradle: “Soft hands.” Pass: “Step and snap.” Receive: “Give with catch.”",
+        "### Team handball",
+        "Rules. Indoor team handball permits up to three steps with the ball without dribbling and up to three seconds of holding it. The goalkeeper defends a restricted goal area. A jump shooter releases the ball before landing in that area. Cues. Pass: “Elbow high,” “Opposite step.” Attack: “Spread out,” “Cut to space.”"
+      ],
+      "questions": [
+        {
+          "prompt": "On a soccer touchline exit, what is the usual restart?",
+          "choices": [
+            "Throw-in",
+            "Goal kick",
+            "Corner kick",
+            "Penalty kick"
+          ],
+          "explanation": "A touchline exit is restarted with a throw-in for the opponent of the last toucher.",
+          "key": "invasion-games-rules-and-cues:1"
+        },
+        {
+          "prompt": "What should an Ultimate player do after completing their movement to stop following a catch?",
+          "choices": [
+            "Establish a pivot and pass",
+            "Run toward the end zone",
+            "Dribble the disc",
+            "Place the disc down for a teammate"
+          ],
+          "explanation": "Ultimate requires a stationary throwing position with a legal pivot.",
+          "key": "invasion-games-rules-and-cues:2"
+        },
+        {
+          "prompt": "Which cue targets receiving a soccer pass?",
+          "choices": [
+            "Cushion touch",
+            "Snap wrist",
+            "Tuck ball",
+            "Elbow under"
+          ],
+          "explanation": "A cushioning touch absorbs force and keeps the ball playable.",
+          "key": "invasion-games-rules-and-cues:3"
+        },
+        {
+          "prompt": "Which distinction matters when introducing football in PE?",
+          "choices": [
+            "Flag rules can differ from four-down tackle rules",
+            "A flag pull always scores six points",
+            "Tackle football permits two forward passes per down",
+            "All flag leagues use the same line to gain"
+          ],
+          "explanation": "Explain the rules of the selected flag format.",
+          "key": "invasion-games-rules-and-cues:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "In three-on-three team handball, students have three seconds to pass, dribble, or shoot. Observe whether the off-ball players move into clear lanes before commenting on throwing form.",
+      "reviewKeys": [
+        "invasion-games-rules-and-cues:1",
+        "invasion-games-rules-and-cues:2",
+        "invasion-games-rules-and-cues:3",
+        "invasion-games-rules-and-cues:4",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "sports-rules-and-skill-cues:1",
+        "net-and-wall-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:1"
+      ]
+    },
+    {
+      "id": "net-and-wall-games-rules-and-cues",
+      "category": 1,
+      "title": "Net and wall games rules and cues",
+      "codes": "1.A.7, 3.A.2",
+      "sources": [
+        "usta",
+        "itf",
+        "volley",
+        "bwf",
+        "pickle",
+        "ushandball"
+      ],
+      "videos": [],
+      "reading": [
+        "### Volleyball",
+        "Rules. A team may normally use up to three contacts to return the ball. In indoor volleyball a block contact does not count as one of the team's three. A ball touching a boundary line is in. The receiving team rotates clockwise when it wins the rally and gains the right to serve. Cues. Forearm pass: “Flat platform,” “Angle to target.” Set: “Window hands,” “Extend up.” Serve: “Step and swing.”",
+        "### Badminton",
+        "Rules. A rally ends when the shuttle hits the floor, lands out, or a fault occurs. Serve diagonally, usually from the right service court with an even serving score and the left with an odd score. Doubles and singles boundaries differ, including the doubles long service line. Cues. Clear: “Turn side-on,” “Reach high.” Drop: “Soft touch.” Recover: “Back to base.”",
+        "### Wall handball",
+        "Rules. In common wall handball formats, hit the ball with the hand so it reaches the front wall legally. Return after at most one floor bounce. One-wall, three-wall, and four-wall rules differ. Define service lines and allowed rebounds for the class format. Cues. “Side-on,” “Low contact,” “Recover center.”",
+        "### Pickleball",
+        "Rules. Serve diagonally. The receiver lets the serve bounce and the serving side lets the return bounce before either side may volley. Players may enter the non-volley zone to play a bounced ball, but cannot volley while touching it or let volley momentum carry them into it. Cues. Dink: “Soft hands,” “Lift gently.” Ready: “Paddle up.” Move: “Split step.”",
+        "### Tennis",
+        "Rules. Start service from the right half behind the baseline and alternate sides. The serve must land diagonally in the opposite service box. Two consecutive service faults lose the point. In singles the alleys are out during rallies, and in doubles the alleys are in during rallies but outside the service boxes. A line ball is in. Standard advantage scoring uses love, 15, 30, 40, deuce, and advantage. At deuce a player normally needs two consecutive points to win the game. Agree on any no-ad or shortened scoring before class play.",
+        "Cues. Forehand: “Turn shoulders,” “Contact in front,” “Finish across.” Backhand: “Shoulder turn,” “Step toward target.” Serve: “Toss in front,” “Reach up.” Volley: “Short punch,” “Racket in front.” Tactics: Move an opponent wide, play into the opening, and recover to cover the likely reply. For beginners use a low-compression ball and shortened court."
+      ],
+      "questions": [
+        {
+          "prompt": "During a standard tennis doubles rally, a ball lands in the alley. What is the call?",
+          "choices": [
+            "In",
+            "Out in every format",
+            "Replay",
+            "Service let"
+          ],
+          "explanation": "The doubles alley is in during doubles rallies.",
+          "key": "net-and-wall-games-rules-and-cues:1"
+        },
+        {
+          "prompt": "When may a pickleball team first volley an otherwise legal shot?",
+          "choices": [
+            "After both the serve and the return have bounced",
+            "Immediately after serving",
+            "Only after a third bounce",
+            "Whenever its players are inside the non-volley zone"
+          ],
+          "explanation": "The first shot by each side must follow a bounce.",
+          "key": "net-and-wall-games-rules-and-cues:2"
+        },
+        {
+          "prompt": "An indoor volleyball blocker touches the ball. How many team contacts remain?",
+          "choices": [
+            "Three",
+            "Two",
+            "One",
+            "Zero"
+          ],
+          "explanation": "The block does not count as a team contact in indoor volleyball.",
+          "key": "net-and-wall-games-rules-and-cues:3"
+        },
+        {
+          "prompt": "Which tennis cue addresses a late forehand contact?",
+          "choices": [
+            "Contact in front",
+            "Paddle up",
+            "Recover center",
+            "Flat platform"
+          ],
+          "explanation": "The cue moves the strike point ahead of the body.",
+          "key": "net-and-wall-games-rules-and-cues:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "Students alternate between playing a tennis point and explaining a target choice. Observe whether they recognize open space even when their shot misses.",
+      "reviewKeys": [
+        "net-and-wall-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:2",
+        "net-and-wall-games-rules-and-cues:3",
+        "net-and-wall-games-rules-and-cues:4",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:1"
+      ]
+    },
+    {
+      "id": "striking-and-fielding-games-rules-and-cues",
+      "category": 1,
+      "title": "Striking and fielding games rules and cues",
+      "codes": "1.A.7, 3.A.2",
+      "sources": [
+        "softball",
+        "mcc"
+      ],
+      "videos": [],
+      "reading": [
+        "### Softball",
+        "Rules. The batting team advances around first, second, third, and home to score. Three outs end its half-inning. On a force play, a fielder with the ball can touch the required base before the forced runner arrives. When no force applies, an off-base runner generally must be tagged. A caught fly ball retires the batter, and runners must satisfy tagging-up rules before advancing. Cues. Bat: “Side-on,” “Turn hips,” “Swing through.” Ground ball: “Glove low,” “Get behind.” Throw: “Opposite step.”",
+        "### Cricket",
+        "Rules. Two batters occupy opposite ends of the pitch. They can score by exchanging ends and making their ground, while boundaries normally score four if the ball reaches the boundary after touching the ground inside it and six if struck over it on the full. An over contains six valid balls. A batter can be dismissed when the delivery hits the wicket, a fair hit is caught, or a wicket is put down while a runner is out of their ground, among other dismissals. Cues. Bat: “Head still,” “Straight bat.” Field: “Get low,” “Back up.” Bowl: “Smooth run-up,” “Follow through.”",
+        "### Decisions and safe school practice",
+        "In softball, check where runners are forced before the pitch. In cricket, communicate whether to run immediately after contact. Use soft equipment and a marked waiting area in both sports, and keep practice swings in an assigned space."
+      ],
+      "questions": [
+        {
+          "prompt": "In softball, which runner is forced when first is occupied and the batter becomes a runner on an uncaught fair grounder?",
+          "choices": [
+            "The runner on first must advance toward second",
+            "The runner on third is always forced home",
+            "A runner on second is always forced to third",
+            "The runner on first must remain there"
+          ],
+          "explanation": "The batter-runner is entitled to advance to first, forcing the occupant toward second.",
+          "key": "striking-and-fielding-games-rules-and-cues:1"
+        },
+        {
+          "prompt": "In cricket, how many valid balls make a standard over?",
+          "choices": [
+            "Six",
+            "Four",
+            "Ten",
+            "Twelve"
+          ],
+          "explanation": "Wides and no-balls do not count toward the six valid balls.",
+          "key": "striking-and-fielding-games-rules-and-cues:2"
+        },
+        {
+          "prompt": "Which cue targets fielding a softball grounder?",
+          "choices": [
+            "Glove low",
+            "Straight bat",
+            "Hold finish",
+            "Soft toss"
+          ],
+          "explanation": "Lowering the glove helps intercept a ground ball.",
+          "key": "striking-and-fielding-games-rules-and-cues:3"
+        },
+        {
+          "prompt": "What should softball fielders decide before a pitch?",
+          "choices": [
+            "Which outs are available given the runners",
+            "Which bat the opponent will choose",
+            "Which bowler will deliver next",
+            "Which team will bat next inning"
+          ],
+          "explanation": "Knowing the force and tag options improves decisions under time pressure.",
+          "key": "striking-and-fielding-games-rules-and-cues:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "With a runner on first in softball, students freeze when a ground ball is hit and show which base gives a force out. In cricket, partners practice early “yes,” “no,” and “wait” calls.",
+      "reviewKeys": [
+        "striking-and-fielding-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:2",
+        "striking-and-fielding-games-rules-and-cues:3",
+        "striking-and-fielding-games-rules-and-cues:4",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:1"
+      ]
+    },
+    {
+      "id": "target-games-and-outdoor-events-rules-and-cues",
+      "category": 1,
+      "title": "Target games and outdoor events rules and cues",
+      "codes": "1.A.7, 3.A.2",
+      "sources": [
+        "usga",
+        "usbc",
+        "iof",
+        "track"
+      ],
+      "videos": [],
+      "reading": [
+        "### Bowling",
+        "Rules. Ten-pin bowling has ten frames. A strike clears all pins on the first ball and adds the next two deliveries to the frame's ten pins. A spare clears the pins in two deliveries and adds the next delivery. Bonus deliveries in the tenth frame complete its score. Stay behind the foul line. Cues. “Look at arrow,” “Swing straight,” “Roll low.”",
+        "### Golf",
+        "Rules. In ordinary stroke play, count strokes and penalties and compare totals, with the lower score winning. In match play, compare results hole by hole. Par is the expected score for the hole, birdie is one under par, and bogey one over. Under the ordinary stroke-and-distance rule for a lost or out-of-bounds ball, add one penalty stroke and play again from the previous spot. A red or yellow penalty area has its own relief options. Cues. Full swing: “Balanced stance,” “Turn through,” “Hold finish.” Chip: “Small swing,” “Brush grass.” Putt: “Quiet wrists,” “Shoulders rock,” “Hold finish.” In school stations, everyone waits behind the hitting line until the teacher signals retrieval.",
+        "### Orienteering",
+        "Rules. Navigate to marked control points using a map, with a compass when useful. In a point-to-point course visit controls in order and record each visit. A score course can permit free order under a time limit. Cues. “Orient map,” “Thumb location,” “Check control code.” Compare handrails such as trails with direct routes.",
+        "### Track and field",
+        "Rules. In assigned-lane sprints, stay in your lane under the event's rules. A relay pass must occur in the applicable exchange zone, judged by baton position. In long jump, crossing the takeoff line with the takeoff foot is a foul. In throws, follow event sector and release rules, with retrieval only on a clear signal in PE. Cues. Sprint: “Drive arms,” “Push back.” Relay: “Target hand.” Long jump: “Drive knee,” “Land forward.” Shot put: “Shot at neck,” “Push up.”"
+      ],
+      "questions": [
+        {
+          "prompt": "A golfer takes four strokes on a par five. What is that score called?",
+          "choices": [
+            "Birdie",
+            "Bogey",
+            "Double bogey",
+            "Par"
+          ],
+          "explanation": "Four is one below a par of five.",
+          "key": "target-games-and-outdoor-events-rules-and-cues:1"
+        },
+        {
+          "prompt": "What determines whether a standard relay exchange occurs in the zone?",
+          "choices": [
+            "The position of the baton during the exchange",
+            "The position of the coach",
+            "The starter's location",
+            "The receiver's arm length"
+          ],
+          "explanation": "The baton determines where the exchange takes place.",
+          "key": "target-games-and-outdoor-events-rules-and-cues:2"
+        },
+        {
+          "prompt": "What does orienting the map help a student do?",
+          "choices": [
+            "Match map directions to features on the ground",
+            "Increase the point value of a control",
+            "Take a shortcut through restricted land",
+            "Reset the course timer"
+          ],
+          "explanation": "Aligning map and terrain supports navigation.",
+          "key": "target-games-and-outdoor-events-rules-and-cues:3"
+        },
+        {
+          "prompt": "How is a ten-pin spare scored?",
+          "choices": [
+            "Ten plus the next delivery",
+            "Ten plus the next two deliveries",
+            "Ten with no bonus",
+            "Twenty automatically"
+          ],
+          "explanation": "Only the next ball is added as a spare bonus.",
+          "key": "target-games-and-outdoor-events-rules-and-cues:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "At golf stations, students compare short and long putting strokes while using the same quiet wrists cue. All groups wait for a clear retrieval signal.",
+      "reviewKeys": [
+        "target-games-and-outdoor-events-rules-and-cues:1",
+        "target-games-and-outdoor-events-rules-and-cues:2",
+        "target-games-and-outdoor-events-rules-and-cues:3",
+        "target-games-and-outdoor-events-rules-and-cues:4",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:1"
+      ]
+    },
+    {
+      "id": "dance-fitness-and-tumbling-cues",
+      "category": 1,
+      "title": "Dance fitness and tumbling cues",
+      "codes": "1.A.3, 1.A.7, 3.A.2",
+      "sources": [
+        "openModules",
+        "openGym",
+        "shape"
+      ],
+      "videos": [],
+      "reading": [
+        "### Dance",
+        "Teach timing, space, levels, direction, pathways, and relationships. Count in phrases and practice a repeated sequence before changing direction or formation. Use agreed criteria such as timing and transitions. Cues. “Find the beat,” “Shift weight,” “Face front.”",
+        "### Aerobics",
+        "Teach sustained rhythmic movement with gradual warm-up and cooldown. Low-impact patterns typically keep at least one foot on the floor. Use effort checks or the talk test and offer intensity choices. Cues. “Land softly,” “Knees track toes,” “Breathe steadily.”",
+        "### Pilates",
+        "Use controlled movement, breathing, and trunk stability. In a beginner dead-bug variation, establish a stable trunk before reaching farther, with a smaller range when control is lost. Cues. “Ribs over pelvis,” “Exhale on effort,” “Move slowly.”",
+        "### Yoga",
+        "Teach age-appropriate poses, breathing, and mindful attention. Offer supports and comfortable ranges. In a standing balance, students can keep a toe on the floor, use a wall, or lift the foot when ready. Cues. “Fix your gaze,” “Breathe steadily,” “Press through feet.”",
+        "### Karate",
+        "Teach noncontact fundamentals in PE. Terms include kihon (basics), kata (form sequences), and kumite (partner sparring, governed by format-specific rules). Keep class partner work noncontact, use spacing, and stop on signal. Cues. “Soft knees,” “Hands up,” “Chamber hand,” “Control finish.”",
+        "### Tumbling",
+        "Start at floor level with shapes, rocking, weight transfers, and balanced landings. For a teacher-supervised roll progression, use appropriate mats, teach tuck and rounded-back rocking first, and avoid loading the head or neck. In a handstand preparation task use a low transfer with clear space, active shoulders, and an exit the student can control. Cues. Rocking: “Round back,” “Tuck chin.” Landing: “Bend and hold.” Weight transfer: “Push tall.”",
+        "Tumbling feedback. Feeling shoulder pressure or a balance shift is intrinsic feedback. A teacher saying “push tall” during the transfer is concurrent augmented feedback. A fixed direction immediately after the student lands is immediate terminal feedback. Reviewing the attempt a minute later is delayed terminal feedback. Reviewing a recurring pattern after several attempts is summary feedback."
+      ],
+      "questions": [
+        {
+          "prompt": "What is an appropriate first observation before increasing a Pilates reach?",
+          "choices": [
+            "Whether the student maintains trunk control",
+            "Whether the student can win a race",
+            "Whether the student locks every joint",
+            "Whether the student holds their breath"
+          ],
+          "explanation": "The range should match the learner's ability to maintain control.",
+          "key": "dance-fitness-and-tumbling-cues:1"
+        },
+        {
+          "prompt": "Which dance change directly addresses spatial awareness?",
+          "choices": [
+            "Ask students to vary pathway and level",
+            "Add up heart-rate scores",
+            "Increase music volume only",
+            "Award points for shoe color"
+          ],
+          "explanation": "Pathways and levels describe how a dancer uses space.",
+          "key": "dance-fitness-and-tumbling-cues:2"
+        },
+        {
+          "prompt": "A teacher says “push tall” during a supported weight transfer. How is the feedback classified by timing?",
+          "choices": [
+            "Concurrent",
+            "Delayed terminal",
+            "Summary",
+            "Immediate terminal"
+          ],
+          "explanation": "The cue occurs while movement is underway.",
+          "key": "dance-fitness-and-tumbling-cues:3"
+        },
+        {
+          "prompt": "What is a sound introductory PE karate task?",
+          "choices": [
+            "Practice a controlled stance and noncontact form in personal space",
+            "Allow unrestricted partner sparring",
+            "Require head contact for scoring",
+            "Start with tournament elimination"
+          ],
+          "explanation": "A noncontact form teaches control and spacing.",
+          "key": "dance-fitness-and-tumbling-cues:4"
+        }
+      ],
+      "studyGuide": true,
+      "subpages": [
+        "feedback-in-physical-education"
+      ],
+      "scenario": "A student can rock in a tuck but cannot finish a controlled roll. Assess the current progression, reinforce the rounded-back shape, and choose a safe next task.",
+      "reviewKeys": [
+        "dance-fitness-and-tumbling-cues:1",
+        "dance-fitness-and-tumbling-cues:2",
+        "dance-fitness-and-tumbling-cues:3",
+        "dance-fitness-and-tumbling-cues:4",
+        "concept-1-a-3:1",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "movement-concepts-and-fundamental-skills:1",
+        "educational-gymnastics-and-rhythmic-movement:1",
+        "striking-fielding-and-invasion-games:1",
+        "sports-rules-and-skill-cues:1"
+      ]
+    },
+    {
+      "id": "feedback-in-physical-education",
+      "category": 2,
+      "title": "Feedback in physical education",
+      "codes": "2.B.2, 3.A.3, 4.C.1",
+      "sources": [
+        "motor",
+        "shapeGrid",
+        "feedback"
+      ],
+      "videos": [],
+      "reading": [
+        "### Source",
+        "Intrinsic (internal) feedback is information from the learner's senses: proprioception, balance, touch, sight, or hearing. A student feels their weight shift in a handstand preparation or sees their tennis toss drift. Augmented (external or extrinsic) feedback comes from a teacher, peer, video, timer, display, or haptic device. Each source can provide information about movement or outcome.",
+        "### Timing",
+        "Concurrent feedback occurs during the movement. “Keep your eyes on a fixed spot,” said as a student balances, is concurrent augmented feedback. Immediate terminal feedback comes just after the attempt: “You looked down before you lost balance.” Delayed terminal feedback comes after a pause, such as reviewing the attempt a minute later. Summary feedback is provided after a set of trials and addresses a pattern, such as looking down in four of five balance attempts.",
+        "### Content and function",
+        "Knowledge of results (KR) gives the outcome: “You held the balance for eight seconds.” Knowledge of performance (KP) gives information about the movement: “Your supporting knee bent.” Descriptive feedback tells the learner what happened. Prescriptive feedback gives a next action. Corrective feedback identifies an adjustment after an error, such as “Plant beside the ball on your next pass.” Positive specific feedback identifies what to retain, such as “Your plant foot pointed at the target.” General praise such as “Good job” affirms effort without identifying a movement feature. Evaluative feedback gives a judgment against a criterion. Motivational feedback supports persistence, and a guiding question prompts self-evaluation.",
+        "### Frequency and delivery",
+        "Feedback can be verbal, visual, auditory, or haptic. It can be given after every trial, faded toward less frequent support, given only outside a tolerance range (bandwidth), averaged across trials, or requested by the learner. Use timely cues when immediate safety or task success depends on them. To build independence, ask the learner to notice their own movement and allow a retry. Give a manageable cue matched to the goal.",
+        "### Classify the same comment in more than one way",
+        "Immediately after a tennis serve, “Your toss drifted behind you. Toss slightly in front next time” is immediate terminal, augmented, KP, and corrective/prescriptive. “That was out” is KR. If the stem says the student missed the task and asks which feedback would help on the next attempt, look for a specific corrective action connected to the observed error."
+      ],
+      "questions": [
+        {
+          "prompt": "After five jump attempts, the teacher describes a recurring landing pattern. What is the timing category?",
+          "choices": [
+            "Summary feedback",
+            "Concurrent feedback",
+            "Intrinsic feedback",
+            "Immediate single-trial feedback"
+          ],
+          "explanation": "The teacher reviews evidence across multiple attempts.",
+          "key": "feedback-in-physical-education:1"
+        },
+        {
+          "prompt": "The learner feels their weight move to their heels. What is the source?",
+          "choices": [
+            "Intrinsic",
+            "Augmented",
+            "Peer",
+            "Recorded-video"
+          ],
+          "explanation": "The sensation comes from the learner's own sensory system.",
+          "key": "feedback-in-physical-education:2"
+        },
+        {
+          "prompt": "Which statement gives both movement information and a correction after an inaccurate pass?",
+          "choices": [
+            "Your plant foot faced away. Aim it at your partner on the next attempt.",
+            "That pass missed the target.",
+            "Good job trying.",
+            "You completed two passes out of five."
+          ],
+          "explanation": "It identifies movement quality and prescribes a change.",
+          "key": "feedback-in-physical-education:3"
+        },
+        {
+          "prompt": "A timer shows 12 seconds after an attempt. What does it provide?",
+          "choices": [
+            "Augmented knowledge of results",
+            "Intrinsic knowledge of performance",
+            "Concurrent feedback from the learner",
+            "Corrective movement feedback"
+          ],
+          "explanation": "The timer is external and reports the outcome.",
+          "key": "feedback-in-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "After three jumping landings the teacher asks the learner to describe their balance, then notes a recurring pattern and gives a single next cue. The learner tries again and checks the result.",
+      "reviewKeys": [
+        "feedback-in-physical-education:1",
+        "feedback-in-physical-education:2",
+        "feedback-in-physical-education:3",
+        "feedback-in-physical-education:4",
+        "concept-2-b-2:1",
+        "concept-3-a-3:1",
+        "concept-4-c-1:1",
+        "concept-2-b-1:1",
+        "concept-2-b-3:1",
+        "concept-3-a-10:1",
+        "concept-4-b-1:1",
+        "concept-4-b-2:1",
+        "concept-3-b-6:1",
+        "concept-4-c-2:1",
+        "concept-3-b-8:1"
+      ]
+    },
+    {
+      "id": "tactical-understanding-in-physical-education",
+      "category": 3,
+      "title": "Tactical understanding in physical education",
+      "codes": "3.A.2, 3.A.8, 3.B.2",
+      "sources": [
+        "shape",
+        "open",
+        "ifab"
+      ],
+      "videos": [],
+      "reading": [
+        "### Read, choose, act, explain",
+        "Tactical understanding means knowing what to do, when to do it, and why. Players read relevant information, choose an action, carry it out, and can explain the decision. In three-on-two keep-away, a student notices a defender blocking the middle and moves laterally to create a clear passing lane. That decision can be sound even if the ensuing pass is inaccurate.",
+        "### Technique and tactics in the same task",
+        "Technique describes execution, such as an accurate inside-foot pass. Tactics describe choices, such as passing wide because the center is blocked. Strategy is a broader plan, such as using width to pull defenders apart. In tennis a player hits wide to move an opponent and then uses the opening. In softball a fielder checks the force at second before choosing where to throw.",
+        "### Teach a tactical problem",
+        "Use a small-sided game that repeatedly presents the decision. Freeze once to ask “Where is the defender?” and “Which space would help the passer?” Resume and let students try. Adjust player numbers or court size to make the choices visible, then restore complexity. Give a cue like “Show a lane” and practice an execution cue separately if needed.",
+        "### Assess decision and execution",
+        "Use separate criteria for recognizing open space, choosing or creating a viable option, and executing accurately. Collect repeated decisions in play and ask one student to explain what they saw. A diagram or video pause can measure recognition and reasoning, while game observation shows whether the student uses that reasoning under pressure."
+      ],
+      "questions": [
+        {
+          "prompt": "Which is the clearest evidence of tactical understanding?",
+          "choices": [
+            "A student explains moving wide because a defender blocked the middle",
+            "A student completes ten unopposed passes",
+            "A student lists the dimensions of the court",
+            "A student names three muscles used in passing"
+          ],
+          "explanation": "The explanation connects an action to information in the game.",
+          "key": "tactical-understanding-in-physical-education:1"
+        },
+        {
+          "prompt": "What does an accurate but poorly chosen pass show?",
+          "choices": [
+            "Strong execution on that attempt and a weaker tactical choice",
+            "Strong choice because the pass was accurate",
+            "No skill execution",
+            "A deficient attitude"
+          ],
+          "explanation": "Decision and execution are separate features.",
+          "key": "tactical-understanding-in-physical-education:2"
+        },
+        {
+          "prompt": "Which practice design creates repeated opportunities to find a passing lane?",
+          "choices": [
+            "Three-on-two keep-away",
+            "A solo pass against a wall",
+            "A stationary fitness test",
+            "A written list of rules alone"
+          ],
+          "explanation": "Defender position changes and makes players choose.",
+          "key": "tactical-understanding-in-physical-education:3"
+        },
+        {
+          "prompt": "What is the best follow-up question after a student moves wide?",
+          "choices": [
+            "What would you do if the defender followed you?",
+            "How many times did you dribble in warm-up?",
+            "What color is your team's shirt?",
+            "What is your mile time?"
+          ],
+          "explanation": "The question tests adaptation to a changing tactical problem.",
+          "key": "tactical-understanding-in-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "A student passes toward an open teammate but underthrows. Credit the decision if the evidence supports it and teach the execution cue needed for the next attempt.",
+      "reviewKeys": [
+        "tactical-understanding-in-physical-education:1",
+        "tactical-understanding-in-physical-education:2",
+        "tactical-understanding-in-physical-education:3",
+        "tactical-understanding-in-physical-education:4",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-b-2:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-10:1",
+        "concept-1-a-7:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-4:1"
+      ]
+    },
+    {
+      "id": "the-three-learning-domains-in-physical-education",
+      "category": 1,
+      "title": "The three learning domains in physical education",
+      "codes": "1.B.2, 3.B.1, 3.B.2",
+      "sources": [
+        "shape",
+        "pecat"
+      ],
+      "videos": [],
+      "reading": [
+        "### Three targets in one lesson",
+        "Cognitive is knowledge and thinking: explain when to bounce pass. Psychomotor is movement execution: deliver a catchable bounce pass to a moving partner. Affective is attitudes, values, and personal or social behavior: invite a teammate into play and resolve disagreement respectfully.",
+        "### When each domain is used",
+        "Any PE lesson may involve all three. The assessed objective determines the evidence. A student can select the best pass, execute it inaccurately, and respond constructively to a teammate. Record each independently when those are distinct goals. The cognitive stage of motor learning is a beginner phase, while the cognitive domain includes thinking at any skill level.",
+        "### Write aligned objectives",
+        "Use an observable behavior, a condition, and a success criterion. “During four three-on-two situations, explain how defender position affected three passing decisions” targets thinking. “During ten partner attempts, deliver seven catchable passes” targets execution. “During two games, use the class conflict routine in each observed disagreement” targets a specific social behavior."
+      ],
+      "questions": [
+        {
+          "prompt": "Which target asks for cognitive evidence?",
+          "choices": [
+            "Explain which pass an open lane permits",
+            "Complete seven of ten passes",
+            "Run a controlled shuttle",
+            "Invite each partner to participate"
+          ],
+          "explanation": "The student must interpret a situation and justify a choice.",
+          "key": "the-three-learning-domains-in-physical-education:1"
+        },
+        {
+          "prompt": "Which target measures the psychomotor domain?",
+          "choices": [
+            "Send a catchable pass to a moving partner",
+            "Describe the serve rule",
+            "Explain why spacing matters",
+            "Support a teammate after a mistake"
+          ],
+          "explanation": "The evidence is a physical skill.",
+          "key": "the-three-learning-domains-in-physical-education:2"
+        },
+        {
+          "prompt": "Which measure aligns with an affective target about respect?",
+          "choices": [
+            "Observe how students resolve a disputed call",
+            "Measure dribbling speed",
+            "Ask for three shooting cues",
+            "Record serve accuracy"
+          ],
+          "explanation": "The observation targets interpersonal behavior.",
+          "key": "the-three-learning-domains-in-physical-education:3"
+        },
+        {
+          "prompt": "What should determine how the teacher classifies an assessment?",
+          "choices": [
+            "The intended learning and evidence collected",
+            "Whether it takes place indoors",
+            "Whether a ball is used",
+            "The age of the teacher"
+          ],
+          "explanation": "The same task can yield evidence of multiple types of learning.",
+          "key": "the-three-learning-domains-in-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "subpages": [
+        "cognitive-learning-in-physical-education",
+        "psychomotor-learning-in-physical-education",
+        "affective-learning-in-physical-education",
+        "assessment-in-physical-education"
+      ],
+      "scenario": "Ask students to explain a pass choice, demonstrate a pass, and use respectful language to resolve a disputed call. Collect three forms of evidence.",
+      "reviewKeys": [
+        "the-three-learning-domains-in-physical-education:1",
+        "the-three-learning-domains-in-physical-education:2",
+        "the-three-learning-domains-in-physical-education:3",
+        "the-three-learning-domains-in-physical-education:4",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "development-readiness-and-the-three-domains:1",
+        "cognitive-learning-in-physical-education:1",
+        "psychomotor-learning-in-physical-education:1",
+        "affective-learning-in-physical-education:1"
+      ]
+    },
+    {
+      "id": "cognitive-learning-in-physical-education",
+      "category": 1,
+      "title": "Cognitive learning in physical education",
+      "codes": "1.B.2, 3.B.2, 3.A.6",
+      "sources": [
+        "shape",
+        "pecat"
+      ],
+      "videos": [],
+      "reading": [
+        "### Knowledge and reasoning",
+        "The cognitive domain includes rules, movement concepts, tactics, biomechanics, fitness decisions, and safety reasoning. Declarative knowledge names a fact, procedural knowledge explains how to do something, and conditional knowledge explains when and why to use it. During play, observe the choice and ask what the learner noticed.",
+        "### Progression of thinking",
+        "Remember a throwing cue. Understand how it affects the throw. Apply it in a new constraint. Analyze two throws to isolate what changed. Evaluate two tactics and justify the better one. Create a practice plan that includes an appropriate cue and way to check improvement. The task determines the level of thinking, even when objective verbs overlap.",
+        "### Assess the target directly",
+        "Use a brief oral response, diagram choice with justification, written exit ticket, or video analysis. For tactical understanding, give a genuine decision and score recognition, choice, and rationale separately from skill execution. Allow response options that do not add unnecessary reading or language demands.",
+        "### Worked objective and scoring",
+        "Given four game diagrams, the student selects a viable passing option and explains it using defender position in at least three. A strong response identifies the blocked route and a feasible alternative. A useful response prompt is “I chose ___ because I noticed ___.”"
+      ],
+      "questions": [
+        {
+          "prompt": "Which task asks students to evaluate a tactic?",
+          "choices": [
+            "Justify which of two team strategies suits the defense",
+            "Name the rules for a free throw",
+            "Repeat the footwork sequence",
+            "Copy the unit plan"
+          ],
+          "explanation": "Evaluation requires a judgment supported by criteria.",
+          "key": "cognitive-learning-in-physical-education:1"
+        },
+        {
+          "prompt": "What knowledge helps a tennis player decide when to lob?",
+          "choices": [
+            "Conditional knowledge",
+            "Only a scoring rule",
+            "Affective compliance",
+            "Only execution speed"
+          ],
+          "explanation": "The decision depends on when and why a lob makes sense.",
+          "key": "cognitive-learning-in-physical-education:2"
+        },
+        {
+          "prompt": "Which evidence best measures analysis of movement?",
+          "choices": [
+            "Identify the difference in platform angle that changed two passes",
+            "Count uniform colors",
+            "List the names of two games",
+            "Time an unrelated sprint"
+          ],
+          "explanation": "The student explains a relationship between movement features and outcomes.",
+          "key": "cognitive-learning-in-physical-education:3"
+        },
+        {
+          "prompt": "How can a teacher assess tactics when throwing accuracy is limited?",
+          "choices": [
+            "Score the choice and rationale independently",
+            "Award tactical credit only for completed passes",
+            "Use only a timed throwing drill",
+            "Replace the objective with attendance"
+          ],
+          "explanation": "Separate evidence preserves the intended cognitive target.",
+          "key": "cognitive-learning-in-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "subpages": [
+        "tactical-understanding-in-physical-education"
+      ],
+      "scenario": "A player chooses the best lane but misses the pass. Ask what informed the decision, and score the throw separately if execution is also an objective.",
+      "reviewKeys": [
+        "cognitive-learning-in-physical-education:1",
+        "cognitive-learning-in-physical-education:2",
+        "cognitive-learning-in-physical-education:3",
+        "cognitive-learning-in-physical-education:4",
+        "concept-1-b-2:1",
+        "concept-3-a-6:1",
+        "concept-3-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1"
+      ]
+    },
+    {
+      "id": "psychomotor-learning-in-physical-education",
+      "category": 1,
+      "title": "Psychomotor learning in physical education",
+      "codes": "1.B.2, 3.B.1, 3.A.2",
+      "sources": [
+        "shape",
+        "motor",
+        "pecatSkills"
+      ],
+      "videos": [],
+      "reading": [
+        "### Skill execution and progression",
+        "Psychomotor learning concerns movement performance. It includes locomotor skills, stability and balance, object control, and combinations. Start with an accessible task and progress from control to consistent performance, then to application in changing situations. An instructional sequence can move from imitation and guided practice to accurate independent execution and flexible combinations.",
+        "### Process and product",
+        "Process criteria describe how the movement was performed, such as stepping with the opposite foot. Product measures describe an outcome, such as hitting a target. A student can meet a process criterion and miss the target or succeed by using inconsistent form. Choose measures that match the objective, and use both when teaching both.",
+        "### Plan practice and assess retention",
+        "Use a stable drill to isolate a cue and varied practice to prepare students for changing demands. Observe from an angle that makes the cue visible and sample more than one attempt. Immediate improvement during coached practice is performance evidence. A later retention check or changed transfer task gives evidence of more durable learning.",
+        "### Worked objective and scoring",
+        "Given a foam ball and a marked target, the student uses an opposite-foot step on four of five throws. Score that cue on each trial, record hits separately, and move the target when evaluating transfer."
+      ],
+      "questions": [
+        {
+          "prompt": "What is a process measure for an overhand throw?",
+          "choices": [
+            "Whether the learner steps with the opposite foot",
+            "Distance traveled by the ball",
+            "Number of hits on the target",
+            "Time to complete a relay"
+          ],
+          "explanation": "The cue describes movement technique.",
+          "key": "psychomotor-learning-in-physical-education:1"
+        },
+        {
+          "prompt": "Which observation gives evidence of retention?",
+          "choices": [
+            "The student demonstrates the skill days later without the cue",
+            "The student improves only while the teacher prompts every trial",
+            "The teacher repeats instructions aloud",
+            "A peer identifies the equipment"
+          ],
+          "explanation": "Delayed successful performance supports retention.",
+          "key": "psychomotor-learning-in-physical-education:2"
+        },
+        {
+          "prompt": "Which progression tests transfer of passing skill?",
+          "choices": [
+            "Use the pass in a new game constraint",
+            "Repeat an identical stationary test immediately",
+            "Ask for the exact definition of a pass",
+            "Measure resting heart rate"
+          ],
+          "explanation": "A transfer task changes the conditions under which the skill is applied.",
+          "key": "psychomotor-learning-in-physical-education:3"
+        },
+        {
+          "prompt": "What should be scored for a landing-form objective?",
+          "choices": [
+            "The observed landing features across trials",
+            "Only jump distance",
+            "Only participation points",
+            "Only a class ranking"
+          ],
+          "explanation": "The evidence should match the stated movement criterion.",
+          "key": "psychomotor-learning-in-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "A student lands softly in isolation but stiffens during a movement sequence. Reduce the sequence demand, keep the landing criterion visible, and then check it again in context.",
+      "reviewKeys": [
+        "psychomotor-learning-in-physical-education:1",
+        "psychomotor-learning-in-physical-education:2",
+        "psychomotor-learning-in-physical-education:3",
+        "psychomotor-learning-in-physical-education:4",
+        "concept-1-b-2:1",
+        "concept-3-a-2:1",
+        "concept-3-b-1:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "concept-1-a-7:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1"
+      ]
+    },
+    {
+      "id": "affective-learning-in-physical-education",
+      "category": 1,
+      "title": "Affective learning in physical education",
+      "codes": "1.B.2, 2.A.4, 3.B.2",
+      "sources": [
+        "shape",
+        "iris",
+        "pecat"
+      ],
+      "videos": [],
+      "reading": [
+        "### Values and social behavior",
+        "Affective learning concerns motivation, attitudes, values, self-management, and social responsibility. Examples include responding constructively to feedback, encouraging partners, including classmates, regulating frustration, practicing fair play, and choosing personally meaningful activity.",
+        "### Develop and observe over time",
+        "Learners may first attend to an expectation, then respond when prompted, show that they value it by acting independently, reconcile competing values, and show a consistent pattern in changing situations. Teach a concrete routine, model it, give practice, and observe it across lessons. One visible behavior is evidence about the behavior in that setting.",
+        "### Fair evidence",
+        "Describe observable behaviors with shared criteria and let students reflect on their choices. Combine repeated observations, student explanations, and reflection where appropriate. Quiet participation, temperament, prior skill, or athletic performance should not be stand-ins for respect or effort. Ask students what helps them participate before drawing conclusions from behavior.",
+        "### Worked objective and scoring",
+        "When a call is disputed, the student uses the class routine: pause, hear both accounts, and agree on a restart. Score the observed steps and prompt level. A sample self-assessment asks “Which step did I use independently and what will I try next?”"
+      ],
+      "questions": [
+        {
+          "prompt": "Which evidence suits an objective about inclusion?",
+          "choices": [
+            "A student independently invites a waiting teammate into a role",
+            "A student's sprint percentile",
+            "A student's number of successful serves",
+            "A student's recall of court dimensions"
+          ],
+          "explanation": "The action directly shows inclusion.",
+          "key": "affective-learning-in-physical-education:1"
+        },
+        {
+          "prompt": "What makes an affective criterion fairer?",
+          "choices": [
+            "Specify observable behaviors and gather evidence across occasions",
+            "Grade enthusiasm from facial expression alone",
+            "Use athletic ability as a proxy for effort",
+            "Treat quiet students as disengaged"
+          ],
+          "explanation": "Observable criteria reduce subjective inferences.",
+          "key": "affective-learning-in-physical-education:2"
+        },
+        {
+          "prompt": "What might indicate that a student values fair play?",
+          "choices": [
+            "The student initiates the agreed restart routine without a prompt",
+            "The student repeats a vocabulary term",
+            "The student has the quickest throw",
+            "The student always receives first"
+          ],
+          "explanation": "Independent use supports the inference that a value guides behavior.",
+          "key": "affective-learning-in-physical-education:3"
+        },
+        {
+          "prompt": "Which assessment captures reflection on self-management?",
+          "choices": [
+            "Ask what the learner did when frustrated and what they will try next",
+            "Time the learner's mile",
+            "Count ball contacts",
+            "Ask the learner to label a court"
+          ],
+          "explanation": "Reflection provides evidence about regulation and a future plan.",
+          "key": "affective-learning-in-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "Two players disagree during a game. The teacher gives them time to use the class routine and records what each student did.",
+      "reviewKeys": [
+        "affective-learning-in-physical-education:1",
+        "affective-learning-in-physical-education:2",
+        "affective-learning-in-physical-education:3",
+        "affective-learning-in-physical-education:4",
+        "concept-1-b-2:1",
+        "concept-2-a-4:1",
+        "concept-3-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "concept-2-a-2:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1"
+      ]
+    },
+    {
+      "id": "assessment-in-physical-education",
+      "category": 3,
+      "title": "Assessment in physical education",
+      "codes": "3.B.1, 3.B.2, 3.B.4, 3.B.5, 3.B.6, 3.B.7",
+      "sources": [
+        "pecat",
+        "open",
+        "cast"
+      ],
+      "videos": [],
+      "reading": [
+        "### Purpose and timing",
+        "Diagnostic assessment identifies existing strengths, gaps, and misconceptions. Baseline assessment records a starting point for later comparisons. Formative assessment uses evidence to adapt ongoing learning. Summative assessment judges achievement at the end of instruction. Progress monitoring repeats a comparable measure to track change. An exit ticket becomes formative when its results guide a next step.",
+        "### Score interpretation",
+        "Criterion-referenced compares performance with a specified standard, such as three of four cues. Norm-referenced compares performance with a defined reference group, such as a percentile. Ipsative or self-referenced compares a learner with their earlier performance. A standardized protocol establishes uniform administration and scoring and can support different types of score interpretation.",
+        "### Evidence and evaluator",
+        "Formal assessment uses planned procedures. Informal assessment uses routine observation or questioning. Selected response supplies choices, while constructed response asks the learner to generate an answer. Performance assessment asks for a demonstration, authentic assessment places learning in a meaningful application, and a portfolio collects work over time. Teachers, peers, or students themselves can apply shared criteria. Teach and calibrate the criteria before peer or self-assessment.",
+        "### Tools and quality",
+        "A checklist records presence or absence, a rating scale records degree or frequency, and an analytic rubric gives separate scores per feature. A holistic rubric gives an overall score. Anecdotal records describe specific observed events, while quantitative measures record outcomes like time or accuracy. Validity concerns the interpretation and intended use. Reliability concerns consistency. Calibrate using examples, use clear criteria and comparable samples, and check whether reading demands, equipment, or prior opportunity distort the evidence.",
+        "### Worked PE example",
+        "Assess three-on-two keep-away. Score how often each student creates a viable passing lane and ask why they moved there. The first piece measures applied movement and game behavior, and the explanation measures tactical reasoning. Score the decision separately from pass accuracy. Use defined criteria and comparable opportunities. A midway check guides practice formatively, while an end-of-unit sample can be used summatively.",
+        "### Use results responsibly",
+        "Record individual evidence and offer an accessible way to demonstrate the same target. Score learning goals separately when the objective requires it. Keep fitness results private and use them to plan realistic goals. A class rank and an attainment judgment answer different questions."
+      ],
+      "questions": [
+        {
+          "prompt": "What makes a midway skill check formative?",
+          "choices": [
+            "Its results guide changes to current practice",
+            "The teacher administers it on paper",
+            "The class receives a percentile",
+            "The students complete it without talking"
+          ],
+          "explanation": "Purpose follows how the evidence is used.",
+          "key": "assessment-in-physical-education:1"
+        },
+        {
+          "prompt": "What is the best tool for scoring preparation, contact, and follow-through separately?",
+          "choices": [
+            "Analytic rubric",
+            "Holistic rubric",
+            "Attendance list",
+            "Percentile table"
+          ],
+          "explanation": "An analytic rubric gives separate scores by criterion.",
+          "key": "assessment-in-physical-education:2"
+        },
+        {
+          "prompt": "What does a comparison to the student's own baseline report?",
+          "choices": [
+            "Ipsative change",
+            "Norm-referenced rank",
+            "Only a grade-equivalent score",
+            "Only a class average"
+          ],
+          "explanation": "The reference is the learner's earlier performance.",
+          "key": "assessment-in-physical-education:3"
+        },
+        {
+          "prompt": "Two raters agree on a serve checklist, but the objective is tactical shot choice. What is the chief problem?",
+          "choices": [
+            "The task underrepresents the intended learning",
+            "The raters must disagree to establish reliability",
+            "The checklist is automatically norm-referenced",
+            "The assessment is formative by default"
+          ],
+          "explanation": "Consistent execution scores cannot establish tactical understanding.",
+          "key": "assessment-in-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "subpages": [
+        "the-three-learning-domains-in-physical-education",
+        "tactical-understanding-in-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring"
+      ],
+      "scenario": "After an initial throwing check, group students by the cue they need. Use the same observable criteria later, record growth, and give one next step.",
+      "reviewKeys": [
+        "assessment-in-physical-education:1",
+        "assessment-in-physical-education:2",
+        "assessment-in-physical-education:3",
+        "assessment-in-physical-education:4",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-1-b-2:1",
+        "concept-4-b-1:1"
+      ]
+    },
+    {
+      "id": "adapted-physical-education",
+      "category": 3,
+      "title": "Adapted physical education",
+      "codes": "1.B.5, 1.B.6, 3.B.8, 3.B.9",
+      "sources": [
+        "idea",
+        "ideaDef",
+        "ideaLre",
+        "ideaIep",
+        "sec504",
+        "cast"
+      ],
+      "videos": [],
+      "reading": [
+        "### What adapted physical education provides",
+        "Adapted physical education (APE) is specially designed physical education instruction when an eligible student's disability-related needs require it. IDEA's definition of special education includes PE. Adjust the content, methodology, or delivery to build movement skills, physical and motor fitness, and participation in games, dance, aquatics, or other suitable activities. A diagnosis alone does not determine service.",
+        "### Access, placement, and services",
+        "IDEA generally affords students receiving FAPE the opportunity to participate in regular PE, subject to the exceptions in 34 CFR 300.108. If specially designed PE is prescribed in the IEP, the public agency must provide or arrange it. Least restrictive environment (LRE) means learning with nondisabled peers to the maximum extent appropriate, with supplementary aids and services considered before removal. Placement is individualized and can include instruction and support in general PE.",
+        "### Accommodations and modifications",
+        "An accommodation changes access or how evidence is produced, such as high-contrast markers during a passing assessment. A modification changes the expected learning target or performance demand, such as assessing a controlled roll in place of an overhand throw. Document the intended target and check IEP or Section 504 supports as applicable. Universal Design for Learning anticipates variability across the class.",
+        "### Collaborative team and developmental instruction",
+        "Coordinate with the learner and family, general and adapted PE teachers, special educators, administrators, and relevant specialists. Teach from current performance and readiness. Use age-respectful tasks, active roles, progressive challenges, and observable assessment. The APE Final Study Guide v3 topics are developed in the linked lessons."
+      ],
+      "questions": [
+        {
+          "prompt": "What primarily determines the need for specially designed PE?",
+          "choices": [
+            "Individual educational needs established through the evaluation and IEP process",
+            "Disability label alone",
+            "The school's equipment budget",
+            "Whether the student plays a club sport"
+          ],
+          "explanation": "The decision follows individualized evidence and team planning.",
+          "key": "adapted-physical-education:1"
+        },
+        {
+          "prompt": "Which change typically preserves a passing target?",
+          "choices": [
+            "Use a higher-contrast target with the same criterion",
+            "Replace passing with a fitness quiz",
+            "Remove the requirement to send the ball",
+            "Assess attendance in place of accuracy"
+          ],
+          "explanation": "Contrast improves access while preserving the target.",
+          "key": "adapted-physical-education:2"
+        },
+        {
+          "prompt": "What does LRE ask an IEP team to consider?",
+          "choices": [
+            "Participation with nondisabled peers to the maximum extent appropriate with supports",
+            "Assign every student with a disability to the same PE setting",
+            "Always remove students who use equipment adaptations",
+            "Base placement on competition results"
+          ],
+          "explanation": "Consider appropriate supplementary aids and services and individualize placement.",
+          "key": "adapted-physical-education:3"
+        },
+        {
+          "prompt": "Who must provide or arrange specially designed PE prescribed in an IEP?",
+          "choices": [
+            "The responsible public agency",
+            "The student's family alone",
+            "A community club alone",
+            "A classroom peer"
+          ],
+          "explanation": "IDEA assigns responsibility to the public agency.",
+          "key": "adapted-physical-education:4"
+        }
+      ],
+      "studyGuide": true,
+      "subpages": [
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion",
+        "adapted-recreation-and-community-participation",
+        "special-education-abbreviations"
+      ],
+      "scenario": "A student participates in general PE using an accessible ball and peer supports. The IEP also specifies targeted instruction in receiving. The teachers coordinate both so the student has repeated meaningful practice.",
+      "reviewKeys": [
+        "adapted-physical-education:1",
+        "adapted-physical-education:2",
+        "adapted-physical-education:3",
+        "adapted-physical-education:4",
+        "concept-1-b-5:1",
+        "concept-1-b-6:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-2-b-4:1",
+        "concept-4-a-3:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "development-readiness-and-the-three-domains:1",
+        "adapted-recreation-and-community-participation:1",
+        "collaboration-across-classrooms-and-communities:1"
+      ]
+    },
+    {
+      "id": "adapted-pe-evaluation-ieps-and-progress-monitoring",
+      "category": 3,
+      "title": "Adapted PE evaluation IEPs and progress monitoring",
+      "codes": "3.B.8, 3.B.9, 3.B.6, 4.A.3",
+      "sources": [
+        "idea",
+        "ideaIep",
+        "ideaTeam",
+        "ideaEval",
+        "at"
+      ],
+      "videos": [],
+      "reading": [
+        "### Evaluation and referral",
+        "Document access, instruction provided, and performance across tasks. Follow the school referral process and gather family and student input. IDEA evaluation draws on multiple tools and sources and considers all areas related to suspected disability. Use accessible procedures, document changes from standardized protocols, and avoid decisions based on a single score.",
+        "### The IEP process and team",
+        "The team interprets evaluation and current functioning, determines educational needs, and develops an individualized program. Required membership under IDEA includes the parents, a general education teacher when applicable, a special education teacher or provider, a public agency representative, and someone who can interpret evaluation results. Invite others with relevant expertise and the student when appropriate, including when transition is addressed as required.",
+        "### Components and implementation",
+        "Read the present levels, measurable annual goals, progress measures and reporting schedule, services, supplementary aids, accommodations, participation with peers, and service start date, frequency, location, and duration. Implement the services and assigned responsibilities. Share relevant information securely and revise through the team's process when data show the current plan needs adjusting.",
+        "### Goals, objectives, and evidence",
+        "A strong goal specifies the condition, observable action, and criterion, starting from current baseline. Example: Given a rolling foam ball from 2 meters, the student will stop it within reach on four of five trials across three lessons. Record attempts and prompt level, compare across similar opportunities, and document effort or engagement separately when they are separate targets. IDEA requires benchmarks or short-term objectives for students who take alternate assessments aligned to alternate academic achievement standards.",
+        "### Motor behavior and program review",
+        "Motor control concerns how movement is organized. Motor learning concerns lasting change from practice. Motor development concerns change across time. Observe whether atypical performance varies with task instructions, fatigue, sensory load, access, equipment, or practice history. Test a planned support and collect data before drawing conclusions about its effect."
+      ],
+      "questions": [
+        {
+          "prompt": "What is a sound motor assessment decision?",
+          "choices": [
+            "Combine observations, work samples, and accessible measures",
+            "Use one score as the only criterion",
+            "Infer performance from a diagnosis alone",
+            "Evaluate only a favorite activity"
+          ],
+          "explanation": "Multiple sources provide stronger evidence about learning and access.",
+          "key": "adapted-pe-evaluation-ieps-and-progress-monitoring:1"
+        },
+        {
+          "prompt": "Why record prompt level during catching trials?",
+          "choices": [
+            "It shows whether success is becoming more independent",
+            "It turns the measure into a percentile",
+            "It replaces the need for repeated trials",
+            "It changes the student's diagnosis"
+          ],
+          "explanation": "Independence can improve even if total successful attempts stay similar.",
+          "key": "adapted-pe-evaluation-ieps-and-progress-monitoring:2"
+        },
+        {
+          "prompt": "Which term refers to lasting change resulting from practice?",
+          "choices": [
+            "Motor learning",
+            "Motor control alone",
+            "A service schedule",
+            "A progress report"
+          ],
+          "explanation": "Learning is inferred through retention or transfer over time.",
+          "key": "adapted-pe-evaluation-ieps-and-progress-monitoring:3"
+        },
+        {
+          "prompt": "What belongs in a measurable PE goal?",
+          "choices": [
+            "Condition, observable behavior, and success criterion",
+            "Only the teacher's preferred activity",
+            "A description of classmates' scores",
+            "A list of all sports offered"
+          ],
+          "explanation": "The three elements help the team collect interpretable progress evidence.",
+          "key": "adapted-pe-evaluation-ieps-and-progress-monitoring:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "A learner succeeds only with a verbal prompt. The teacher tracks assisted and independent catches separately and uses the results to plan how to fade the prompt.",
+      "reviewKeys": [
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:2",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:3",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:4",
+        "concept-3-b-6:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-4-a-3:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1"
+      ]
+    },
+    {
+      "id": "disability-categories-and-pe-supports",
+      "category": 3,
+      "title": "Disability categories and PE supports",
+      "codes": "1.B.6, 3.B.8, 3.B.9",
+      "sources": [
+        "ideaCategories",
+        "cast",
+        "at"
+      ],
+      "videos": [],
+      "reading": [
+        "### Individualize by functional need",
+        "The categories below come from federal IDEA terminology and the APE course study guide. Examples describe possible access needs. Observe and ask the learner and team which supports fit.",
+        "### Autism and intellectual disability",
+        "Autism can affect social communication, flexibility, and sensory responses. Use predictable station routines, visual sequences, clear transitions, and an individualized communication plan. Intellectual disability can affect intellectual and adaptive functioning. Use explicit modeling, small steps, repeated meaningful practice, consistent cues, and age-respectful materials. Assess independent generalization when ready.",
+        "### Deaf-blindness, deafness, and hearing impairment",
+        "Deaf-blindness involves combined hearing and vision needs. Use consistent layouts, advance orientation, the student's agreed tactile or signed communication, and team guidance. For deafness and hearing impairment, gain attention, face the student, pair signals and demonstrations with the learner's communication supports, and check understanding. Classroom access varies with language, environment, and preferences.",
+        "### Emotional disturbance and other health impairment",
+        "Emotional disturbance is an IDEA eligibility category involving specified characteristics that adversely affect education over time and to a marked degree. Use predictable routines, proactive supports, and the agreed behavior plan. Other health impairment relates to limited strength, vitality, or alertness due to a health condition that adversely affects educational performance. Follow applicable health and participation plans and offer pacing, breaks, or clear task structure as appropriate.",
+        "### Orthopedic impairment, multiple disabilities, and traumatic brain injury",
+        "Orthopedic impairment may affect mobility, alignment, reach, or control. Check routes, equipment access, and positioning with the team. Multiple disabilities involve combined impairments with significant educational needs, so coordinate supports and choose functional skills with meaningful participation. Traumatic brain injury can affect motor performance, memory, attention, behavior, and fatigue. Use shorter cue sequences and follow individualized safety or return-to-activity directions.",
+        "### Specific learning disability, speech or language impairment, and visual impairment",
+        "Specific learning disability may affect information processing relevant to language or academic skills. Use clear diagrams, demonstrations, and a check for understanding. For speech or language impairment, use brief concrete wording, visual examples, wait time, and the student's communication system. Visual impairment can affect orientation or tracking. Use contrast, sound, tactile markers, uncluttered pathways, and agreed orientation supports."
+      ],
+      "questions": [
+        {
+          "prompt": "Which first step best addresses an access barrier for a student with low vision?",
+          "choices": [
+            "Ask about preferred cues and check the setup with the student and team",
+            "Assign every student with low vision the same support",
+            "Use only faster demonstrations",
+            "Stop collecting learning evidence"
+          ],
+          "explanation": "Individual preferences and task demands guide adaptation.",
+          "key": "disability-categories-and-pe-supports:1"
+        },
+        {
+          "prompt": "What classroom strategy can help a learner who needs more predictable transitions?",
+          "choices": [
+            "Use an advance visual schedule and a consistent cue",
+            "Rearrange stations without warning",
+            "Give every direction once from across the gym",
+            "Use surprise changes to test compliance"
+          ],
+          "explanation": "Predictability reduces unnecessary processing demands.",
+          "key": "disability-categories-and-pe-supports:2"
+        },
+        {
+          "prompt": "Which support best fits a student who has difficulty processing a long spoken direction?",
+          "choices": [
+            "Model the movement, chunk the direction, and check understanding",
+            "Speak faster",
+            "Repeat the entire direction more loudly only",
+            "Require the student to read a distant wall chart"
+          ],
+          "explanation": "Multiple representations and short steps clarify the sequence.",
+          "key": "disability-categories-and-pe-supports:3"
+        },
+        {
+          "prompt": "Why coordinate station setup with the team for a student with mobility needs?",
+          "choices": [
+            "Equipment and routes can be adjusted to support meaningful participation",
+            "It makes a mobility diagnosis unnecessary",
+            "It guarantees all students use identical tools",
+            "It makes learning objectives optional"
+          ],
+          "explanation": "Environmental access can determine whether a student can show the targeted skill.",
+          "key": "disability-categories-and-pe-supports:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "Two students with the same eligibility category prefer different start signals. Ask each to demonstrate their interpretation of the signal and choose the supports that work for them.",
+      "reviewKeys": [
+        "disability-categories-and-pe-supports:1",
+        "disability-categories-and-pe-supports:2",
+        "disability-categories-and-pe-supports:3",
+        "disability-categories-and-pe-supports:4",
+        "concept-1-b-6:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-1-b-5:1",
+        "concept-2-b-4:1",
+        "concept-4-a-3:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "partner-with-families-and-school-specialists:1",
+        "adapted-physical-education:1",
+        "adapted-pe-instruction-safety-and-inclusion:1"
+      ]
+    },
+    {
+      "id": "adapted-pe-instruction-safety-and-inclusion",
+      "category": 3,
+      "title": "Adapted PE instruction safety and inclusion",
+      "codes": "3.B.8, 3.A.8, 1.B.6, 2.A.4",
+      "sources": [
+        "idea",
+        "cast",
+        "at",
+        "shapeGrid"
+      ],
+      "videos": [],
+      "reading": [
+        "### Sensory systems and responses",
+        "The vestibular system provides information about head movement and position in relation to gravity. Proprioception provides information about body position, movement, and force through muscles and joints. Hypersensitivity is heightened response to input, such as distress at a sudden whistle. Hyposensitivity is reduced response and may appear as seeking stronger movement or pressure. Responses vary by stimulus, setting, and individual.",
+        "### Observe, adapt, and check",
+        "Change space, task, equipment, or people (STEP). Move targets closer, reduce visual clutter, choose a slower ball, use a partner, or change the rules so every player has a consequential role. Keep the intended objective visible. Progress from reachable object control and balance tasks to meaningful games. For a group game, change roster size, adding a neutral passer or a protected space as needed, then observe who actually touches the ball.",
+        "### Behavior and social acceptance",
+        "Teach a small number of observable expectations, use visual schedules and predictable transitions, reinforce replacement behaviors, and use student choices. Record what came before a behavior, what occurred, and what followed. Work with the team on an FBA and BIP when appropriate. Teach peers to offer help respectfully and give the learner a voice in accepting it. Rotate meaningful roles and monitor isolation as well as participation.",
+        "### Safety and communication",
+        "Review individual plans, accessible routes, equipment fit, clear zones, stop signals, and the roles of adults during transitions or emergencies. Use the learner's assistive technology and communication system, such as AAC, choice boards, picture exchange, a switch, or an accessible device. Practice its use for requesting a turn, help, a break, or a change. Follow the team's positioning and transfer procedures.",
+        "### Program implementation",
+        "Set a baseline, select essential goals, plan accessible practice, gather authentic evidence, and revise with the team. Look at practice opportunities and independence before assuming an error is due to the learner. Keep expectations age-respectful and feedback specific."
+      ],
+      "questions": [
+        {
+          "prompt": "Which system helps sense joint position when the eyes are closed?",
+          "choices": [
+            "Proprioceptive system",
+            "Auditory system",
+            "Digestive system",
+            "Visual system"
+          ],
+          "explanation": "Proprioception carries information about body position from muscles and joints.",
+          "key": "adapted-pe-instruction-safety-and-inclusion:1"
+        },
+        {
+          "prompt": "What is a practical response to distress caused by a whistle?",
+          "choices": [
+            "Coordinate a predictable visual stop signal and teach it to the class",
+            "Increase whistle volume",
+            "Require the student to leave every game",
+            "Remove all stop signals"
+          ],
+          "explanation": "A taught accessible signal supports safety and participation.",
+          "key": "adapted-pe-instruction-safety-and-inclusion:2"
+        },
+        {
+          "prompt": "Which adaptation improves participation while retaining a passing goal?",
+          "choices": [
+            "Create a protected receiving space and count meaningful pass opportunities",
+            "Have the student always keep score",
+            "Remove the ball from the activity",
+            "Assess primarily by distance run"
+          ],
+          "explanation": "The change creates access to the target skill.",
+          "key": "adapted-pe-instruction-safety-and-inclusion:3"
+        },
+        {
+          "prompt": "What is the role of AAC in a game?",
+          "choices": [
+            "Give the student a usable way to communicate a choice or request",
+            "Eliminate the need to teach peers how to interact",
+            "Replace every motor objective",
+            "Rank students by speed"
+          ],
+          "explanation": "Communication access makes active participation possible.",
+          "key": "adapted-pe-instruction-safety-and-inclusion:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "In a small-sided game, a student has almost no opportunities to receive. Give the team a protected receiving space and collect touch counts and successful decisions before deciding whether to fade the support.",
+      "reviewKeys": [
+        "adapted-pe-instruction-safety-and-inclusion:1",
+        "adapted-pe-instruction-safety-and-inclusion:2",
+        "adapted-pe-instruction-safety-and-inclusion:3",
+        "adapted-pe-instruction-safety-and-inclusion:4",
+        "concept-1-b-6:1",
+        "concept-2-a-4:1",
+        "concept-3-a-8:1",
+        "concept-3-b-8:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-10:1",
+        "concept-1-a-7:1",
+        "concept-1-b-5:1"
+      ]
+    },
+    {
+      "id": "adapted-recreation-and-community-participation",
+      "category": 4,
+      "title": "Adapted recreation and community participation",
+      "codes": "4.A.3, 4.A.4, 1.B.5",
+      "sources": [
+        "unified",
+        "specialOlympics",
+        "ipc",
+        "cspap"
+      ],
+      "videos": [],
+      "reading": [
+        "### Recreation and leisure",
+        "Help learners identify enjoyable activities and plan how to access them beyond school. Consider cost, transportation, accessible routes, equipment, communication, and social support. Examples include inclusive walking groups, adapted cycling, aquatics, wheelchair sports, dance, and community fitness.",
+        "### Special Olympics and Paralympics",
+        "Special Olympics provides training and competition for people with intellectual disabilities. Unified Sports brings athletes with and without intellectual disabilities together. The Paralympic Games are elite competitions. Eligibility and sport class depend on the sport's impairment and classification rules, and some sports include eligible athletes with intellectual impairment.",
+        "### Transition and collaboration",
+        "Ask learners which activities they want to pursue. Work with family, school staff, and community programs on accessible equipment or instruction. Set a meaningful participation goal and collect evidence such as independently requesting accommodation, planning travel, or joining a practice safely."
+      ],
+      "questions": [
+        {
+          "prompt": "Which program pairs people with and without intellectual disabilities on teams?",
+          "choices": [
+            "Special Olympics Unified Sports",
+            "Every Paralympic event",
+            "A fitness percentile program",
+            "A school placement team"
+          ],
+          "explanation": "Unified Sports intentionally brings both groups together.",
+          "key": "adapted-recreation-and-community-participation:1"
+        },
+        {
+          "prompt": "What determines eligible sport class in the Paralympics?",
+          "choices": [
+            "The sport's classification rules",
+            "School PE grade",
+            "An IEP placement alone",
+            "A single universal ranking for all sports"
+          ],
+          "explanation": "Classification is specific to the sport and eligibility criteria.",
+          "key": "adapted-recreation-and-community-participation:2"
+        },
+        {
+          "prompt": "Which goal best supports community participation?",
+          "choices": [
+            "Identify an accessible activity and practice arranging its supports",
+            "Require every learner to pick the same sport",
+            "Grade students by family equipment purchases",
+            "Measure leisure interest by sprint time"
+          ],
+          "explanation": "Transition planning connects student interests and real access.",
+          "key": "adapted-recreation-and-community-participation:3"
+        },
+        {
+          "prompt": "What evidence captures progress in independent recreation access?",
+          "choices": [
+            "The learner independently requests the required equipment",
+            "The teacher bought a new scoreboard",
+            "Other classmates ran faster",
+            "The class has a different uniform"
+          ],
+          "explanation": "The student demonstrates a practical access skill.",
+          "key": "adapted-recreation-and-community-participation:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "A student wants to bowl with family. The class practices requesting an equipment option, following the lane routine, and tracking personal progress.",
+      "reviewKeys": [
+        "adapted-recreation-and-community-participation:1",
+        "adapted-recreation-and-community-participation:2",
+        "adapted-recreation-and-community-participation:3",
+        "adapted-recreation-and-community-participation:4",
+        "concept-1-b-5:1",
+        "concept-4-a-3:1",
+        "concept-4-a-4:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1"
+      ]
+    },
+    {
+      "id": "special-education-abbreviations",
+      "category": 3,
+      "title": "Special education abbreviations",
+      "codes": "3.B.8, 3.B.9",
+      "sources": [
+        "idea",
+        "ideaDef",
+        "ideaEval",
+        "ideaIep",
+        "at",
+        "sec504"
+      ],
+      "videos": [],
+      "reading": [
+        "### Instruction, eligibility, and access",
+        "APE — Adapted Physical Education. AT — Assistive Technology. ASD — Autism Spectrum Disorder. ADD — Attention Deficit Disorder, an older term often associated with inattentive presentation of ADHD. ADHD — Attention-Deficit/Hyperactivity Disorder. DD — Developmental Delay or developmentally delayed in local usage. DHH — Deaf or Hard of Hearing. HOH — Hard of Hearing. ED — Emotional Disturbance. ID — Intellectual Disability. OHI — Other Health Impairment. OI — Orthopedic Impairment. SLD/LD — Specific Learning Disability or Learning Disability. VI — Visual Impairment. TBI — Traumatic Brain Injury. ELL — English Language Learner, also called EL. English-learner status is distinct from disability eligibility.",
+        "### Plans, processes, and agencies",
+        "IDEA — Individuals with Disabilities Education Act. FAPE — Free Appropriate Public Education. IEP — Individualized Education Program. ITP — Individual Transition Plan, used in some jurisdictions or materials for transition planning. LEA — Local Educational Agency. LRE — Least Restrictive Environment. ESY — Extended School Year. FBA — Functional Behavioral Assessment, sometimes called Functional Behavior Analysis in course materials. BIP — Behavior Intervention Plan. M/M — Mild/Moderate. M/S — Moderate/Severe. M/M and M/S are local program descriptors.",
+        "### Communication, services, and roles",
+        "AAC — Augmentative and Alternative Communication. PECS — Picture Exchange Communication System. OT — Occupational Therapy or Occupational Therapist. PT — Physical Therapy or Physical Therapist. SLP — Speech-Language Pathologist. SDI — Specially Designed Instruction. PLAAFP — Present Levels of Academic Achievement and Functional Performance. UDL — Universal Design for Learning.",
+        "### Use acronyms in context",
+        "This reference preserves the abbreviations in Special Education Abbreviations, with current federal terminology where applicable. Write the full term at first use in student and family communication. Use the acronym and the context together, since local shorthand can differ."
+      ],
+      "questions": [
+        {
+          "prompt": "What does IEP stand for in IDEA?",
+          "choices": [
+            "Individualized Education Program",
+            "Independent Exercise Plan",
+            "Inclusive Eligibility Procedure",
+            "Instructional Equipment Protocol"
+          ],
+          "explanation": "The IEP is the individualized written education program.",
+          "key": "special-education-abbreviations:1"
+        },
+        {
+          "prompt": "What does LRE stand for?",
+          "choices": [
+            "Least Restrictive Environment",
+            "Learner Readiness Evaluation",
+            "Local Recreation Eligibility",
+            "Learning Response Evidence"
+          ],
+          "explanation": "LRE concerns access to education alongside nondisabled peers to the maximum extent appropriate.",
+          "key": "special-education-abbreviations:2"
+        },
+        {
+          "prompt": "What does PECS stand for?",
+          "choices": [
+            "Picture Exchange Communication System",
+            "Physical Education Classification Standard",
+            "Personal Exercise Choice Schedule",
+            "Performance Evaluation Criterion Scale"
+          ],
+          "explanation": "PECS is a picture exchange communication system.",
+          "key": "special-education-abbreviations:3"
+        },
+        {
+          "prompt": "Which abbreviation is associated with services beyond the regular school year when required?",
+          "choices": [
+            "ESY",
+            "OHI",
+            "HOH",
+            "SLP"
+          ],
+          "explanation": "Extended School Year is considered individually.",
+          "key": "special-education-abbreviations:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "A team refers to both an FBA and a BIP. Explain in everyday language how collecting information about the function of a behavior supports planning a replacement behavior.",
+      "reviewKeys": [
+        "special-education-abbreviations:1",
+        "special-education-abbreviations:2",
+        "special-education-abbreviations:3",
+        "special-education-abbreviations:4",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-1-b-5:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-4-a-3:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "inclusive-assessment-idea-and-section-504:1",
+        "adapted-physical-education:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:1"
+      ]
+    },
+    {
+      "id": "shape-america-national-and-state-pe-standards",
+      "category": 3,
+      "title": "SHAPE America national and state PE standards",
+      "codes": "3.A.5, 3.A.6, 3.A.7, 3.A.9",
+      "sources": [
+        "shape",
+        "shape2024",
+        "tn"
+      ],
+      "videos": [],
+      "reading": [
+        "### 2024 national standards",
+        "Standard 1 — Motor skills. Students develop a range of motor skills, such as balancing, receiving, and sending objects in progressively more demanding contexts.",
+        "Standard 2 — Movement and fitness knowledge. Students apply concepts about movement and fitness, such as using force appropriately or adjusting activity intensity.",
+        "Standard 3 — Social skills through movement. Students develop ways to interact constructively, such as including peers, resolving disagreements, and giving respectful feedback.",
+        "Standard 4 — Personal skills and meaningful participation. Students develop personal skills, identify individual benefits of movement, and choose to participate in physical activity. Examples include self-management, reflection, and selecting an activity they value.",
+        "### National framework and state adoption",
+        "SHAPE America publishes national standards and grade-span learning indicators. States adopt their own standards and may use the national framework when developing or revising them. For Tennessee lessons, select the applicable Tennessee grade or course standard and exact code, write an observable objective, choose instruction, and design matching evidence. A SHAPE America national connection can support that alignment. Do not assume national and state numbering match.",
+        "### Standards versions and grade spans",
+        "SHAPE America's 2024 PE standards use four standards and grade-span indicators. Earlier materials can reference the 2013 five-standard framework. Identify the edition from the question or document. A national standard is broad, an indicator makes expectations more specific, and a lesson objective describes what students will demonstrate under stated conditions.",
+        "### Worked alignment",
+        "In a keep-away unit, a motor skill target might assess catchable passes, a movement knowledge target might assess why a defender's position changes a pass choice, a social target might assess resolving a disputed call, and a personal target might assess reflecting on a movement activity and selecting a practice goal."
+      ],
+      "questions": [
+        {
+          "prompt": "Which 2024 standard most directly aligns with applying movement strategy?",
+          "choices": [
+            "Standard 2",
+            "Standard 1",
+            "Standard 3",
+            "Standard 4"
+          ],
+          "explanation": "Standard 2 focuses on applying movement and fitness knowledge.",
+          "key": "shape-america-national-and-state-pe-standards:1"
+        },
+        {
+          "prompt": "Which standard most directly addresses including and encouraging teammates?",
+          "choices": [
+            "Standard 3",
+            "Standard 1",
+            "Standard 2",
+            "Standard 4"
+          ],
+          "explanation": "Standard 3 concerns social skills through movement.",
+          "key": "shape-america-national-and-state-pe-standards:2"
+        },
+        {
+          "prompt": "How should Tennessee teachers use the national framework when planning a state-aligned lesson?",
+          "choices": [
+            "Identify and use the applicable Tennessee standard and connect it to national expectations where helpful",
+            "Assume state and national numbering are identical",
+            "Use the national number as the exact Tennessee code",
+            "Treat the activity title as the standard"
+          ],
+          "explanation": "State and national documents serve related purposes but have distinct adoption and coding.",
+          "key": "shape-america-national-and-state-pe-standards:3"
+        },
+        {
+          "prompt": "A handout lists five national PE standards. What should the reader check?",
+          "choices": [
+            "The standards edition",
+            "Whether the students play in teams",
+            "The number of class periods",
+            "The curriculum budget"
+          ],
+          "explanation": "Earlier and current editions organize the expectations differently.",
+          "key": "shape-america-national-and-state-pe-standards:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "Choose the grade-level Tennessee standard for a sending skill, record its exact code, and connect the movement objective to national Standard 1. Score an observable skill criterion.",
+      "reviewKeys": [
+        "shape-america-national-and-state-pe-standards:1",
+        "shape-america-national-and-state-pe-standards:2",
+        "shape-america-national-and-state-pe-standards:3",
+        "shape-america-national-and-state-pe-standards:4",
+        "concept-3-a-5:1",
+        "concept-3-a-6:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-1-a-6:1",
+        "concept-4-a-2:1",
+        "standards-objectives-and-lesson-design:1",
+        "inclusive-assessment-idea-and-section-504:1",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "pe-curriculum-models-and-grade-band-priorities:1",
+        "cognitive-learning-in-physical-education:1"
+      ]
+    },
+    {
+      "id": "professional-development-for-pe-teachers",
+      "category": 4,
+      "title": "Professional development for PE teachers",
+      "codes": "4.B.1, 4.B.2, 4.A.3",
+      "sources": [
+        "shape",
+        "shapePD",
+        "pecat"
+      ],
+      "videos": [],
+      "reading": [
+        "### SHAPE America",
+        "SHAPE America is the Society of Health and Physical Educators. It publishes national standards and instructional resources, offers webinars and courses, hosts a National Convention & Expo, and supports networking, professional publications, and advocacy. Educators can use its resources to update instruction, find examples, and connect with colleagues.",
+        "### How teachers learn professionally",
+        "Options include district in-service and coaches, professional learning communities (PLCs), peer observation, mentoring, state association conferences such as Tennessee's TAHPERD, university coursework, webinars, and review of research or professional publications. Select a learning option that addresses a student need, and verify district or state credit procedures if seeking formal recognition.",
+        "### Put learning into practice",
+        "Use a cycle: identify a student learning need, select professional learning, try one defined change, collect evidence, and reflect with a colleague. Example: After learning to calibrate a rubric, two teachers independently score the same sample, compare ratings, agree on examples, and check agreement on new samples."
+      ],
+      "questions": [
+        {
+          "prompt": "What makes a professional development plan evidence-informed?",
+          "choices": [
+            "It addresses a student need and tests the instructional change using evidence",
+            "It collects the most certificates",
+            "It repeats the same session regardless of need",
+            "It adopts every idea from a conference at once"
+          ],
+          "explanation": "The change is linked to student evidence and a review process.",
+          "key": "professional-development-for-pe-teachers:1"
+        },
+        {
+          "prompt": "Which service does SHAPE America provide?",
+          "choices": [
+            "National standards and professional learning opportunities",
+            "State teacher licensure decisions",
+            "District employee evaluations",
+            "Federal IDEA eligibility decisions"
+          ],
+          "explanation": "SHAPE America supports professional practice and national frameworks.",
+          "key": "professional-development-for-pe-teachers:2"
+        },
+        {
+          "prompt": "What is an example of job-embedded professional learning?",
+          "choices": [
+            "A PLC calibrates a rubric using student performance samples",
+            "Teachers collect unrelated attendance certificates",
+            "One teacher selects grades by class rank",
+            "A school changes a logo"
+          ],
+          "explanation": "The learning is grounded in classroom practice.",
+          "key": "professional-development-for-pe-teachers:3"
+        },
+        {
+          "prompt": "Which evidence best checks whether a questioning strategy improved tactical reasoning?",
+          "choices": [
+            "Compare students' explanations across similar game prompts",
+            "Count the teacher's professional development hours",
+            "Record the number of gym classes cancelled",
+            "Ask whether the lesson was loud"
+          ],
+          "explanation": "Student explanations address the targeted learning.",
+          "key": "professional-development-for-pe-teachers:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "A PE department notices learners rarely explain their game decisions. The PLC studies questioning, trials a one-question game pause, and reviews whether students can justify decisions afterward.",
+      "reviewKeys": [
+        "professional-development-for-pe-teachers:1",
+        "professional-development-for-pe-teachers:2",
+        "professional-development-for-pe-teachers:3",
+        "professional-development-for-pe-teachers:4",
+        "concept-4-a-3:1",
+        "concept-4-b-1:1",
+        "concept-4-b-2:1",
+        "concept-1-b-5:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-4-a-1:1",
+        "concept-4-a-2:1",
+        "concept-4-a-4:1"
+      ]
+    },
+    {
+      "id": "physical-education-and-physical-activity",
+      "category": 4,
+      "title": "Physical education and physical activity",
+      "codes": "1.A.4, 1.A.6, 4.A.1, 4.A.4",
+      "sources": [
+        "cdcPA",
+        "hhs",
+        "cspap",
+        "tnPA",
+        "tn"
+      ],
+      "videos": [],
+      "reading": [
+        "### PE and PA in schools",
+        "Physical activity (PA) is bodily movement that raises energy expenditure, including recess, active travel, sports, movement breaks, and some parts of PE. Physical education (PE) is planned, standards-based instruction with learning goals and assessment. A game at recess provides activity. A lesson that teaches, practices, and assesses creating passing lanes provides physical education and can contribute activity time.",
+        "### Federal public health recommendations",
+        "CDC and HHS guidance recommends at least 60 minutes daily of moderate-to-vigorous PA for ages 6–17. Most should be aerobic. Include vigorous aerobic, muscle-strengthening, and bone-strengthening activity each on at least three days per week within that daily activity. Children ages 3–5 should be active throughout the day. Adults should aim for at least 150 minutes of moderate aerobic activity or 75 minutes of vigorous activity a week, or an equivalent combination, plus muscle strengthening on at least two days.",
+        "### Tennessee public school requirements",
+        "Tennessee Department of Education guidance implementing Tenn. Code Ann. § 49-6-1021, effective July 1, 2025, specifies 40 minutes of PA per full elementary school day and 90 minutes per full middle or high school week. Elementary minutes exclude PE and time when students are permitted to use an electronic device, and include outdoor unstructured play when weather permits. Middle and high school minutes may include PE. Walking to and from class does not count. State guidance describes a state school scheduling requirement. The federal 60-minute recommendation addresses total daily activity for youth.",
+        "### Schoolwide activity",
+        "A CSPAP combines quality PE, activity during school, activity before and after school, staff involvement, and family and community engagement. Plan meaningful movement in PE alongside instruction, feedback, and assessment. Offer other opportunities to contribute to daily activity goals."
+      ],
+      "questions": [
+        {
+          "prompt": "Which is the federal daily activity recommendation for youth ages 6–17?",
+          "choices": [
+            "At least 60 minutes of moderate-to-vigorous activity",
+            "Exactly 30 minutes of light activity",
+            "90 minutes per school week",
+            "150 minutes per school week"
+          ],
+          "explanation": "Youth guidance addresses total daily movement at moderate-to-vigorous intensity.",
+          "key": "physical-education-and-physical-activity:1"
+        },
+        {
+          "prompt": "Under the cited Tennessee guidance, can elementary PE minutes count toward the elementary PA requirement?",
+          "choices": [
+            "No, elementary physical activity minutes exclude PE class",
+            "Yes, any PE period counts automatically",
+            "Yes, but only if grades are assigned",
+            "Yes, if the lesson uses a device"
+          ],
+          "explanation": "The Tennessee guidance separates elementary PE from the statutory activity minutes.",
+          "key": "physical-education-and-physical-activity:2"
+        },
+        {
+          "prompt": "What makes a recess game different from a PE lesson on the same game?",
+          "choices": [
+            "A PE lesson intentionally teaches and assesses a learning target",
+            "A recess game cannot involve movement",
+            "PE requires a regulation court",
+            "Recess requires skill grading"
+          ],
+          "explanation": "The instructional objective and evidence distinguish the curricular lesson.",
+          "key": "physical-education-and-physical-activity:3"
+        },
+        {
+          "prompt": "Which opportunity is part of a schoolwide activity program?",
+          "choices": [
+            "Family and community engagement",
+            "Only the annual fitness test",
+            "Only varsity athletics",
+            "Only a grading policy"
+          ],
+          "explanation": "A CSPAP spans multiple sources of participation.",
+          "key": "physical-education-and-physical-activity:4"
+        }
+      ],
+      "studyGuide": true,
+      "scenario": "A principal considers replacing a PE unit with extra recess. Explain the instructional learning the PE unit provides and how recess complements it.",
+      "reviewKeys": [
+        "physical-education-and-physical-activity:1",
+        "physical-education-and-physical-activity:2",
+        "physical-education-and-physical-activity:3",
+        "physical-education-and-physical-activity:4",
+        "concept-1-a-4:1",
+        "concept-1-a-6:1",
+        "concept-4-a-1:1",
+        "concept-4-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-3-b-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-2-a-2:1"
+      ]
+    },
+    {
+      "id": "physical-education-acronyms-and-terms",
+      "category": 4,
+      "title": "Physical education acronyms and terms",
+      "codes": "1.A.4, 3.B.4, 4.A.4, 4.B.2",
+      "sources": [
+        "ets",
+        "shape",
+        "cspap",
+        "pecat",
+        "hhs"
+      ],
+      "videos": [],
+      "reading": [
+        "### Curriculum and teaching",
+        "PE — Physical Education. PA — Physical Activity. HPE — Health and Physical Education. APE — Adapted Physical Education. SHAPE America — Society of Health and Physical Educators. ETS — Educational Testing Service. FMS — Fundamental Movement Skills. TGfU — Teaching Games for Understanding. TPSR — Teaching Personal and Social Responsibility. SEM — Sport Education Model. CSPAP — Comprehensive School Physical Activity Program. PECAT — Physical Education Curriculum Analysis Tool. WSCC — Whole School, Whole Community, Whole Child. PLC — Professional Learning Community. PD — Professional Development. TAHPERD — Tennessee Association for Health, Physical Education, Recreation, and Dance.",
+        "### Fitness, health, and safety",
+        "FITT — Frequency, Intensity, Time, and Type. FITT-VP adds Volume and Progression. MVPA — Moderate-to-Vigorous Physical Activity. HR — Heart Rate. RHR — Resting Heart Rate. HRR — Heart Rate Reserve. RPE — Rating of Perceived Exertion. BMI — Body Mass Index. VO₂max — Maximal Oxygen Uptake. PACER — Progressive Aerobic Cardiovascular Endurance Run. HFZ — Healthy Fitness Zone. EAP — Emergency Action Plan. CPR — Cardiopulmonary Resuscitation. AED — Automated External Defibrillator. CDC — Centers for Disease Control and Prevention. HHS — U.S. Department of Health and Human Services.",
+        "### Assessment, learning, and legal context",
+        "KR — Knowledge of Results. KP — Knowledge of Performance. SMART — Specific, Measurable, Achievable, Relevant, and Time-bound. UDL — Universal Design for Learning. IDEA — Individuals with Disabilities Education Act. IEP — Individualized Education Program. FAPE — Free Appropriate Public Education. LRE — Least Restrictive Environment. AT — Assistive Technology. ADA — Americans with Disabilities Act. FERPA — Family Educational Rights and Privacy Act. ESSA — Every Student Succeeds Act. MTSS — Multi-Tiered System of Supports. RTI — Response to Intervention. PBIS — Positive Behavioral Interventions and Supports.",
+        "### Distinguish commonly paired terms",
+        "KR reports outcome, while KP describes execution. MVPA describes intensity, while CSPAP describes a schoolwide approach. An EAP defines the emergency response process, while an AED is a device. An IEP is an individualized program, and IDEA is the federal law that establishes the framework. Use the linked special education reference for the full course list."
+      ],
+      "questions": [
+        {
+          "prompt": "What does KP mean in motor feedback?",
+          "choices": [
+            "Knowledge of Performance",
+            "Knowledge of Participation",
+            "Kinetic Progression",
+            "Key Percentile"
+          ],
+          "explanation": "KP describes how movement was executed.",
+          "key": "physical-education-acronyms-and-terms:1"
+        },
+        {
+          "prompt": "What does the I stand for in FITT?",
+          "choices": [
+            "Intensity",
+            "Interval",
+            "Inclusion",
+            "Independence"
+          ],
+          "explanation": "Intensity describes how demanding the activity is.",
+          "key": "physical-education-acronyms-and-terms:2"
+        },
+        {
+          "prompt": "What does CSPAP stand for?",
+          "choices": [
+            "Comprehensive School Physical Activity Program",
+            "Criterion Scoring Plan for Athletic Performance",
+            "Classroom Safety and Physical Assessment Plan",
+            "Coordinated School Progress and Achievement Profile"
+          ],
+          "explanation": "CSPAP organizes a whole-school approach to activity.",
+          "key": "physical-education-acronyms-and-terms:3"
+        },
+        {
+          "prompt": "What does EAP mean in a school emergency context?",
+          "choices": [
+            "Emergency Action Plan",
+            "Exercise Achievement Percentile",
+            "Equipment Accessibility Program",
+            "Elementary Assessment Protocol"
+          ],
+          "explanation": "The EAP establishes emergency roles and response procedures.",
+          "key": "physical-education-acronyms-and-terms:4"
+        }
+      ],
+      "studyGuide": true,
+      "subpages": [
+        "special-education-abbreviations"
+      ],
+      "scenario": "A candidate hears a mentor discuss PACER results, an IEP support, and KP. Explain each term and what action it informs.",
+      "reviewKeys": [
+        "physical-education-acronyms-and-terms:1",
+        "physical-education-acronyms-and-terms:2",
+        "physical-education-acronyms-and-terms:3",
+        "physical-education-acronyms-and-terms:4",
+        "concept-1-a-4:1",
+        "concept-3-b-4:1",
+        "concept-4-a-4:1",
+        "concept-4-b-2:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-3-b-6:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-5:1"
       ]
     }
   ],
@@ -4373,10 +6447,13 @@ window.PraxisCurriculum = {
         "fms",
         "open",
         "pecatSkills",
-        "openModules"
+        "openModules",
+        "openGym",
+        "shape"
       ],
       "related": [
         "movement-concepts-and-fundamental-skills",
+        "dance-fitness-and-tumbling-cues",
         "educational-gymnastics-and-rhythmic-movement"
       ],
       "prompts": [
@@ -4459,6 +6536,7 @@ window.PraxisCurriculum = {
         "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
       ],
       "supplements": [
+        "dance-fitness-and-tumbling-cues",
         "educational-gymnastics-and-rhythmic-movement"
       ],
       "workedReferences": [
@@ -4518,6 +6596,7 @@ window.PraxisCurriculum = {
         "concept-1-a-3:4",
         "concept-1-a-3:5",
         "movement-concepts-and-fundamental-skills:1",
+        "dance-fitness-and-tumbling-cues:1",
         "educational-gymnastics-and-rhythmic-movement:1",
         "concept-1-b-1:1",
         "concept-1-b-3:1",
@@ -4525,8 +6604,7 @@ window.PraxisCurriculum = {
         "concept-3-a-8:1",
         "concept-3-a-10:1",
         "movement-concepts-and-fundamental-skills:2",
-        "educational-gymnastics-and-rhythmic-movement:2",
-        "concept-1-b-1:2"
+        "dance-fitness-and-tumbling-cues:2"
       ]
     },
     {
@@ -4544,11 +6622,20 @@ window.PraxisCurriculum = {
       "sources": [
         "hhs",
         "openstax",
+        "cdcPA",
+        "cspap",
+        "tnPA",
+        "tn",
+        "ets",
+        "shape",
+        "pecat",
         "pyfp",
         "fitness"
       ],
       "related": [
         "exercise-physiology-and-fitness",
+        "physical-education-and-physical-activity",
+        "physical-education-acronyms-and-terms",
         "high-school-lesson-case-personal-fitness-planning"
       ],
       "prompts": [
@@ -4644,6 +6731,10 @@ window.PraxisCurriculum = {
       "context": [
         "Health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition. Skill-related components include agility, balance, coordination, power, reaction time, and speed. A task can involve several qualities, so identify what the design primarily measures.",
         "FITT describes frequency, intensity, time, and type. Overload means a stimulus beyond habitual demand. Progression is the gradual adjustment of that demand, specificity connects the stimulus to the target adaptation, and reversibility describes losses after training is reduced or stopped. Recovery supports adaptation."
+      ],
+      "supplements": [
+        "physical-education-and-physical-activity",
+        "physical-education-acronyms-and-terms"
       ],
       "workedReferences": [
         {
@@ -4759,14 +6850,14 @@ window.PraxisCurriculum = {
         "concept-1-a-4:5",
         "concept-1-a-4:6",
         "exercise-physiology-and-fitness:1",
+        "physical-education-and-physical-activity:1",
+        "physical-education-acronyms-and-terms:1",
         "high-school-lesson-case-personal-fitness-planning:1",
         "concept-3-a-4:1",
         "concept-3-b-3:1",
         "concept-3-b-6:1",
         "exercise-physiology-and-fitness:2",
-        "high-school-lesson-case-personal-fitness-planning:2",
-        "concept-3-a-4:2",
-        "concept-3-b-3:2"
+        "physical-education-and-physical-activity:2"
       ]
     },
     {
@@ -5634,11 +7725,16 @@ window.PraxisCurriculum = {
         "shape",
         "idea",
         "cdcSafety",
+        "cdcPA",
+        "hhs",
+        "cspap",
+        "tnPA",
         "tn",
         "pecat"
       ],
       "related": [
         "legal-foundations-history-and-substance-effects",
+        "physical-education-and-physical-activity",
         "standards-objectives-and-lesson-design"
       ],
       "prompts": [
@@ -5722,6 +7818,9 @@ window.PraxisCurriculum = {
         "PE has evolved toward standards-based instruction, meaningful participation, and assessment of student learning. Compare curricula centered mainly on sport participation with curricula that intentionally teach movement skill, fitness knowledge, and personal and social skills across developmental levels.",
         "Professional responsibilities include planning age-appropriate activities, checking equipment and space, communicating routines, and supervising effectively. In a test scenario, distinguish foreseeable hazards that can be addressed before class from response decisions after an incident. School procedures and applicable rules guide the details."
       ],
+      "supplements": [
+        "physical-education-and-physical-activity"
+      ],
       "workedReferences": [
         {
           "title": "Three landmarks for understanding school PE",
@@ -5793,15 +7892,15 @@ window.PraxisCurriculum = {
         "concept-1-a-6:4",
         "concept-1-a-6:5",
         "legal-foundations-history-and-substance-effects:1",
+        "physical-education-and-physical-activity:1",
         "standards-objectives-and-lesson-design:1",
         "concept-3-a-5:1",
         "concept-3-a-7:1",
         "concept-3-a-9:1",
         "legal-foundations-history-and-substance-effects:2",
+        "physical-education-and-physical-activity:2",
         "standards-objectives-and-lesson-design:2",
-        "concept-3-a-5:2",
-        "concept-3-a-7:2",
-        "concept-3-a-9:2"
+        "concept-3-a-5:2"
       ]
     },
     {
@@ -5824,14 +7923,38 @@ window.PraxisCurriculum = {
         "softball",
         "ifab",
         "open",
+        "ets",
+        "shape",
+        "fiba",
+        "nfhs",
+        "nfl",
+        "ultimate",
+        "ihf",
+        "wl",
         "usta",
+        "itf",
         "volley",
-        "swim",
+        "bwf",
+        "pickle",
+        "ushandball",
+        "mcc",
+        "usga",
+        "usbc",
+        "iof",
         "track",
+        "openModules",
+        "openGym",
+        "swim",
         "shapeGrid"
       ],
       "related": [
         "striking-fielding-and-invasion-games",
+        "sports-rules-and-skill-cues",
+        "invasion-games-rules-and-cues",
+        "net-and-wall-games-rules-and-cues",
+        "striking-and-fielding-games-rules-and-cues",
+        "target-games-and-outdoor-events-rules-and-cues",
+        "dance-fitness-and-tumbling-cues",
         "net-games-swimming-and-track-and-field",
         "softball-force-plays-tactics-and-skill-cues",
         "soccer-spacing-restarts-and-decisions",
@@ -5923,6 +8046,12 @@ window.PraxisCurriculum = {
         "Soccer is an invasion game. Attackers create width and depth, support the player in possession, and move into open space. Defenders apply pressure and provide cover. Under IFAB rules, offside position alone is insufficient for an offense and is judged at the relevant teammate play or touch, with involvement and exceptions considered."
       ],
       "supplements": [
+        "sports-rules-and-skill-cues",
+        "invasion-games-rules-and-cues",
+        "net-and-wall-games-rules-and-cues",
+        "striking-and-fielding-games-rules-and-cues",
+        "target-games-and-outdoor-events-rules-and-cues",
+        "dance-fitness-and-tumbling-cues",
         "educational-gymnastics-and-rhythmic-movement",
         "teaching-games-for-understanding-and-small-sided-games"
       ],
@@ -5955,15 +8084,15 @@ window.PraxisCurriculum = {
         "concept-1-a-7:4",
         "concept-1-a-7:5",
         "striking-fielding-and-invasion-games:1",
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:1",
+        "target-games-and-outdoor-events-rules-and-cues:1",
+        "dance-fitness-and-tumbling-cues:1",
         "net-games-swimming-and-track-and-field:1",
         "softball-force-plays-tactics-and-skill-cues:1",
-        "soccer-spacing-restarts-and-decisions:1",
-        "swimming-stroke-identification-and-sequencing:1",
-        "tennis-serving-boundaries-and-opening-space:1",
-        "track-and-field-pacing-relays-and-safe-progressions:1",
-        "volleyball-controlled-contacts-rotation-and-team-play:1",
-        "educational-gymnastics-and-rhythmic-movement:1",
-        "teaching-games-for-understanding-and-small-sided-games:1"
+        "soccer-spacing-restarts-and-decisions:1"
       ]
     },
     {
@@ -6529,11 +8658,18 @@ window.PraxisCurriculum = {
       "sources": [
         "shape",
         "unified",
-        "open",
-        "pecat"
+        "pecat",
+        "motor",
+        "pecatSkills",
+        "iris",
+        "open"
       ],
       "related": [
         "development-readiness-and-the-three-domains",
+        "the-three-learning-domains-in-physical-education",
+        "cognitive-learning-in-physical-education",
+        "psychomotor-learning-in-physical-education",
+        "affective-learning-in-physical-education",
         "three-domains-choose-evidence-that-matches-learning"
       ],
       "prompts": [
@@ -6615,6 +8751,12 @@ window.PraxisCurriculum = {
         "Development reflects the interaction of the learner, task, and environment. Age is a starting point for planning, but experience, maturation, sensory access, confidence, and prior practice differ. Observe individuals before grouping or increasing challenge.",
         "Psychomotor outcomes concern what students physically perform. Cognitive outcomes concern what students understand or decide. Affective outcomes concern attitudes, values, and personal or social behavior. A single PE lesson can address several domains while each assessment targets a specific observable outcome."
       ],
+      "supplements": [
+        "the-three-learning-domains-in-physical-education",
+        "cognitive-learning-in-physical-education",
+        "psychomotor-learning-in-physical-education",
+        "affective-learning-in-physical-education"
+      ],
       "appliedCase": {
         "title": "Collect three kinds of evidence during a passing unit",
         "video": "formative",
@@ -6644,15 +8786,15 @@ window.PraxisCurriculum = {
         "concept-1-b-2:4",
         "concept-1-b-2:5",
         "development-readiness-and-the-three-domains:1",
+        "the-three-learning-domains-in-physical-education:1",
+        "cognitive-learning-in-physical-education:1",
+        "psychomotor-learning-in-physical-education:1",
+        "affective-learning-in-physical-education:1",
         "three-domains-choose-evidence-that-matches-learning:1",
         "concept-3-b-1:1",
         "concept-3-b-2:1",
         "concept-3-b-4:1",
-        "concept-3-b-5:1",
-        "concept-3-b-6:1",
-        "concept-3-b-7:1",
-        "development-readiness-and-the-three-domains:2",
-        "three-domains-choose-evidence-that-matches-learning:2"
+        "concept-3-b-5:1"
       ]
     },
     {
@@ -6986,11 +9128,21 @@ window.PraxisCurriculum = {
       "sources": [
         "shape",
         "unified",
+        "idea",
+        "ideaDef",
+        "ideaLre",
+        "ideaIep",
+        "sec504",
+        "cast",
+        "specialOlympics",
+        "ipc",
         "cspap",
         "recess"
       ],
       "related": [
         "development-readiness-and-the-three-domains",
+        "adapted-physical-education",
+        "adapted-recreation-and-community-participation",
         "collaboration-across-classrooms-and-communities"
       ],
       "prompts": [
@@ -7073,6 +9225,10 @@ window.PraxisCurriculum = {
         "Development reflects the interaction of the learner, task, and environment. Age is a starting point for planning, but experience, maturation, sensory access, confidence, and prior practice differ. Observe individuals before grouping or increasing challenge.",
         "Psychomotor outcomes concern what students physically perform. Cognitive outcomes concern what students understand or decide. Affective outcomes concern attitudes, values, and personal or social behavior. A single PE lesson can address several domains while each assessment targets a specific observable outcome."
       ],
+      "supplements": [
+        "adapted-physical-education",
+        "adapted-recreation-and-community-participation"
+      ],
       "appliedCase": {
         "title": "Use students’ movement experiences to broaden a unit",
         "video": "family",
@@ -7102,15 +9258,15 @@ window.PraxisCurriculum = {
         "concept-1-b-5:4",
         "concept-1-b-5:5",
         "development-readiness-and-the-three-domains:1",
+        "adapted-physical-education:1",
+        "adapted-recreation-and-community-participation:1",
         "collaboration-across-classrooms-and-communities:1",
         "concept-1-b-6:1",
         "concept-2-b-4:1",
         "concept-3-b-8:1",
         "concept-3-b-9:1",
         "concept-4-a-3:1",
-        "development-readiness-and-the-three-domains:2",
-        "collaboration-across-classrooms-and-communities:2",
-        "concept-1-b-6:2"
+        "development-readiness-and-the-three-domains:2"
       ]
     },
     {
@@ -7129,10 +9285,19 @@ window.PraxisCurriculum = {
         "unified",
         "idea",
         "sec504",
-        "cast"
+        "ideaDef",
+        "ideaLre",
+        "ideaIep",
+        "cast",
+        "ideaCategories",
+        "at",
+        "shapeGrid"
       ],
       "related": [
         "partner-with-families-and-school-specialists",
+        "adapted-physical-education",
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion",
         "inclusive-assessment-idea-and-section-504"
       ],
       "prompts": [
@@ -7214,6 +9379,11 @@ window.PraxisCurriculum = {
         "Start with observable evidence, a student strength, and a specific question. Ask the student and family about what helps the student participate and invite input through accessible channels. Share individual results privately and use understandable language about the learning goal.",
         "Bring a focused question to the relevant school team. For PE access, describe the activity, environment, supports already tried, and what changed when those supports were used. Coordinate with general and adapted PE staff and other relevant specialists through established procedures. Implement the applicable plan and gather evidence of participation and learning."
       ],
+      "supplements": [
+        "adapted-physical-education",
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion"
+      ],
       "appliedCase": {
         "title": "Coordinate supports when participation difficulties persist",
         "video": "unified",
@@ -7243,15 +9413,15 @@ window.PraxisCurriculum = {
         "concept-1-b-6:4",
         "concept-1-b-6:5",
         "partner-with-families-and-school-specialists:1",
+        "adapted-physical-education:1",
+        "disability-categories-and-pe-supports:1",
+        "adapted-pe-instruction-safety-and-inclusion:1",
         "inclusive-assessment-idea-and-section-504:1",
         "concept-1-b-5:1",
         "concept-2-b-4:1",
         "concept-3-b-8:1",
         "concept-3-b-9:1",
-        "concept-4-a-3:1",
-        "partner-with-families-and-school-specialists:2",
-        "inclusive-assessment-idea-and-section-504:2",
-        "concept-1-b-5:2"
+        "concept-4-a-3:1"
       ]
     },
     {
@@ -7692,13 +9862,20 @@ window.PraxisCurriculum = {
       "sources": [
         "iris",
         "psych",
+        "shape",
+        "pecat",
+        "idea",
+        "cast",
+        "at",
+        "shapeGrid",
         "unified",
         "cspap",
-        "recess",
-        "pecat"
+        "recess"
       ],
       "related": [
         "motivation-cooperation-and-behavior-support",
+        "affective-learning-in-physical-education",
+        "adapted-pe-instruction-safety-and-inclusion",
         "motivation-belonging-and-individual-behavior-support",
         "evaluate-a-schoolwide-activity-initiative"
       ],
@@ -7782,6 +9959,10 @@ window.PraxisCurriculum = {
         "Students are more likely to engage when tasks are attainable, progress is visible, they have meaningful choices, and they feel connected to others. A mastery climate emphasizes improvement, effort applied to a strategy, and learning from errors. Goals can be private, specific, and revised after feedback.",
         "Positive behavior support starts with clearly described expectations plus opportunities to practice. Behavior-specific praise names the helpful behavior. When concerns persist, use observations of what happened before, during, and after the behavior, then teach and reinforce a useful replacement behavior."
       ],
+      "supplements": [
+        "affective-learning-in-physical-education",
+        "adapted-pe-instruction-safety-and-inclusion"
+      ],
       "appliedCase": {
         "title": "Help students choose activity they can sustain",
         "video": "motivation",
@@ -7811,15 +9992,15 @@ window.PraxisCurriculum = {
         "concept-2-a-4:4",
         "concept-2-a-4:5",
         "motivation-cooperation-and-behavior-support:1",
+        "affective-learning-in-physical-education:1",
+        "adapted-pe-instruction-safety-and-inclusion:1",
         "motivation-belonging-and-individual-behavior-support:1",
         "evaluate-a-schoolwide-activity-initiative:1",
         "concept-2-a-2:1",
         "concept-2-a-5:1",
         "concept-2-a-6:1",
         "concept-4-a-4:1",
-        "motivation-cooperation-and-behavior-support:2",
-        "motivation-belonging-and-individual-behavior-support:2",
-        "evaluate-a-schoolwide-activity-initiative:2"
+        "motivation-cooperation-and-behavior-support:2"
       ]
     },
     {
@@ -8266,11 +10447,13 @@ window.PraxisCurriculum = {
       "sources": [
         "shapeGrid",
         "open",
-        "cast",
-        "motor"
+        "motor",
+        "feedback",
+        "cast"
       ],
       "related": [
         "communication-and-instructional-feedback",
+        "feedback-in-physical-education",
         "specific-feedback-and-accessible-communication",
         "motor-learning-practice-and-perception"
       ],
@@ -8355,6 +10538,9 @@ window.PraxisCurriculum = {
         "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
         "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
       ],
+      "supplements": [
+        "feedback-in-physical-education"
+      ],
       "appliedCase": {
         "title": "Use observation and feedback without interrupting every repetition",
         "video": "pefeedback",
@@ -8384,6 +10570,7 @@ window.PraxisCurriculum = {
         "concept-2-b-2:4",
         "concept-2-b-2:5",
         "communication-and-instructional-feedback:1",
+        "feedback-in-physical-education:1",
         "specific-feedback-and-accessible-communication:1",
         "motor-learning-practice-and-perception:1",
         "concept-2-b-1:1",
@@ -8391,8 +10578,7 @@ window.PraxisCurriculum = {
         "concept-3-a-3:1",
         "concept-3-a-10:1",
         "concept-4-c-1:1",
-        "communication-and-instructional-feedback:2",
-        "specific-feedback-and-accessible-communication:2"
+        "communication-and-instructional-feedback:2"
       ]
     },
     {
@@ -8849,13 +11035,43 @@ window.PraxisCurriculum = {
         "open",
         "pecatSkills",
         "openModules",
+        "ets",
+        "shape",
+        "ifab",
+        "fiba",
+        "nfhs",
+        "nfl",
+        "ultimate",
+        "ihf",
+        "wl",
+        "usta",
+        "itf",
+        "volley",
+        "bwf",
+        "pickle",
+        "ushandball",
+        "softball",
+        "mcc",
+        "usga",
+        "usbc",
+        "iof",
+        "track",
+        "openGym",
+        "motor",
         "shapeGrid",
         "tn",
-        "ifab",
         "openModules"
       ],
       "related": [
         "movement-concepts-and-fundamental-skills",
+        "sports-rules-and-skill-cues",
+        "invasion-games-rules-and-cues",
+        "net-and-wall-games-rules-and-cues",
+        "striking-and-fielding-games-rules-and-cues",
+        "target-games-and-outdoor-events-rules-and-cues",
+        "dance-fitness-and-tumbling-cues",
+        "tactical-understanding-in-physical-education",
+        "psychomotor-learning-in-physical-education",
         "teaching-strategies-cues-and-task-progressions",
         "middle-school-lesson-case-invasion-game-tactics",
         "educational-gymnastics-and-rhythmic-movement"
@@ -8988,6 +11204,14 @@ window.PraxisCurriculum = {
         "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
       ],
       "supplements": [
+        "sports-rules-and-skill-cues",
+        "invasion-games-rules-and-cues",
+        "net-and-wall-games-rules-and-cues",
+        "striking-and-fielding-games-rules-and-cues",
+        "target-games-and-outdoor-events-rules-and-cues",
+        "dance-fitness-and-tumbling-cues",
+        "tactical-understanding-in-physical-education",
+        "psychomotor-learning-in-physical-education",
         "educational-gymnastics-and-rhythmic-movement"
       ],
       "workedReferences": [
@@ -9049,13 +11273,13 @@ window.PraxisCurriculum = {
         "concept-3-a-2:6",
         "concept-3-a-2:7",
         "movement-concepts-and-fundamental-skills:1",
-        "teaching-strategies-cues-and-task-progressions:1",
-        "middle-school-lesson-case-invasion-game-tactics:1",
-        "educational-gymnastics-and-rhythmic-movement:1",
-        "concept-1-a-3:1",
-        "concept-1-b-1:1",
-        "concept-1-b-3:1",
-        "concept-3-a-8:1"
+        "sports-rules-and-skill-cues:1",
+        "invasion-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:1",
+        "target-games-and-outdoor-events-rules-and-cues:1",
+        "dance-fitness-and-tumbling-cues:1",
+        "tactical-understanding-in-physical-education:1"
       ]
     },
     {
@@ -9073,10 +11297,13 @@ window.PraxisCurriculum = {
       "sources": [
         "shapeGrid",
         "open",
+        "motor",
+        "feedback",
         "cast"
       ],
       "related": [
         "communication-and-instructional-feedback",
+        "feedback-in-physical-education",
         "specific-feedback-and-accessible-communication"
       ],
       "prompts": [
@@ -9167,6 +11394,9 @@ window.PraxisCurriculum = {
         "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
         "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
       ],
+      "supplements": [
+        "feedback-in-physical-education"
+      ],
       "workedReferences": [
         {
           "title": "When and how often to give feedback",
@@ -9234,6 +11464,7 @@ window.PraxisCurriculum = {
         "concept-3-a-3:4",
         "concept-3-a-3:5",
         "communication-and-instructional-feedback:1",
+        "feedback-in-physical-education:1",
         "specific-feedback-and-accessible-communication:1",
         "concept-2-b-1:1",
         "concept-2-b-2:1",
@@ -9241,8 +11472,7 @@ window.PraxisCurriculum = {
         "concept-3-a-10:1",
         "concept-4-c-1:1",
         "communication-and-instructional-feedback:2",
-        "specific-feedback-and-accessible-communication:2",
-        "concept-2-b-1:2"
+        "feedback-in-physical-education:2"
       ]
     },
     {
@@ -9409,6 +11639,7 @@ window.PraxisCurriculum = {
         "shape",
         "tn",
         "pecat",
+        "shape2024",
         "idea",
         "sec504",
         "unified",
@@ -9418,6 +11649,7 @@ window.PraxisCurriculum = {
       ],
       "related": [
         "standards-objectives-and-lesson-design",
+        "shape-america-national-and-state-pe-standards",
         "inclusive-assessment-idea-and-section-504",
         "safety-injury-prevention-and-emergency-planning",
         "pe-curriculum-models-and-grade-band-priorities"
@@ -9511,6 +11743,7 @@ window.PraxisCurriculum = {
         "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
       ],
       "supplements": [
+        "shape-america-national-and-state-pe-standards",
         "pe-curriculum-models-and-grade-band-priorities"
       ],
       "appliedCase": {
@@ -9542,6 +11775,7 @@ window.PraxisCurriculum = {
         "concept-3-a-5:4",
         "concept-3-a-5:5",
         "standards-objectives-and-lesson-design:1",
+        "shape-america-national-and-state-pe-standards:1",
         "inclusive-assessment-idea-and-section-504:1",
         "safety-injury-prevention-and-emergency-planning:1",
         "pe-curriculum-models-and-grade-band-priorities:1",
@@ -9549,8 +11783,7 @@ window.PraxisCurriculum = {
         "concept-3-a-7:1",
         "concept-3-a-9:1",
         "concept-3-a-6:1",
-        "concept-4-a-2:1",
-        "standards-objectives-and-lesson-design:2"
+        "concept-4-a-2:1"
       ]
     },
     {
@@ -9571,6 +11804,7 @@ window.PraxisCurriculum = {
         "shape",
         "tn",
         "pecat",
+        "shape2024",
         "fms",
         "hhs",
         "pyfp",
@@ -9578,6 +11812,8 @@ window.PraxisCurriculum = {
       ],
       "related": [
         "standards-objectives-and-lesson-design",
+        "cognitive-learning-in-physical-education",
+        "shape-america-national-and-state-pe-standards",
         "elementary-lesson-case-controlled-landing",
         "high-school-lesson-case-personal-fitness-planning"
       ],
@@ -9661,6 +11897,10 @@ window.PraxisCurriculum = {
         "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
         "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
       ],
+      "supplements": [
+        "cognitive-learning-in-physical-education",
+        "shape-america-national-and-state-pe-standards"
+      ],
       "appliedCase": {
         "title": "Write an objective you can observe for each student",
         "video": "standards",
@@ -9690,15 +11930,15 @@ window.PraxisCurriculum = {
         "concept-3-a-6:4",
         "concept-3-a-6:5",
         "standards-objectives-and-lesson-design:1",
+        "cognitive-learning-in-physical-education:1",
+        "shape-america-national-and-state-pe-standards:1",
         "elementary-lesson-case-controlled-landing:1",
         "high-school-lesson-case-personal-fitness-planning:1",
         "concept-3-a-5:1",
         "concept-3-a-7:1",
         "concept-3-a-9:1",
         "concept-4-a-2:1",
-        "standards-objectives-and-lesson-design:2",
-        "elementary-lesson-case-controlled-landing:2",
-        "high-school-lesson-case-personal-fitness-planning:2"
+        "standards-objectives-and-lesson-design:2"
       ]
     },
     {
@@ -9719,6 +11959,7 @@ window.PraxisCurriculum = {
         "shape",
         "tn",
         "pecat",
+        "shape2024",
         "fms",
         "open",
         "ifab",
@@ -9728,6 +11969,7 @@ window.PraxisCurriculum = {
       ],
       "related": [
         "standards-objectives-and-lesson-design",
+        "shape-america-national-and-state-pe-standards",
         "elementary-lesson-case-controlled-landing",
         "middle-school-lesson-case-invasion-game-tactics",
         "high-school-lesson-case-personal-fitness-planning",
@@ -9822,6 +12064,7 @@ window.PraxisCurriculum = {
         "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
       ],
       "supplements": [
+        "shape-america-national-and-state-pe-standards",
         "pe-curriculum-models-and-grade-band-priorities"
       ],
       "workedReferences": [
@@ -9909,6 +12152,7 @@ window.PraxisCurriculum = {
         "concept-3-a-7:4",
         "concept-3-a-7:5",
         "standards-objectives-and-lesson-design:1",
+        "shape-america-national-and-state-pe-standards:1",
         "elementary-lesson-case-controlled-landing:1",
         "middle-school-lesson-case-invasion-game-tactics:1",
         "high-school-lesson-case-personal-fitness-planning:1",
@@ -9916,8 +12160,7 @@ window.PraxisCurriculum = {
         "concept-1-a-6:1",
         "concept-3-a-5:1",
         "concept-3-a-9:1",
-        "concept-3-a-6:1",
-        "concept-4-a-2:1"
+        "concept-3-a-6:1"
       ]
     },
     {
@@ -9939,11 +12182,18 @@ window.PraxisCurriculum = {
       "sources": [
         "open",
         "shapeGrid",
+        "shape",
+        "ifab",
+        "idea",
+        "cast",
+        "at",
         "cdcSafety",
         "spectrum"
       ],
       "related": [
         "teaching-strategies-cues-and-task-progressions",
+        "tactical-understanding-in-physical-education",
+        "adapted-pe-instruction-safety-and-inclusion",
         "safety-injury-prevention-and-emergency-planning",
         "active-supervision-and-equitable-practice-time",
         "teaching-games-for-understanding-and-small-sided-games"
@@ -10067,6 +12317,8 @@ window.PraxisCurriculum = {
         "A skill progression adds complexity intentionally. Change one meaningful variable, such as distance, speed, implement size, number of decisions, or defensive pressure. Closed practice offers stable conditions for learning an initial pattern. Open practice prepares learners to adapt as cues change."
       ],
       "supplements": [
+        "tactical-understanding-in-physical-education",
+        "adapted-pe-instruction-safety-and-inclusion",
         "teaching-games-for-understanding-and-small-sided-games"
       ],
       "workedReferences": [
@@ -10128,13 +12380,13 @@ window.PraxisCurriculum = {
         "concept-3-a-8:6",
         "concept-3-a-8:7",
         "teaching-strategies-cues-and-task-progressions:1",
+        "tactical-understanding-in-physical-education:1",
+        "adapted-pe-instruction-safety-and-inclusion:1",
         "safety-injury-prevention-and-emergency-planning:1",
         "active-supervision-and-equitable-practice-time:1",
         "teaching-games-for-understanding-and-small-sided-games:1",
         "concept-1-a-3:1",
-        "concept-1-b-1:1",
-        "concept-1-b-3:1",
-        "concept-3-a-2:1"
+        "concept-1-b-1:1"
       ]
     },
     {
@@ -10154,6 +12406,7 @@ window.PraxisCurriculum = {
         "shape",
         "tn",
         "pecat",
+        "shape2024",
         "open",
         "shapeGrid",
         "edtech",
@@ -10161,6 +12414,7 @@ window.PraxisCurriculum = {
       ],
       "related": [
         "standards-objectives-and-lesson-design",
+        "shape-america-national-and-state-pe-standards",
         "teaching-strategies-cues-and-task-progressions",
         "reflection-and-professional-growth",
         "technology-for-feedback-access-and-records"
@@ -10248,6 +12502,9 @@ window.PraxisCurriculum = {
         "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
         "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
       ],
+      "supplements": [
+        "shape-america-national-and-state-pe-standards"
+      ],
       "appliedCase": {
         "title": "Evaluate a commercial drill before adopting it",
         "video": "standards",
@@ -10277,6 +12534,7 @@ window.PraxisCurriculum = {
         "concept-3-a-9:4",
         "concept-3-a-9:5",
         "standards-objectives-and-lesson-design:1",
+        "shape-america-national-and-state-pe-standards:1",
         "teaching-strategies-cues-and-task-progressions:1",
         "reflection-and-professional-growth:1",
         "technology-for-feedback-access-and-records:1",
@@ -10284,8 +12542,7 @@ window.PraxisCurriculum = {
         "concept-3-a-5:1",
         "concept-3-a-7:1",
         "concept-3-a-6:1",
-        "concept-4-a-2:1",
-        "standards-objectives-and-lesson-design:2"
+        "concept-4-a-2:1"
       ]
     },
     {
@@ -10655,14 +12912,20 @@ window.PraxisCurriculum = {
       "sources": [
         "open",
         "pecat",
+        "shape",
+        "motor",
+        "pecatSkills",
+        "cast",
         "pyfp",
         "fitness",
         "tn",
-        "shape",
         "fms"
       ],
       "related": [
         "assessment-design-and-instructional-decisions",
+        "the-three-learning-domains-in-physical-education",
+        "psychomotor-learning-in-physical-education",
+        "assessment-in-physical-education",
         "fitness-assessment-and-responsible-interpretation",
         "elementary-lesson-case-controlled-landing"
       ],
@@ -10748,6 +13011,11 @@ window.PraxisCurriculum = {
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
       ],
+      "supplements": [
+        "the-three-learning-domains-in-physical-education",
+        "psychomotor-learning-in-physical-education",
+        "assessment-in-physical-education"
+      ],
       "workedReferences": [
         {
           "title": "One skill, three assessment tools",
@@ -10805,15 +13073,15 @@ window.PraxisCurriculum = {
         "concept-3-b-1:4",
         "concept-3-b-1:5",
         "assessment-design-and-instructional-decisions:1",
+        "the-three-learning-domains-in-physical-education:1",
+        "psychomotor-learning-in-physical-education:1",
+        "assessment-in-physical-education:1",
         "fitness-assessment-and-responsible-interpretation:1",
         "elementary-lesson-case-controlled-landing:1",
         "concept-1-b-2:1",
         "concept-3-b-2:1",
         "concept-3-b-4:1",
-        "concept-3-b-5:1",
-        "concept-3-b-6:1",
-        "concept-3-b-7:1",
-        "assessment-design-and-instructional-decisions:2"
+        "concept-3-b-5:1"
       ]
     },
     {
@@ -10831,10 +13099,18 @@ window.PraxisCurriculum = {
       "sources": [
         "shape",
         "open",
-        "pecat"
+        "pecat",
+        "ifab",
+        "iris",
+        "cast"
       ],
       "related": [
         "three-domains-choose-evidence-that-matches-learning",
+        "tactical-understanding-in-physical-education",
+        "the-three-learning-domains-in-physical-education",
+        "cognitive-learning-in-physical-education",
+        "affective-learning-in-physical-education",
+        "assessment-in-physical-education",
         "assessment-design-and-instructional-decisions"
       ],
       "prompts": [
@@ -10916,6 +13192,13 @@ window.PraxisCurriculum = {
         "A domain is identified by the learning claim. If the claim is “performs a forearm pass,” observe the movement. If it is “explains when a forearm pass is useful,” gather an explanation or tactical decision. If it is “demonstrates respectful peer feedback,” observe behaviors that represent respectful feedback with criteria students understand.",
         "One lesson can produce all three forms of evidence. During the same volleyball sequence, use five predictable passes for the skill, a diagram showing alternatives for the tactical explanation, and a checklist for whether partners offer specific and respectful feedback. Separate the scores so a strong motor performance cannot conceal a gap in reasoning or feedback behavior."
       ],
+      "supplements": [
+        "tactical-understanding-in-physical-education",
+        "the-three-learning-domains-in-physical-education",
+        "cognitive-learning-in-physical-education",
+        "affective-learning-in-physical-education",
+        "assessment-in-physical-education"
+      ],
       "workedReferences": [
         {
           "title": "Assess respectful partner feedback",
@@ -10973,15 +13256,15 @@ window.PraxisCurriculum = {
         "concept-3-b-2:4",
         "concept-3-b-2:5",
         "three-domains-choose-evidence-that-matches-learning:1",
+        "tactical-understanding-in-physical-education:1",
+        "the-three-learning-domains-in-physical-education:1",
+        "cognitive-learning-in-physical-education:1",
+        "affective-learning-in-physical-education:1",
+        "assessment-in-physical-education:1",
         "assessment-design-and-instructional-decisions:1",
         "concept-1-b-2:1",
         "concept-3-b-1:1",
-        "concept-3-b-4:1",
-        "concept-3-b-5:1",
-        "concept-3-b-6:1",
-        "concept-3-b-7:1",
-        "three-domains-choose-evidence-that-matches-learning:2",
-        "assessment-design-and-instructional-decisions:2"
+        "concept-3-b-4:1"
       ]
     },
     {
@@ -11187,10 +13470,16 @@ window.PraxisCurriculum = {
       "sources": [
         "open",
         "pecat",
-        "cast"
+        "cast",
+        "ets",
+        "shape",
+        "cspap",
+        "hhs"
       ],
       "related": [
         "assessment-design-and-instructional-decisions",
+        "assessment-in-physical-education",
+        "physical-education-acronyms-and-terms",
         "rubrics-rater-calibration-and-bias"
       ],
       "prompts": [
@@ -11301,6 +13590,10 @@ window.PraxisCurriculum = {
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
       ],
+      "supplements": [
+        "assessment-in-physical-education",
+        "physical-education-acronyms-and-terms"
+      ],
       "workedReferences": [
         {
           "title": "The same landing observation can serve two purposes",
@@ -11389,15 +13682,15 @@ window.PraxisCurriculum = {
         "concept-3-b-4:4",
         "concept-3-b-4:5",
         "assessment-design-and-instructional-decisions:1",
+        "assessment-in-physical-education:1",
+        "physical-education-acronyms-and-terms:1",
         "rubrics-rater-calibration-and-bias:1",
         "concept-1-b-2:1",
         "concept-3-b-1:1",
         "concept-3-b-2:1",
         "concept-3-b-5:1",
         "concept-3-b-6:1",
-        "concept-3-b-7:1",
-        "assessment-design-and-instructional-decisions:2",
-        "rubrics-rater-calibration-and-bias:2"
+        "concept-3-b-7:1"
       ]
     },
     {
@@ -11419,6 +13712,7 @@ window.PraxisCurriculum = {
       ],
       "related": [
         "assessment-design-and-instructional-decisions",
+        "assessment-in-physical-education",
         "rubrics-rater-calibration-and-bias"
       ],
       "prompts": [
@@ -11501,6 +13795,9 @@ window.PraxisCurriculum = {
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
       ],
+      "supplements": [
+        "assessment-in-physical-education"
+      ],
       "appliedCase": {
         "title": "Diagnose a measurement problem before using the score",
         "video": "rubric",
@@ -11530,6 +13827,7 @@ window.PraxisCurriculum = {
         "concept-3-b-5:4",
         "concept-3-b-5:5",
         "assessment-design-and-instructional-decisions:1",
+        "assessment-in-physical-education:1",
         "rubrics-rater-calibration-and-bias:1",
         "concept-1-b-2:1",
         "concept-3-b-1:1",
@@ -11537,8 +13835,7 @@ window.PraxisCurriculum = {
         "concept-3-b-4:1",
         "concept-3-b-6:1",
         "concept-3-b-7:1",
-        "assessment-design-and-instructional-decisions:2",
-        "rubrics-rater-calibration-and-bias:2"
+        "assessment-design-and-instructional-decisions:2"
       ]
     },
     {
@@ -11556,6 +13853,12 @@ window.PraxisCurriculum = {
       "sources": [
         "open",
         "pecat",
+        "cast",
+        "idea",
+        "ideaIep",
+        "ideaTeam",
+        "ideaEval",
+        "at",
         "hhs",
         "pyfp",
         "fitness",
@@ -11563,6 +13866,8 @@ window.PraxisCurriculum = {
       ],
       "related": [
         "assessment-design-and-instructional-decisions",
+        "assessment-in-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
         "high-school-lesson-case-personal-fitness-planning",
         "reflection-and-professional-growth"
       ],
@@ -11654,6 +13959,10 @@ window.PraxisCurriculum = {
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
       ],
+      "supplements": [
+        "assessment-in-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring"
+      ],
       "appliedCase": {
         "title": "Turn assessment results into tomorrow’s tasks",
         "video": "formative",
@@ -11683,15 +13992,15 @@ window.PraxisCurriculum = {
         "concept-3-b-6:4",
         "concept-3-b-6:5",
         "assessment-design-and-instructional-decisions:1",
+        "assessment-in-physical-education:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:1",
         "high-school-lesson-case-personal-fitness-planning:1",
         "reflection-and-professional-growth:1",
         "concept-1-a-4:1",
         "concept-3-a-4:1",
         "concept-3-b-3:1",
         "concept-1-b-2:1",
-        "concept-3-b-1:1",
-        "concept-3-b-2:1",
-        "concept-3-b-4:1"
+        "concept-3-b-1:1"
       ]
     },
     {
@@ -11714,6 +14023,7 @@ window.PraxisCurriculum = {
       ],
       "related": [
         "assessment-design-and-instructional-decisions",
+        "assessment-in-physical-education",
         "rubrics-rater-calibration-and-bias",
         "video-feedback-and-reflective-improvement"
       ],
@@ -11809,6 +14119,9 @@ window.PraxisCurriculum = {
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
       ],
+      "supplements": [
+        "assessment-in-physical-education"
+      ],
       "appliedCase": {
         "title": "Teach observers to collect evidence and give one cue",
         "video": "reciprocal",
@@ -11838,6 +14151,7 @@ window.PraxisCurriculum = {
         "concept-3-b-7:4",
         "concept-3-b-7:5",
         "assessment-design-and-instructional-decisions:1",
+        "assessment-in-physical-education:1",
         "rubrics-rater-calibration-and-bias:1",
         "video-feedback-and-reflective-improvement:1",
         "concept-1-b-2:1",
@@ -11845,8 +14159,7 @@ window.PraxisCurriculum = {
         "concept-3-b-2:1",
         "concept-3-b-4:1",
         "concept-3-b-5:1",
-        "concept-3-b-6:1",
-        "assessment-design-and-instructional-decisions:2"
+        "concept-3-b-6:1"
       ]
     },
     {
@@ -11867,10 +14180,23 @@ window.PraxisCurriculum = {
         "sec504",
         "unified",
         "cast",
+        "ideaDef",
+        "ideaLre",
+        "ideaIep",
+        "ideaTeam",
+        "ideaEval",
+        "at",
+        "ideaCategories",
+        "shapeGrid",
         "at"
       ],
       "related": [
         "inclusive-assessment-idea-and-section-504",
+        "adapted-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion",
+        "special-education-abbreviations",
         "partner-with-families-and-school-specialists"
       ],
       "prompts": [
@@ -11958,6 +14284,13 @@ window.PraxisCurriculum = {
         "Identify what the assessment should measure before deciding on access supports. An accommodation can change how the student accesses or responds to the task while preserving the target. A modification can change the target or expected performance. Explain and document what the resulting evidence represents.",
         "IDEA regulations address access to PE and specially designed PE when prescribed. Section 504 addresses disability discrimination and provision of appropriate supports for eligible students. Teachers contribute observations, implement applicable plans, and collaborate through the school’s evaluation and team procedures."
       ],
+      "supplements": [
+        "adapted-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion",
+        "special-education-abbreviations"
+      ],
       "appliedCase": {
         "title": "Preserve the assessment target when adding access",
         "video": "unified",
@@ -11987,15 +14320,15 @@ window.PraxisCurriculum = {
         "concept-3-b-8:4",
         "concept-3-b-8:5",
         "inclusive-assessment-idea-and-section-504:1",
+        "adapted-physical-education:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:1",
+        "disability-categories-and-pe-supports:1",
+        "adapted-pe-instruction-safety-and-inclusion:1",
+        "special-education-abbreviations:1",
         "partner-with-families-and-school-specialists:1",
         "concept-1-b-5:1",
         "concept-1-b-6:1",
-        "concept-2-b-4:1",
-        "concept-3-b-9:1",
-        "concept-4-a-3:1",
-        "concept-4-c-1:1",
-        "concept-4-c-2:1",
-        "inclusive-assessment-idea-and-section-504:2"
+        "concept-2-b-4:1"
       ]
     },
     {
@@ -12014,10 +14347,21 @@ window.PraxisCurriculum = {
         "idea",
         "sec504",
         "unified",
-        "cast"
+        "cast",
+        "ideaDef",
+        "ideaLre",
+        "ideaIep",
+        "ideaTeam",
+        "ideaEval",
+        "at",
+        "ideaCategories"
       ],
       "related": [
         "inclusive-assessment-idea-and-section-504",
+        "adapted-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "disability-categories-and-pe-supports",
+        "special-education-abbreviations",
         "partner-with-families-and-school-specialists"
       ],
       "prompts": [
@@ -12101,6 +14445,12 @@ window.PraxisCurriculum = {
         "Identify what the assessment should measure before deciding on access supports. An accommodation can change how the student accesses or responds to the task while preserving the target. A modification can change the target or expected performance. Explain and document what the resulting evidence represents.",
         "IDEA regulations address access to PE and specially designed PE when prescribed. Section 504 addresses disability discrimination and provision of appropriate supports for eligible students. Teachers contribute observations, implement applicable plans, and collaborate through the school’s evaluation and team procedures."
       ],
+      "supplements": [
+        "adapted-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "disability-categories-and-pe-supports",
+        "special-education-abbreviations"
+      ],
       "appliedCase": {
         "title": "Bring usable PE evidence to the appropriate team",
         "video": "family",
@@ -12130,15 +14480,15 @@ window.PraxisCurriculum = {
         "concept-3-b-9:4",
         "concept-3-b-9:5",
         "inclusive-assessment-idea-and-section-504:1",
+        "adapted-physical-education:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:1",
+        "disability-categories-and-pe-supports:1",
+        "special-education-abbreviations:1",
         "partner-with-families-and-school-specialists:1",
         "concept-1-b-5:1",
         "concept-1-b-6:1",
         "concept-2-b-4:1",
-        "concept-3-b-8:1",
-        "concept-4-a-3:1",
-        "inclusive-assessment-idea-and-section-504:2",
-        "partner-with-families-and-school-specialists:2",
-        "concept-1-b-5:2"
+        "concept-3-b-8:1"
       ]
     },
     {
@@ -12157,10 +14507,15 @@ window.PraxisCurriculum = {
         "cspap",
         "recess",
         "unified",
+        "cdcPA",
+        "hhs",
+        "tnPA",
+        "tn",
         "pecat"
       ],
       "related": [
         "collaboration-across-classrooms-and-communities",
+        "physical-education-and-physical-activity",
         "evaluate-a-schoolwide-activity-initiative"
       ],
       "prompts": [
@@ -12242,6 +14597,9 @@ window.PraxisCurriculum = {
         "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
         "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
       ],
+      "supplements": [
+        "physical-education-and-physical-activity"
+      ],
       "appliedCase": {
         "title": "Solve a schoolwide activity problem with other departments",
         "video": "cspap",
@@ -12271,15 +14629,15 @@ window.PraxisCurriculum = {
         "concept-4-a-1:4",
         "concept-4-a-1:5",
         "collaboration-across-classrooms-and-communities:1",
+        "physical-education-and-physical-activity:1",
         "evaluate-a-schoolwide-activity-initiative:1",
         "concept-4-a-2:1",
         "concept-4-a-3:1",
         "concept-4-a-4:1",
         "concept-4-b-1:1",
         "collaboration-across-classrooms-and-communities:2",
-        "evaluate-a-schoolwide-activity-initiative:2",
-        "concept-4-a-2:2",
-        "concept-4-a-3:2"
+        "physical-education-and-physical-activity:2",
+        "evaluate-a-schoolwide-activity-initiative:2"
       ]
     },
     {
@@ -12449,11 +14807,23 @@ window.PraxisCurriculum = {
         "unified",
         "idea",
         "sec504",
+        "ideaIep",
+        "ideaTeam",
+        "ideaEval",
+        "at",
+        "specialOlympics",
+        "ipc",
         "cspap",
+        "shape",
+        "shapePD",
+        "pecat",
         "recess"
       ],
       "related": [
         "partner-with-families-and-school-specialists",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "adapted-recreation-and-community-participation",
+        "professional-development-for-pe-teachers",
         "collaboration-across-classrooms-and-communities"
       ],
       "prompts": [
@@ -12543,6 +14913,11 @@ window.PraxisCurriculum = {
         "Start with observable evidence, a student strength, and a specific question. Ask the student and family about what helps the student participate and invite input through accessible channels. Share individual results privately and use understandable language about the learning goal.",
         "Bring a focused question to the relevant school team. For PE access, describe the activity, environment, supports already tried, and what changed when those supports were used. Coordinate with general and adapted PE staff and other relevant specialists through established procedures. Implement the applicable plan and gather evidence of participation and learning."
       ],
+      "supplements": [
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "adapted-recreation-and-community-participation",
+        "professional-development-for-pe-teachers"
+      ],
       "appliedCase": {
         "title": "Build a family and community partnership around access",
         "video": "family",
@@ -12572,15 +14947,15 @@ window.PraxisCurriculum = {
         "concept-4-a-3:4",
         "concept-4-a-3:5",
         "partner-with-families-and-school-specialists:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:1",
+        "adapted-recreation-and-community-participation:1",
+        "professional-development-for-pe-teachers:1",
         "collaboration-across-classrooms-and-communities:1",
         "concept-1-b-5:1",
         "concept-1-b-6:1",
         "concept-2-b-4:1",
         "concept-3-b-8:1",
-        "concept-3-b-9:1",
-        "concept-4-a-1:1",
-        "concept-4-a-2:1",
-        "concept-4-a-4:1"
+        "concept-3-b-9:1"
       ]
     },
     {
@@ -12599,10 +14974,21 @@ window.PraxisCurriculum = {
         "cspap",
         "recess",
         "unified",
+        "specialOlympics",
+        "ipc",
+        "cdcPA",
+        "hhs",
+        "tnPA",
+        "tn",
+        "ets",
+        "shape",
         "pecat"
       ],
       "related": [
         "collaboration-across-classrooms-and-communities",
+        "adapted-recreation-and-community-participation",
+        "physical-education-and-physical-activity",
+        "physical-education-acronyms-and-terms",
         "evaluate-a-schoolwide-activity-initiative"
       ],
       "prompts": [
@@ -12692,6 +15078,11 @@ window.PraxisCurriculum = {
         "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
         "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
       ],
+      "supplements": [
+        "adapted-recreation-and-community-participation",
+        "physical-education-and-physical-activity",
+        "physical-education-acronyms-and-terms"
+      ],
       "appliedCase": {
         "title": "Extend physical activity beyond the PE period",
         "video": "afterschool",
@@ -12721,15 +15112,15 @@ window.PraxisCurriculum = {
         "concept-4-a-4:4",
         "concept-4-a-4:5",
         "collaboration-across-classrooms-and-communities:1",
+        "adapted-recreation-and-community-participation:1",
+        "physical-education-and-physical-activity:1",
+        "physical-education-acronyms-and-terms:1",
         "evaluate-a-schoolwide-activity-initiative:1",
         "concept-2-a-2:1",
         "concept-2-a-4:1",
         "concept-2-a-5:1",
         "concept-2-a-6:1",
-        "concept-4-a-1:1",
-        "concept-4-a-2:1",
-        "concept-4-a-3:1",
-        "concept-4-b-1:1"
+        "concept-4-a-1:1"
       ]
     },
     {
@@ -12747,12 +15138,15 @@ window.PraxisCurriculum = {
       "sources": [
         "pecat",
         "shapeGrid",
+        "shape",
+        "shapePD",
         "edtech",
         "cast",
         "open"
       ],
       "related": [
         "reflection-and-professional-growth",
+        "professional-development-for-pe-teachers",
         "video-feedback-and-reflective-improvement"
       ],
       "prompts": [
@@ -12842,6 +15236,9 @@ window.PraxisCurriculum = {
         "A reflective cycle connects planning, teaching, assessment, and revision. Begin with a question about learning or participation. Gather evidence, look for patterns, test a feasible change, and check the result. Reflection is strongest when changes are tied to evidence.",
         "Useful evidence includes brief observation counts, skill samples, student explanations, video of instruction when allowed, and colleague observations. Avoid drawing broad conclusions from one incident. Use comparable evidence before and after a change."
       ],
+      "supplements": [
+        "professional-development-for-pe-teachers"
+      ],
       "appliedCase": {
         "title": "Reflect on what changed in student performance",
         "video": "teacherreflection",
@@ -12871,6 +15268,7 @@ window.PraxisCurriculum = {
         "concept-4-b-1:4",
         "concept-4-b-1:5",
         "reflection-and-professional-growth:1",
+        "professional-development-for-pe-teachers:1",
         "video-feedback-and-reflective-improvement:1",
         "concept-4-a-1:1",
         "concept-4-a-2:1",
@@ -12878,8 +15276,7 @@ window.PraxisCurriculum = {
         "concept-4-a-4:1",
         "concept-4-b-2:1",
         "concept-3-b-6:1",
-        "concept-4-c-1:1",
-        "concept-4-c-2:1"
+        "concept-4-c-1:1"
       ]
     },
     {
@@ -12898,12 +15295,18 @@ window.PraxisCurriculum = {
       "sources": [
         "pecat",
         "shapeGrid",
+        "shape",
+        "shapePD",
+        "ets",
         "cspap",
+        "hhs",
         "recess",
         "unified"
       ],
       "related": [
         "reflection-and-professional-growth",
+        "professional-development-for-pe-teachers",
+        "physical-education-acronyms-and-terms",
         "collaboration-across-classrooms-and-communities"
       ],
       "prompts": [
@@ -12994,6 +15397,10 @@ window.PraxisCurriculum = {
         "A reflective cycle connects planning, teaching, assessment, and revision. Begin with a question about learning or participation. Gather evidence, look for patterns, test a feasible change, and check the result. Reflection is strongest when changes are tied to evidence.",
         "Useful evidence includes brief observation counts, skill samples, student explanations, video of instruction when allowed, and colleague observations. Avoid drawing broad conclusions from one incident. Use comparable evidence before and after a change."
       ],
+      "supplements": [
+        "professional-development-for-pe-teachers",
+        "physical-education-acronyms-and-terms"
+      ],
       "appliedCase": {
         "title": "Make professional learning change a PE lesson",
         "video": "plc",
@@ -13023,15 +15430,15 @@ window.PraxisCurriculum = {
         "concept-4-b-2:4",
         "concept-4-b-2:5",
         "reflection-and-professional-growth:1",
+        "professional-development-for-pe-teachers:1",
+        "physical-education-acronyms-and-terms:1",
         "collaboration-across-classrooms-and-communities:1",
         "concept-4-b-1:1",
         "concept-3-b-6:1",
         "concept-4-c-1:1",
         "concept-4-c-2:1",
         "reflection-and-professional-growth:2",
-        "collaboration-across-classrooms-and-communities:2",
-        "concept-4-b-1:2",
-        "concept-3-b-6:2"
+        "professional-development-for-pe-teachers:2"
       ]
     },
     {
@@ -13049,11 +15456,15 @@ window.PraxisCurriculum = {
       "sources": [
         "edtech",
         "cast",
+        "motor",
+        "shapeGrid",
+        "feedback",
         "open",
         "at"
       ],
       "related": [
         "technology-for-feedback-access-and-records",
+        "feedback-in-physical-education",
         "video-feedback-and-reflective-improvement"
       ],
       "prompts": [
@@ -13147,6 +15558,9 @@ window.PraxisCurriculum = {
         "Choose technology around an instructional purpose. A short replay can help students compare one movement cue with their own performance. A digital checklist can collect observations and reveal which criterion needs reteaching. Use technology when it improves access, evidence, or feedback within the lesson.",
         "Plan device positioning, safety, accessibility, and an equivalent option when students cannot use a device. A student who cannot view a video may use a peer cue card or teacher observation to gather comparable evidence."
       ],
+      "supplements": [
+        "feedback-in-physical-education"
+      ],
       "appliedCase": {
         "title": "Choose technology for the evidence the lesson needs",
         "video": "forearm",
@@ -13176,6 +15590,7 @@ window.PraxisCurriculum = {
         "concept-4-c-1:4",
         "concept-4-c-1:5",
         "technology-for-feedback-access-and-records:1",
+        "feedback-in-physical-education:1",
         "video-feedback-and-reflective-improvement:1",
         "concept-2-b-1:1",
         "concept-2-b-2:1",
@@ -13183,8 +15598,7 @@ window.PraxisCurriculum = {
         "concept-3-a-3:1",
         "concept-3-a-10:1",
         "concept-4-b-1:1",
-        "concept-4-b-2:1",
-        "concept-3-b-6:1"
+        "concept-4-b-2:1"
       ]
     },
     {
@@ -13544,6 +15958,114 @@ window.PraxisCurriculum = {
     "at": [
       "U.S. Department of Education guidance on assistive technology under IDEA",
       "https://sites.ed.gov/idea/idea-files/at-guidance/"
+    ],
+    "fiba": [
+      "FIBA official basketball rules",
+      "https://www.fiba.basketball/en/landing/official-basketball-rules"
+    ],
+    "nfhs": [
+      "NFHS sports resources",
+      "https://www.nfhs.org/sports-resource-content/"
+    ],
+    "nfl": [
+      "NFL football rulebook",
+      "https://operations.nfl.com/the-rules/nfl-rulebook/"
+    ],
+    "ultimate": [
+      "USA Ultimate rules",
+      "https://usaultimate.org/rules/"
+    ],
+    "ihf": [
+      "International Handball Federation regulations",
+      "https://www.ihf.info/regulations-documents"
+    ],
+    "wl": [
+      "World Lacrosse playing rules",
+      "https://worldlacrosse.sport/the-game/playing-rules/"
+    ],
+    "itf": [
+      "World Tennis rules and regulations",
+      "https://www.world.tennis/en/about-us/governance/rules-and-regulations/"
+    ],
+    "bwf": [
+      "Badminton World Federation statutes and laws",
+      "https://corporate.bwfbadminton.com/statutes/"
+    ],
+    "pickle": [
+      "USA Pickleball official rules",
+      "https://usapickleball.org/rules/"
+    ],
+    "ushandball": [
+      "United States Handball Association",
+      "https://www.ushandball.org/"
+    ],
+    "mcc": [
+      "MCC Laws of Cricket",
+      "https://www.lords.org/mcc/the-laws-of-cricket"
+    ],
+    "usga": [
+      "USGA Rules of Golf",
+      "https://www.usga.org/rules-hub.html"
+    ],
+    "usbc": [
+      "USBC bowling rules",
+      "https://bowl.com/rules"
+    ],
+    "iof": [
+      "International Orienteering Federation rules",
+      "https://orienteering.sport/orienteering/competition-rules/"
+    ],
+    "feedback": [
+      "Feedback in skill acquisition",
+      "https://www.bbc.co.uk/bitesize/guides/zcshycw/revision/1"
+    ],
+    "ideaDef": [
+      "IDEA definition of special education and physical education",
+      "https://sites.ed.gov/idea/regs/b/a/300.39"
+    ],
+    "ideaLre": [
+      "IDEA least restrictive environment requirements",
+      "https://sites.ed.gov/idea/regs/b/b/300.114"
+    ],
+    "ideaIep": [
+      "IDEA IEP components",
+      "https://sites.ed.gov/idea/regs/b/d/300.320"
+    ],
+    "ideaTeam": [
+      "IDEA IEP team membership",
+      "https://sites.ed.gov/idea/regs/b/d/300.321"
+    ],
+    "ideaEval": [
+      "IDEA evaluation procedures",
+      "https://sites.ed.gov/idea/regs/b/d/300.304"
+    ],
+    "ideaCategories": [
+      "IDEA disability definitions",
+      "https://sites.ed.gov/idea/regs/b/a/300.8"
+    ],
+    "specialOlympics": [
+      "Special Olympics Unified Sports",
+      "https://www.specialolympics.org/what-we-do/sports/unified-sports"
+    ],
+    "ipc": [
+      "International Paralympic Committee classification",
+      "https://www.paralympic.org/classification"
+    ],
+    "shape2024": [
+      "SHAPE America 2024 National PE Standards and indicators",
+      "https://shapeamerica.org/standards/pe/new-pe-standards/"
+    ],
+    "shapePD": [
+      "SHAPE America professional development",
+      "https://shapeamerica.org/prodev/"
+    ],
+    "cdcPA": [
+      "CDC physical activity recommendations by age",
+      "https://www.cdc.gov/physical-activity-basics/guidelines/"
+    ],
+    "tnPA": [
+      "Tennessee Department of Education physical activity guidance",
+      "https://www.tn.gov/content/dam/tn/education/legal/Physical_Activity_Guidance.pdf"
     ]
   },
   "videos": {
