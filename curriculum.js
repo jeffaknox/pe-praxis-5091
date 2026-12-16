@@ -2910,32 +2910,34 @@ window.PraxisCurriculum = {
       "supplements": [
         "educational-gymnastics-and-rhythmic-movement"
       ],
-      "workedReference": {
-        "title": "Hop, leap, and jump",
-        "headers": [
-          "Action",
-          "Takeoff and landing",
-          "Teaching cue"
-        ],
-        "rows": [
-          [
-            "Hop",
-            "One foot to the same foot.",
-            "Push and land on the same foot."
+      "workedReferences": [
+        {
+          "title": "Hop, leap, and jump",
+          "headers": [
+            "Action",
+            "Takeoff and landing",
+            "Teaching cue"
           ],
-          [
-            "Leap",
-            "One foot to the other foot.",
-            "Reach across space and land on the opposite foot."
+          "rows": [
+            [
+              "Hop",
+              "One foot to the same foot.",
+              "Push and land on the same foot."
+            ],
+            [
+              "Leap",
+              "One foot to the other foot.",
+              "Reach across space and land on the opposite foot."
+            ],
+            [
+              "Two-foot jump",
+              "For a beginner two-foot jump, take off from and land on both feet.",
+              "Push off together, land softly, and hold."
+            ]
           ],
-          [
-            "Two-foot jump",
-            "For a beginner two-foot jump, take off from and land on both feet.",
-            "Push off together, land softly, and hold."
-          ]
-        ],
-        "after": "A jump can also have other takeoff and landing patterns. Name the pattern you are teaching, demonstrate it, then check whether the learner uses the expected feet and lands with control."
-      },
+          "after": "A jump can also have other takeoff and landing patterns. Name the pattern you are teaching, demonstrate it, then check whether the learner uses the expected feet and lands with control."
+        }
+      ],
       "appliedCase": {
         "title": "Change pathways and effort within the same skill",
         "video": "movement",
@@ -3039,37 +3041,39 @@ window.PraxisCurriculum = {
         "Health-related fitness includes cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition. Skill-related components include agility, balance, coordination, power, reaction time, and speed. A task can involve several qualities, so identify what the design primarily measures.",
         "FITT describes frequency, intensity, time, and type. Overload means a stimulus beyond habitual demand. Progression is the gradual adjustment of that demand, specificity connects the stimulus to the target adaptation, and reversibility describes losses after training is reduced or stopped. Recovery supports adaptation."
       ],
-      "workedReference": {
-        "title": "Worked FITT progression",
-        "headers": [
-          "Variable",
-          "Starting plan",
-          "Next step"
-        ],
-        "rows": [
-          [
-            "Frequency",
-            "Three days each week.",
-            "Three days each week."
+      "workedReferences": [
+        {
+          "title": "Worked FITT progression",
+          "headers": [
+            "Variable",
+            "Starting plan",
+            "Next step"
           ],
-          [
-            "Intensity",
-            "Moderate effort that permits conversation.",
-            "Keep effort comparable."
+          "rows": [
+            [
+              "Frequency",
+              "Three days each week.",
+              "Three days each week."
+            ],
+            [
+              "Intensity",
+              "Moderate effort that permits conversation.",
+              "Keep effort comparable."
+            ],
+            [
+              "Time",
+              "15 minutes each session.",
+              "Increase to 18 minutes if the learner tolerates the current work."
+            ],
+            [
+              "Type",
+              "Brisk walking.",
+              "Keep brisk walking."
+            ]
           ],
-          [
-            "Time",
-            "15 minutes each session.",
-            "Increase to 18 minutes if the learner tolerates the current work."
-          ],
-          [
-            "Type",
-            "Brisk walking.",
-            "Keep brisk walking."
-          ]
-        ],
-        "after": "Only time changes in this example. That is a gradual progression toward an aerobic endurance goal. Changing all four variables at once makes it harder to tell why effort or performance changed."
-      },
+          "after": "Only time changes in this example. That is a gradual progression toward an aerobic endurance goal. Changing all four variables at once makes it harder to tell why effort or performance changed."
+        }
+      ],
       "appliedCase": {
         "title": "Use FITT and energy-system reasoning in a walking unit",
         "video": "fitt",
@@ -3168,39 +3172,41 @@ window.PraxisCurriculum = {
         "Major movements are described relative to a joint. Flexion decreases a joint angle, extension increases it, abduction moves away from the midline, and adduction moves toward it. At the ankle, dorsiflexion brings the top of the foot toward the shin and plantar flexion points the foot away. Movement descriptions depend on the joint and position being analyzed.",
         "Skeletal muscles generate tension across joints. During the upward part of a biceps curl, elbow flexors shorten under load (concentric). During controlled lowering, they lengthen under load (eccentric). Holding the load still is isometric. The nervous system recruits motor units to produce force and uses sensory information to adjust the movement."
       ],
-      "workedReference": {
-        "title": "Planes, joint actions, and an exercise example",
-        "headers": [
-          "Plane",
-          "Common actions",
-          "Movement example"
-        ],
-        "rows": [
-          [
-            "Sagittal",
-            "Flexion and extension.",
-            "The hips and knees flex during a squat descent. Extensor muscles lengthen under tension to control that descent and shorten to return to standing."
+      "workedReferences": [
+        {
+          "title": "Planes, joint actions, and an exercise example",
+          "headers": [
+            "Plane",
+            "Common actions",
+            "Movement example"
           ],
-          [
-            "Frontal",
-            "Abduction and adduction.",
-            "Moving a leg away from and back toward the midline while standing."
+          "rows": [
+            [
+              "Sagittal",
+              "Flexion and extension.",
+              "The hips and knees flex during a squat descent. Extensor muscles lengthen under tension to control that descent and shorten to return to standing."
+            ],
+            [
+              "Frontal",
+              "Abduction and adduction.",
+              "Moving a leg away from and back toward the midline while standing."
+            ],
+            [
+              "Transverse",
+              "Rotation.",
+              "The trunk rotates during a throw."
+            ]
           ],
-          [
-            "Transverse",
-            "Rotation.",
-            "The trunk rotates during a throw."
+          "after": "A joint action describes movement; a contraction describes what the muscle is doing under tension. Holding a squat position is an isometric example. Blood flow during activity follows this loop: body → right heart → lungs → left heart → body. The lungs exchange gases and the heart pumps blood to deliver oxygen.",
+          "flow": [
+            "Body",
+            "Right heart",
+            "Lungs",
+            "Left heart",
+            "Body"
           ]
-        ],
-        "after": "A joint action describes movement; a contraction describes what the muscle is doing under tension. Holding a squat position is an isometric example. Blood flow during activity follows this loop: body → right heart → lungs → left heart → body. The lungs exchange gases and the heart pumps blood to deliver oxygen.",
-        "flow": [
-          "Body",
-          "Right heart",
-          "Lungs",
-          "Left heart",
-          "Body"
-        ]
-      },
+        }
+      ],
       "appliedCase": {
         "title": "Trace the systems behind repeated jumps",
         "video": "heart",
@@ -3306,46 +3312,48 @@ window.PraxisCurriculum = {
         "PE has evolved toward standards-based instruction, meaningful participation, and assessment of student learning. Compare curricula centered mainly on sport participation with curricula that intentionally teach movement skill, fitness knowledge, and personal and social skills across developmental levels.",
         "Professional responsibilities include planning age-appropriate activities, checking equipment and space, communicating routines, and supervising effectively. In a test scenario, distinguish foreseeable hazards that can be addressed before class from response decisions after an incident. School procedures and applicable rules guide the details."
       ],
-      "workedReference": {
-        "title": "Three landmarks for understanding school PE",
-        "headers": [
-          "Period",
-          "Landmark",
-          "Why it matters for instruction"
-        ],
-        "rows": [
-          [
-            "1950s",
-            "The President’s Council on Youth Fitness was established in 1956.",
-            "Youth fitness became more visible nationally, helping explain the historical emphasis on testing and fitness promotion."
+      "workedReferences": [
+        {
+          "title": "Three landmarks for understanding school PE",
+          "headers": [
+            "Period",
+            "Landmark",
+            "Why it matters for instruction"
           ],
-          [
-            "1970s",
-            "Title IX became law in 1972.",
-            "Equal opportunity became an explicit legal concern in federally funded education, including PE and athletics."
+          "rows": [
+            [
+              "1950s",
+              "The President’s Council on Youth Fitness was established in 1956.",
+              "Youth fitness became more visible nationally, helping explain the historical emphasis on testing and fitness promotion."
+            ],
+            [
+              "1970s",
+              "Title IX became law in 1972.",
+              "Equal opportunity became an explicit legal concern in federally funded education, including PE and athletics."
+            ],
+            [
+              "2024",
+              "SHAPE America released updated National PE Standards.",
+              "The standards connect motor skills, movement and fitness knowledge, social skills, and personal skills and participation."
+            ]
           ],
-          [
-            "2024",
-            "SHAPE America released updated National PE Standards.",
-            "The standards connect motor skills, movement and fitness knowledge, social skills, and personal skills and participation."
+          "after": "Study how the emphasis affects decisions. A standards-aligned lesson collects evidence of a skill, decision, or other learning outcome rather than using activity participation as its only evidence.",
+          "links": [
+            [
+              "HHS history of the President’s Council",
+              "https://odphp.health.gov/presidents-council/about-pcsfn/history-council"
+            ],
+            [
+              "U.S. Department of Education Title IX overview",
+              "https://www.ed.gov/laws-and-policy/civil-rights-laws/title-ix-and-sex-discrimination"
+            ],
+            [
+              "SHAPE America National PE Standards",
+              "https://www.shapeamerica.org/standards/pe/"
+            ]
           ]
-        ],
-        "after": "Study how the emphasis affects decisions. A standards-aligned lesson collects evidence of a skill, decision, or other learning outcome rather than using activity participation as its only evidence.",
-        "links": [
-          [
-            "HHS history of the President’s Council",
-            "https://odphp.health.gov/presidents-council/about-pcsfn/history-council"
-          ],
-          [
-            "U.S. Department of Education Title IX overview",
-            "https://www.ed.gov/laws-and-policy/civil-rights-laws/title-ix-and-sex-discrimination"
-          ],
-          [
-            "SHAPE America National PE Standards",
-            "https://www.shapeamerica.org/standards/pe/"
-          ]
-        ]
-      },
+        }
+      ],
       "appliedCase": {
         "title": "Distinguish a historical influence from a current requirement",
         "video": "standards",
@@ -3765,37 +3773,39 @@ window.PraxisCurriculum = {
         "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
         "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
       ],
-      "workedReference": {
-        "title": "Choose a practice design",
-        "headers": [
-          "Contrast",
-          "What changes",
-          "PE example"
-        ],
-        "rows": [
-          [
-            "Blocked vs. random",
-            "Order of skills or variations.",
-            "Repeat the underhand serve several times before changing tasks, or alternate serves and other skills in an unpredictable order."
+      "workedReferences": [
+        {
+          "title": "Choose a practice design",
+          "headers": [
+            "Contrast",
+            "What changes",
+            "PE example"
           ],
-          [
-            "Constant vs. variable",
-            "Conditions under which a skill is performed.",
-            "Repeat the same serve from one line, or vary serving distances and target areas."
+          "rows": [
+            [
+              "Blocked vs. random",
+              "Order of skills or variations.",
+              "Repeat the underhand serve several times before changing tasks, or alternate serves and other skills in an unpredictable order."
+            ],
+            [
+              "Constant vs. variable",
+              "Conditions under which a skill is performed.",
+              "Repeat the same serve from one line, or vary serving distances and target areas."
+            ],
+            [
+              "Massed vs. distributed",
+              "How rest is spaced relative to practice.",
+              "Practice in one long bout, or use shorter bouts with recovery and reflection between them."
+            ],
+            [
+              "Whole vs. part",
+              "Whether the learner practices the complete movement or a component.",
+              "Practice the full overhand throw, or briefly isolate the step and trunk rotation before returning to the throw."
+            ]
           ],
-          [
-            "Massed vs. distributed",
-            "How rest is spaced relative to practice.",
-            "Practice in one long bout, or use shorter bouts with recovery and reflection between them."
-          ],
-          [
-            "Whole vs. part",
-            "Whether the learner practices the complete movement or a component.",
-            "Practice the full overhand throw, or briefly isolate the step and trunk rotation before returning to the throw."
-          ]
-        ],
-        "after": "These are separate design decisions. A student can practice different distances in blocks. A successful drill shows acquisition during practice. Check retention later on the learned task and transfer in a changed situation. For example, ask learners to repeat the serve next class, then serve toward a new target during modified play."
-      },
+          "after": "These are separate design decisions. A student can practice different distances in blocks. A successful drill shows acquisition during practice. Check retention later on the learned task and transfer in a changed situation. For example, ask learners to repeat the serve next class, then serve toward a new target during modified play."
+        }
+      ],
       "appliedCase": {
         "title": "From blocked practice to a flexible skill",
         "video": "motorstages",
@@ -3995,6 +4005,39 @@ window.PraxisCurriculum = {
       "context": [
         "Development reflects the interaction of the learner, task, and environment. Age is a starting point for planning, but experience, maturation, sensory access, confidence, and prior practice differ. Observe individuals before grouping or increasing challenge.",
         "Psychomotor outcomes concern what students physically perform. Cognitive outcomes concern what students understand or decide. Affective outcomes concern attitudes, values, and personal or social behavior. A single PE lesson can address several domains while each assessment targets a specific observable outcome."
+      ],
+      "workedReferences": [
+        {
+          "title": "Four observable levels of striking readiness",
+          "headers": [
+            "Level",
+            "What you see",
+            "What to teach next"
+          ],
+          "rows": [
+            [
+              "Pre-control",
+              "Contact is inconsistent and the swing varies from trial to trial.",
+              "Use a light paddle, a large foam ball on a tee, and a wide target. Cue “watch contact.”"
+            ],
+            [
+              "Control",
+              "The learner contacts the stationary ball repeatedly under predictable conditions.",
+              "Keep the equipment familiar and add a slow, predictable feed."
+            ],
+            [
+              "Utilization",
+              "The learner combines preparation and contact and adjusts to modest changes in the feed.",
+              "Vary the feed within a manageable range or ask for placement to one of two targets."
+            ],
+            [
+              "Proficiency",
+              "The learner adjusts timing and placement consistently when the feed and available space vary.",
+              "Use a modified game with a real placement choice and check whether the learner retains control."
+            ]
+          ],
+          "after": "These levels describe performance on the task you observe. A student may show control in one striking task and pre-control in another. Use several trials and compare the next task with the current one before increasing difficulty."
+        }
       ],
       "appliedCase": {
         "title": "Adjust constraints when catches break down",
@@ -5520,32 +5563,34 @@ window.PraxisCurriculum = {
         "Locomotor skills transport the body, such as hopping, galloping, skipping, and running. Stability skills include balancing, twisting, and controlled landing. Manipulative or object-control skills include throwing, catching, kicking, dribbling, and striking.",
         "Movement concepts describe how a skill is performed. Body awareness concerns body parts and shapes. Space includes direction, level, pathway, and personal versus general space. Effort includes force, speed, and flow. Relationships include movement with people, objects, or other body parts."
       ],
-      "workedReference": {
-        "title": "Discrete, serial, and continuous skills",
-        "headers": [
-          "Skill type",
-          "What distinguishes it",
-          "PE example"
-        ],
-        "rows": [
-          [
-            "Discrete",
-            "A single action with a recognizable beginning and end.",
-            "One overhand throw."
+      "workedReferences": [
+        {
+          "title": "Discrete, serial, and continuous skills",
+          "headers": [
+            "Skill type",
+            "What distinguishes it",
+            "PE example"
           ],
-          [
-            "Serial",
-            "Several discrete actions linked in sequence.",
-            "A gymnastics sequence with a balance, a travel action, and a controlled finish."
+          "rows": [
+            [
+              "Discrete",
+              "A single action with a recognizable beginning and end.",
+              "One overhand throw."
+            ],
+            [
+              "Serial",
+              "Several discrete actions linked in sequence.",
+              "A gymnastics sequence with a balance, a travel action, and a controlled finish."
+            ],
+            [
+              "Continuous",
+              "An ongoing or repeated action whose ending is chosen by the performer or the task.",
+              "Steady running, cycling, or swimming."
+            ]
           ],
-          [
-            "Continuous",
-            "An ongoing or repeated action whose ending is chosen by the performer or the task.",
-            "Steady running, cycling, or swimming."
-          ]
-        ],
-        "after": "If a serial sequence breaks down at one transition, isolate that transition briefly, then reconnect the parts. If a continuous skill depends on steady rhythm, practice enough of the whole movement to establish the rhythm."
-      },
+          "after": "If a serial sequence breaks down at one transition, isolate that transition briefly, then reconnect the parts. If a continuous skill depends on steady rhythm, practice enough of the whole movement to establish the rhythm."
+        }
+      ],
       "appliedCase": {
         "title": "Passing progression: from a predictable target to a decision",
         "video": "soccer",
@@ -5652,6 +5697,44 @@ window.PraxisCurriculum = {
       "context": [
         "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
         "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ],
+      "workedReferences": [
+        {
+          "title": "When and how often to give feedback",
+          "headers": [
+            "Approach",
+            "Passing example",
+            "Why use it"
+          ],
+          "rows": [
+            [
+              "Concurrent",
+              "During a slow rehearsal, prompt “face target” as the learner prepares.",
+              "Draw attention to a feature during an action the learner has time to adjust."
+            ],
+            [
+              "Terminal",
+              "After a pass ends, name where it arrived and offer one cue before the learner retries.",
+              "Let the learner finish the action and compare the result with the intended target."
+            ],
+            [
+              "Summary",
+              "After four trials, note that three arrived behind the moving receiver.",
+              "Show a pattern across attempts and give the learner time to notice errors independently."
+            ],
+            [
+              "Faded",
+              "Give a cue early in practice, then reduce prompts as the learner self-corrects.",
+              "Support initial practice and check independent performance as help is withdrawn."
+            ],
+            [
+              "Bandwidth",
+              "Intervene when a pass falls outside the agreed playable range. Let the learner judge trials within the range.",
+              "Concentrate feedback on errors that materially affect the goal."
+            ]
+          ],
+          "after": "Concurrent and terminal tell you when feedback occurs. Summary, faded, and bandwidth describe how attempts are grouped, how frequency changes, or what triggers a comment. A teacher can combine these approaches."
+        }
       ],
       "appliedCase": {
         "title": "Feedback that changes a pass",
@@ -6104,6 +6187,62 @@ window.PraxisCurriculum = {
       "supplements": [
         "pe-curriculum-models-and-grade-band-priorities"
       ],
+      "workedReferences": [
+        {
+          "title": "Choose a curriculum model by its learning goal",
+          "headers": [
+            "Model",
+            "Learning goal",
+            "What students do",
+            "What the teacher assesses"
+          ],
+          "rows": [
+            [
+              "Skill Themes",
+              "Develop fundamental movement skills and apply movement concepts.",
+              "Practice a skill such as sending, then vary level, direction, or effort.",
+              "Control of the skill under stated conditions."
+            ],
+            [
+              "Teaching Games for Understanding / Tactical Games",
+              "Read a tactical problem and execute an appropriate decision.",
+              "Play a modified game, discuss options, practice a skill, and return to the game.",
+              "The decision and the execution in context."
+            ],
+            [
+              "Sport Education",
+              "Develop sport competence, literacy, and enthusiasm through a season.",
+              "Stay with a team and rotate meaningful roles such as player, official, or coach.",
+              "Skill, tactical understanding, and the responsibilities attached to each role."
+            ],
+            [
+              "Fitness Education",
+              "Plan, monitor, and sustain health-related activity.",
+              "Establish a baseline, choose a goal, and monitor an activity plan.",
+              "Whether the plan fits the goal and uses evidence to guide progression."
+            ],
+            [
+              "Teaching Personal and Social Responsibility",
+              "Develop responsibility for oneself and others in activity.",
+              "Practice cooperation, set individual goals, and reflect on transfer.",
+              "Observable responsible behavior and specific evidence of applying it."
+            ],
+            [
+              "Adventure / Outdoor Education",
+              "Use challenges to develop decision-making, cooperation, and competence in the setting.",
+              "Solve a group movement problem or navigate a supervised outdoor task.",
+              "Planning, communication, and appropriate decisions under the task conditions."
+            ],
+            [
+              "Cultural Studies",
+              "Analyze how culture shapes movement, sport, and access.",
+              "Compare rules, meanings, or participation patterns in different contexts.",
+              "An explanation supported by credible examples and evidence."
+            ]
+          ],
+          "after": "A game, circuit, or group challenge can appear in more than one model. Identify the organizing goal and the evidence collected across the unit."
+        }
+      ],
       "appliedCase": {
         "title": "Plan a five-lesson invasion-games unit backward",
         "video": "formative",
@@ -6211,32 +6350,34 @@ window.PraxisCurriculum = {
       "supplements": [
         "teaching-games-for-understanding-and-small-sided-games"
       ],
-      "workedReference": {
-        "title": "One objective taught three ways",
-        "headers": [
-          "Approach",
-          "Example for a controlled landing",
-          "Best reason to choose it"
-        ],
-        "rows": [
-          [
-            "Direct instruction",
-            "Model a quiet two-foot landing, teach one cue, and guide a retry.",
-            "The skill or safety expectation is new."
+      "workedReferences": [
+        {
+          "title": "One objective taught three ways",
+          "headers": [
+            "Approach",
+            "Example for a controlled landing",
+            "Best reason to choose it"
           ],
-          [
-            "Reciprocal practice",
-            "Partners alternate performing and observing a two-second balanced finish.",
-            "Learners understand the criterion and need repeated support with feedback."
+          "rows": [
+            [
+              "Direct instruction",
+              "Model a quiet two-foot landing, teach one cue, and guide a retry.",
+              "The skill or safety expectation is new."
+            ],
+            [
+              "Reciprocal practice",
+              "Partners alternate performing and observing a two-second balanced finish.",
+              "Learners understand the criterion and need repeated support with feedback."
+            ],
+            [
+              "Guided discovery",
+              "Ask which landing strategy helps students stop without stepping, then let them compare safe, floor-level options.",
+              "The goal includes explaining why a strategy works."
+            ]
           ],
-          [
-            "Guided discovery",
-            "Ask which landing strategy helps students stop without stepping, then let them compare safe, floor-level options.",
-            "The goal includes explaining why a strategy works."
-          ]
-        ],
-        "after": "Choose the method based on readiness, safety, and the purpose of the lesson. All three should still collect evidence of a controlled finish."
-      },
+          "after": "Choose the method based on readiness, safety, and the purpose of the lesson. All three should still collect evidence of a controlled finish."
+        }
+      ],
       "appliedCase": {
         "title": "Adapt a lesson to a shared gym",
         "video": "supervision",
@@ -6447,6 +6588,62 @@ window.PraxisCurriculum = {
       "context": [
         "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
         "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
+      ],
+      "workedReferences": [
+        {
+          "title": "Motor skill reference cards",
+          "headers": [
+            "Skill",
+            "Observable feature",
+            "Common error and cue",
+            "Next practice task"
+          ],
+          "rows": [
+            [
+              "Overhand throw",
+              "Steps with the foot opposite the throwing arm as the body turns toward the target.",
+              "Same-side step. Cue “opposite foot.”",
+              "Throw a foam ball to a close, wide target and observe the step over several attempts."
+            ],
+            [
+              "Catch",
+              "Gets in line with the ball and gives with the hands on contact.",
+              "Ball rebounds off stiff hands. Cue “soft hands.”",
+              "Catch predictable light tosses before varying height or distance."
+            ],
+            [
+              "Paddle strike",
+              "Contacts the ball in front with the paddle directed toward the target.",
+              "Late contact beside the body. Cue “meet in front.”",
+              "Strike a ball from a tee before adding a predictable feed."
+            ],
+            [
+              "Two-foot jump and landing",
+              "Lands on two feet with controlled hip and knee flexion, then holds balance.",
+              "Stiff or unstable landing. Cue “land softly.”",
+              "Jump over a floor marker and hold the landing before changing distance."
+            ],
+            [
+              "Hop",
+              "Takes off and lands on the same foot with balance.",
+              "Switches feet on landing. Cue “same foot.”",
+              "Hop in place before traveling between markers."
+            ],
+            [
+              "Leap",
+              "Takes off on one foot and lands on the other after a flight phase.",
+              "Steps across with little lift. Cue “reach across.”",
+              "Leap across a short floor marker before varying distance."
+            ],
+            [
+              "Gallop",
+              "Maintains a lead foot while the trailing foot closes in a rhythmic step-close pattern.",
+              "Changes the lead unintentionally. Cue “same leader.”",
+              "Practice slowly in a straight lane, then change leads on a signal."
+            ]
+          ],
+          "after": "Observe one critical element at a time, give a short cue, and collect a comparable retry. Select the cue and challenge for what the student demonstrates."
+        }
       ],
       "appliedCase": {
         "title": "Demonstrate the part students need to see",
@@ -6664,32 +6861,34 @@ window.PraxisCurriculum = {
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
       ],
-      "workedReference": {
-        "title": "One skill, three assessment tools",
-        "headers": [
-          "Tool",
-          "What to record",
-          "Worked example"
-        ],
-        "rows": [
-          [
-            "Checklist",
-            "Mark whether each observable criterion occurred.",
-            "On one landing, the learner uses two feet and flexes the hips and knees, but steps before holding balance for two seconds. Record Yes, Yes, No."
+      "workedReferences": [
+        {
+          "title": "One skill, three assessment tools",
+          "headers": [
+            "Tool",
+            "What to record",
+            "Worked example"
           ],
-          [
-            "Rating scale",
-            "Record how often or how well one feature appears.",
-            "Across four comparable trials, the learner holds balance on three. Record 3 of 4 on the consistency scale."
+          "rows": [
+            [
+              "Checklist",
+              "Mark whether each observable criterion occurred.",
+              "On one landing, the learner uses two feet and flexes the hips and knees, but steps before holding balance for two seconds. Record Yes, Yes, No."
+            ],
+            [
+              "Rating scale",
+              "Record how often or how well one feature appears.",
+              "Across four comparable trials, the learner holds balance on three. Record 3 of 4 on the consistency scale."
+            ],
+            [
+              "Analytic rubric",
+              "Score separate criteria using descriptions of performance at each level.",
+              "For balance, 2 means stable for two seconds, 1 means a brief controlled finish before a step, and 0 means no controlled finish. The observed landing scores 1 on balance. Score absorption and base of support separately."
+            ]
           ],
-          [
-            "Analytic rubric",
-            "Score separate criteria using descriptions of performance at each level.",
-            "For balance, 2 means stable for two seconds, 1 means a brief controlled finish before a step, and 0 means no controlled finish. The observed landing scores 1 on balance. Score absorption and base of support separately."
-          ]
-        ],
-        "after": "Use the checklist for a rapid scan, the rating scale for a single feature across trials, and the rubric when separate levels of performance will guide feedback. If absorption is consistent but balance is developing, shorten the jump and ask the learner to hold the finish. Recheck balance before increasing distance."
-      },
+          "after": "Use the checklist for a rapid scan, the rating scale for a single feature across trials, and the rubric when separate levels of performance will guide feedback. If absorption is consistent but balance is developing, shorten the jump and ask the learner to hold the finish. Recheck balance before increasing distance."
+        }
+      ],
       "appliedCase": {
         "title": "Design an observation record that supports a decision",
         "video": "rubric",
@@ -6788,32 +6987,34 @@ window.PraxisCurriculum = {
         "A domain is identified by the learning claim. If the claim is “performs a forearm pass,” observe the movement. If it is “explains when a forearm pass is useful,” gather an explanation or tactical decision. If it is “demonstrates respectful peer feedback,” observe behaviors that represent respectful feedback with criteria students understand.",
         "One lesson can produce all three forms of evidence. During the same volleyball sequence, use five predictable passes for the skill, a diagram showing alternatives for the tactical explanation, and a checklist for whether partners offer specific and respectful feedback. Separate the scores so a strong motor performance cannot conceal a gap in reasoning or feedback behavior."
       ],
-      "workedReference": {
-        "title": "Assess respectful partner feedback",
-        "headers": [
-          "Domain",
-          "Prompt or task",
-          "Evidence"
-        ],
-        "rows": [
-          [
-            "Affective",
-            "After observing a partner, give one respectful, cue-based comment.",
-            "Observe whether the learner waits for their turn, names a feature, and uses respectful language across partner rotations."
+      "workedReferences": [
+        {
+          "title": "Assess respectful partner feedback",
+          "headers": [
+            "Domain",
+            "Prompt or task",
+            "Evidence"
           ],
-          [
-            "Cognitive",
-            "Explain why bending on landing helps absorb force.",
-            "Score the explanation separately from how the learner lands."
+          "rows": [
+            [
+              "Affective",
+              "After observing a partner, give one respectful, cue-based comment.",
+              "Observe whether the learner waits for their turn, names a feature, and uses respectful language across partner rotations."
+            ],
+            [
+              "Cognitive",
+              "Explain why bending on landing helps absorb force.",
+              "Score the explanation separately from how the learner lands."
+            ],
+            [
+              "Psychomotor",
+              "Demonstrate a quiet, controlled landing.",
+              "Observe the movement and balance. A verbal answer by itself does not demonstrate the movement."
+            ]
           ],
-          [
-            "Psychomotor",
-            "Demonstrate a quiet, controlled landing.",
-            "Observe the movement and balance. A verbal answer by itself does not demonstrate the movement."
-          ]
-        ],
-        "after": "A learner who respectfully says “Hold your finish for two seconds” can meet the partner-feedback target even if their own landing still needs practice. Assign scores to the intended learning, not to general enthusiasm or athletic ability."
-      },
+          "after": "A learner who respectfully says “Hold your finish for two seconds” can meet the partner-feedback target even if their own landing still needs practice. Assign scores to the intended learning, not to general enthusiasm or athletic ability."
+        }
+      ],
       "appliedCase": {
         "title": "Distinguish a strategic explanation from responsible conduct",
         "video": "selfassessment",
@@ -6913,48 +7114,50 @@ window.PraxisCurriculum = {
         "Select a measure based on the fitness component. The PACER is a cardiorespiratory endurance assessment. Curl-ups and push-ups can provide muscular endurance data under their specified protocols, and flexibility tests assess specific movement ranges rather than total fitness.",
         "FitnessGram’s Healthy Fitness Zone interpretation compares results to criteria. Follow current test protocols and select appropriate alternatives when needed. Explain the purpose, teach the test procedure, record results accurately, and provide private feedback."
       ],
-      "workedReference": {
-        "title": "FitnessGram tests and what they measure",
-        "headers": [
-          "Test example",
-          "Fitness component",
-          "How to interpret it"
-        ],
-        "rows": [
-          [
-            "PACER or one-mile run",
-            "Aerobic capacity",
-            "A sustained or progressive aerobic effort. Results do not measure sprint speed or sport skill."
+      "workedReferences": [
+        {
+          "title": "FitnessGram tests and what they measure",
+          "headers": [
+            "Test example",
+            "Fitness component",
+            "How to interpret it"
           ],
-          [
-            "Curl-up",
-            "Abdominal muscular strength and endurance",
-            "Repeated controlled trunk actions under the protocol."
+          "rows": [
+            [
+              "PACER or one-mile run",
+              "Aerobic capacity",
+              "A sustained or progressive aerobic effort. Results do not measure sprint speed or sport skill."
+            ],
+            [
+              "Curl-up",
+              "Abdominal muscular strength and endurance",
+              "Repeated controlled trunk actions under the protocol."
+            ],
+            [
+              "90-degree push-up",
+              "Upper-body muscular strength and endurance",
+              "Repeated upper-body effort under the protocol."
+            ],
+            [
+              "Back-saver sit-and-reach",
+              "Flexibility",
+              "A measure related to hamstring flexibility. It does not describe total-body flexibility."
+            ],
+            [
+              "Shoulder stretch",
+              "Flexibility",
+              "A shoulder-specific flexibility task."
+            ]
           ],
-          [
-            "90-degree push-up",
-            "Upper-body muscular strength and endurance",
-            "Repeated upper-body effort under the protocol."
-          ],
-          [
-            "Back-saver sit-and-reach",
-            "Flexibility",
-            "A measure related to hamstring flexibility. It does not describe total-body flexibility."
-          ],
-          [
-            "Shoulder stretch",
-            "Flexibility",
-            "A shoulder-specific flexibility task."
+          "after": "Match tests to components. Follow the current protocol for any actual administration, record conditions, and use results privately for learning and goal setting.",
+          "links": [
+            [
+              "California Department of Education Physical Fitness Test references",
+              "https://www.cde.ca.gov/ta/tg/pf/"
+            ]
           ]
-        ],
-        "after": "Match tests to components. Follow the current protocol for any actual administration, record conditions, and use results privately for learning and goal setting.",
-        "links": [
-          [
-            "California Department of Education Physical Fitness Test references",
-            "https://www.cde.ca.gov/ta/tg/pf/"
-          ]
-        ]
-      },
+        }
+      ],
       "appliedCase": {
         "title": "Interpret a FitnessGram result within its limits",
         "video": "pacer",
@@ -7065,27 +7268,65 @@ window.PraxisCurriculum = {
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
       ],
-      "workedReference": {
-        "title": "The same landing observation can serve two purposes",
-        "headers": [
-          "Use",
-          "Teacher decision",
-          "Evidence"
-        ],
-        "rows": [
-          [
-            "Formative",
-            "During practice, most students step immediately after landing. Reduce jump distance, teach a stable finish, and check again.",
-            "The observation changes teaching while students are learning."
+      "workedReferences": [
+        {
+          "title": "The same landing observation can serve two purposes",
+          "headers": [
+            "Use",
+            "Teacher decision",
+            "Evidence"
           ],
-          [
-            "Summative",
-            "At the end of the unit, score the same criterion across four comparable trials to report attainment.",
-            "The observation documents achievement at the end of instruction."
-          ]
-        ],
-        "after": "The format stayed the same. The decision about how to use the evidence changed."
-      },
+          "rows": [
+            [
+              "Formative",
+              "During practice, most students step immediately after landing. Reduce jump distance, teach a stable finish, and check again.",
+              "The observation changes teaching while students are learning."
+            ],
+            [
+              "Summative",
+              "At the end of the unit, score the same criterion across four comparable trials to report attainment.",
+              "The observation documents achievement at the end of instruction."
+            ]
+          ],
+          "after": "The format stayed the same. The decision about how to use the evidence changed."
+        },
+        {
+          "title": "Worked portfolio: evidence of change in receiving",
+          "headers": [
+            "Portfolio entry",
+            "Sample evidence",
+            "How to interpret it"
+          ],
+          "rows": [
+            [
+              "Baseline",
+              "Two of five controlled receptions from a walking partner at the marked distance.",
+              "Record the distance, feed, and what counted as control."
+            ],
+            [
+              "Practice observation",
+              "The receiver often waits until the ball arrives to move into its path.",
+              "Use a cue such as “move early,” then observe a comparable retry."
+            ],
+            [
+              "Learner reflection",
+              "I adjusted earlier on the last two passes. Both stayed within reach.",
+              "Connect the learner’s explanation to observations or an approved recording."
+            ],
+            [
+              "Final performance",
+              "Four of five controlled receptions with the baseline setup and criterion.",
+              "The comparable samples support a claim of improved performance in this task."
+            ],
+            [
+              "Transfer check",
+              "Two of five when the receiver chooses between two passing lanes.",
+              "Report this separately. The added decision changes the conditions and shows what to practice next."
+            ]
+          ],
+          "after": "A portfolio is a selected collection of evidence tied to criteria. Include a baseline and a comparable final sample. A later score obtained with an easier feed cannot, by itself, show improvement."
+        }
+      ],
       "appliedCase": {
         "title": "Use the same observation for two assessment purposes",
         "video": "formative",

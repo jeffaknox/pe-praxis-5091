@@ -117,6 +117,9 @@ function saPage() {
     '<div class="actions">' + button("Try the ranking exercises", "assistive-technology", true) + '</div></section>' +
     '<section class="panel subsection"><h2>Follow a complete PE unit</h2><p>Use a five-lesson passing unit to connect objectives, progressions, feedback, and assessment.</p>' +
     '<div class="actions">' + button("Open the worked unit", "concept/concept-3-a-7") + '</div></section>' +
+    '<section class="panel subsection"><h2>Quick references for teaching decisions</h2><div class="actions">' +
+    button("Skill proficiency levels", "concept/concept-1-b-3") + button("Feedback timing", "concept/concept-3-a-3") +
+    button("Worked assessment portfolio", "concept/concept-3-b-4") + '</div></section>' +
     saTopics.map(([section, items]) => '<section class="subsection sa-topics"><h2>' + html(section) + '</h2><div class="grid">' +
       items.map(([label, code, summary]) => {
         const concept = concepts.find(concept => concept.codes === code);
@@ -276,7 +279,7 @@ function conceptPage(concept) {
     concept.sections.map(([heading, body]) => '<section class="subsection reading-block"><h2>' + html(heading) +
       '</h2><p>' + html(body) + '</p></section>').join("") +
     (concept.appliedCase ? appliedCase(concept.appliedCase, concept.codes) : '') +
-    (concept.workedReference ? workedReference(concept.workedReference) : '') +
+    (concept.workedReferences ?? []).map(workedReference).join("") +
     '<aside><h2>Apply it in PE</h2><p>' + html(concept.example) + '</p></aside>' +
     '<section class="subsection reading-block"><h2>Background and connections</h2>' +
     concept.context.map(p => '<p>' + html(p) + '</p>').join("") + '</section>' +
