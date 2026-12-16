@@ -614,11 +614,8 @@ function accountPage() {
     controls = '<p>Account sign-in is awaiting setup. You can keep studying as a guest, with progress saved in this browser.</p>';
   } else if (!state.ready) {
     controls = status;
-  } else if (state.recovery) {
-    controls = '<form data-account-form="new-password"><label>New password <input type="password" name="password" autocomplete="new-password" minlength="8" required></label>' +
-      '<div class="actions"><button class="button primary">Update password</button></div></form>' + status;
   } else if (state.user) {
-    controls = '<p>Signed in as <strong>' + html(state.user.email) + '</strong>.</p>' + status +
+    controls = '<p>Signed in as <strong>' + html(state.username) + '</strong>.</p>' + status +
       '<div class="actions">' + (state.conflict
         ? '<button type="button" class="button" data-account-action="keep-account">Use account progress</button>' +
           '<button type="button" class="button" data-account-action="keep-device">Keep this device’s progress</button>'
@@ -626,18 +623,17 @@ function accountPage() {
       (state.canImport ? '<button type="button" class="button" data-account-action="import-guest">Copy guest progress to this account</button>' : '') +
       '<button type="button" class="button" data-account-action="sign-out">Sign out</button></div>';
   } else {
-    const email = '<label>Email <input type="email" name="email" autocomplete="email" required></label>';
+    const username = '<label>Username <input type="text" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="3" maxlength="24" pattern="[A-Za-z0-9][A-Za-z0-9_\\-]{2,23}" required></label>';
     const password = (type, length) => '<label>Password <input type="password" name="password" autocomplete="' + type +
       '" minlength="' + length + '" required></label>';
-    controls = status + '<h2>Sign in</h2><form data-account-form="sign-in">' + email + password("current-password", 1) +
+    controls = status + '<h2>Sign in</h2><form data-account-form="sign-in">' + username + password("current-password", 1) +
       '<div class="actions"><button class="button primary">Sign in</button></div></form>' +
       (state.publicRegistration ?
-        '<section class="subsection"><h2>Create an optional account</h2><p>Use the same email and password on each device to pick up where you left off.</p>' +
-        '<form data-account-form="create">' + email + password("new-password", 8) +
-        '<div class="actions"><button class="button">Create account</button></div></form></section>' +
-        '<details class="subsection"><summary>Forgot your password?</summary><form data-account-form="reset">' + email +
-        '<div class="actions"><button class="button">Send reset link</button></div></form></details>' :
-        '<p>Student account creation and password-reset emails will open after email delivery is set up. You can continue as a guest.</p>');
+        '<section class="subsection"><h2>Create an optional account</h2><p>Use the same username and password on each device to pick up where you left off.</p>' +
+        '<p>Choose a username of 3–24 characters. Save your password somewhere safe. If you forget it, you cannot reset it or recover your synced progress.</p>' +
+        '<form data-account-form="create">' + username + password("new-password", 8) +
+        '<div class="actions"><button class="button">Create account</button></div></form></section>' :
+        '<p>Account creation is temporarily closed. You can continue as a guest.</p>');
   }
   return '<div class="narrow">' + intro("Study guide account", "Sign in or continue as a guest.") +
     '<section class="panel reading-block">' + benefits + controls + guest + '</section></div>';

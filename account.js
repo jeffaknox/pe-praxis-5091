@@ -4,15 +4,13 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
   const config = window.PraxisAccountConfig || {};
   const configured = /^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/.test(config.url || "") &&
     /^sb_publishable_[\w-]+$/.test(config.publishableKey || "");
-  const redirect = new URL(location.pathname, location.origin);
-  redirect.searchParams.set("account", "return");
+  const usernameDomain = "@praxis-account.invalid";
   let client;
   let user;
   let current;
   let pending = Promise.resolve();
   let status = configured ? "Connecting to account service…" : "";
   let ready = false;
-  let recovery = false;
   let busy = false;
 
   function notify(message) {
@@ -95,13 +93,6 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
   }
 
   function authChanged(event, session) {
-    if (event === "PASSWORD_RECOVERY") {
-      recovery = true;
-      location.hash = "account";
-    }
-    if (redirect.searchParams.get("account") === new URL(location.href).searchParams.get("account")) {
-      history.replaceState(null, "", location.pathname + "#account");
-    }
     const nextUser = session?.user;
     ready = true;
     user = nextUser;
@@ -136,27 +127,21 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
 
   async function submit(form) {
     if (!ready || !client || busy) return;
-    const { email, password } = Object.fromEntries(new FormData(form));
-    const requested = form.dataset.accountForm;
-    if (["create", "reset"].includes(requested) && !config.publicRegistration) return;
+    const { username, password } = Object.fromEntries(new FormData(form));
+    const name = String(username ?? "").trim().toLowerCase();
+    if (!/^[a-z0-9][a-z0-9_-]{2,23}$/.test(name)) {
+      notify("Use 3–24 letters, numbers, underscores, or hyphens. Start with a letter or number.");
+      return;
+    }
+    const creating = form.dataset.accountForm === "create";
+    if (creating && !config.publicRegistration) return;
+    const credentials = { email: name + usernameDomain, password };
     form.reset();
     busy = true;
     try {
-      let result;
-      if (requested === "create") {
-        result = await client.auth.signUp({ email, password, options: { emailRedirectTo: redirect.href } });
-        if (!result.error && !result.data.session) notify("Check your email for a confirmation link, then sign in.");
-      } else if (requested === "reset") {
-        result = await client.auth.resetPasswordForEmail(email, { redirectTo: redirect.href });
-        if (!result.error) notify("If an account uses that email, a reset link will arrive shortly.");
-      } else if (requested === "new-password") {
-        result = await client.auth.updateUser({ password });
-        if (!result.error) {
-          recovery = false;
-          notify("Your password was updated.");
-        }
-      } else {
-        result = await client.auth.signInWithPassword({ email, password });
+      const result = creating ? await client.auth.signUp(credentials) : await client.auth.signInWithPassword(credentials);
+      if (creating && !result.error && !result.data.session) {
+        notify("Account creation is temporarily unavailable. Continue as a guest or try again later.");
       }
       if (result.error) notify(result.error.message);
     } catch {
@@ -204,5 +189,5 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
     }
   }
 
-  return { connect, changed, submit, action, state: () => ({ configured, ready, status, user, recovery, publicRegistration: config.publicRegistration === true, conflict: current?.conflict, canImport: current?.loaded && current.revision === 0 && !current.dirty && Boolean(guestProgress()) }) };
+  return { connect, changed, submit, action, state: () => ({ configured, ready, status, user, username: user?.email?.split("@")[0], publicRegistration: config.publicRegistration === true, conflict: current?.conflict, canImport: current?.loaded && current.revision === 0 && !current.dirty && Boolean(guestProgress()) }) };
 };
