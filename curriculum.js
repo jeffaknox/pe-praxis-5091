@@ -26,7 +26,8 @@ window.PraxisCurriculum = {
             "Maintaining a fixed length",
             "Relaxing completely"
           ],
-          "explanation": "The flexors brake elbow extension while lengthening. The direction of joint motion alone does not identify the active muscles."
+          "explanation": "The flexors brake elbow extension while lengthening. The direction of joint motion alone does not identify the active muscles.",
+          "key": "anatomy-and-body-systems:1"
         },
         {
           "prompt": "Which calculation gives cardiac output?",
@@ -36,7 +37,8 @@ window.PraxisCurriculum = {
             "Ventilation × tidal volume",
             "Stroke volume ÷ body mass"
           ],
-          "explanation": "Cardiac output is the volume pumped per minute, so multiply beats per minute by volume per beat."
+          "explanation": "Cardiac output is the volume pumped per minute, so multiply beats per minute by volume per beat.",
+          "key": "anatomy-and-body-systems:2"
         },
         {
           "prompt": "A student holds a wall sit without changing joint angle. What contraction predominates?",
@@ -46,7 +48,8 @@ window.PraxisCurriculum = {
             "Eccentric",
             "Ballistic"
           ],
-          "explanation": "Muscle tension is produced while the position stays essentially fixed."
+          "explanation": "Muscle tension is produced while the position stays essentially fixed.",
+          "key": "anatomy-and-body-systems:3"
         },
         {
           "prompt": "What is responsible for carrying oxygen from the lungs to working muscles?",
@@ -56,7 +59,8 @@ window.PraxisCurriculum = {
             "Nervous system",
             "Integumentary system"
           ],
-          "explanation": "Ventilation brings air to the lungs, and blood circulation transports oxygen to tissues."
+          "explanation": "Ventilation brings air to the lungs, and blood circulation transports oxygen to tissues.",
+          "key": "anatomy-and-body-systems:4"
         },
         {
           "prompt": "Which term describes moving an arm laterally away from the trunk?",
@@ -66,10 +70,28 @@ window.PraxisCurriculum = {
             "Extension",
             "Pronation"
           ],
-          "explanation": "Abduction moves a segment away from the body’s midline."
+          "explanation": "Abduction moves a segment away from the body’s midline.",
+          "key": "anatomy-and-body-systems:5"
         }
       ],
-      "scenario": "Watch a student land from a low jump. The knees and hips flex as the student decelerates. Ask which muscles control the motion and how a quiet landing changes the time over which force is applied."
+      "scenario": "Watch a student land from a low jump. The knees and hips flex as the student decelerates. Ask which muscles control the motion and how a quiet landing changes the time over which force is applied.",
+      "reviewKeys": [
+        "anatomy-and-body-systems:1",
+        "anatomy-and-body-systems:2",
+        "anatomy-and-body-systems:3",
+        "anatomy-and-body-systems:4",
+        "anatomy-and-body-systems:5",
+        "concept-1-a-1:1",
+        "concept-1-a-5:1",
+        "concept-1-b-4:1",
+        "concept-1-a-2:1",
+        "concept-3-a-1:1",
+        "biomechanics-and-kinesiology:1",
+        "exercise-physiology-and-fitness:1",
+        "motor-learning-practice-and-perception:1",
+        "concept-1-a-1:2",
+        "concept-1-a-5:2"
+      ]
     },
     {
       "id": "biomechanics-and-kinesiology",
@@ -94,7 +116,8 @@ window.PraxisCurriculum = {
             "It removes the need to track the ball",
             "It makes the ball heavier during contact"
           ],
-          "explanation": "The ball is brought to a stop in both cases. Increasing stopping time reduces the average force required."
+          "explanation": "The ball is brought to a stop in both cases. Increasing stopping time reduces the average force required.",
+          "key": "biomechanics-and-kinesiology:1"
         },
         {
           "prompt": "Which stance improves stationary stability?",
@@ -104,7 +127,8 @@ window.PraxisCurriculum = {
             "Standing on one foot with the knee locked",
             "Leaning beyond the base with feet together"
           ],
-          "explanation": "A wider base and lower center of mass generally improve stability."
+          "explanation": "A wider base and lower center of mass generally improve stability.",
+          "key": "biomechanics-and-kinesiology:2"
         },
         {
           "prompt": "Holding the same ball farther from the shoulder changes what first?",
@@ -114,7 +138,8 @@ window.PraxisCurriculum = {
             "The gravitational acceleration on the ball",
             "The student’s body mass"
           ],
-          "explanation": "The longer perpendicular moment arm increases external torque."
+          "explanation": "The longer perpendicular moment arm increases external torque.",
+          "key": "biomechanics-and-kinesiology:3"
         },
         {
           "prompt": "A student throws using only the forearm. Which cue best applies force summation?",
@@ -124,7 +149,8 @@ window.PraxisCurriculum = {
             "Hold the breath through the throw",
             "Release before stepping"
           ],
-          "explanation": "Coordinating contributions from larger segments can improve transfer to the arm and ball."
+          "explanation": "Coordinating contributions from larger segments can improve transfer to the arm and ball.",
+          "key": "biomechanics-and-kinesiology:4"
         },
         {
           "prompt": "In a jump, the floor’s upward force on the student illustrates what?",
@@ -134,10 +160,28 @@ window.PraxisCurriculum = {
             "A force acting only after liftoff",
             "Gravity reversing direction"
           ],
-          "explanation": "Newton’s third-law forces act on different bodies. The student pushes down and the floor pushes up."
+          "explanation": "Newton’s third-law forces act on different bodies. The student pushes down and the floor pushes up.",
+          "key": "biomechanics-and-kinesiology:5"
         }
       ],
-      "scenario": "Compare catching a ball with stiff arms and catching while bringing it toward the body. Ask candidates to explain the same change in momentum over different stopping times."
+      "scenario": "Compare catching a ball with stiff arms and catching while bringing it toward the body. Ask candidates to explain the same change in momentum over different stopping times.",
+      "reviewKeys": [
+        "biomechanics-and-kinesiology:1",
+        "biomechanics-and-kinesiology:2",
+        "biomechanics-and-kinesiology:3",
+        "biomechanics-and-kinesiology:4",
+        "biomechanics-and-kinesiology:5",
+        "concept-1-a-1:1",
+        "concept-1-a-2:1",
+        "concept-3-a-1:1",
+        "concept-1-a-5:1",
+        "concept-1-b-4:1",
+        "anatomy-and-body-systems:1",
+        "exercise-physiology-and-fitness:1",
+        "motor-learning-practice-and-perception:1",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "concept-1-a-1:2"
+      ]
     },
     {
       "id": "exercise-physiology-and-fitness",
@@ -163,7 +207,8 @@ window.PraxisCurriculum = {
             "Protein metabolism alone",
             "No metabolic pathway"
           ],
-          "explanation": "The phosphagen system provides rapid ATP for brief, high-power efforts."
+          "explanation": "The phosphagen system provides rapid ATP for brief, high-power efforts.",
+          "key": "exercise-physiology-and-fitness:1"
         },
         {
           "prompt": "A student adds five minutes to the same activity at the same effort. Which FITT variable changed?",
@@ -173,7 +218,8 @@ window.PraxisCurriculum = {
             "Intensity",
             "Frequency"
           ],
-          "explanation": "The duration changed while mode, effort, and session frequency were held constant."
+          "explanation": "The duration changed while mode, effort, and session frequency were held constant.",
+          "key": "exercise-physiology-and-fitness:2"
         },
         {
           "prompt": "Which task most directly measures muscular endurance?",
@@ -183,7 +229,8 @@ window.PraxisCurriculum = {
             "A timed reaction to a light",
             "A sit-and-reach"
           ],
-          "explanation": "Muscular endurance concerns repeated or sustained force production."
+          "explanation": "Muscular endurance concerns repeated or sustained force production.",
+          "key": "exercise-physiology-and-fitness:3"
         },
         {
           "prompt": "A student practices quick changes in direction in response to a defender. Which skill-related component is central?",
@@ -193,7 +240,8 @@ window.PraxisCurriculum = {
             "Body composition",
             "Cardiorespiratory endurance"
           ],
-          "explanation": "Agility includes changing direction or speed effectively in response to demands."
+          "explanation": "Agility includes changing direction or speed effectively in response to demands.",
+          "key": "exercise-physiology-and-fitness:4"
         },
         {
           "prompt": "A novice increases workload gradually over several weeks. What principle does this illustrate?",
@@ -203,10 +251,28 @@ window.PraxisCurriculum = {
             "Random practice",
             "Norm referencing"
           ],
-          "explanation": "Progression describes a gradual increase or adjustment of training demand."
+          "explanation": "Progression describes a gradual increase or adjustment of training demand.",
+          "key": "exercise-physiology-and-fitness:5"
         }
       ],
-      "scenario": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion."
+      "scenario": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion.",
+      "reviewKeys": [
+        "exercise-physiology-and-fitness:1",
+        "exercise-physiology-and-fitness:2",
+        "exercise-physiology-and-fitness:3",
+        "exercise-physiology-and-fitness:4",
+        "exercise-physiology-and-fitness:5",
+        "concept-1-a-1:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-1-a-2:1",
+        "concept-1-a-5:1",
+        "concept-1-b-4:1",
+        "concept-3-a-1:1",
+        "concept-3-b-3:1",
+        "concept-3-b-6:1",
+        "anatomy-and-body-systems:1"
+      ]
     },
     {
       "id": "movement-concepts-and-fundamental-skills",
@@ -243,7 +309,8 @@ window.PraxisCurriculum = {
             "Move with a partner",
             "Move more slowly"
           ],
-          "explanation": "A zigzag is a spatial pathway. Force and speed belong to effort."
+          "explanation": "A zigzag is a spatial pathway. Force and speed belong to effort.",
+          "key": "movement-concepts-and-fundamental-skills:1"
         },
         {
           "prompt": "Which is an object-control skill?",
@@ -253,7 +320,8 @@ window.PraxisCurriculum = {
             "Twisting in place",
             "Holding a one-foot balance"
           ],
-          "explanation": "Striking sends or redirects an object; the other examples primarily involve locomotion or stability."
+          "explanation": "Striking sends or redirects an object; the other examples primarily involve locomotion or stability.",
+          "key": "movement-concepts-and-fundamental-skills:2"
         },
         {
           "prompt": "What is a developmentally sensible step after a successful self-toss catch?",
@@ -263,7 +331,8 @@ window.PraxisCurriculum = {
             "Take a written test on catching rules",
             "Increase every task demand at once"
           ],
-          "explanation": "A partner toss adds one manageable challenge while preserving predictable timing."
+          "explanation": "A partner toss adds one manageable challenge while preserving predictable timing.",
+          "key": "movement-concepts-and-fundamental-skills:3"
         },
         {
           "prompt": "Moving forward and then changing from low to high varies which category?",
@@ -273,7 +342,8 @@ window.PraxisCurriculum = {
             "Relationships only",
             "Fitness intensity only"
           ],
-          "explanation": "Direction and level are both spatial concepts."
+          "explanation": "Direction and level are both spatial concepts.",
+          "key": "movement-concepts-and-fundamental-skills:4"
         },
         {
           "prompt": "Which example most clearly demonstrates stability?",
@@ -283,7 +353,8 @@ window.PraxisCurriculum = {
             "Kicking a stationary ball",
             "Throwing at a target"
           ],
-          "explanation": "The central demand is controlling body position over the base of support."
+          "explanation": "The central demand is controlling body position over the base of support.",
+          "key": "movement-concepts-and-fundamental-skills:5"
         },
         {
           "prompt": "Which part of “walk to a marker, sway without leaving it, then skip away” is non-locomotor?",
@@ -293,7 +364,8 @@ window.PraxisCurriculum = {
             "Skipping away.",
             "All three actions because they form one sequence."
           ],
-          "explanation": "The sway changes weight or body shape around a relatively stable base. Walking and skipping carry the body through space."
+          "explanation": "The sway changes weight or body shape around a relatively stable base. Walking and skipping carry the body through space.",
+          "key": "movement-concepts-and-fundamental-skills:6"
         },
         {
           "prompt": "What separates a skip from a gallop in an observable trial?",
@@ -303,10 +375,28 @@ window.PraxisCurriculum = {
             "A gallop requires both feet to land together on every count.",
             "A skip must be performed without arm motion."
           ],
-          "explanation": "Foot pattern and lead changes distinguish the two skills; pathway and arm use can vary."
+          "explanation": "Foot pattern and lead changes distinguish the two skills; pathway and arm use can vary.",
+          "key": "movement-concepts-and-fundamental-skills:7"
         }
       ],
-      "scenario": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant."
+      "scenario": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
+      "reviewKeys": [
+        "movement-concepts-and-fundamental-skills:1",
+        "movement-concepts-and-fundamental-skills:2",
+        "movement-concepts-and-fundamental-skills:3",
+        "movement-concepts-and-fundamental-skills:4",
+        "movement-concepts-and-fundamental-skills:5",
+        "movement-concepts-and-fundamental-skills:6",
+        "movement-concepts-and-fundamental-skills:7",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-3-a-2:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "concept-1-a-7:1",
+        "educational-gymnastics-and-rhythmic-movement:1"
+      ]
     },
     {
       "id": "motor-learning-practice-and-perception",
@@ -332,7 +422,8 @@ window.PraxisCurriculum = {
             "An intrinsic sensation",
             "A normative score"
           ],
-          "explanation": "It describes where the throw ended. A cue about the step or release would describe performance."
+          "explanation": "It describes where the throw ended. A cue about the step or release would describe performance.",
+          "key": "motor-learning-practice-and-perception:1"
         },
         {
           "prompt": "Which check best measures retention?",
@@ -342,7 +433,8 @@ window.PraxisCurriculum = {
             "Count total repetitions during practice",
             "Ask students if they enjoyed the activity"
           ],
-          "explanation": "Retention is performance over time after practice has ended."
+          "explanation": "Retention is performance over time after practice has ended.",
+          "key": "motor-learning-practice-and-perception:2"
         },
         {
           "prompt": "Which task most clearly measures transfer?",
@@ -352,7 +444,8 @@ window.PraxisCurriculum = {
             "Recall the teacher’s name",
             "Rate confidence with no performance"
           ],
-          "explanation": "Transfer is applying the skill in a different context."
+          "explanation": "Transfer is applying the skill in a different context.",
+          "key": "motor-learning-practice-and-perception:3"
         },
         {
           "prompt": "Which instruction fits a beginning learner best?",
@@ -362,7 +455,8 @@ window.PraxisCurriculum = {
             "Begin with a complex full-sided game",
             "Skip explanation and assess competition outcomes"
           ],
-          "explanation": "A clear model and one cue help a novice build an initial movement representation."
+          "explanation": "A clear model and one cue help a novice build an initial movement representation.",
+          "key": "motor-learning-practice-and-perception:4"
         },
         {
           "prompt": "Watching the flight of a ball to predict its arrival draws primarily on what?",
@@ -372,10 +466,28 @@ window.PraxisCurriculum = {
             "Norm-referenced grading",
             "Reversibility"
           ],
-          "explanation": "Perceptual information helps the learner time the action."
+          "explanation": "Perceptual information helps the learner time the action.",
+          "key": "motor-learning-practice-and-perception:5"
         }
       ],
-      "scenario": "A learner catches well with a partner at a fixed distance. Next vary the toss height or distance and check later whether the skill still holds in a simple game."
+      "scenario": "A learner catches well with a partner at a fixed distance. Next vary the toss height or distance and check later whether the skill still holds in a simple game.",
+      "reviewKeys": [
+        "motor-learning-practice-and-perception:1",
+        "motor-learning-practice-and-perception:2",
+        "motor-learning-practice-and-perception:3",
+        "motor-learning-practice-and-perception:4",
+        "motor-learning-practice-and-perception:5",
+        "concept-1-a-1:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-1-b-4:1",
+        "concept-2-b-2:1",
+        "concept-3-a-1:1",
+        "concept-1-a-2:1",
+        "concept-1-a-5:1",
+        "concept-1-a-3:1",
+        "concept-3-a-2:1"
+      ]
     },
     {
       "id": "development-readiness-and-the-three-domains",
@@ -401,7 +513,8 @@ window.PraxisCurriculum = {
             "A student wears athletic shoes",
             "A partner says the student was enthusiastic"
           ],
-          "explanation": "The explanation reveals tactical understanding directly."
+          "explanation": "The explanation reveals tactical understanding directly.",
+          "key": "development-readiness-and-the-three-domains:1"
         },
         {
           "prompt": "Which assessment fits an affective objective about responsible partnering?",
@@ -411,7 +524,8 @@ window.PraxisCurriculum = {
             "A sit-and-reach score",
             "A diagram labeling muscles"
           ],
-          "explanation": "The checklist gathers evidence of the social behavior named in the objective."
+          "explanation": "The checklist gathers evidence of the social behavior named in the objective.",
+          "key": "development-readiness-and-the-three-domains:2"
         },
         {
           "prompt": "A student tracks a large foam ball but struggles with a small fast ball. What is a useful first adaptation?",
@@ -421,7 +535,8 @@ window.PraxisCurriculum = {
             "Require regulation equipment immediately",
             "Score effort alone without observing catching"
           ],
-          "explanation": "Changing the task constraint supports access while retaining the learning target."
+          "explanation": "Changing the task constraint supports access while retaining the learning target.",
+          "key": "development-readiness-and-the-three-domains:3"
         },
         {
           "prompt": "Which objective is psychomotor?",
@@ -431,7 +546,8 @@ window.PraxisCurriculum = {
             "Identify an example of cooperation",
             "Value fair play"
           ],
-          "explanation": "The objective requires an observable physical performance."
+          "explanation": "The objective requires an observable physical performance.",
+          "key": "development-readiness-and-the-three-domains:4"
         },
         {
           "prompt": "Which evidence is strongest for readiness to progress?",
@@ -441,10 +557,28 @@ window.PraxisCurriculum = {
             "Grade level alone",
             "The schedule says the class must move on"
           ],
-          "explanation": "Direct evidence of prerequisite performance is more informative than age or pacing alone."
+          "explanation": "Direct evidence of prerequisite performance is more informative than age or pacing alone.",
+          "key": "development-readiness-and-the-three-domains:5"
         }
       ],
-      "scenario": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective)."
+      "scenario": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective).",
+      "reviewKeys": [
+        "development-readiness-and-the-three-domains:1",
+        "development-readiness-and-the-three-domains:2",
+        "development-readiness-and-the-three-domains:3",
+        "development-readiness-and-the-three-domains:4",
+        "development-readiness-and-the-three-domains:5",
+        "concept-1-b-1:1",
+        "concept-1-b-2:1",
+        "concept-1-b-3:1",
+        "concept-1-b-5:1",
+        "concept-1-a-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1"
+      ]
     },
     {
       "id": "striking-fielding-and-invasion-games",
@@ -471,7 +605,8 @@ window.PraxisCurriculum = {
             "A fielder must always tag the runner at second",
             "A fielder drops the ball beside second"
           ],
-          "explanation": "A force can be completed by possessing the ball and touching the forced-to base in time."
+          "explanation": "A force can be completed by possessing the ball and touching the forced-to base in time.",
+          "key": "striking-fielding-and-invasion-games:1"
         },
         {
           "prompt": "What best supports the dribbler in an invasion game?",
@@ -481,7 +616,8 @@ window.PraxisCurriculum = {
             "Follow the ball at arm’s length",
             "Always retreat to the goal line"
           ],
-          "explanation": "An open passing lane gives the ball carrier a playable option."
+          "explanation": "An open passing lane gives the ball carrier a playable option.",
+          "key": "striking-fielding-and-invasion-games:2"
         },
         {
           "prompt": "A soccer attacker is in an offside position but never participates in the play. What follows?",
@@ -491,7 +627,8 @@ window.PraxisCurriculum = {
             "The team receives a penalty kick",
             "Play must be stopped immediately for any offside position"
           ],
-          "explanation": "The laws distinguish offside position from committing an offside offense."
+          "explanation": "The laws distinguish offside position from committing an offside offense.",
+          "key": "striking-fielding-and-invasion-games:3"
         },
         {
           "prompt": "What is a fielding team’s main tactical goal after a clean pickup?",
@@ -501,7 +638,8 @@ window.PraxisCurriculum = {
             "Always throw home regardless of runners",
             "Hold the ball and avoid communication"
           ],
-          "explanation": "Effective defensive play weighs runner position, force opportunities, and throwing time."
+          "explanation": "Effective defensive play weighs runner position, force opportunities, and throwing time.",
+          "key": "striking-fielding-and-invasion-games:4"
         },
         {
           "prompt": "Why use a three-versus-three soccer game in PE?",
@@ -511,10 +649,28 @@ window.PraxisCurriculum = {
             "It removes the need to teach spacing",
             "It measures aerobic capacity directly"
           ],
-          "explanation": "Fewer players can increase each learner’s involvement and opportunity to apply tactics."
+          "explanation": "Fewer players can increase each learner’s involvement and opportunity to apply tactics.",
+          "key": "striking-fielding-and-invasion-games:5"
         }
       ],
-      "scenario": "In three-versus-two soccer, pause when all attackers crowd the ball. Restart with a challenge to create a wide passing lane without adding a rule that discourages decision-making."
+      "scenario": "In three-versus-two soccer, pause when all attackers crowd the ball. Restart with a challenge to create a wide passing lane without adding a rule that discourages decision-making.",
+      "reviewKeys": [
+        "striking-fielding-and-invasion-games:1",
+        "striking-fielding-and-invasion-games:2",
+        "striking-fielding-and-invasion-games:3",
+        "striking-fielding-and-invasion-games:4",
+        "striking-fielding-and-invasion-games:5",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "net-games-swimming-and-track-and-field:1",
+        "softball-force-plays-tactics-and-skill-cues:1",
+        "soccer-spacing-restarts-and-decisions:1",
+        "swimming-stroke-identification-and-sequencing:1",
+        "tennis-serving-boundaries-and-opening-space:1",
+        "track-and-field-pacing-relays-and-safe-progressions:1"
+      ]
     },
     {
       "id": "net-games-swimming-and-track-and-field",
@@ -544,7 +700,8 @@ window.PraxisCurriculum = {
             "A rally hit from the net",
             "A bounce anywhere inside the court"
           ],
-          "explanation": "The diagonal service box determines whether a serve is in, subject to the rest of the service rules."
+          "explanation": "The diagonal service box determines whether a serve is in, subject to the rest of the service rules.",
+          "key": "net-games-swimming-and-track-and-field:1"
         },
         {
           "prompt": "Which is the individual medley order?",
@@ -554,7 +711,8 @@ window.PraxisCurriculum = {
             "Freestyle, breaststroke, backstroke, butterfly",
             "Butterfly, breaststroke, backstroke, freestyle"
           ],
-          "explanation": "The first two strokes are butterfly and backstroke in the individual medley. The medley relay begins with backstroke."
+          "explanation": "The first two strokes are butterfly and backstroke in the individual medley. The medley relay begins with backstroke.",
+          "key": "net-games-swimming-and-track-and-field:2"
         },
         {
           "prompt": "When does a receiving indoor volleyball team rotate?",
@@ -564,7 +722,8 @@ window.PraxisCurriculum = {
             "Only at the first timeout",
             "After each legal contact"
           ],
-          "explanation": "A side-out gives the receiving team service and triggers rotation."
+          "explanation": "A side-out gives the receiving team service and triggers rotation.",
+          "key": "net-games-swimming-and-track-and-field:3"
         },
         {
           "prompt": "Which cue helps a novice distance runner most?",
@@ -574,7 +733,8 @@ window.PraxisCurriculum = {
             "Lengthen stride as much as possible from the start",
             "Save all breathing until the last lap"
           ],
-          "explanation": "A sustainable early pace helps the runner maintain effort across the event."
+          "explanation": "A sustainable early pace helps the runner maintain effort across the event.",
+          "key": "net-games-swimming-and-track-and-field:4"
         },
         {
           "prompt": "What should novices practice first for relay exchanges?",
@@ -584,10 +744,28 @@ window.PraxisCurriculum = {
             "A precision finish lean before any exchange work",
             "A blind handoff before learning the receiving position"
           ],
-          "explanation": "A controlled practice setting builds timing and communication before adding speed."
+          "explanation": "A controlled practice setting builds timing and communication before adding speed.",
+          "key": "net-games-swimming-and-track-and-field:5"
         }
       ],
-      "scenario": "Compare a beginner volleyball task with a full game. Allowing one catch can create time to learn spacing and a pass–set–send pattern, then remove the catch as control improves."
+      "scenario": "Compare a beginner volleyball task with a full game. Allowing one catch can create time to learn spacing and a pass–set–send pattern, then remove the catch as control improves.",
+      "reviewKeys": [
+        "net-games-swimming-and-track-and-field:1",
+        "net-games-swimming-and-track-and-field:2",
+        "net-games-swimming-and-track-and-field:3",
+        "net-games-swimming-and-track-and-field:4",
+        "net-games-swimming-and-track-and-field:5",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "softball-force-plays-tactics-and-skill-cues:1",
+        "soccer-spacing-restarts-and-decisions:1",
+        "swimming-stroke-identification-and-sequencing:1",
+        "tennis-serving-boundaries-and-opening-space:1",
+        "track-and-field-pacing-relays-and-safe-progressions:1"
+      ]
     },
     {
       "id": "legal-foundations-history-and-substance-effects",
@@ -614,7 +792,8 @@ window.PraxisCurriculum = {
             "Tape it and assume it is safe",
             "Leave it in the rotation pending a later inspection"
           ],
-          "explanation": "The immediate foreseeable hazard can be removed before participation."
+          "explanation": "The immediate foreseeable hazard can be removed before participation.",
+          "key": "legal-foundations-history-and-substance-effects:1"
         },
         {
           "prompt": "Which instruction reflects a standards-based program?",
@@ -624,7 +803,8 @@ window.PraxisCurriculum = {
             "Change units solely according to professional sport seasons",
             "Use the same task for every grade level"
           ],
-          "explanation": "Standards-based instruction connects intended learning to appropriate tasks and evidence."
+          "explanation": "Standards-based instruction connects intended learning to appropriate tasks and evidence.",
+          "key": "legal-foundations-history-and-substance-effects:2"
         },
         {
           "prompt": "A scenario asks why impairment can increase injury risk during game play. Which effect is most directly relevant?",
@@ -634,7 +814,8 @@ window.PraxisCurriculum = {
             "Increased rule knowledge",
             "Increased skill transfer"
           ],
-          "explanation": "Changes in judgment and reaction may affect safe decisions and movement."
+          "explanation": "Changes in judgment and reaction may affect safe decisions and movement.",
+          "key": "legal-foundations-history-and-substance-effects:3"
         },
         {
           "prompt": "Which step most directly reduces predictable hazards with striking implements?",
@@ -644,7 +825,8 @@ window.PraxisCurriculum = {
             "Begin competition immediately",
             "Increase the number of bats in use without checking spacing"
           ],
-          "explanation": "A designated swing area separates bystanders from the implement’s path."
+          "explanation": "A designated swing area separates bystanders from the implement’s path.",
+          "key": "legal-foundations-history-and-substance-effects:4"
         },
         {
           "prompt": "Which is the best basis for adapting a unit to a new grade band?",
@@ -654,10 +836,28 @@ window.PraxisCurriculum = {
             "An unchanged district tournament schedule",
             "The size of the storage room alone"
           ],
-          "explanation": "Learning outcomes and readiness guide developmentally appropriate progression."
+          "explanation": "Learning outcomes and readiness guide developmentally appropriate progression.",
+          "key": "legal-foundations-history-and-substance-effects:5"
         }
       ],
-      "scenario": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks."
+      "scenario": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks.",
+      "reviewKeys": [
+        "legal-foundations-history-and-substance-effects:1",
+        "legal-foundations-history-and-substance-effects:2",
+        "legal-foundations-history-and-substance-effects:3",
+        "legal-foundations-history-and-substance-effects:4",
+        "legal-foundations-history-and-substance-effects:5",
+        "concept-1-a-6:1",
+        "concept-1-a-8:1",
+        "concept-1-a-9:1",
+        "concept-3-a-11:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-2-a-3:1",
+        "standards-objectives-and-lesson-design:1",
+        "safety-injury-prevention-and-emergency-planning:1"
+      ]
     },
     {
       "id": "routines-active-supervision-and-equitable-practice",
@@ -685,7 +885,8 @@ window.PraxisCurriculum = {
             "Stay beside the strongest group for the whole class",
             "Observe only after a problem occurs"
           ],
-          "explanation": "Moving and scanning extend coverage, while interactions let teachers deliver timely correction and reinforcement."
+          "explanation": "Moving and scanning extend coverage, while interactions let teachers deliver timely correction and reinforcement.",
+          "key": "routines-active-supervision-and-equitable-practice:1"
         },
         {
           "prompt": "Which change most directly increases individual practice opportunities?",
@@ -695,7 +896,8 @@ window.PraxisCurriculum = {
             "Make classmates wait for a demonstration after each attempt",
             "Assign the fastest students extra turns only"
           ],
-          "explanation": "Parallel stations increase opportunities when resources and supervision support them."
+          "explanation": "Parallel stations increase opportunities when resources and supervision support them.",
+          "key": "routines-active-supervision-and-equitable-practice:2"
         },
         {
           "prompt": "Which is a pre-correction?",
@@ -705,7 +907,8 @@ window.PraxisCurriculum = {
             "“You ran last time.”",
             "“Everyone loses points now.”"
           ],
-          "explanation": "A pre-correction prompts the expected behavior before a predictable transition."
+          "explanation": "A pre-correction prompts the expected behavior before a predictable transition.",
+          "key": "routines-active-supervision-and-equitable-practice:3"
         },
         {
           "prompt": "Several students ignore a stop signal during new stations. What should the teacher try first?",
@@ -715,10 +918,28 @@ window.PraxisCurriculum = {
             "Remove the signal",
             "Extend each station to reduce transitions permanently"
           ],
-          "explanation": "A routine needs to be explicitly taught and practiced when students cannot carry it out reliably."
+          "explanation": "A routine needs to be explicitly taught and practiced when students cannot carry it out reliably.",
+          "key": "routines-active-supervision-and-equitable-practice:4"
         }
       ],
-      "scenario": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions."
+      "scenario": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions.",
+      "reviewKeys": [
+        "routines-active-supervision-and-equitable-practice:1",
+        "routines-active-supervision-and-equitable-practice:2",
+        "routines-active-supervision-and-equitable-practice:3",
+        "routines-active-supervision-and-equitable-practice:4",
+        "concept-2-a-1:1",
+        "concept-2-a-3:1",
+        "concept-1-a-8:1",
+        "concept-1-a-9:1",
+        "concept-3-a-11:1",
+        "concept-2-a-6:1",
+        "concept-2-b-1:1",
+        "teach-and-reteach-gym-routines:1",
+        "active-supervision-and-equitable-practice-time:1",
+        "concept-2-a-1:2",
+        "concept-2-a-3:2"
+      ]
     },
     {
       "id": "motivation-cooperation-and-behavior-support",
@@ -746,7 +967,8 @@ window.PraxisCurriculum = {
             "Reward only the best performer",
             "Allow students to count only easiest tasks without a goal"
           ],
-          "explanation": "A mastery climate emphasizes purposeful practice and improvement."
+          "explanation": "A mastery climate emphasizes purposeful practice and improvement.",
+          "key": "motivation-cooperation-and-behavior-support:1"
         },
         {
           "prompt": "Which is behavior-specific praise?",
@@ -756,7 +978,8 @@ window.PraxisCurriculum = {
             "“You are a natural athlete.”",
             "“You are better than your partner.”"
           ],
-          "explanation": "The statement identifies a concrete action the student can repeat."
+          "explanation": "The statement identifies a concrete action the student can repeat.",
+          "key": "motivation-cooperation-and-behavior-support:2"
         },
         {
           "prompt": "A student repeatedly leaves a station during hard tasks. What should the teacher do before choosing an intervention?",
@@ -766,7 +989,8 @@ window.PraxisCurriculum = {
             "Cancel the unit immediately",
             "Reward other students for ignoring the student"
           ],
-          "explanation": "Context helps identify what maintains the behavior and what replacement may work."
+          "explanation": "Context helps identify what maintains the behavior and what replacement may work.",
+          "key": "motivation-cooperation-and-behavior-support:3"
         },
         {
           "prompt": "How can a teacher strengthen both cooperation and individual accountability?",
@@ -776,10 +1000,28 @@ window.PraxisCurriculum = {
             "Let one student perform all demonstrations",
             "Keep roles fixed according to initial skill"
           ],
-          "explanation": "Structure supports cooperation while individual evidence shows learning."
+          "explanation": "Structure supports cooperation while individual evidence shows learning.",
+          "key": "motivation-cooperation-and-behavior-support:4"
         }
       ],
-      "scenario": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance."
+      "scenario": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
+      "reviewKeys": [
+        "motivation-cooperation-and-behavior-support:1",
+        "motivation-cooperation-and-behavior-support:2",
+        "motivation-cooperation-and-behavior-support:3",
+        "motivation-cooperation-and-behavior-support:4",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1",
+        "concept-4-a-4:1",
+        "motivation-belonging-and-individual-behavior-support:1",
+        "evaluate-a-schoolwide-activity-initiative:1",
+        "partner-with-families-and-school-specialists:1",
+        "concept-2-a-2:2",
+        "concept-2-a-4:2",
+        "concept-2-a-5:2"
+      ]
     },
     {
       "id": "communication-and-instructional-feedback",
@@ -807,7 +1049,8 @@ window.PraxisCurriculum = {
             "“You’re not a thrower.”",
             "“Try faster, higher, harder, and farther.”"
           ],
-          "explanation": "One specific and actionable cue directs attention to the target feature."
+          "explanation": "One specific and actionable cue directs attention to the target feature.",
+          "key": "communication-and-instructional-feedback:1"
         },
         {
           "prompt": "What most directly checks whether directions were understood?",
@@ -817,7 +1060,8 @@ window.PraxisCurriculum = {
             "Repeat instructions more loudly without a check",
             "Wait until the end of the unit"
           ],
-          "explanation": "A demonstration gives observable evidence of interpretation."
+          "explanation": "A demonstration gives observable evidence of interpretation.",
+          "key": "communication-and-instructional-feedback:2"
         },
         {
           "prompt": "A gym is noisy and students miss the stop signal. What adjustment supports access?",
@@ -827,7 +1071,8 @@ window.PraxisCurriculum = {
             "Turn away when signaling",
             "Change the signal every day"
           ],
-          "explanation": "Reliable multimodal cues improve access and predictability."
+          "explanation": "Reliable multimodal cues improve access and predictability.",
+          "key": "communication-and-instructional-feedback:3"
         },
         {
           "prompt": "Which practice is best for communicating individual assessment progress?",
@@ -837,10 +1082,28 @@ window.PraxisCurriculum = {
             "Compare a student to classmates in a public setting",
             "Give only the final grade and omit what it measures"
           ],
-          "explanation": "Private, specific feedback is respectful and helps families support progress."
+          "explanation": "Private, specific feedback is respectful and helps families support progress.",
+          "key": "communication-and-instructional-feedback:4"
         }
       ],
-      "scenario": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed."
+      "scenario": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
+      "reviewKeys": [
+        "communication-and-instructional-feedback:1",
+        "communication-and-instructional-feedback:2",
+        "communication-and-instructional-feedback:3",
+        "communication-and-instructional-feedback:4",
+        "concept-2-b-1:1",
+        "concept-2-b-2:1",
+        "concept-2-b-3:1",
+        "concept-2-b-4:1",
+        "concept-3-a-3:1",
+        "concept-3-a-10:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1"
+      ]
     },
     {
       "id": "standards-objectives-and-lesson-design",
@@ -869,7 +1132,8 @@ window.PraxisCurriculum = {
             "Practice trapping after warm-up",
             "Students will appreciate soccer"
           ],
-          "explanation": "It states the conditions, observable performance, and threshold."
+          "explanation": "It states the conditions, observable performance, and threshold.",
+          "key": "standards-objectives-and-lesson-design:1"
         },
         {
           "prompt": "An objective asks students to choose a safe passing option during play. What assessment aligns best?",
@@ -879,7 +1143,8 @@ window.PraxisCurriculum = {
             "Score only a passing technique drill",
             "Ask students to list rules unrelated to decision-making"
           ],
-          "explanation": "Game observation directly captures the decision the objective specifies."
+          "explanation": "Game observation directly captures the decision the objective specifies.",
+          "key": "standards-objectives-and-lesson-design:2"
         },
         {
           "prompt": "What should precede an advanced task that requires a controlled landing?",
@@ -889,7 +1154,8 @@ window.PraxisCurriculum = {
             "Remove performance criteria",
             "Use the highest-performing student as the only evidence"
           ],
-          "explanation": "Prerequisite control helps a teacher choose a safe and appropriate progression."
+          "explanation": "Prerequisite control helps a teacher choose a safe and appropriate progression.",
+          "key": "standards-objectives-and-lesson-design:3"
         },
         {
           "prompt": "A lesson target names safe spacing while striking. What should count as assessment evidence?",
@@ -899,10 +1165,28 @@ window.PraxisCurriculum = {
             "Students bring their own equipment",
             "Students complete a fitness circuit"
           ],
-          "explanation": "Observed spacing behavior matches the target directly."
+          "explanation": "Observed spacing behavior matches the target directly.",
+          "key": "standards-objectives-and-lesson-design:4"
         }
       ],
-      "scenario": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill."
+      "scenario": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
+      "reviewKeys": [
+        "standards-objectives-and-lesson-design:1",
+        "standards-objectives-and-lesson-design:2",
+        "standards-objectives-and-lesson-design:3",
+        "standards-objectives-and-lesson-design:4",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-6:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-4-a-2:1",
+        "concept-4-a-1:1",
+        "concept-4-a-3:1",
+        "concept-4-a-4:1",
+        "concept-4-b-1:1",
+        "legal-foundations-history-and-substance-effects:1"
+      ]
     },
     {
       "id": "teaching-strategies-cues-and-task-progressions",
@@ -930,7 +1214,8 @@ window.PraxisCurriculum = {
             "Peer grading before modeling",
             "A competitive game with no explanation"
           ],
-          "explanation": "Safety routines require a consistent procedure that students can demonstrate."
+          "explanation": "Safety routines require a consistent procedure that students can demonstrate.",
+          "key": "teaching-strategies-cues-and-task-progressions:1"
         },
         {
           "prompt": "Which approach fits discovering how to create a passing lane?",
@@ -940,7 +1225,8 @@ window.PraxisCurriculum = {
             "A presentation on tournament history",
             "A technique drill with one fixed passing option"
           ],
-          "explanation": "Modified play provides tactical choices, and guided questions help students compare outcomes."
+          "explanation": "Modified play provides tactical choices, and guided questions help students compare outcomes.",
+          "key": "teaching-strategies-cues-and-task-progressions:2"
         },
         {
           "prompt": "Which step increases complexity by one variable?",
@@ -950,7 +1236,8 @@ window.PraxisCurriculum = {
             "Replace practice with a lecture",
             "Move directly into a full game every time"
           ],
-          "explanation": "Changing one constraint makes the effect easier to observe and adjust."
+          "explanation": "Changing one constraint makes the effect easier to observe and adjust.",
+          "key": "teaching-strategies-cues-and-task-progressions:3"
         },
         {
           "prompt": "Which cue is usable during landing practice?",
@@ -960,10 +1247,28 @@ window.PraxisCurriculum = {
             "“Show competency across indicators.”",
             "“Improve all body positions.”"
           ],
-          "explanation": "A short, actionable cue helps attention during the movement."
+          "explanation": "A short, actionable cue helps attention during the movement.",
+          "key": "teaching-strategies-cues-and-task-progressions:4"
         }
       ],
-      "scenario": "When introducing volleying, progress from self-toss and tap to predictable partner exchanges. Use a small-sided game once students can control the ball and communicate."
+      "scenario": "When introducing volleying, progress from self-toss and tap to predictable partner exchanges. Use a small-sided game once students can control the ball and communicate.",
+      "reviewKeys": [
+        "teaching-strategies-cues-and-task-progressions:1",
+        "teaching-strategies-cues-and-task-progressions:2",
+        "teaching-strategies-cues-and-task-progressions:3",
+        "teaching-strategies-cues-and-task-progressions:4",
+        "concept-3-a-1:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-9:1",
+        "concept-3-a-10:1",
+        "concept-1-a-1:1",
+        "concept-1-a-2:1",
+        "concept-1-a-5:1",
+        "concept-1-b-4:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1"
+      ]
     },
     {
       "id": "assessment-design-and-instructional-decisions",
@@ -989,7 +1294,8 @@ window.PraxisCurriculum = {
             "Excessive reliability",
             "The absence of technology"
           ],
-          "explanation": "Sprint speed is not direct evidence of the decision-making construct."
+          "explanation": "Sprint speed is not direct evidence of the decision-making construct.",
+          "key": "assessment-design-and-instructional-decisions:1"
         },
         {
           "prompt": "Two trained raters repeatedly assign similar ratings to the same performances. What does this support?",
@@ -999,7 +1305,8 @@ window.PraxisCurriculum = {
             "The guarantee of validity for every use",
             "Affective development"
           ],
-          "explanation": "Agreement between raters is evidence of consistency."
+          "explanation": "Agreement between raters is evidence of consistency.",
+          "key": "assessment-design-and-instructional-decisions:2"
         },
         {
           "prompt": "Students receive feedback from an exit task and the teacher changes tomorrow’s lesson. How was it used?",
@@ -1009,7 +1316,8 @@ window.PraxisCurriculum = {
             "As a norm reference",
             "As a fitness test"
           ],
-          "explanation": "Feedback and instructional adjustment are formative uses of evidence."
+          "explanation": "Feedback and instructional adjustment are formative uses of evidence.",
+          "key": "assessment-design-and-instructional-decisions:3"
         },
         {
           "prompt": "“Demonstrates three of four cues” is what type of interpretation?",
@@ -1019,10 +1327,28 @@ window.PraxisCurriculum = {
             "Rank-based",
             "Unscored"
           ],
-          "explanation": "The score is compared with stated criteria, independent of classmates’ scores."
+          "explanation": "The score is compared with stated criteria, independent of classmates’ scores.",
+          "key": "assessment-design-and-instructional-decisions:4"
         }
       ],
-      "scenario": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement."
+      "scenario": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
+      "reviewKeys": [
+        "assessment-design-and-instructional-decisions:1",
+        "assessment-design-and-instructional-decisions:2",
+        "assessment-design-and-instructional-decisions:3",
+        "assessment-design-and-instructional-decisions:4",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-1-b-2:1",
+        "concept-4-b-1:1"
+      ]
     },
     {
       "id": "fitness-assessment-and-responsible-interpretation",
@@ -1048,7 +1374,8 @@ window.PraxisCurriculum = {
             "Flexibility",
             "Static balance"
           ],
-          "explanation": "The paced shuttle test assesses the ability to sustain progressively demanding movement."
+          "explanation": "The paced shuttle test assesses the ability to sustain progressively demanding movement.",
+          "key": "fitness-assessment-and-responsible-interpretation:1"
         },
         {
           "prompt": "Comparing a score to the Healthy Fitness Zone is most like what?",
@@ -1058,7 +1385,8 @@ window.PraxisCurriculum = {
             "Equating effort with achievement",
             "Peer assessment"
           ],
-          "explanation": "The interpretation uses a fitness criterion rather than a class rank."
+          "explanation": "The interpretation uses a fitness criterion rather than a class rank.",
+          "key": "fitness-assessment-and-responsible-interpretation:2"
         },
         {
           "prompt": "How should a teacher communicate individual fitness results?",
@@ -1068,7 +1396,8 @@ window.PraxisCurriculum = {
             "As a permanent label of ability",
             "As the sole evidence for all PE outcomes"
           ],
-          "explanation": "Private feedback supports appropriate interpretation and action without public comparison."
+          "explanation": "Private feedback supports appropriate interpretation and action without public comparison.",
+          "key": "fitness-assessment-and-responsible-interpretation:3"
         },
         {
           "prompt": "What should a teacher check first when a score changes under unusual testing conditions?",
@@ -1078,10 +1407,28 @@ window.PraxisCurriculum = {
             "Whether the student changed grade level",
             "Whether the test can be used to infer every fitness component"
           ],
-          "explanation": "A change in conditions can affect consistency and how results should be interpreted."
+          "explanation": "A change in conditions can affect consistency and how results should be interpreted.",
+          "key": "fitness-assessment-and-responsible-interpretation:4"
         }
       ],
-      "scenario": "A student’s PACER performance falls after a testing disruption. Verify procedure and conditions and look for patterns across comparable evidence before interpreting the change."
+      "scenario": "A student’s PACER performance falls after a testing disruption. Verify procedure and conditions and look for patterns across comparable evidence before interpreting the change.",
+      "reviewKeys": [
+        "fitness-assessment-and-responsible-interpretation:1",
+        "fitness-assessment-and-responsible-interpretation:2",
+        "fitness-assessment-and-responsible-interpretation:3",
+        "fitness-assessment-and-responsible-interpretation:4",
+        "concept-3-b-1:1",
+        "concept-3-b-3:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-6:1",
+        "concept-1-b-2:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-7:1",
+        "assessment-design-and-instructional-decisions:1"
+      ]
     },
     {
       "id": "inclusive-assessment-idea-and-section-504",
@@ -1109,7 +1456,8 @@ window.PraxisCurriculum = {
             "A norm-referenced adjustment",
             "A summative grade replacement"
           ],
-          "explanation": "The visibility support changes access while keeping the assessed performance."
+          "explanation": "The visibility support changes access while keeping the assessed performance.",
+          "key": "inclusive-assessment-idea-and-section-504:1"
         },
         {
           "prompt": "A teacher suspects a student needs more individualized support. What is the appropriate first professional approach?",
@@ -1119,7 +1467,8 @@ window.PraxisCurriculum = {
             "Remove PE access pending a personal decision",
             "Assign the same support to every student in the grade"
           ],
-          "explanation": "The school team and applicable procedures guide evaluation and supports."
+          "explanation": "The school team and applicable procedures guide evaluation and supports.",
+          "key": "inclusive-assessment-idea-and-section-504:2"
         },
         {
           "prompt": "When choosing an adaptation, what should the teacher identify first?",
@@ -1129,7 +1478,8 @@ window.PraxisCurriculum = {
             "The class rank of the student",
             "Whether the adaptation is easiest to grade"
           ],
-          "explanation": "Knowing the construct lets the teacher judge whether the change preserves or alters the target."
+          "explanation": "Knowing the construct lets the teacher judge whether the change preserves or alters the target.",
+          "key": "inclusive-assessment-idea-and-section-504:3"
         },
         {
           "prompt": "Which example most clearly modifies the expected objective?",
@@ -1139,10 +1489,28 @@ window.PraxisCurriculum = {
             "Repeat directions using a visual demonstration",
             "Use an accessible scorecard with the same criteria"
           ],
-          "explanation": "The evidence changes from performing a physical pattern to identifying it."
+          "explanation": "The evidence changes from performing a physical pattern to identifying it.",
+          "key": "inclusive-assessment-idea-and-section-504:4"
         }
       ],
-      "scenario": "If the goal is accurately sending an object toward a target, use a high-contrast target or an appropriate object to remove access barriers. If the target is a particular movement pattern, first consider whether an adaptation changes the pattern being assessed."
+      "scenario": "If the goal is accurately sending an object toward a target, use a high-contrast target or an appropriate object to remove access barriers. If the target is a particular movement pattern, first consider whether an adaptation changes the pattern being assessed.",
+      "reviewKeys": [
+        "inclusive-assessment-idea-and-section-504:1",
+        "inclusive-assessment-idea-and-section-504:2",
+        "inclusive-assessment-idea-and-section-504:3",
+        "inclusive-assessment-idea-and-section-504:4",
+        "concept-1-b-6:1",
+        "concept-3-a-5:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-1-a-6:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-1-b-5:1",
+        "concept-2-b-4:1",
+        "concept-4-a-3:1",
+        "concept-3-a-6:1"
+      ]
     },
     {
       "id": "safety-injury-prevention-and-emergency-planning",
@@ -1168,7 +1536,8 @@ window.PraxisCurriculum = {
             "Only through student suggestions",
             "In a gradebook comment"
           ],
-          "explanation": "An emergency action plan specifies the communication and access details needed during a response."
+          "explanation": "An emergency action plan specifies the communication and access details needed during a response.",
+          "key": "safety-injury-prevention-and-emergency-planning:1"
         },
         {
           "prompt": "A wet area develops along the running path. What is the best immediate instructional decision?",
@@ -1178,7 +1547,8 @@ window.PraxisCurriculum = {
             "Ignore it if only one student slipped",
             "Put a station on the wet area"
           ],
-          "explanation": "Changing the environment or task prevents continued exposure to the hazard."
+          "explanation": "Changing the environment or task prevents continued exposure to the hazard.",
+          "key": "safety-injury-prevention-and-emergency-planning:2"
         },
         {
           "prompt": "What should a teacher do after a possible concussion during PE?",
@@ -1188,7 +1558,8 @@ window.PraxisCurriculum = {
             "Ignore it if the student did not lose consciousness",
             "Let a classmate decide when the student can return"
           ],
-          "explanation": "The teacher should follow established reporting, evaluation, and return procedures."
+          "explanation": "The teacher should follow established reporting, evaluation, and return procedures.",
+          "key": "safety-injury-prevention-and-emergency-planning:3"
         },
         {
           "prompt": "Which is the best way to prepare for an emergency in an unfamiliar gym?",
@@ -1198,10 +1569,28 @@ window.PraxisCurriculum = {
             "Ask students to memorize sport rules first",
             "Wait for an incident to locate equipment"
           ],
-          "explanation": "Location-specific preparation helps staff respond without avoidable delays."
+          "explanation": "Location-specific preparation helps staff respond without avoidable delays.",
+          "key": "safety-injury-prevention-and-emergency-planning:4"
         }
       ],
-      "scenario": "During an emergency drill, name who calls for help, who meets responders, who brings equipment, and who supervises the rest of the class."
+      "scenario": "During an emergency drill, name who calls for help, who meets responders, who brings equipment, and who supervises the rest of the class.",
+      "reviewKeys": [
+        "safety-injury-prevention-and-emergency-planning:1",
+        "safety-injury-prevention-and-emergency-planning:2",
+        "safety-injury-prevention-and-emergency-planning:3",
+        "safety-injury-prevention-and-emergency-planning:4",
+        "concept-1-a-8:1",
+        "concept-3-a-5:1",
+        "concept-3-a-8:1",
+        "concept-3-a-11:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-10:1",
+        "concept-1-a-6:1",
+        "concept-3-a-7:1"
+      ]
     },
     {
       "id": "collaboration-across-classrooms-and-communities",
@@ -1230,7 +1619,8 @@ window.PraxisCurriculum = {
             "The PE objective is dropped for the entire unit",
             "Only math grades determine movement achievement"
           ],
-          "explanation": "Authentic integration advances a shared task while preserving the PE learning goal."
+          "explanation": "Authentic integration advances a shared task while preserving the PE learning goal.",
+          "key": "collaboration-across-classrooms-and-communities:1"
         },
         {
           "prompt": "Which plan best reflects collaboration in a schoolwide activity program?",
@@ -1240,7 +1630,8 @@ window.PraxisCurriculum = {
             "Base all decisions on a vendor’s promotional materials",
             "Offer opportunities only to varsity athletes"
           ],
-          "explanation": "A program draws on multiple roles and seeks broad access to activity."
+          "explanation": "A program draws on multiple roles and seeks broad access to activity.",
+          "key": "collaboration-across-classrooms-and-communities:2"
         },
         {
           "prompt": "What is the strongest first response to uneven participation in an after-school program?",
@@ -1250,7 +1641,8 @@ window.PraxisCurriculum = {
             "Count only the total registration number",
             "Make equipment more expensive"
           ],
-          "explanation": "Input and participation patterns help identify specific barriers."
+          "explanation": "Input and participation patterns help identify specific barriers.",
+          "key": "collaboration-across-classrooms-and-communities:3"
         },
         {
           "prompt": "Which option best connects school learning to community participation?",
@@ -1260,10 +1652,28 @@ window.PraxisCurriculum = {
             "Limit resources to one competitive sport",
             "Ask only students already in organized sports"
           ],
-          "explanation": "Choices support different interests and access circumstances."
+          "explanation": "Choices support different interests and access circumstances.",
+          "key": "collaboration-across-classrooms-and-communities:4"
         }
       ],
-      "scenario": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation."
+      "scenario": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
+      "reviewKeys": [
+        "collaboration-across-classrooms-and-communities:1",
+        "collaboration-across-classrooms-and-communities:2",
+        "collaboration-across-classrooms-and-communities:3",
+        "collaboration-across-classrooms-and-communities:4",
+        "concept-1-b-5:1",
+        "concept-4-a-1:1",
+        "concept-4-a-2:1",
+        "concept-4-a-3:1",
+        "concept-4-a-4:1",
+        "concept-4-b-2:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-2-a-2:1"
+      ]
     },
     {
       "id": "reflection-and-professional-growth",
@@ -1289,7 +1699,8 @@ window.PraxisCurriculum = {
             "Repeat the lesson indefinitely",
             "Change the objective after seeing low scores without investigating"
           ],
-          "explanation": "Evaluation links the revision back to evidence of student learning."
+          "explanation": "Evaluation links the revision back to evidence of student learning.",
+          "key": "reflection-and-professional-growth:1"
         },
         {
           "prompt": "Which source best answers whether every student got enough practice?",
@@ -1299,7 +1710,8 @@ window.PraxisCurriculum = {
             "The loudest student’s comment",
             "The overall win–loss record"
           ],
-          "explanation": "An individual tally directly measures the opportunity in question."
+          "explanation": "An individual tally directly measures the opportunity in question.",
+          "key": "reflection-and-professional-growth:2"
         },
         {
           "prompt": "What peer observation request is most useful for a feedback goal?",
@@ -1309,7 +1721,8 @@ window.PraxisCurriculum = {
             "Rate teacher personality",
             "Count how many units are in the curriculum"
           ],
-          "explanation": "A defined observation target yields actionable evidence."
+          "explanation": "A defined observation target yields actionable evidence.",
+          "key": "reflection-and-professional-growth:3"
         },
         {
           "prompt": "What is an evidence-based response to confusion during station rotations?",
@@ -1319,10 +1732,28 @@ window.PraxisCurriculum = {
             "Change every lesson variable immediately",
             "Stop using stations permanently"
           ],
-          "explanation": "A focused change and follow-up evidence support a testable improvement."
+          "explanation": "A focused change and follow-up evidence support a testable improvement.",
+          "key": "reflection-and-professional-growth:4"
         }
       ],
-      "scenario": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities."
+      "scenario": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
+      "reviewKeys": [
+        "reflection-and-professional-growth:1",
+        "reflection-and-professional-growth:2",
+        "reflection-and-professional-growth:3",
+        "reflection-and-professional-growth:4",
+        "concept-3-a-9:1",
+        "concept-3-b-6:1",
+        "concept-4-b-1:1",
+        "concept-4-b-2:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-1-b-2:1"
+      ]
     },
     {
       "id": "technology-for-feedback-access-and-records",
@@ -1348,7 +1779,8 @@ window.PraxisCurriculum = {
             "Award points for using a device",
             "Replace every movement task with video viewing"
           ],
-          "explanation": "Video gives relevant feedback when tied to a cue and a new practice opportunity."
+          "explanation": "Video gives relevant feedback when tied to a cue and a new practice opportunity.",
+          "key": "technology-for-feedback-access-and-records:1"
         },
         {
           "prompt": "Some students lack wearable devices. What supports valid participation?",
@@ -1358,7 +1790,8 @@ window.PraxisCurriculum = {
             "Ask families to purchase the same device before participation",
             "Treat device ownership as evidence of fitness"
           ],
-          "explanation": "Equivalent alternatives preserve access and the intended learning construct."
+          "explanation": "Equivalent alternatives preserve access and the intended learning construct.",
+          "key": "technology-for-feedback-access-and-records:2"
         },
         {
           "prompt": "What is the best way to collect student performance recordings?",
@@ -1368,7 +1801,8 @@ window.PraxisCurriculum = {
             "Store recordings in a public folder",
             "Allow open redistribution of clips"
           ],
-          "explanation": "School-approved handling protects records and controls access."
+          "explanation": "School-approved handling protects records and controls access.",
+          "key": "technology-for-feedback-access-and-records:3"
         },
         {
           "prompt": "Several students miss the same rubric criterion. What is the best use of the digital checklist results?",
@@ -1378,10 +1812,28 @@ window.PraxisCurriculum = {
             "Use only the grade average without checking criteria",
             "Switch devices before changing instruction"
           ],
-          "explanation": "Criterion-level results point to the skill feature that needs additional teaching."
+          "explanation": "Criterion-level results point to the skill feature that needs additional teaching.",
+          "key": "technology-for-feedback-access-and-records:4"
         }
       ],
-      "scenario": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation."
+      "scenario": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation.",
+      "reviewKeys": [
+        "technology-for-feedback-access-and-records:1",
+        "technology-for-feedback-access-and-records:2",
+        "technology-for-feedback-access-and-records:3",
+        "technology-for-feedback-access-and-records:4",
+        "concept-2-b-3:1",
+        "concept-3-a-9:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-2-b-1:1",
+        "concept-2-b-2:1",
+        "concept-3-a-3:1",
+        "concept-3-a-10:1"
+      ]
     },
     {
       "id": "teach-and-reteach-gym-routines",
@@ -1409,7 +1861,8 @@ window.PraxisCurriculum = {
             "Add another practice station to reduce queue length",
             "Assign permanent captains to distribute all equipment"
           ],
-          "explanation": "The class already moves promptly. The evidence points to a particular unsafe step, so model and rehearse that step in the transition."
+          "explanation": "The class already moves promptly. The evidence points to a particular unsafe step, so model and rehearse that step in the transition.",
+          "key": "teach-and-reteach-gym-routines:1"
         },
         {
           "prompt": "A student who cannot reliably hear the whistle misses the stop signal while classmates respond. What change preserves the routine?",
@@ -1419,7 +1872,8 @@ window.PraxisCurriculum = {
             "Ask the student to stop whenever a nearby peer happens to stop",
             "Pause activity every two minutes at predetermined times"
           ],
-          "explanation": "A consistent visual cue provides access to the same expectation without making the student rely on peer timing."
+          "explanation": "A consistent visual cue provides access to the same expectation without making the student rely on peer timing.",
+          "key": "teach-and-reteach-gym-routines:2"
         },
         {
           "prompt": "What evidence shows that a newly taught retrieval routine works?",
@@ -1429,7 +1883,8 @@ window.PraxisCurriculum = {
             "The first group returns equipment faster than last week",
             "The teacher gives reminders at every retrieval"
           ],
-          "explanation": "Observed execution under practice conditions measures the routine’s purpose."
+          "explanation": "Observed execution under practice conditions measures the routine’s purpose.",
+          "key": "teach-and-reteach-gym-routines:3"
         },
         {
           "prompt": "Most students are following a routine and a few consistently seem unsure where to go. What is the best next step?",
@@ -1439,10 +1894,28 @@ window.PraxisCurriculum = {
             "Reduce the number of transitions for every unit",
             "Move all equipment to the teacher’s office"
           ],
-          "explanation": "A targeted cue addresses the observed confusion while preserving practice for classmates."
+          "explanation": "A targeted cue addresses the observed confusion while preserving practice for classmates.",
+          "key": "teach-and-reteach-gym-routines:4"
         }
       ],
-      "scenario": "A class reaches the next station quickly, but balls roll across walking routes. Reteach the sequence “ball in rack, walk around cones, wait behind line.” Rehearse without time pressure, then check both transition time and the number of unsecured balls. Keep the time goal secondary until the safety steps are consistent."
+      "scenario": "A class reaches the next station quickly, but balls roll across walking routes. Reteach the sequence “ball in rack, walk around cones, wait behind line.” Rehearse without time pressure, then check both transition time and the number of unsecured balls. Keep the time goal secondary until the safety steps are consistent.",
+      "reviewKeys": [
+        "teach-and-reteach-gym-routines:1",
+        "teach-and-reteach-gym-routines:2",
+        "teach-and-reteach-gym-routines:3",
+        "teach-and-reteach-gym-routines:4",
+        "concept-2-a-1:1",
+        "concept-2-a-6:1",
+        "concept-2-a-3:1",
+        "concept-2-b-1:1",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-5:1",
+        "concept-4-a-4:1",
+        "routines-active-supervision-and-equitable-practice:1",
+        "motivation-belonging-and-individual-behavior-support:1",
+        "concept-2-a-1:2"
+      ]
     },
     {
       "id": "active-supervision-and-equitable-practice-time",
@@ -1468,7 +1941,8 @@ window.PraxisCurriculum = {
             "Have waiting students review the score sheet",
             "Move the existing lane closer to another active group"
           ],
-          "explanation": "The evidence points to a bottleneck. A second clearly separated lane increases access without mixing movement paths."
+          "explanation": "The evidence points to a bottleneck. A second clearly separated lane increases access without mixing movement paths.",
+          "key": "active-supervision-and-equitable-practice-time:1"
         },
         {
           "prompt": "One station develops a blind spot whenever the teacher provides feedback at another. What is the best redesign?",
@@ -1478,7 +1952,8 @@ window.PraxisCurriculum = {
             "Tell the unseen group to report problems after class",
             "Let the unseen group begin earlier than the others"
           ],
-          "explanation": "A change in layout addresses the structural limit on supervision."
+          "explanation": "A change in layout addresses the structural limit on supervision.",
+          "key": "active-supervision-and-equitable-practice-time:2"
         },
         {
           "prompt": "Overall ball contacts increase after adding small courts. What evidence best shows that the change improved equity?",
@@ -1488,7 +1963,8 @@ window.PraxisCurriculum = {
             "Average rally duration declined",
             "All courts used identical equipment"
           ],
-          "explanation": "Equity depends on who gained opportunities, not only the overall volume."
+          "explanation": "Equity depends on who gained opportunities, not only the overall volume.",
+          "key": "active-supervision-and-equitable-practice-time:3"
         },
         {
           "prompt": "A teacher can monitor two high-risk stations individually but cannot see both at once. What is the best design choice?",
@@ -1498,10 +1974,28 @@ window.PraxisCurriculum = {
             "Keep both high-risk stations active and grade their scores later",
             "Add demonstrations at both stations without changing supervision"
           ],
-          "explanation": "A lower-risk alternative reduces the simultaneous demand for direct supervision."
+          "explanation": "A lower-risk alternative reduces the simultaneous demand for direct supervision.",
+          "key": "active-supervision-and-equitable-practice-time:4"
         }
       ],
-      "scenario": "In volleyball, two skilled students take almost every first contact in four-versus-four play. Observe who receives and where. Try two-versus-two on smaller courts with a clear first-contact focus and compare attempts and controlled contacts for each student."
+      "scenario": "In volleyball, two skilled students take almost every first contact in four-versus-four play. Observe who receives and where. Try two-versus-two on smaller courts with a clear first-contact focus and compare attempts and controlled contacts for each student.",
+      "reviewKeys": [
+        "active-supervision-and-equitable-practice-time:1",
+        "active-supervision-and-equitable-practice-time:2",
+        "active-supervision-and-equitable-practice-time:3",
+        "active-supervision-and-equitable-practice-time:4",
+        "concept-2-a-3:1",
+        "concept-3-a-8:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-10:1",
+        "concept-1-a-7:1",
+        "concept-1-a-8:1",
+        "concept-1-a-9:1",
+        "concept-3-a-11:1"
+      ]
     },
     {
       "id": "motivation-belonging-and-individual-behavior-support",
@@ -1530,7 +2024,8 @@ window.PraxisCurriculum = {
             "Increase competition frequency to normalize comparison",
             "Use the same public scores but add more detailed technical cues"
           ],
-          "explanation": "The observed change is tied to public comparison. Private goals and supportive feedback preserve practice while changing that condition."
+          "explanation": "The observed change is tied to public comparison. Private goals and supportive feedback preserve practice while changing that condition.",
+          "key": "motivation-belonging-and-individual-behavior-support:1"
         },
         {
           "prompt": "A student consistently leaves only when directions on a written card are difficult to interpret. What should the teacher try first?",
@@ -1540,7 +2035,8 @@ window.PraxisCurriculum = {
             "Switch the student to a more competitive group",
             "Lower the passing standard"
           ],
-          "explanation": "The recurring antecedent is unclear written directions. Improving access comes before assuming disengagement."
+          "explanation": "The recurring antecedent is unclear written directions. Improving access comes before assuming disengagement.",
+          "key": "motivation-belonging-and-individual-behavior-support:2"
         },
         {
           "prompt": "Which replacement behavior best fits a learner who repeatedly leaves when unable to start a task?",
@@ -1550,7 +2046,8 @@ window.PraxisCurriculum = {
             "Ask a classmate to complete the task instead",
             "Switch activities without informing the teacher"
           ],
-          "explanation": "The replacement action gives a workable way to obtain help while maintaining safety."
+          "explanation": "The replacement action gives a workable way to obtain help while maintaining safety.",
+          "key": "motivation-belonging-and-individual-behavior-support:3"
         },
         {
           "prompt": "Which goal best supports perceived competence for a novice serving a volleyball?",
@@ -1560,10 +2057,28 @@ window.PraxisCurriculum = {
             "Win a match against a more skilled student",
             "Increase task difficulty every day regardless of performance"
           ],
-          "explanation": "An attainable, measurable goal makes progress visible and supports mastery."
+          "explanation": "An attainable, measurable goal makes progress visible and supports mastery.",
+          "key": "motivation-belonging-and-individual-behavior-support:4"
         }
       ],
-      "scenario": "A student volunteers to keep score immediately before serving in front of peers, but willingly serves during partner practice. Offer a private progression, then practice serving to a partner with a choice of distance. Track willingness to attempt and controlled contact before moving toward group play."
+      "scenario": "A student volunteers to keep score immediately before serving in front of peers, but willingly serves during partner practice. Offer a private progression, then practice serving to a partner with a choice of distance. Track willingness to attempt and controlled contact before moving toward group play.",
+      "reviewKeys": [
+        "motivation-belonging-and-individual-behavior-support:1",
+        "motivation-belonging-and-individual-behavior-support:2",
+        "motivation-belonging-and-individual-behavior-support:3",
+        "motivation-belonging-and-individual-behavior-support:4",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1",
+        "concept-2-a-1:1",
+        "concept-2-a-3:1",
+        "concept-2-b-1:1",
+        "concept-4-a-4:1",
+        "motivation-cooperation-and-behavior-support:1",
+        "evaluate-a-schoolwide-activity-initiative:1",
+        "partner-with-families-and-school-specialists:1"
+      ]
     },
     {
       "id": "specific-feedback-and-accessible-communication",
@@ -1591,7 +2106,8 @@ window.PraxisCurriculum = {
             "Reduce the ball’s size for all learners",
             "Score the activity as practice in problem solving"
           ],
-          "explanation": "The error is shared and concerns task setup. A brief model and performance check repair the misunderstanding."
+          "explanation": "The error is shared and concerns task setup. A brief model and performance check repair the misunderstanding.",
+          "key": "specific-feedback-and-accessible-communication:1"
         },
         {
           "prompt": "A student’s form is stable with a partner but breaks down only when incoming passes become faster. What adjustment is most useful first?",
@@ -1601,7 +2117,8 @@ window.PraxisCurriculum = {
             "Change the student’s scoring rubric",
             "Move the student into a group with even faster passes"
           ],
-          "explanation": "The learner shows the pattern under manageable conditions. Adjusting speed targets the constraint that causes the breakdown."
+          "explanation": "The learner shows the pattern under manageable conditions. Adjusting speed targets the constraint that causes the breakdown.",
+          "key": "specific-feedback-and-accessible-communication:2"
         },
         {
           "prompt": "A learner performs a skill consistently and can describe what happened after each attempt. How can the teacher refine feedback?",
@@ -1611,7 +2128,8 @@ window.PraxisCurriculum = {
             "Remove all reflection and use only scores",
             "Change the skill objective every practice"
           ],
-          "explanation": "Self-assessment uses intrinsic feedback, and the teacher’s cue can confirm or refine the learner’s diagnosis."
+          "explanation": "Self-assessment uses intrinsic feedback, and the teacher’s cue can confirm or refine the learner’s diagnosis.",
+          "key": "specific-feedback-and-accessible-communication:3"
         },
         {
           "prompt": "A family asks why a class fitness score changed. Which response is strongest?",
@@ -1621,10 +2139,28 @@ window.PraxisCurriculum = {
             "Explain the grading scale without discussing the evidence",
             "Send an identical answer to all families publicly"
           ],
-          "explanation": "Private reporting with context and a next step supports interpretation and action."
+          "explanation": "Private reporting with context and a next step supports interpretation and action.",
+          "key": "specific-feedback-and-accessible-communication:4"
         }
       ],
-      "scenario": "Two students miss a volleyball target. One uses a bent platform on every pass. The other has a flat platform but receives fast, erratic tosses. Give the first student a movement cue and provide the second a more predictable toss. Confirm improvement with several repetitions under comparable conditions."
+      "scenario": "Two students miss a volleyball target. One uses a bent platform on every pass. The other has a flat platform but receives fast, erratic tosses. Give the first student a movement cue and provide the second a more predictable toss. Confirm improvement with several repetitions under comparable conditions.",
+      "reviewKeys": [
+        "specific-feedback-and-accessible-communication:1",
+        "specific-feedback-and-accessible-communication:2",
+        "specific-feedback-and-accessible-communication:3",
+        "specific-feedback-and-accessible-communication:4",
+        "concept-2-b-1:1",
+        "concept-2-b-2:1",
+        "concept-2-b-3:1",
+        "concept-3-a-3:1",
+        "concept-3-a-10:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-1-a-7:1"
+      ]
     },
     {
       "id": "elementary-lesson-case-controlled-landing",
@@ -1653,7 +2189,8 @@ window.PraxisCurriculum = {
             "Move on because most reached one criterion",
             "Give every learner the same verbal reminder about knee bend"
           ],
-          "explanation": "The classwide gap is maintaining balance, so provide practice and feedback for that criterion."
+          "explanation": "The classwide gap is maintaining balance, so provide practice and feedback for that criterion.",
+          "key": "elementary-lesson-case-controlled-landing:1"
         },
         {
           "prompt": "Which is the most aligned assessment?",
@@ -1663,7 +2200,8 @@ window.PraxisCurriculum = {
             "Use height jumped as the grade",
             "Ask only for a definition of balance"
           ],
-          "explanation": "The observation measures the exact performance and conditions named in the objective."
+          "explanation": "The observation measures the exact performance and conditions named in the objective.",
+          "key": "elementary-lesson-case-controlled-landing:2"
         },
         {
           "prompt": "A student holds balance well from a small jump but not from the floor marking. How can the teacher preserve the goal?",
@@ -1673,7 +2211,8 @@ window.PraxisCurriculum = {
             "Change the goal to naming the landing cue",
             "Replace observation with comparison against classmates"
           ],
-          "explanation": "Distance is a task constraint. Reducing it supports the same controlled landing goal."
+          "explanation": "Distance is a task constraint. Reducing it supports the same controlled landing goal.",
+          "key": "elementary-lesson-case-controlled-landing:3"
         },
         {
           "prompt": "Which observation gives better diagnostic feedback?",
@@ -1683,10 +2222,28 @@ window.PraxisCurriculum = {
             "Record the fastest five students",
             "Record whether the class enjoyed jumping"
           ],
-          "explanation": "Separate criterion evidence shows which feature each student needs to practice."
+          "explanation": "Separate criterion evidence shows which feature each student needs to practice.",
+          "key": "elementary-lesson-case-controlled-landing:4"
         }
       ],
-      "scenario": "During an exit check, 17 students bend at the hips and knees but only nine hold balance. Keep the bending cue brief. In the next lesson, reteach landing within a marked space and hold the position before adding a new jump combination."
+      "scenario": "During an exit check, 17 students bend at the hips and knees but only nine hold balance. Keep the bending cue brief. In the next lesson, reteach landing within a marked space and hold the position before adding a new jump combination.",
+      "reviewKeys": [
+        "elementary-lesson-case-controlled-landing:1",
+        "elementary-lesson-case-controlled-landing:2",
+        "elementary-lesson-case-controlled-landing:3",
+        "elementary-lesson-case-controlled-landing:4",
+        "concept-3-a-6:1",
+        "concept-3-a-7:1",
+        "concept-3-b-1:1",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-9:1",
+        "concept-1-b-2:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1"
+      ]
     },
     {
       "id": "middle-school-lesson-case-invasion-game-tactics",
@@ -1713,7 +2270,8 @@ window.PraxisCurriculum = {
             "Advance to a full-sided game immediately",
             "Reteach only the sport’s restart rules"
           ],
-          "explanation": "The discrepancy shows difficulty applying understanding under pressure. Simpler representative play creates time to use the same tactic."
+          "explanation": "The discrepancy shows difficulty applying understanding under pressure. Simpler representative play creates time to use the same tactic.",
+          "key": "middle-school-lesson-case-invasion-game-tactics:1"
         },
         {
           "prompt": "Which observation aligns with an off-ball support objective?",
@@ -1723,7 +2281,8 @@ window.PraxisCurriculum = {
             "Maximum passing distance in a drill",
             "Number of verbal instructions the student remembers"
           ],
-          "explanation": "Observe the individual off-ball decision rather than a team result or execution-only measure."
+          "explanation": "Observe the individual off-ball decision rather than a team result or execution-only measure.",
+          "key": "middle-school-lesson-case-invasion-game-tactics:2"
         },
         {
           "prompt": "Which evidence best shows a cognitive outcome?",
@@ -1733,7 +2292,8 @@ window.PraxisCurriculum = {
             "The student moves wide once after direct prompting",
             "The student attends every lesson"
           ],
-          "explanation": "The explanation reveals why the decision creates a tactical advantage."
+          "explanation": "The explanation reveals why the decision creates a tactical advantage.",
+          "key": "middle-school-lesson-case-invasion-game-tactics:3"
         },
         {
           "prompt": "Raters disagree about what counts as open. What should the teacher do first?",
@@ -1743,10 +2303,28 @@ window.PraxisCurriculum = {
             "Change all scores to a participation grade",
             "Use the team’s number of successful passes instead"
           ],
-          "explanation": "Clarifying the criterion and calibrating examples improves consistency without changing the construct."
+          "explanation": "Clarifying the criterion and calibrating examples improves consistency without changing the construct.",
+          "key": "middle-school-lesson-case-invasion-game-tactics:4"
         }
       ],
-      "scenario": "Several students can draw a correct passing lane but move to the ball carrier in games. Revisit a two-versus-one version with time to scan and then restore the full task. Keep the decision criterion the same."
+      "scenario": "Several students can draw a correct passing lane but move to the ball carrier in games. Revisit a two-versus-one version with time to scan and then restore the full task. Keep the decision criterion the same.",
+      "reviewKeys": [
+        "middle-school-lesson-case-invasion-game-tactics:1",
+        "middle-school-lesson-case-invasion-game-tactics:2",
+        "middle-school-lesson-case-invasion-game-tactics:3",
+        "middle-school-lesson-case-invasion-game-tactics:4",
+        "concept-3-a-2:1",
+        "concept-3-a-7:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-9:1",
+        "concept-1-a-7:1"
+      ]
     },
     {
       "id": "high-school-lesson-case-personal-fitness-planning",
@@ -1773,7 +2351,8 @@ window.PraxisCurriculum = {
             "A class ranking of proposed mileage",
             "A list of sports the student enjoys"
           ],
-          "explanation": "The plan and supporting explanation measure application of the required principles."
+          "explanation": "The plan and supporting explanation measure application of the required principles.",
+          "key": "high-school-lesson-case-personal-fitness-planning:1"
         },
         {
           "prompt": "A student lists activity and days but gives no way to judge effort. Which variable needs attention?",
@@ -1783,7 +2362,8 @@ window.PraxisCurriculum = {
             "Time",
             "Type"
           ],
-          "explanation": "The activity and days identify type and frequency; monitoring effort clarifies intensity."
+          "explanation": "The activity and days identify type and frequency; monitoring effort clarifies intensity.",
+          "key": "high-school-lesson-case-personal-fitness-planning:2"
         },
         {
           "prompt": "A student can follow a plan at school but has no access to the same equipment at home. What revision is strongest?",
@@ -1793,7 +2373,8 @@ window.PraxisCurriculum = {
             "Drop the fitness goal from the assignment",
             "Preserve the plan and assess punctuality instead"
           ],
-          "explanation": "An accessible activity can preserve the intended fitness target and improve feasibility."
+          "explanation": "An accessible activity can preserve the intended fitness target and improve feasibility.",
+          "key": "high-school-lesson-case-personal-fitness-planning:3"
         },
         {
           "prompt": "What assessment would show transfer of the planning principle?",
@@ -1803,10 +2384,28 @@ window.PraxisCurriculum = {
             "Copy the model plan exactly",
             "Compare raw fitness scores with a peer"
           ],
-          "explanation": "A changed constraint shows whether the learner can apply the principle in a new situation."
+          "explanation": "A changed constraint shows whether the learner can apply the principle in a new situation.",
+          "key": "high-school-lesson-case-personal-fitness-planning:4"
         }
       ],
-      "scenario": "A student proposes intense daily running despite having little recent activity and limited after-school time. Ask the student to choose a feasible starting duration and frequency, explain the role of recovery, and describe a way to monitor effort."
+      "scenario": "A student proposes intense daily running despite having little recent activity and limited after-school time. Ask the student to choose a feasible starting duration and frequency, explain the role of recovery, and describe a way to monitor effort.",
+      "reviewKeys": [
+        "high-school-lesson-case-personal-fitness-planning:1",
+        "high-school-lesson-case-personal-fitness-planning:2",
+        "high-school-lesson-case-personal-fitness-planning:3",
+        "high-school-lesson-case-personal-fitness-planning:4",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-a-6:1",
+        "concept-3-a-7:1",
+        "concept-3-b-3:1",
+        "concept-3-b-6:1",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-9:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1"
+      ]
     },
     {
       "id": "three-domains-choose-evidence-that-matches-learning",
@@ -1833,7 +2432,8 @@ window.PraxisCurriculum = {
             "Ask who has the best passing technique",
             "Count how many times the team scores"
           ],
-          "explanation": "The observed behavior matches the social target and can be scored individually."
+          "explanation": "The observed behavior matches the social target and can be scored individually.",
+          "key": "three-domains-choose-evidence-that-matches-learning:1"
         },
         {
           "prompt": "A student can explain pass selection but rarely controls the ball. What should the assessment report show?",
@@ -1843,7 +2443,8 @@ window.PraxisCurriculum = {
             "One score based on the weaker performance",
             "Credit for successful psychomotor performance because the student understands the tactic"
           ],
-          "explanation": "Separate evidence preserves the distinction between knowing what to do and executing it."
+          "explanation": "Separate evidence preserves the distinction between knowing what to do and executing it.",
+          "key": "three-domains-choose-evidence-that-matches-learning:2"
         },
         {
           "prompt": "Which evidence best supports a psychomotor claim about forearm passing?",
@@ -1853,7 +2454,8 @@ window.PraxisCurriculum = {
             "Ask students to rank every teammate",
             "Ask learners to choose a tactical option on paper"
           ],
-          "explanation": "The claim concerns execution of a movement pattern."
+          "explanation": "The claim concerns execution of a movement pattern.",
+          "key": "three-domains-choose-evidence-that-matches-learning:3"
         },
         {
           "prompt": "Which is a strong cognitive assessment question after a modified volleyball game?",
@@ -1863,10 +2465,28 @@ window.PraxisCurriculum = {
             "“Did you bring equipment today?”",
             "“Did you feel excited about practice?”"
           ],
-          "explanation": "A tactical explanation measures understanding and links it to a game situation."
+          "explanation": "A tactical explanation measures understanding and links it to a game situation.",
+          "key": "three-domains-choose-evidence-that-matches-learning:4"
         }
       ],
-      "scenario": "A team wins despite several students receiving few passes and one student giving most of the feedback. A team score cannot show which students can pass, explain a tactical option, or provide constructive feedback. Collect individual evidence for each target while students continue to work in groups."
+      "scenario": "A team wins despite several students receiving few passes and one student giving most of the feedback. A team score cannot show which students can pass, explain a tactical option, or provide constructive feedback. Collect individual evidence for each target while students continue to work in groups.",
+      "reviewKeys": [
+        "three-domains-choose-evidence-that-matches-learning:1",
+        "three-domains-choose-evidence-that-matches-learning:2",
+        "three-domains-choose-evidence-that-matches-learning:3",
+        "three-domains-choose-evidence-that-matches-learning:4",
+        "concept-1-b-2:1",
+        "concept-3-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "development-readiness-and-the-three-domains:1",
+        "assessment-design-and-instructional-decisions:1",
+        "concept-1-b-2:2",
+        "concept-3-b-2:2"
+      ]
     },
     {
       "id": "rubrics-rater-calibration-and-bias",
@@ -1893,7 +2513,8 @@ window.PraxisCurriculum = {
             "Increase the number of points without rewriting criteria",
             "Average scores from unlike tasks"
           ],
-          "explanation": "Clear descriptors and calibration reduce inconsistent interpretations."
+          "explanation": "Clear descriptors and calibration reduce inconsistent interpretations.",
+          "key": "rubrics-rater-calibration-and-bias:1"
         },
         {
           "prompt": "A tactical rubric includes a lengthy written explanation even though the claim is game decision-making. What should be reviewed first?",
@@ -1903,7 +2524,8 @@ window.PraxisCurriculum = {
             "Whether the task produces a wide spread of scores",
             "Whether the rubric has the same number of rows as the previous unit"
           ],
-          "explanation": "The written demands may distort evidence of the intended tactical construct."
+          "explanation": "The written demands may distort evidence of the intended tactical construct.",
+          "key": "rubrics-rater-calibration-and-bias:2"
         },
         {
           "prompt": "Students improve team scoring but individual execution remains unclear. Which assessment change is strongest?",
@@ -1913,7 +2535,8 @@ window.PraxisCurriculum = {
             "Repeat the same team score at the end of the unit",
             "Ask the captain to give one overall team grade"
           ],
-          "explanation": "Individual observations distinguish each student’s execution from the team outcome."
+          "explanation": "Individual observations distinguish each student’s execution from the team outcome.",
+          "key": "rubrics-rater-calibration-and-bias:3"
         },
         {
           "prompt": "Which descriptor gives a rater the clearest evidence?",
@@ -1923,10 +2546,28 @@ window.PraxisCurriculum = {
             "“Shows superior effort.”",
             "“Looks promising for later development.”"
           ],
-          "explanation": "The descriptor specifies an observable action, conditions, and frequency threshold."
+          "explanation": "The descriptor specifies an observable action, conditions, and frequency threshold.",
+          "key": "rubrics-rater-calibration-and-bias:4"
         }
       ],
-      "scenario": "Two teachers rate “good throw” differently. Replace the vague phrase with “steps toward the target with the opposite foot on four of five observed trials,” share examples at the boundary, then compare scores on new cases."
+      "scenario": "Two teachers rate “good throw” differently. Replace the vague phrase with “steps toward the target with the opposite foot on four of five observed trials,” share examples at the boundary, then compare scores on new cases.",
+      "reviewKeys": [
+        "rubrics-rater-calibration-and-bias:1",
+        "rubrics-rater-calibration-and-bias:2",
+        "rubrics-rater-calibration-and-bias:3",
+        "rubrics-rater-calibration-and-bias:4",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-7:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-6:1",
+        "assessment-design-and-instructional-decisions:1",
+        "video-feedback-and-reflective-improvement:1",
+        "concept-3-b-4:2",
+        "concept-3-b-5:2"
+      ]
     },
     {
       "id": "partner-with-families-and-school-specialists",
@@ -1953,7 +2594,8 @@ window.PraxisCurriculum = {
             "Only an equipment inventory",
             "An assumption about what the family wants"
           ],
-          "explanation": "Specific observations help the team distinguish task barriers from learning needs."
+          "explanation": "Specific observations help the team distinguish task barriers from learning needs.",
+          "key": "partner-with-families-and-school-specialists:1"
         },
         {
           "prompt": "What is the best first step when families cannot attend a school activity night?",
@@ -1963,7 +2605,8 @@ window.PraxisCurriculum = {
             "Require a parent to attend",
             "Hold the same event and record attendance only"
           ],
-          "explanation": "Family input can identify barriers that a scheduling guess might miss."
+          "explanation": "Family input can identify barriers that a scheduling guess might miss.",
+          "key": "partner-with-families-and-school-specialists:2"
         },
         {
           "prompt": "After a team selects an aid for use in PE, what makes the agreement useful?",
@@ -1973,7 +2616,8 @@ window.PraxisCurriculum = {
             "Move the student out of all group activities",
             "Wait until the term ends to discuss implementation"
           ],
-          "explanation": "Specified roles and ongoing evidence support consistent implementation and revision."
+          "explanation": "Specified roles and ongoing evidence support consistent implementation and revision.",
+          "key": "partner-with-families-and-school-specialists:3"
         },
         {
           "prompt": "Which update is most appropriate for an individual learner?",
@@ -1983,10 +2627,28 @@ window.PraxisCurriculum = {
             "Compare the learner publicly with the most skilled student",
             "Send a generic statement that participation is low"
           ],
-          "explanation": "An individualized, confidential update makes progress and next steps understandable."
+          "explanation": "An individualized, confidential update makes progress and next steps understandable.",
+          "key": "partner-with-families-and-school-specialists:4"
         }
       ],
-      "scenario": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports."
+      "scenario": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports.",
+      "reviewKeys": [
+        "partner-with-families-and-school-specialists:1",
+        "partner-with-families-and-school-specialists:2",
+        "partner-with-families-and-school-specialists:3",
+        "partner-with-families-and-school-specialists:4",
+        "concept-1-b-6:1",
+        "concept-2-a-5:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-4-a-3:1",
+        "concept-1-b-5:1",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-6:1",
+        "concept-4-a-4:1"
+      ]
     },
     {
       "id": "evaluate-a-schoolwide-activity-initiative",
@@ -2015,7 +2677,8 @@ window.PraxisCurriculum = {
             "More equipment is purchased",
             "A promotional post reaches more adults"
           ],
-          "explanation": "Unique participation and coverage show reach more directly than visit totals or inputs."
+          "explanation": "Unique participation and coverage show reach more directly than visit totals or inputs.",
+          "key": "evaluate-a-schoolwide-activity-initiative:1"
         },
         {
           "prompt": "A grade has a conflicting lunch schedule. What adjustment should be tested first?",
@@ -2025,7 +2688,8 @@ window.PraxisCurriculum = {
             "Measure only the program-wide average",
             "Require the group with the conflict to sign up earlier"
           ],
-          "explanation": "The evidence points to a schedule barrier, so test a change to that condition."
+          "explanation": "The evidence points to a schedule barrier, so test a change to that condition.",
+          "key": "evaluate-a-schoolwide-activity-initiative:2"
         },
         {
           "prompt": "Which metric shows whether students keep returning?",
@@ -2035,7 +2699,8 @@ window.PraxisCurriculum = {
             "Number of invitations sent",
             "Cost of each activity station"
           ],
-          "explanation": "Repeated attendance indicates continued use after initial contact."
+          "explanation": "Repeated attendance indicates continued use after initial contact.",
+          "key": "evaluate-a-schoolwide-activity-initiative:3"
         },
         {
           "prompt": "A recess project improves access but observation shows minimal active use. What next step fits the evaluation?",
@@ -2045,10 +2710,28 @@ window.PraxisCurriculum = {
             "Report enrollment as evidence of activity intensity",
             "Replace the evaluation with equipment spending totals"
           ],
-          "explanation": "Different evidence describes access and quality. Address the observed use problem and recheck it."
+          "explanation": "Different evidence describes access and quality. Address the observed use problem and recheck it.",
+          "key": "evaluate-a-schoolwide-activity-initiative:4"
         }
       ],
-      "scenario": "A daily walking club doubles total visits, but most visits come from the same small group. Count unique participants and repeat attendance and ask nonparticipants about access. Use those findings to choose the next change."
+      "scenario": "A daily walking club doubles total visits, but most visits come from the same small group. Count unique participants and repeat attendance and ask nonparticipants about access. Use those findings to choose the next change.",
+      "reviewKeys": [
+        "evaluate-a-schoolwide-activity-initiative:1",
+        "evaluate-a-schoolwide-activity-initiative:2",
+        "evaluate-a-schoolwide-activity-initiative:3",
+        "evaluate-a-schoolwide-activity-initiative:4",
+        "concept-2-a-4:1",
+        "concept-4-a-1:1",
+        "concept-4-a-4:1",
+        "concept-2-a-2:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1",
+        "concept-4-a-2:1",
+        "concept-4-a-3:1",
+        "concept-4-b-1:1",
+        "motivation-cooperation-and-behavior-support:1",
+        "motivation-belonging-and-individual-behavior-support:1"
+      ]
     },
     {
       "id": "video-feedback-and-reflective-improvement",
@@ -2077,7 +2760,8 @@ window.PraxisCurriculum = {
             "The cost of the camera and the number of users",
             "Average views on a public video page"
           ],
-          "explanation": "The choice is instructional. Compare both evidence of learning and the time available to practice."
+          "explanation": "The choice is instructional. Compare both evidence of learning and the time available to practice.",
+          "key": "video-feedback-and-reflective-improvement:1"
         },
         {
           "prompt": "A learner needs an equivalent alternative to video replay. Which option best preserves the task?",
@@ -2087,7 +2771,8 @@ window.PraxisCurriculum = {
             "A generic activity participation point",
             "A public discussion of the learner’s score"
           ],
-          "explanation": "The alternate method still lets the learner identify the cue, adjust, and retry."
+          "explanation": "The alternate method still lets the learner identify the cue, adjust, and retry.",
+          "key": "video-feedback-and-reflective-improvement:2"
         },
         {
           "prompt": "What should a colleague record during an observation of feedback equity?",
@@ -2097,7 +2782,8 @@ window.PraxisCurriculum = {
             "The final team scores",
             "How many devices were available"
           ],
-          "explanation": "The specified distribution gives evidence relevant to equity."
+          "explanation": "The specified distribution gives evidence relevant to equity.",
+          "key": "video-feedback-and-reflective-improvement:3"
         },
         {
           "prompt": "Which decision reflects a completed reflective cycle?",
@@ -2107,10 +2793,28 @@ window.PraxisCurriculum = {
             "Survey student preferences without checking learning",
             "Change the rubric to fit the device’s default score"
           ],
-          "explanation": "Reflection connects evidence, revision, and follow-up assessment."
+          "explanation": "Reflection connects evidence, revision, and follow-up assessment.",
+          "key": "video-feedback-and-reflective-improvement:4"
         }
       ],
-      "scenario": "A teacher wants to improve landing stability. Pairs use either one short approved clip or a peer observation card to identify whether balance is maintained. The teacher tracks repetitions and criterion attainment before deciding if the technology adds value."
+      "scenario": "A teacher wants to improve landing stability. Pairs use either one short approved clip or a peer observation card to identify whether balance is maintained. The teacher tracks repetitions and criterion attainment before deciding if the technology adds value.",
+      "reviewKeys": [
+        "video-feedback-and-reflective-improvement:1",
+        "video-feedback-and-reflective-improvement:2",
+        "video-feedback-and-reflective-improvement:3",
+        "video-feedback-and-reflective-improvement:4",
+        "concept-3-b-7:1",
+        "concept-4-b-1:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-2-b-1:1"
+      ]
     },
     {
       "id": "softball-force-plays-tactics-and-skill-cues",
@@ -2136,7 +2840,8 @@ window.PraxisCurriculum = {
             "Touching third always retires that runner",
             "The batter must stop at home until the runner advances"
           ],
-          "explanation": "With first base open, the runner on second can remain on second, subject to the play."
+          "explanation": "With first base open, the runner on second can remain on second, subject to the play.",
+          "key": "softball-force-plays-tactics-and-skill-cues:1"
         },
         {
           "prompt": "Which progression best adds tactical decisions after basic fielding practice?",
@@ -2146,7 +2851,8 @@ window.PraxisCurriculum = {
             "Give a batting technique quiz before any fielding",
             "Add higher throwing speed without choosing a target"
           ],
-          "explanation": "The drill retains a manageable fielding demand while adding an authentic target choice."
+          "explanation": "The drill retains a manageable fielding demand while adding an authentic target choice.",
+          "key": "softball-force-plays-tactics-and-skill-cues:2"
         },
         {
           "prompt": "What is the most suitable first modification for beginners missing a moving pitch?",
@@ -2156,7 +2862,8 @@ window.PraxisCurriculum = {
             "Move directly to live fielding",
             "Score students by how far they run after misses"
           ],
-          "explanation": "A stationary ball reduces interception demands and increases striking repetitions."
+          "explanation": "A stationary ball reduces interception demands and increases striking repetitions.",
+          "key": "softball-force-plays-tactics-and-skill-cues:3"
         },
         {
           "prompt": "What is the strongest assessment of force-play understanding?",
@@ -2166,10 +2873,61 @@ window.PraxisCurriculum = {
             "Count the number of swings",
             "Ask students to recall equipment dimensions"
           ],
-          "explanation": "Diagrams allow tactical reasoning without confounding it with throwing ability."
+          "explanation": "Diagrams allow tactical reasoning without confounding it with throwing ability.",
+          "key": "softball-force-plays-tactics-and-skill-cues:4"
+        },
+        {
+          "prompt": "A ground ball is hit with a runner on first and no other runners. Before any out occurs, where is a force play available on that runner?",
+          "choices": [
+            "At second base.",
+            "At third base.",
+            "At home plate.",
+            "At first base on that runner."
+          ],
+          "explanation": "The batter becoming a runner forces the runner on first to advance to second.",
+          "key": "softball-force-plays-tactics-and-skill-cues:5"
+        },
+        {
+          "prompt": "A fly ball is caught while a runner is away from first base. What must the runner do before safely attempting to advance?",
+          "choices": [
+            "Retouch first after the first touch of the fly ball.",
+            "Run directly to third without returning.",
+            "Touch only second before completing the play.",
+            "Wait until the next batter without moving."
+          ],
+          "explanation": "Tag-up rules require retouching the original base following the first touch on a caught fly.",
+          "key": "softball-force-plays-tactics-and-skill-cues:6"
+        },
+        {
+          "prompt": "A beginner raises the glove as a ground ball approaches and the ball rolls underneath it. Which cue is most specific?",
+          "choices": [
+            "Glove low.",
+            "Throw harder.",
+            "Run faster.",
+            "Watch home plate."
+          ],
+          "explanation": "The cue targets the fielding position needed to intercept a ground ball.",
+          "key": "softball-force-plays-tactics-and-skill-cues:7"
         }
       ],
-      "scenario": "Set one runner at first and one at third in two separate freeze plays. Ask which runner is forced and why before allowing the fielder to act."
+      "scenario": "Set one runner at first and one at third in two separate freeze plays. Ask which runner is forced and why before allowing the fielder to act.",
+      "reviewKeys": [
+        "softball-force-plays-tactics-and-skill-cues:1",
+        "softball-force-plays-tactics-and-skill-cues:2",
+        "softball-force-plays-tactics-and-skill-cues:3",
+        "softball-force-plays-tactics-and-skill-cues:4",
+        "softball-force-plays-tactics-and-skill-cues:5",
+        "softball-force-plays-tactics-and-skill-cues:6",
+        "softball-force-plays-tactics-and-skill-cues:7",
+        "striking-fielding-and-invasion-games:1",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "net-games-swimming-and-track-and-field:1",
+        "soccer-spacing-restarts-and-decisions:1"
+      ]
     },
     {
       "id": "soccer-spacing-restarts-and-decisions",
@@ -2195,7 +2953,8 @@ window.PraxisCurriculum = {
             "A corner kick regardless of where it crossed",
             "An indirect free kick at the touchline"
           ],
-          "explanation": "The touchline crossing and last touch determine the throw-in."
+          "explanation": "The touchline crossing and last touch determine the throw-in.",
+          "key": "soccer-spacing-restarts-and-decisions:1"
         },
         {
           "prompt": "Which simple task most directly teaches width?",
@@ -2205,7 +2964,8 @@ window.PraxisCurriculum = {
             "Require every player to stay centrally located",
             "Assign a fixed sequence of passes regardless of defenders"
           ],
-          "explanation": "Wide options make spacing visible while retaining a tactical choice."
+          "explanation": "Wide options make spacing visible while retaining a tactical choice.",
+          "key": "soccer-spacing-restarts-and-decisions:2"
         },
         {
           "prompt": "How should a second defender support the teammate pressing the ball?",
@@ -2215,7 +2975,8 @@ window.PraxisCurriculum = {
             "Ignore the open passing lane and move toward midfield",
             "Move behind the attacker nearest the opposite goal"
           ],
-          "explanation": "Cover addresses space behind or beside the first defender."
+          "explanation": "Cover addresses space behind or beside the first defender.",
+          "key": "soccer-spacing-restarts-and-decisions:3"
         },
         {
           "prompt": "How can a teacher assess a pass decision if execution is still inconsistent?",
@@ -2225,10 +2986,61 @@ window.PraxisCurriculum = {
             "Assign points for goals scored by the team",
             "Grade timed running as an indicator of tactical readiness"
           ],
-          "explanation": "Separating choice from execution helps identify which skill needs practice."
+          "explanation": "Separating choice from execution helps identify which skill needs practice.",
+          "key": "soccer-spacing-restarts-and-decisions:4"
+        },
+        {
+          "prompt": "The ball completely crosses the touchline after last touching a defender. Who gets the throw-in?",
+          "choices": [
+            "The opposing team.",
+            "The player who last touched it.",
+            "The team whose goal is closest.",
+            "The team that originally kicked off."
+          ],
+          "explanation": "A throw-in is awarded to opponents of the last player to touch the ball.",
+          "key": "soccer-spacing-restarts-and-decisions:5"
+        },
+        {
+          "prompt": "A teammate with the ball is pressed near the sideline. What off-ball action creates a playable option?",
+          "choices": [
+            "Move into an open diagonal lane within a controllable passing distance.",
+            "Stand behind the same defender.",
+            "Move into the teammate’s exact path.",
+            "Turn away and remain still."
+          ],
+          "explanation": "A diagonal support angle helps create a clear lane without crowding the ball.",
+          "key": "soccer-spacing-restarts-and-decisions:6"
+        },
+        {
+          "prompt": "How can a teacher assess receiving under limited pressure?",
+          "choices": [
+            "Observe the first touch and choice in a small-sided task with controlled defensive pressure.",
+            "Time an isolated run without the ball.",
+            "Count only the team’s goals.",
+            "Use an unopposed shot to represent every receiving decision."
+          ],
+          "explanation": "The task preserves the perceptual demand while allowing manageable execution.",
+          "key": "soccer-spacing-restarts-and-decisions:7"
         }
       ],
-      "scenario": "In three-versus-two play, freeze the moment the dribbler is pressured. Have each off-ball player show where they could move to make a pass possible."
+      "scenario": "In three-versus-two play, freeze the moment the dribbler is pressured. Have each off-ball player show where they could move to make a pass possible.",
+      "reviewKeys": [
+        "soccer-spacing-restarts-and-decisions:1",
+        "soccer-spacing-restarts-and-decisions:2",
+        "soccer-spacing-restarts-and-decisions:3",
+        "soccer-spacing-restarts-and-decisions:4",
+        "soccer-spacing-restarts-and-decisions:5",
+        "soccer-spacing-restarts-and-decisions:6",
+        "soccer-spacing-restarts-and-decisions:7",
+        "striking-fielding-and-invasion-games:1",
+        "middle-school-lesson-case-invasion-game-tactics:1",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "net-games-swimming-and-track-and-field:1",
+        "softball-force-plays-tactics-and-skill-cues:1"
+      ]
     },
     {
       "id": "swimming-stroke-identification-and-sequencing",
@@ -2254,7 +3066,8 @@ window.PraxisCurriculum = {
             "Simultaneous over-water recovery and dolphin kick",
             "Alternating arm recovery and flutter kick on the front"
           ],
-          "explanation": "The breaststroke pattern combines simultaneous actions with the distinctive kick."
+          "explanation": "The breaststroke pattern combines simultaneous actions with the distinctive kick.",
+          "key": "swimming-stroke-identification-and-sequencing:1"
         },
         {
           "prompt": "Which stroke opens a medley relay?",
@@ -2264,7 +3077,8 @@ window.PraxisCurriculum = {
             "Breaststroke",
             "Freestyle"
           ],
-          "explanation": "The medley relay begins with backstroke; butterfly opens the individual medley."
+          "explanation": "The medley relay begins with backstroke; butterfly opens the individual medley.",
+          "key": "swimming-stroke-identification-and-sequencing:2"
         },
         {
           "prompt": "What evidence best assesses knowledge of medley order?",
@@ -2274,7 +3088,8 @@ window.PraxisCurriculum = {
             "Observe a student’s first entrance into the water",
             "Compare two students’ endurance"
           ],
-          "explanation": "The task directly measures the event sequence without needing swim execution."
+          "explanation": "The task directly measures the event sequence without needing swim execution.",
+          "key": "swimming-stroke-identification-and-sequencing:3"
         },
         {
           "prompt": "What is the most appropriate basis for an aquatic lesson progression?",
@@ -2284,10 +3099,61 @@ window.PraxisCurriculum = {
             "Fastest prior swim time in the class",
             "Order of events in a competition"
           ],
-          "explanation": "The teacher must plan from readiness and applicable safety procedures."
+          "explanation": "The teacher must plan from readiness and applicable safety procedures.",
+          "key": "swimming-stroke-identification-and-sequencing:4"
+        },
+        {
+          "prompt": "Which contrast helps identify elementary backstroke versus front crawl from the deck?",
+          "choices": [
+            "Body orientation and how the arms recover and pull.",
+            "The color of the lane line.",
+            "The length of the pool alone.",
+            "The swimmer’s finishing time only."
+          ],
+          "explanation": "Orientation and limb patterns are observable features of a stroke.",
+          "key": "swimming-stroke-identification-and-sequencing:5"
+        },
+        {
+          "prompt": "A beginner can exhale in the water at the wall but lifts the head sharply during front crawl. What is the next useful progression?",
+          "choices": [
+            "Rehearse a supported side-breathing action at controlled speed before full-stroke practice.",
+            "Increase swim distance before checking breath timing.",
+            "Ask the swimmer to hold their breath for every length.",
+            "Grade the student only on race time."
+          ],
+          "explanation": "Reduce demands while practicing the specific transition to side breathing.",
+          "key": "swimming-stroke-identification-and-sequencing:6"
+        },
+        {
+          "prompt": "Why assess several short swim trials under the same cue before introducing a longer length?",
+          "choices": [
+            "The teacher can check consistency without adding sustained fatigue to the technique task.",
+            "Duration alone proves stroke competence.",
+            "The learner must first compete against a peer.",
+            "Longer practice prevents all technique errors."
+          ],
+          "explanation": "Comparable, manageable trials clarify whether the movement pattern is stable.",
+          "key": "swimming-stroke-identification-and-sequencing:7"
         }
       ],
-      "scenario": "Use cards showing stroke features and event order. For a pool lesson conducted under approved supervision, observe one movement feature at a time and use appropriate entry tasks based on readiness."
+      "scenario": "Use cards showing stroke features and event order. For a pool lesson conducted under approved supervision, observe one movement feature at a time and use appropriate entry tasks based on readiness.",
+      "reviewKeys": [
+        "swimming-stroke-identification-and-sequencing:1",
+        "swimming-stroke-identification-and-sequencing:2",
+        "swimming-stroke-identification-and-sequencing:3",
+        "swimming-stroke-identification-and-sequencing:4",
+        "swimming-stroke-identification-and-sequencing:5",
+        "swimming-stroke-identification-and-sequencing:6",
+        "swimming-stroke-identification-and-sequencing:7",
+        "net-games-swimming-and-track-and-field:1",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "softball-force-plays-tactics-and-skill-cues:1"
+      ]
     },
     {
       "id": "tennis-serving-boundaries-and-opening-space",
@@ -2313,7 +3179,8 @@ window.PraxisCurriculum = {
             "A service let automatically",
             "Always in, regardless of which game is played"
           ],
-          "explanation": "The alley is part of the doubles rally court and outside the singles rally court."
+          "explanation": "The alley is part of the doubles rally court and outside the singles rally court.",
+          "key": "tennis-serving-boundaries-and-opening-space:1"
         },
         {
           "prompt": "Which modification is best when beginning players cannot sustain a two-shot rally?",
@@ -2323,7 +3190,8 @@ window.PraxisCurriculum = {
             "Increase racket weight and court length",
             "Make every shot an attempted winner"
           ],
-          "explanation": "Changing space and ball speed gives learners more reaction time and manageable contacts."
+          "explanation": "Changing space and ball speed gives learners more reaction time and manageable contacts.",
+          "key": "tennis-serving-boundaries-and-opening-space:2"
         },
         {
           "prompt": "What is the strongest tactical cue when an opponent is well to one side?",
@@ -2333,7 +3201,8 @@ window.PraxisCurriculum = {
             "Make the next shot as hard as possible",
             "Remain beside the last contact position"
           ],
-          "explanation": "Placement and recovery help create an advantage and prepare for the return."
+          "explanation": "Placement and recovery help create an advantage and prepare for the return.",
+          "key": "tennis-serving-boundaries-and-opening-space:3"
         },
         {
           "prompt": "Which assessment directly measures serve placement knowledge?",
@@ -2343,10 +3212,149 @@ window.PraxisCurriculum = {
             "Measure forehand speed",
             "Score only the number of second serves attempted"
           ],
-          "explanation": "Identifying the legal target answers the specific rules question."
+          "explanation": "Identifying the legal target answers the specific rules question.",
+          "key": "tennis-serving-boundaries-and-opening-space:4"
+        },
+        {
+          "prompt": "A serve lands in the diagonal service box on the line. How is it normally judged?",
+          "choices": [
+            "In.",
+            "Out whenever it touches a line.",
+            "A replay regardless of where it landed.",
+            "Valid only if the receiver played it."
+          ],
+          "explanation": "A line that is part of the correct service box is in.",
+          "key": "tennis-serving-boundaries-and-opening-space:5"
+        },
+        {
+          "prompt": "A beginner can rally but rarely moves back toward a usable position after hitting. Which condition helps practice recovery?",
+          "choices": [
+            "Require a return to a marked ready area after the hit, then remove the marker as decisions improve.",
+            "Make every rally serve-only.",
+            "Score solely on how hard a shot is hit.",
+            "Have the player remain at the contact point."
+          ],
+          "explanation": "A recovery cue targets preparation for the next ball.",
+          "key": "tennis-serving-boundaries-and-opening-space:6"
+        },
+        {
+          "prompt": "Which target supports placement before a live rally?",
+          "choices": [
+            "A broad open-space target and a predictable feed.",
+            "A narrow line target, variable feed, and full movement pressure immediately.",
+            "A running-only drill.",
+            "A target directly under a partner’s feet."
+          ],
+          "explanation": "A generous target with a predictable feed reduces demands while retaining placement.",
+          "key": "tennis-serving-boundaries-and-opening-space:7"
+        },
+        {
+          "prompt": "The server begins a conventional game. Where is the first serve directed?",
+          "choices": [
+            "From the right half of the baseline into the diagonal service box.",
+            "From the left half into the nearest straight-ahead box.",
+            "From inside the opposite service box.",
+            "From either baseline half without a diagonal target."
+          ],
+          "explanation": "Service starts on the right and is directed diagonally.",
+          "key": "tennis-serving-boundaries-and-opening-space:8"
+        },
+        {
+          "prompt": "A player misses both service attempts for one point under conventional scoring. What is the result?",
+          "choices": [
+            "A double fault and loss of the point.",
+            "A third serve from the same side.",
+            "A replay of the point.",
+            "One warning without changing the score."
+          ],
+          "explanation": "Two service faults lose the point.",
+          "key": "tennis-serving-boundaries-and-opening-space:9"
+        },
+        {
+          "prompt": "After a player serves from the right for the first point, what happens before the next point in the same game?",
+          "choices": [
+            "The server switches to the left side to serve diagonally.",
+            "The receiver takes over service.",
+            "Both players switch ends on every point.",
+            "The server chooses any side."
+          ],
+          "explanation": "The server alternates sides after each point in an ordinary game.",
+          "key": "tennis-serving-boundaries-and-opening-space:10"
+        },
+        {
+          "prompt": "Which movement helps a player prepare for an opponent’s return after striking?",
+          "choices": [
+            "Recover toward a useful ready position and watch the opponent.",
+            "Stay facing away from the opponent.",
+            "Run automatically to one corner regardless of placement.",
+            "Lower the racket and stop once the ball crosses the net."
+          ],
+          "explanation": "Recovery prepares the player to respond to likely returns.",
+          "key": "tennis-serving-boundaries-and-opening-space:11"
+        },
+        {
+          "prompt": "For ordinary singles, which lines define the side boundaries during a rally?",
+          "choices": [
+            "The inner sidelines.",
+            "The outer doubles sidelines.",
+            "The two service lines.",
+            "The baseline and center mark only."
+          ],
+          "explanation": "The singles court excludes the doubles alleys.",
+          "key": "tennis-serving-boundaries-and-opening-space:12"
+        },
+        {
+          "prompt": "A teacher wants to help beginners sustain rallies while retaining placement decisions. Which adjustment fits?",
+          "choices": [
+            "Use a slower ball and a smaller court with two playable target spaces.",
+            "Use a faster ball and full distance immediately.",
+            "Have learners watch only without practicing.",
+            "Remove the ability to send into different spaces."
+          ],
+          "explanation": "Reduced speed and distance can increase playable rallies while preserving placement.",
+          "key": "tennis-serving-boundaries-and-opening-space:13"
+        },
+        {
+          "prompt": "What evidence best shows that a player reads an opponent’s court position?",
+          "choices": [
+            "The player repeatedly selects an open target given where the opponent stands.",
+            "The player reports liking one shot.",
+            "The player uses only a harder swing.",
+            "The player wins because of an opponent’s service fault."
+          ],
+          "explanation": "Target choice in response to position is the relevant tactical evidence.",
+          "key": "tennis-serving-boundaries-and-opening-space:14"
+        },
+        {
+          "prompt": "What should observers record when the objective is consistent forehand placement?",
+          "choices": [
+            "Where each valid feed is returned relative to the announced target.",
+            "Only the performer’s highest rally speed.",
+            "A public ranking of performers.",
+            "The number of tennis terms on a worksheet."
+          ],
+          "explanation": "The evidence should match controlled placement across comparable opportunities.",
+          "key": "tennis-serving-boundaries-and-opening-space:15"
         }
       ],
-      "scenario": "Begin with cooperative rallies across a short court. Then create two floor targets and have learners choose one when a partner shifts to the opposite side."
+      "scenario": "Begin with cooperative rallies across a short court. Then create two floor targets and have learners choose one when a partner shifts to the opposite side.",
+      "reviewKeys": [
+        "tennis-serving-boundaries-and-opening-space:1",
+        "tennis-serving-boundaries-and-opening-space:2",
+        "tennis-serving-boundaries-and-opening-space:3",
+        "tennis-serving-boundaries-and-opening-space:4",
+        "tennis-serving-boundaries-and-opening-space:5",
+        "tennis-serving-boundaries-and-opening-space:6",
+        "tennis-serving-boundaries-and-opening-space:7",
+        "tennis-serving-boundaries-and-opening-space:8",
+        "tennis-serving-boundaries-and-opening-space:9",
+        "tennis-serving-boundaries-and-opening-space:10",
+        "tennis-serving-boundaries-and-opening-space:11",
+        "tennis-serving-boundaries-and-opening-space:12",
+        "tennis-serving-boundaries-and-opening-space:13",
+        "tennis-serving-boundaries-and-opening-space:14",
+        "tennis-serving-boundaries-and-opening-space:15"
+      ]
     },
     {
       "id": "track-and-field-pacing-relays-and-safe-progressions",
@@ -2372,7 +3380,8 @@ window.PraxisCurriculum = {
             "Record only the fastest ten seconds",
             "Collect baton exchange times"
           ],
-          "explanation": "Split patterns and perceived effort connect the opening decision to sustained performance."
+          "explanation": "Split patterns and perceived effort connect the opening decision to sustained performance.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:1"
         },
         {
           "prompt": "What is the best first response to early baton departures?",
@@ -2382,7 +3391,8 @@ window.PraxisCurriculum = {
             "Remove communication from the task",
             "Start with maximum speed and greater spacing"
           ],
-          "explanation": "A predictable timing cue addresses the observed error before added speed."
+          "explanation": "A predictable timing cue addresses the observed error before added speed.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:2"
         },
         {
           "prompt": "Which procedure best addresses risk during a throwing station?",
@@ -2392,7 +3402,8 @@ window.PraxisCurriculum = {
             "Allow a separate group to cross the landing area between turns",
             "Use heavier equipment so throws travel on a straighter path"
           ],
-          "explanation": "Controlled retrieval and visibly separated zones reduce exposure to thrown implements."
+          "explanation": "Controlled retrieval and visibly separated zones reduce exposure to thrown implements.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:3"
         },
         {
           "prompt": "What should a student demonstrate before increasing the jump approach?",
@@ -2402,10 +3413,61 @@ window.PraxisCurriculum = {
             "A competitive event time",
             "The ability to recall all event names"
           ],
-          "explanation": "Demonstrated control supports a safe increase in task demand."
+          "explanation": "Demonstrated control supports a safe increase in task demand.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:4"
+        },
+        {
+          "prompt": "A runner’s equal-distance splits are 52, 60, and 69 seconds. What pattern do the numbers show?",
+          "choices": [
+            "The runner slowed over the three equal distances.",
+            "The runner maintained an even pace.",
+            "The runner became faster each interval.",
+            "Distance changed rather than pace."
+          ],
+          "explanation": "Equal distances taking longer show a decline in speed.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:5"
+        },
+        {
+          "prompt": "Why practice a relay exchange while walking before increasing speed?",
+          "choices": [
+            "Learners can establish timing and hand position under a reduced movement demand.",
+            "Walking uses different rules for exchanges.",
+            "Walking demonstrates race readiness by itself.",
+            "It removes the need to observe where exchanges occur."
+          ],
+          "explanation": "A slow progression isolates the handoff and timing.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:6"
+        },
+        {
+          "prompt": "Which plan preserves pacing as the outcome for learners with different movement speeds?",
+          "choices": [
+            "Have each learner compare their own equal-distance splits and adjust the next attempt.",
+            "Rank everyone by fastest single interval.",
+            "Award credit only for matching the teacher’s pace.",
+            "Use one finishing order as proof of an even pace."
+          ],
+          "explanation": "The target is regulation within a learner’s own movement, not relative speed.",
+          "key": "track-and-field-pacing-relays-and-safe-progressions:7"
         }
       ],
-      "scenario": "During relays, handoffs fail because outgoing runners leave before partners are within reach. Compare walking and jogging exchanges and establish one timing cue before increasing speed."
+      "scenario": "During relays, handoffs fail because outgoing runners leave before partners are within reach. Compare walking and jogging exchanges and establish one timing cue before increasing speed.",
+      "reviewKeys": [
+        "track-and-field-pacing-relays-and-safe-progressions:1",
+        "track-and-field-pacing-relays-and-safe-progressions:2",
+        "track-and-field-pacing-relays-and-safe-progressions:3",
+        "track-and-field-pacing-relays-and-safe-progressions:4",
+        "track-and-field-pacing-relays-and-safe-progressions:5",
+        "track-and-field-pacing-relays-and-safe-progressions:6",
+        "track-and-field-pacing-relays-and-safe-progressions:7",
+        "net-games-swimming-and-track-and-field:1",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "softball-force-plays-tactics-and-skill-cues:1"
+      ]
     },
     {
       "id": "volleyball-controlled-contacts-rotation-and-team-play",
@@ -2433,7 +3495,8 @@ window.PraxisCurriculum = {
             "Wait until the ball is below knee height",
             "Rotate positions after each contact"
           ],
-          "explanation": "Platform angle and stability directly affect the direction of the rebound."
+          "explanation": "Platform angle and stability directly affect the direction of the rebound.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:1"
         },
         {
           "prompt": "What occurs when the receiving team wins a rally and gains service?",
@@ -2443,7 +3506,8 @@ window.PraxisCurriculum = {
             "The former serving team rotates every player out",
             "Both teams rotate immediately after every rally"
           ],
-          "explanation": "The team gaining the serve rotates under standard indoor rules."
+          "explanation": "The team gaining the serve rotates under standard indoor rules.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:2"
         },
         {
           "prompt": "What is a useful modification when students need time to learn team spacing before contact control?",
@@ -2453,7 +3517,8 @@ window.PraxisCurriculum = {
             "Use a larger court with fewer instructions",
             "Keep six-on-six play as the only practice format"
           ],
-          "explanation": "The temporary constraint slows the sequence enough for students to practice moving and communicating."
+          "explanation": "The temporary constraint slows the sequence enough for students to practice moving and communicating.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:3"
         },
         {
           "prompt": "Which assessment best evaluates individual first-contact improvement?",
@@ -2463,10 +3528,61 @@ window.PraxisCurriculum = {
             "Score the strongest player in each group",
             "Ask students to memorize the serving order only"
           ],
-          "explanation": "Individual observations reveal who is actually becoming more consistent."
+          "explanation": "Individual observations reveal who is actually becoming more consistent.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:4"
+        },
+        {
+          "prompt": "Which movement best supports a controllable forearm pass?",
+          "choices": [
+            "Present a steady platform directed toward the intended target.",
+            "Swing the arms hard from above the shoulders.",
+            "Turn away from the approaching ball.",
+            "Aim by bending one elbow sharply at contact."
+          ],
+          "explanation": "A stable platform makes ball direction easier to control.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:5"
+        },
+        {
+          "prompt": "A receiving team wins a rally and gains the serve under conventional indoor rules. What follows before service?",
+          "choices": [
+            "The new serving team rotates one position clockwise.",
+            "The team rearranges players in any order.",
+            "Only the libero changes positions.",
+            "Both teams rotate after every point."
+          ],
+          "explanation": "Rotation occurs for a team when it gains the right to serve.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:6"
+        },
+        {
+          "prompt": "A group rarely completes a second contact. What is an appropriate early task modification?",
+          "choices": [
+            "Use a temporary catch-and-release or slower feed to extend time for moving and communicating.",
+            "Insist on three perfect hits before starting a rally.",
+            "Increase court size and speed together.",
+            "Use only full-sided competitive play."
+          ],
+          "explanation": "A manageable constraint allows practice of the second-contact decision.",
+          "key": "volleyball-controlled-contacts-rotation-and-team-play:7"
         }
       ],
-      "scenario": "A group leaves most balls to its strongest player. Create short-sided courts and teach a clear calling-and-spacing routine. Count first contacts by student and observe whether the new groups improve control."
+      "scenario": "A group leaves most balls to its strongest player. Create short-sided courts and teach a clear calling-and-spacing routine. Count first contacts by student and observe whether the new groups improve control.",
+      "reviewKeys": [
+        "volleyball-controlled-contacts-rotation-and-team-play:1",
+        "volleyball-controlled-contacts-rotation-and-team-play:2",
+        "volleyball-controlled-contacts-rotation-and-team-play:3",
+        "volleyball-controlled-contacts-rotation-and-team-play:4",
+        "volleyball-controlled-contacts-rotation-and-team-play:5",
+        "volleyball-controlled-contacts-rotation-and-team-play:6",
+        "volleyball-controlled-contacts-rotation-and-team-play:7",
+        "net-games-swimming-and-track-and-field:1",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "concept-1-a-7:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "striking-fielding-and-invasion-games:1",
+        "softball-force-plays-tactics-and-skill-cues:1"
+      ]
     },
     {
       "id": "pe-curriculum-models-and-grade-band-priorities",
@@ -2496,7 +3612,8 @@ window.PraxisCurriculum = {
             "A sequence of isolated throws scored for accuracy",
             "A gymnastics unit designed around balance sequences"
           ],
-          "explanation": "Fitness education directly develops knowledge, planning, and self-monitoring related to activity."
+          "explanation": "Fitness education directly develops knowledge, planning, and self-monitoring related to activity.",
+          "key": "pe-curriculum-models-and-grade-band-priorities:1"
         },
         {
           "prompt": "Which feature is characteristic of Sport Education when used across a unit?",
@@ -2506,7 +3623,8 @@ window.PraxisCurriculum = {
             "The teacher grades only one individual written test",
             "Students watch a different sport video each class"
           ],
-          "explanation": "Season structure and team roles are commonly used to develop more than sport technique."
+          "explanation": "Season structure and team roles are commonly used to develop more than sport technique.",
+          "key": "pe-curriculum-models-and-grade-band-priorities:2"
         },
         {
           "prompt": "What should drive a grade-band curriculum decision?",
@@ -2516,7 +3634,8 @@ window.PraxisCurriculum = {
             "The order in which equipment is stored",
             "The number of activities named in a textbook"
           ],
-          "explanation": "The curriculum should support the intended outcomes and reflect what learners need to progress."
+          "explanation": "The curriculum should support the intended outcomes and reflect what learners need to progress.",
+          "key": "pe-curriculum-models-and-grade-band-priorities:3"
         },
         {
           "prompt": "A curriculum includes many activities but no progression or common assessment criteria. What needs attention?",
@@ -2526,10 +3645,28 @@ window.PraxisCurriculum = {
             "Replacing each skill task with free play",
             "Using team totals as evidence for every target"
           ],
-          "explanation": "Variety supports learning when experiences build toward observable goals."
+          "explanation": "Variety supports learning when experiences build toward observable goals.",
+          "key": "pe-curriculum-models-and-grade-band-priorities:4"
         }
       ],
-      "scenario": "Compare a fitness-education unit and a tactical-games unit using the same small-sided activity. Identify what the teacher would look for in each unit and why the evidence differs."
+      "scenario": "Compare a fitness-education unit and a tactical-games unit using the same small-sided activity. Identify what the teacher would look for in each unit and why the evidence differs.",
+      "reviewKeys": [
+        "pe-curriculum-models-and-grade-band-priorities:1",
+        "pe-curriculum-models-and-grade-band-priorities:2",
+        "pe-curriculum-models-and-grade-band-priorities:3",
+        "pe-curriculum-models-and-grade-band-priorities:4",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-1-a-6:1",
+        "concept-3-a-9:1",
+        "concept-3-a-6:1",
+        "concept-4-a-2:1",
+        "standards-objectives-and-lesson-design:1",
+        "inclusive-assessment-idea-and-section-504:1",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "elementary-lesson-case-controlled-landing:1",
+        "middle-school-lesson-case-invasion-game-tactics:1"
+      ]
     },
     {
       "id": "educational-gymnastics-and-rhythmic-movement",
@@ -2568,7 +3705,8 @@ window.PraxisCurriculum = {
             "Require a partner lift",
             "Grade only the number of movements in a sequence"
           ],
-          "explanation": "A simple stable shape gives direct prerequisite evidence for controlled weight transfer."
+          "explanation": "A simple stable shape gives direct prerequisite evidence for controlled weight transfer.",
+          "key": "educational-gymnastics-and-rhythmic-movement:1"
         },
         {
           "prompt": "Which change increases rhythmic complexity while preserving the original beat?",
@@ -2578,7 +3716,8 @@ window.PraxisCurriculum = {
             "Remove timing cues and assess sprint speed",
             "Replace the sequence with partner balancing"
           ],
-          "explanation": "Changing direction while holding the beat isolates one added demand."
+          "explanation": "Changing direction while holding the beat isolates one added demand.",
+          "key": "educational-gymnastics-and-rhythmic-movement:2"
         },
         {
           "prompt": "Which observation best measures whether a student maintains rhythm during a level change?",
@@ -2588,7 +3727,8 @@ window.PraxisCurriculum = {
             "The group chooses the same music",
             "The student travels the farthest in eight counts"
           ],
-          "explanation": "The observable target combines timing with a level change."
+          "explanation": "The observable target combines timing with a level change.",
+          "key": "educational-gymnastics-and-rhythmic-movement:3"
         },
         {
           "prompt": "Which progression best prepares students to combine gymnastics actions?",
@@ -2598,7 +3738,8 @@ window.PraxisCurriculum = {
             "Add apparatus before students control their landings",
             "Ask students to memorize movement names without trying them"
           ],
-          "explanation": "Combining manageable actions after prerequisite practice supports safety and learning."
+          "explanation": "Combining manageable actions after prerequisite practice supports safety and learning.",
+          "key": "educational-gymnastics-and-rhythmic-movement:4"
         },
         {
           "prompt": "A learner holds both floor-level shapes independently but loses balance when moving between them. What should the teacher emphasize next?",
@@ -2608,7 +3749,8 @@ window.PraxisCurriculum = {
             "A longer sequence that adds flight.",
             "A timed competition based on finishing first."
           ],
-          "explanation": "The observation identifies the transition as the missing prerequisite."
+          "explanation": "The observation identifies the transition as the missing prerequisite.",
+          "key": "educational-gymnastics-and-rhythmic-movement:5"
         },
         {
           "prompt": "Which observation best demonstrates that a rhythmic task is developing shared timing?",
@@ -2618,7 +3760,8 @@ window.PraxisCurriculum = {
             "One partner performs more moves than the other.",
             "Both students complete a static balance on separate counts."
           ],
-          "explanation": "Matched starts and repeated synchronization show coordination with another person."
+          "explanation": "Matched starts and repeated synchronization show coordination with another person.",
+          "key": "educational-gymnastics-and-rhythmic-movement:6"
         },
         {
           "prompt": "A student maintains the beat while tapping but loses it when the group adds a turn and a level change together. Which adjustment best preserves the target?",
@@ -2628,10 +3771,116 @@ window.PraxisCurriculum = {
             "Remove the beat and assess speed.",
             "Give a rhythm score based only on finishing with the group."
           ],
-          "explanation": "A single added demand lets the teacher determine where the timing breaks down while preserving the beat."
+          "explanation": "A single added demand lets the teacher determine where the timing breaks down while preserving the beat.",
+          "key": "educational-gymnastics-and-rhythmic-movement:7"
+        },
+        {
+          "prompt": "A gymnast can travel and finish with balance, but joins the opening shape only after watching peers. What is the best next adjustment?",
+          "choices": [
+            "Use a clear start cue and rehearse the opening independently before combining the sequence.",
+            "Add an apparatus before retrying.",
+            "Increase sequence length without changing the cue.",
+            "Grade only how far the student travels."
+          ],
+          "explanation": "Practice the part that limits independent performance.",
+          "key": "educational-gymnastics-and-rhythmic-movement:8"
+        },
+        {
+          "prompt": "Which movement pair creates a clear change in level without requiring travel?",
+          "choices": [
+            "Move from a tall standing shape to a low supported shape in the same space.",
+            "Walk from one wall to the other at a constant height.",
+            "Slide sideways with no change in body height.",
+            "Change tempo while standing tall."
+          ],
+          "explanation": "A change in level is a high-to-low or low-to-high movement relative to space.",
+          "key": "educational-gymnastics-and-rhythmic-movement:9"
+        },
+        {
+          "prompt": "How can a learner maintain the rhythm goal when a turning step is difficult?",
+          "choices": [
+            "Keep the same counts using a simpler movement and reintroduce the turn later.",
+            "Speed up the music before practicing again.",
+            "Score how far they move regardless of timing.",
+            "Remove all signals for the beat."
+          ],
+          "explanation": "The simpler action preserves evidence of timing.",
+          "key": "educational-gymnastics-and-rhythmic-movement:10"
+        },
+        {
+          "prompt": "Which instruction best separates rhythmic accuracy from partner synchronization?",
+          "choices": [
+            "Observe each learner on the beat first, then compare whether partners start and finish together.",
+            "Score both partners only by the total steps in the phrase.",
+            "Ask students to explain the song title.",
+            "Use the order in which groups finish."
+          ],
+          "explanation": "Individual beat matching and shared timing are related but distinguishable outcomes.",
+          "key": "educational-gymnastics-and-rhythmic-movement:11"
+        },
+        {
+          "prompt": "Which task best checks transfer of balance control after a floor-level sequence?",
+          "choices": [
+            "Use a new low-risk sequence that changes pathway but still requires a stable finish.",
+            "Repeat the exact sequence with prompts on every action.",
+            "Switch to a timed fitness run.",
+            "Skip the finishing shape to emphasize travel."
+          ],
+          "explanation": "A novel sequence tests whether the learner can apply the same control principle.",
+          "key": "educational-gymnastics-and-rhythmic-movement:12"
+        },
+        {
+          "prompt": "What adaptation retains an eight-count sequence for a learner who needs a seated version?",
+          "choices": [
+            "Use accessible arm or trunk movements on the same counts and assess timing.",
+            "Score only the learner’s ability to stand.",
+            "Remove the count and grade participation alone.",
+            "Assign listening without an opportunity to perform."
+          ],
+          "explanation": "An equivalent movement can preserve the timing target.",
+          "key": "educational-gymnastics-and-rhythmic-movement:13"
+        },
+        {
+          "prompt": "Why should students show a stable finish before adding complexity?",
+          "choices": [
+            "It provides evidence of control at the end of the current sequence.",
+            "It establishes the learner can use every apparatus safely.",
+            "It proves that the learner has mastered dance vocabulary.",
+            "It eliminates the need to assess transfers."
+          ],
+          "explanation": "A stable finish is a prerequisite indicator, not proof of every future skill.",
+          "key": "educational-gymnastics-and-rhythmic-movement:14"
+        },
+        {
+          "prompt": "Which distinction best describes pulse and tempo in a rhythm task?",
+          "choices": [
+            "Pulse is the recurring beat; tempo is the rate of that beat.",
+            "Pulse is the direction of travel; tempo is body shape.",
+            "Pulse is a partner role; tempo is the number of learners.",
+            "Pulse and tempo both describe floor level."
+          ],
+          "explanation": "Learners use the recurring beat at a specified speed to organize movement.",
+          "key": "educational-gymnastics-and-rhythmic-movement:15"
         }
       ],
-      "scenario": "Plan a four-action sequence with a low balance, a travel movement, a change of level, and a controlled finish. Then use the same actions in an eight-count rhythm task and compare what you assess."
+      "scenario": "Plan a four-action sequence with a low balance, a travel movement, a change of level, and a controlled finish. Then use the same actions in an eight-count rhythm task and compare what you assess.",
+      "reviewKeys": [
+        "educational-gymnastics-and-rhythmic-movement:1",
+        "educational-gymnastics-and-rhythmic-movement:2",
+        "educational-gymnastics-and-rhythmic-movement:3",
+        "educational-gymnastics-and-rhythmic-movement:4",
+        "educational-gymnastics-and-rhythmic-movement:5",
+        "educational-gymnastics-and-rhythmic-movement:6",
+        "educational-gymnastics-and-rhythmic-movement:7",
+        "educational-gymnastics-and-rhythmic-movement:8",
+        "educational-gymnastics-and-rhythmic-movement:9",
+        "educational-gymnastics-and-rhythmic-movement:10",
+        "educational-gymnastics-and-rhythmic-movement:11",
+        "educational-gymnastics-and-rhythmic-movement:12",
+        "educational-gymnastics-and-rhythmic-movement:13",
+        "educational-gymnastics-and-rhythmic-movement:14",
+        "educational-gymnastics-and-rhythmic-movement:15"
+      ]
     },
     {
       "id": "teaching-games-for-understanding-and-small-sided-games",
@@ -2665,7 +3914,8 @@ window.PraxisCurriculum = {
             "A sprint race across the playing area",
             "A written test about the dimensions of the court"
           ],
-          "explanation": "A representative game gives each passer an actual choice."
+          "explanation": "A representative game gives each passer an actual choice.",
+          "key": "teaching-games-for-understanding-and-small-sided-games:1"
         },
         {
           "prompt": "A teacher wants to increase decision opportunities during a game. Which change is likely to help?",
@@ -2675,7 +3925,8 @@ window.PraxisCurriculum = {
             "Eliminate defenders and prescribe every pass",
             "Remove opportunities for students to replay the situation"
           ],
-          "explanation": "Small teams can increase individual decisions without losing the tactical purpose."
+          "explanation": "Small teams can increase individual decisions without losing the tactical purpose.",
+          "key": "teaching-games-for-understanding-and-small-sided-games:2"
         },
         {
           "prompt": "After a questioning pause, how should the teacher check transfer?",
@@ -2685,7 +3936,8 @@ window.PraxisCurriculum = {
             "Count completed passes in a drill with no choices",
             "Grade students only on using the correct terminology"
           ],
-          "explanation": "Game replay provides evidence that the tactical idea can guide decisions in context."
+          "explanation": "Game replay provides evidence that the tactical idea can guide decisions in context.",
+          "key": "teaching-games-for-understanding-and-small-sided-games:3"
         },
         {
           "prompt": "A learner chooses an open receiver but cannot complete the pass. What is a useful next step?",
@@ -2695,10 +3947,28 @@ window.PraxisCurriculum = {
             "Score the decision as wrong because the ball missed",
             "Increase defender pressure immediately"
           ],
-          "explanation": "Execution practice addresses the gap while keeping the sound decision available for replay."
+          "explanation": "Execution practice addresses the gap while keeping the sound decision available for replay.",
+          "key": "teaching-games-for-understanding-and-small-sided-games:4"
         }
       ],
-      "scenario": "In a three-versus-one keep-away game, ask what the off-ball player can do when a defender blocks the direct pass. Let learners compare moving wider with staying behind the defender, then look for an open passing lane on the replay."
+      "scenario": "In a three-versus-one keep-away game, ask what the off-ball player can do when a defender blocks the direct pass. Let learners compare moving wider with staying behind the defender, then look for an open passing lane on the replay.",
+      "reviewKeys": [
+        "teaching-games-for-understanding-and-small-sided-games:1",
+        "teaching-games-for-understanding-and-small-sided-games:2",
+        "teaching-games-for-understanding-and-small-sided-games:3",
+        "teaching-games-for-understanding-and-small-sided-games:4",
+        "middle-school-lesson-case-invasion-game-tactics:1",
+        "striking-fielding-and-invasion-games:1",
+        "concept-1-a-7:1",
+        "concept-3-a-8:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-10:1",
+        "net-games-swimming-and-track-and-field:1",
+        "softball-force-plays-tactics-and-skill-cues:1"
+      ]
     }
   ],
   "concepts": [
@@ -2759,7 +4029,8 @@ window.PraxisCurriculum = {
             "Acute exercise physiology",
             "Sport history"
           ],
-          "explanation": "A delayed retention check concerns relatively enduring learning."
+          "explanation": "A delayed retention check concerns relatively enduring learning.",
+          "key": "concept-1-a-1:1"
         },
         {
           "prompt": "Which topic primarily uses a biomechanical lens?",
@@ -2769,7 +4040,8 @@ window.PraxisCurriculum = {
             "How adolescents’ confidence affects participation",
             "How ventilation adapts to repeated aerobic training"
           ],
-          "explanation": "Biomechanics applies physical principles such as torque to movement."
+          "explanation": "Biomechanics applies physical principles such as torque to movement.",
+          "key": "concept-1-a-1:2"
         },
         {
           "prompt": "Which record helps decide whether the stepping cue contributed to better throws?",
@@ -2779,7 +4051,30 @@ window.PraxisCurriculum = {
             "A class ranking by body mass.",
             "The number of students who remembered the cue."
           ],
-          "explanation": "Comparable trials connect a change in movement to a change in outcome."
+          "explanation": "Comparable trials connect a change in movement to a change in outcome.",
+          "key": "concept-1-a-1:3"
+        },
+        {
+          "prompt": "A plate is held still at shoulder height. Which explanation distinguishes muscular effort from visible motion?",
+          "choices": [
+            "Muscles produce tension without changing the joint angle.",
+            "Muscles must be relaxed because the plate is still.",
+            "The joint must be extending because the plate has weight.",
+            "The plate moves because the muscle lengthens."
+          ],
+          "explanation": "Isometric tension can counter an external load even when joint position does not change.",
+          "key": "concept-1-a-1:4"
+        },
+        {
+          "prompt": "A student learns why a lower center of mass helps in a defensive stance and then demonstrates it. Which domain is assessed by the explanation?",
+          "choices": [
+            "Cognitive.",
+            "Affective.",
+            "Psychomotor.",
+            "Social participation only."
+          ],
+          "explanation": "The explanation reveals understanding; the demonstration can separately provide psychomotor evidence.",
+          "key": "concept-1-a-1:5"
         }
       ],
       "example": "Watch a student land from a low jump. The knees and hips flex as the student decelerates. Ask which muscles control the motion and how a quiet landing changes the time over which force is applied.",
@@ -2808,7 +4103,24 @@ window.PraxisCurriculum = {
           "prompt": "A throw reaches farther after the teacher swaps in a lighter ball and changes the cue. What can the teacher conclude?",
           "model": "The combined change helped in that trial. Compare one change at a time before attributing the result to equipment or technique."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-1:1",
+        "concept-1-a-1:2",
+        "concept-1-a-1:3",
+        "concept-1-a-1:4",
+        "concept-1-a-1:5",
+        "anatomy-and-body-systems:1",
+        "biomechanics-and-kinesiology:1",
+        "exercise-physiology-and-fitness:1",
+        "motor-learning-practice-and-perception:1",
+        "concept-1-a-2:1",
+        "concept-1-a-5:1",
+        "concept-1-b-4:1",
+        "concept-3-a-1:1",
+        "anatomy-and-body-systems:2",
+        "biomechanics-and-kinesiology:2"
+      ]
     },
     {
       "id": "concept-1-a-2",
@@ -2852,7 +4164,8 @@ window.PraxisCurriculum = {
             "The load’s linear momentum",
             "The body’s stroke volume"
           ],
-          "explanation": "The perpendicular distance from the joint increases while the load’s weight is unchanged."
+          "explanation": "The perpendicular distance from the joint increases while the load’s weight is unchanged.",
+          "key": "concept-1-a-2:1"
         },
         {
           "prompt": "Which change makes a stable catch less demanding on the hands?",
@@ -2862,7 +4175,8 @@ window.PraxisCurriculum = {
             "Increase the ball’s incoming speed",
             "Lock all joints at contact"
           ],
-          "explanation": "Giving increases stopping time and reduces average force for the same momentum change."
+          "explanation": "Giving increases stopping time and reduces average force for the same momentum change.",
+          "key": "concept-1-a-2:2"
         },
         {
           "prompt": "What changes when a learner stops the same incoming ball over twice as much time?",
@@ -2872,7 +4186,129 @@ window.PraxisCurriculum = {
             "Average net stopping force stays the same and momentum doubles.",
             "The ball accelerates forward after being stopped."
           ],
-          "explanation": "Impulse equals change in momentum. With the same start and end, doubling the time cuts the average force magnitude in half."
+          "explanation": "Impulse equals change in momentum. With the same start and end, doubling the time cuts the average force magnitude in half.",
+          "key": "concept-1-a-2:3"
+        },
+        {
+          "prompt": "Where should a catcher move their hands during contact to reduce the average stopping force for the same incoming ball speed?",
+          "choices": [
+            "In the direction the ball is moving, to increase stopping time.",
+            "Against the ball as quickly as possible.",
+            "Sideways before making any contact.",
+            "Nowhere; stopping time cannot affect force."
+          ],
+          "explanation": "For the same change in momentum, longer contact time reduces average force.",
+          "key": "concept-1-a-2:4"
+        },
+        {
+          "prompt": "A student holds the same weight farther from the shoulder with the arm nearly horizontal. What increases?",
+          "choices": [
+            "The weight’s moment arm and external shoulder torque.",
+            "Only the mass of the weight.",
+            "Only the force of gravity.",
+            "The size of the base of support."
+          ],
+          "explanation": "A larger perpendicular moment arm increases torque at a given force.",
+          "key": "concept-1-a-2:5"
+        },
+        {
+          "prompt": "An athlete changes from a narrow upright stance to a wider, lower stance before receiving a push. What helps resist tipping?",
+          "choices": [
+            "A wider base and lower center of mass.",
+            "Increased arm swing alone.",
+            "A smaller base and stiffer arms.",
+            "A higher center of mass over the edge."
+          ],
+          "explanation": "A wider base and lower center of mass generally improve stability.",
+          "key": "concept-1-a-2:6"
+        },
+        {
+          "prompt": "Which example most directly illustrates summation of forces in an overhand throw?",
+          "choices": [
+            "A coordinated push from the legs followed by trunk rotation and arm action.",
+            "Keeping all segments rigid except the wrist.",
+            "Releasing from a seated position to isolate the arm.",
+            "Using a smaller target to improve accuracy."
+          ],
+          "explanation": "Coordinated segment actions contribute sequentially to the throw.",
+          "key": "concept-1-a-2:7"
+        },
+        {
+          "prompt": "If the same force acts twice as long in the same direction, what happens to impulse?",
+          "choices": [
+            "It doubles.",
+            "It halves.",
+            "It remains unchanged.",
+            "It becomes zero."
+          ],
+          "explanation": "Impulse is the product of average force and elapsed contact time.",
+          "key": "concept-1-a-2:8"
+        },
+        {
+          "prompt": "A student shifts weight so their line of gravity extends beyond the feet. What is required to remain upright without outside support?",
+          "choices": [
+            "Move the base of support or bring the line of gravity back over it.",
+            "Keep the feet fixed and close the eyes.",
+            "Increase only the height of the center of mass.",
+            "Hold a wider object in both hands."
+          ],
+          "explanation": "A person can step to reestablish the base under the line of gravity.",
+          "key": "concept-1-a-2:9"
+        },
+        {
+          "prompt": "How can a teacher make a partner toss easier to catch while keeping the catching goal?",
+          "choices": [
+            "Reduce feed speed or distance and keep the path predictable.",
+            "Increase speed and hide the release.",
+            "Change to a run scored for speed.",
+            "Remove all object contact."
+          ],
+          "explanation": "A manageable feed reduces interception demand while preserving the catching action.",
+          "key": "concept-1-a-2:10"
+        },
+        {
+          "prompt": "Which setup changes the moment arm without changing the weight?",
+          "choices": [
+            "Move the held load closer to or farther from the joint.",
+            "Use a heavier load at the same point.",
+            "Choose the same load in a different color.",
+            "Hold the load for more time without moving it."
+          ],
+          "explanation": "The moment arm is the perpendicular distance from the axis to the force line.",
+          "key": "concept-1-a-2:11"
+        },
+        {
+          "prompt": "A student’s hand and ball are moving together at release. What generally happens to the ball if release speed rises and the angle remains comparable?",
+          "choices": [
+            "The ball initially travels faster.",
+            "Its mass increases.",
+            "Its flight angle must become vertical.",
+            "Its momentum falls regardless of mass."
+          ],
+          "explanation": "Momentum increases with speed at a fixed mass.",
+          "key": "concept-1-a-2:12"
+        },
+        {
+          "prompt": "Which choice increases average force if the same momentum change must occur?",
+          "choices": [
+            "Decreasing the stopping time.",
+            "Extending the stopping time.",
+            "Using the same force for longer without changing impulse.",
+            "Holding the body in a wider stance without changing the contact."
+          ],
+          "explanation": "Average force rises when a fixed impulse is delivered in less time.",
+          "key": "concept-1-a-2:13"
+        },
+        {
+          "prompt": "When observing a jump landing, which cue targets control of deceleration?",
+          "choices": [
+            "Land softly and bend at the hips and knees.",
+            "Lock the knees immediately.",
+            "Jump as soon as possible without a stopping phase.",
+            "Land on a rigid leg every time."
+          ],
+          "explanation": "Controlled flexion can distribute deceleration across a longer interval.",
+          "key": "concept-1-a-2:14"
         }
       ],
       "example": "Compare catching a ball with stiff arms and catching while bringing it toward the body. Ask candidates to explain the same change in momentum over different stopping times.",
@@ -2901,7 +4337,24 @@ window.PraxisCurriculum = {
           "prompt": "Two balls are caught over the same stopping time, but one has twice the incoming momentum. How do the average stopping forces compare?",
           "model": "Under the same assumptions about stopping to rest, the ball with twice the initial momentum requires twice the average net force magnitude."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-2:1",
+        "concept-1-a-2:2",
+        "concept-1-a-2:3",
+        "concept-1-a-2:4",
+        "concept-1-a-2:5",
+        "concept-1-a-2:6",
+        "concept-1-a-2:7",
+        "concept-1-a-2:8",
+        "concept-1-a-2:9",
+        "concept-1-a-2:10",
+        "concept-1-a-2:11",
+        "concept-1-a-2:12",
+        "concept-1-a-2:13",
+        "concept-1-a-2:14",
+        "biomechanics-and-kinesiology:1"
+      ]
     },
     {
       "id": "concept-1-a-3",
@@ -2952,7 +4405,8 @@ window.PraxisCurriculum = {
             "Travel beside a partner",
             "Travel at a lower level"
           ],
-          "explanation": "Force is an effort variable. The other prompts change pathway, relationship, or level."
+          "explanation": "Force is an effort variable. The other prompts change pathway, relationship, or level.",
+          "key": "concept-1-a-3:1"
         },
         {
           "prompt": "A student mirrors a partner while both stay in place. Which concept is most explicit?",
@@ -2962,7 +4416,8 @@ window.PraxisCurriculum = {
             "Aerobic intensity",
             "Agility scoring"
           ],
-          "explanation": "The focus is coordinating movement with another person."
+          "explanation": "The focus is coordinating movement with another person.",
+          "key": "concept-1-a-3:2"
         },
         {
           "prompt": "Which task changes relationship while keeping the other demands stable?",
@@ -2972,7 +4427,30 @@ window.PraxisCurriculum = {
             "Keep the path but accelerate sharply.",
             "Change from a low shape to a tall shape."
           ],
-          "explanation": "Adding a peer changes the movement relationship."
+          "explanation": "Adding a peer changes the movement relationship.",
+          "key": "concept-1-a-3:3"
+        },
+        {
+          "prompt": "A student runs in a zigzag and then repeats it gently without changing direction. Which variable changed in the second trial?",
+          "choices": [
+            "Effort.",
+            "Pathway.",
+            "Body part.",
+            "Relationship."
+          ],
+          "explanation": "The pathway remains zigzag; gentler force changes the effort.",
+          "key": "concept-1-a-3:4"
+        },
+        {
+          "prompt": "Partners travel side by side without touching. Which movement concept does side by side describe?",
+          "choices": [
+            "Relationship.",
+            "Speed.",
+            "Level.",
+            "Direction of travel."
+          ],
+          "explanation": "Side by side describes a relationship between partners.",
+          "key": "concept-1-a-3:5"
         }
       ],
       "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
@@ -3032,7 +4510,24 @@ window.PraxisCurriculum = {
           "prompt": "A learner travels low and slowly. Which concepts do those words describe?",
           "model": "Low is level in space. Slowly describes time within effort."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-3:1",
+        "concept-1-a-3:2",
+        "concept-1-a-3:3",
+        "concept-1-a-3:4",
+        "concept-1-a-3:5",
+        "movement-concepts-and-fundamental-skills:1",
+        "educational-gymnastics-and-rhythmic-movement:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "movement-concepts-and-fundamental-skills:2",
+        "educational-gymnastics-and-rhythmic-movement:2",
+        "concept-1-b-1:2"
+      ]
     },
     {
       "id": "concept-1-a-4",
@@ -3086,7 +4581,8 @@ window.PraxisCurriculum = {
             "Replace walking with cycling for 15 minutes",
             "Keep three sessions but increase effort"
           ],
-          "explanation": "Duration is the variable deliberately altered."
+          "explanation": "Duration is the variable deliberately altered.",
+          "key": "concept-1-a-4:1"
         },
         {
           "prompt": "A student wants a more powerful takeoff. Which task most directly targets power?",
@@ -3096,7 +4592,8 @@ window.PraxisCurriculum = {
             "Holding a passive stretch",
             "Practicing a short written reaction task"
           ],
-          "explanation": "Power involves producing force rapidly, and an explosive jump is a direct application."
+          "explanation": "Power involves producing force rapidly, and an explosive jump is a direct application.",
+          "key": "concept-1-a-4:2"
         },
         {
           "prompt": "A learner counts 23 pulse beats in 10 seconds just after activity. What is the estimated heart rate?",
@@ -3106,7 +4603,8 @@ window.PraxisCurriculum = {
             "115 beats per minute.",
             "230 beats per minute."
           ],
-          "explanation": "Ten seconds is one sixth of a minute. Multiply 23 by 6 to estimate 138 bpm."
+          "explanation": "Ten seconds is one sixth of a minute. Multiply 23 by 6 to estimate 138 bpm.",
+          "key": "concept-1-a-4:3"
         },
         {
           "prompt": "A student keeps the same three brisk walking days and pace but adds five minutes to each session. Which FITT component was intentionally changed?",
@@ -3116,7 +4614,30 @@ window.PraxisCurriculum = {
             "Intensity.",
             "Type."
           ],
-          "explanation": "The bout is longer while the number of sessions, planned pace, and mode stay the same."
+          "explanation": "The bout is longer while the number of sessions, planned pace, and mode stay the same.",
+          "key": "concept-1-a-4:4"
+        },
+        {
+          "prompt": "A student runs hard for one short sprint and then slows during a long walk. Which statement about energy supply is most accurate?",
+          "choices": [
+            "The pathways overlap, with immediate sources contributing strongly in the sprint and aerobic metabolism predominating in the walk.",
+            "Only one energy system works at any moment.",
+            "Oxygen has no role during recovery.",
+            "The walk depends mainly on stored ATP alone."
+          ],
+          "explanation": "Multiple systems contribute while their relative contributions shift with intensity and duration.",
+          "key": "concept-1-a-4:5"
+        },
+        {
+          "prompt": "Two students count 20 beats in ten seconds, but one waits a minute after stopping. What should a teacher explain?",
+          "choices": [
+            "Timing after the effort affects pulse comparisons.",
+            "The later reading necessarily shows worse fitness.",
+            "Both students reached the same exact exercise heart rate.",
+            "A shorter count eliminates recovery effects."
+          ],
+          "explanation": "Heart rate changes during recovery, so readings at different times represent different conditions.",
+          "key": "concept-1-a-4:6"
         }
       ],
       "example": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion.",
@@ -3229,7 +4750,24 @@ window.PraxisCurriculum = {
           "prompt": "A learner substitutes cycling for walking at the same weekly frequency and duration. Which FITT variable changed, and what additional detail would help judge the workload?",
           "model": "Type changed. An effort indicator or comparable measure of intensity helps judge whether workload was maintained."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-4:1",
+        "concept-1-a-4:2",
+        "concept-1-a-4:3",
+        "concept-1-a-4:4",
+        "concept-1-a-4:5",
+        "concept-1-a-4:6",
+        "exercise-physiology-and-fitness:1",
+        "high-school-lesson-case-personal-fitness-planning:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-3-b-6:1",
+        "exercise-physiology-and-fitness:2",
+        "high-school-lesson-case-personal-fitness-planning:2",
+        "concept-3-a-4:2",
+        "concept-3-b-3:2"
+      ]
     },
     {
       "id": "concept-1-a-5",
@@ -3278,7 +4816,8 @@ window.PraxisCurriculum = {
             "They remain motionless at a fixed length",
             "They work only during the upward movement"
           ],
-          "explanation": "The quadriceps can act eccentrically to control knee flexion."
+          "explanation": "The quadriceps can act eccentrically to control knee flexion.",
+          "key": "concept-1-a-5:1"
         },
         {
           "prompt": "Which sequence traces oxygen delivery after lung gas exchange?",
@@ -3288,7 +4827,8 @@ window.PraxisCurriculum = {
             "Lungs, nerves, skeletal muscles",
             "Pulmonary blood, right heart, working muscle without systemic circulation"
           ],
-          "explanation": "Oxygenated blood returns to the left heart before systemic delivery."
+          "explanation": "Oxygenated blood returns to the left heart before systemic delivery.",
+          "key": "concept-1-a-5:2"
         },
         {
           "prompt": "In a controlled lowering after a jump, the knee bends. Which muscle group can lengthen under tension to control this motion?",
@@ -3298,7 +4838,8 @@ window.PraxisCurriculum = {
             "Biceps brachii.",
             "Latissimus dorsi."
           ],
-          "explanation": "The quadriceps can work eccentrically as the knee flexes under load."
+          "explanation": "The quadriceps can work eccentrically as the knee flexes under load.",
+          "key": "concept-1-a-5:3"
         },
         {
           "prompt": "Which pair primarily contributes to external rotation of the arm at the shoulder?",
@@ -3308,7 +4849,8 @@ window.PraxisCurriculum = {
             "Rectus femoris and vastus lateralis.",
             "Upper and lower trapezius."
           ],
-          "explanation": "Infraspinatus and teres minor are external rotators of the humerus. Trapezius acts on the scapula."
+          "explanation": "Infraspinatus and teres minor are external rotators of the humerus. Trapezius acts on the scapula.",
+          "key": "concept-1-a-5:4"
         },
         {
           "prompt": "Which action distinguishes rectus femoris from the three vasti?",
@@ -3318,7 +4860,8 @@ window.PraxisCurriculum = {
             "It externally rotates the shoulder.",
             "It plantarflexes the ankle."
           ],
-          "explanation": "Rectus femoris crosses both hip and knee. The vasti cross the knee and extend it."
+          "explanation": "Rectus femoris crosses both hip and knee. The vasti cross the knee and extend it.",
+          "key": "concept-1-a-5:5"
         },
         {
           "prompt": "Which bone is lateral to the tibia in anatomical position?",
@@ -3328,7 +4871,8 @@ window.PraxisCurriculum = {
             "Patella.",
             "Ulna."
           ],
-          "explanation": "The fibula runs along the outer side of the lower leg."
+          "explanation": "The fibula runs along the outer side of the lower leg.",
+          "key": "concept-1-a-5:6"
         },
         {
           "prompt": "A student bends the elbow and rotates the forearm until the palm faces up. Which action turned the palm?",
@@ -3338,7 +4882,8 @@ window.PraxisCurriculum = {
             "Inversion.",
             "Opposition."
           ],
-          "explanation": "Supination rotates the forearm so the palm faces up when the elbow is bent."
+          "explanation": "Supination rotates the forearm so the palm faces up when the elbow is bent.",
+          "key": "concept-1-a-5:7"
         },
         {
           "prompt": "What distinguishes circumduction from isolated rotation around a long axis?",
@@ -3348,7 +4893,8 @@ window.PraxisCurriculum = {
             "The scapula can only slide upward.",
             "The elbow must remain fully extended for every example."
           ],
-          "explanation": "Circumduction combines movements in more than one plane rather than turn alone."
+          "explanation": "Circumduction combines movements in more than one plane rather than turn alone.",
+          "key": "concept-1-a-5:8"
         },
         {
           "prompt": "Which explanation correctly connects lungs, blood, and the active muscles?",
@@ -3358,7 +4904,41 @@ window.PraxisCurriculum = {
             "Air travels directly from the lungs to the legs.",
             "Bones pump oxygen into muscle cells during jumping."
           ],
-          "explanation": "The lungs exchange gases and the heart drives blood flow."
+          "explanation": "The lungs exchange gases and the heart drives blood flow.",
+          "key": "concept-1-a-5:9"
+        },
+        {
+          "prompt": "A student turns the sole of a foot toward the body’s midline. Which action occurred?",
+          "choices": [
+            "Inversion.",
+            "Eversion.",
+            "Dorsiflexion alone.",
+            "Knee extension."
+          ],
+          "explanation": "Inversion refers to turning the sole medially.",
+          "key": "concept-1-a-5:10"
+        },
+        {
+          "prompt": "Which structure is a bundle of skeletal muscle fibers?",
+          "choices": [
+            "A fascicle.",
+            "A myofibril.",
+            "A tendon.",
+            "A sarcomere."
+          ],
+          "explanation": "A fascicle contains multiple muscle fibers, whereas myofibrils are inside each fiber.",
+          "key": "concept-1-a-5:11"
+        },
+        {
+          "prompt": "Which word places the wrist farther from the shoulder than the elbow?",
+          "choices": [
+            "Distal.",
+            "Superficial.",
+            "Medial.",
+            "Superior."
+          ],
+          "explanation": "Distal compares positions along a limb relative to its attachment.",
+          "key": "concept-1-a-5:12"
         }
       ],
       "example": "Watch a student land from a low jump. The knees and hips flex as the student decelerates. Ask which muscles control the motion and how a quiet landing changes the time over which force is applied.",
@@ -4016,7 +5596,24 @@ window.PraxisCurriculum = {
           "prompt": "What supplies the command to begin a landing correction, and what supplies the force?",
           "model": "The nervous system coordinates activation. Muscles generate force across the joints."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-5:1",
+        "concept-1-a-5:2",
+        "concept-1-a-5:3",
+        "concept-1-a-5:4",
+        "concept-1-a-5:5",
+        "concept-1-a-5:6",
+        "concept-1-a-5:7",
+        "concept-1-a-5:8",
+        "concept-1-a-5:9",
+        "concept-1-a-5:10",
+        "concept-1-a-5:11",
+        "concept-1-a-5:12",
+        "anatomy-and-body-systems:1",
+        "concept-1-a-1:1",
+        "concept-1-a-2:1"
+      ]
     },
     {
       "id": "concept-1-a-6",
@@ -4072,7 +5669,8 @@ window.PraxisCurriculum = {
             "Assign the same participation grade in every unit",
             "Match every unit to the professional sport calendar"
           ],
-          "explanation": "The standard guides the selection of activities and the evidence of learning."
+          "explanation": "The standard guides the selection of activities and the evidence of learning.",
+          "key": "concept-1-a-6:1"
         },
         {
           "prompt": "Which source controls a local gym emergency procedure?",
@@ -4082,7 +5680,8 @@ window.PraxisCurriculum = {
             "A competitive sport rulebook alone",
             "A commercial lesson’s sample template"
           ],
-          "explanation": "Local procedures and applicable legal requirements govern operations."
+          "explanation": "Local procedures and applicable legal requirements govern operations.",
+          "key": "concept-1-a-6:2"
         },
         {
           "prompt": "Which source best establishes today's intended learning outcome for a public school PE unit?",
@@ -4092,7 +5691,30 @@ window.PraxisCurriculum = {
             "A former coach’s favorite drill.",
             "An archived trophy list."
           ],
-          "explanation": "Current requirements govern planning; historical evidence helps explain changes over time."
+          "explanation": "Current requirements govern planning; historical evidence helps explain changes over time.",
+          "key": "concept-1-a-6:3"
+        },
+        {
+          "prompt": "A historical PE program emphasized uniform drills, while a current plan asks students to demonstrate movement competence and explain choices. What comparison is most informative?",
+          "choices": [
+            "Compare each program’s stated purpose and its evidence of learning.",
+            "Assume the modern program provides less work.",
+            "Judge the older program by attendance alone.",
+            "Compare textbook cover dates only."
+          ],
+          "explanation": "A historical comparison connects practices with their intended educational goals and outcomes.",
+          "key": "concept-1-a-6:4"
+        },
+        {
+          "prompt": "When updating a program inherited from a previous teacher, what should guide which historical activities remain?",
+          "choices": [
+            "Current standards and evidence that the activity supports the intended learning.",
+            "Whether the activity has been used longest.",
+            "Whether older students remember it fondly.",
+            "Whether it requires the most equipment."
+          ],
+          "explanation": "Traditions can be valuable when they serve current learning goals and appropriate participation.",
+          "key": "concept-1-a-6:5"
         }
       ],
       "example": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks.",
@@ -4163,7 +5785,24 @@ window.PraxisCurriculum = {
           "prompt": "A decade-old handbook and the currently adopted curriculum give different directions. What guides the new unit?",
           "model": "Use the current applicable requirements and verify local implementation with the school."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-6:1",
+        "concept-1-a-6:2",
+        "concept-1-a-6:3",
+        "concept-1-a-6:4",
+        "concept-1-a-6:5",
+        "legal-foundations-history-and-substance-effects:1",
+        "standards-objectives-and-lesson-design:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "legal-foundations-history-and-substance-effects:2",
+        "standards-objectives-and-lesson-design:2",
+        "concept-3-a-5:2",
+        "concept-3-a-7:2",
+        "concept-3-a-9:2"
+      ]
     },
     {
       "id": "concept-1-a-7",
@@ -4230,7 +5869,8 @@ window.PraxisCurriculum = {
             "Off-ball support toward a shared goal",
             "Pacing a distance event"
           ],
-          "explanation": "Placement and recovery match a separated-court tactical problem."
+          "explanation": "Placement and recovery match a separated-court tactical problem.",
+          "key": "concept-1-a-7:1"
         },
         {
           "prompt": "Why modify court size or ball speed while introducing a sport?",
@@ -4240,7 +5880,8 @@ window.PraxisCurriculum = {
             "To make classroom rules official competition rules",
             "To remove the need to check understanding"
           ],
-          "explanation": "A thoughtful modification keeps the purpose while scaling difficulty."
+          "explanation": "A thoughtful modification keeps the purpose while scaling difficulty.",
+          "key": "concept-1-a-7:2"
         },
         {
           "prompt": "Which new task best tests transfer of the invasion-game principle of creating support angles?",
@@ -4250,7 +5891,30 @@ window.PraxisCurriculum = {
             "A swimming time trial.",
             "An isolated softball swing without fielders."
           ],
-          "explanation": "The basketball task preserves the offensive decision while changing the activity."
+          "explanation": "The basketball task preserves the offensive decision while changing the activity.",
+          "key": "concept-1-a-7:3"
+        },
+        {
+          "prompt": "A teacher moves from soccer to basketball and keeps a rule awarding points for receiving in open space. What links the tasks?",
+          "choices": [
+            "A shared invasion-game tactical problem.",
+            "Identical restart rules.",
+            "An identical way of handling the ball.",
+            "A shared scoring zone shape."
+          ],
+          "explanation": "Creating usable space transfers even when equipment and official rules differ.",
+          "key": "concept-1-a-7:4"
+        },
+        {
+          "prompt": "In a net game, which decision best exploits an opponent positioned near the center of the court?",
+          "choices": [
+            "Send the object toward open space and recover for the return.",
+            "Stand still after each shot.",
+            "Strike harder regardless of the target.",
+            "Return every ball directly to the opponent."
+          ],
+          "explanation": "Placement and recovery address the tactical problem in many net games.",
+          "key": "concept-1-a-7:5"
         }
       ],
       "example": "In three-versus-two soccer, pause when all attackers crowd the ball. Restart with a challenge to create a wide passing lane without adding a rule that discourages decision-making.",
@@ -4283,7 +5947,24 @@ window.PraxisCurriculum = {
           "prompt": "Which tactical idea transfers from badminton to pickleball?",
           "model": "Recognizing open space and placing a shot away from the opponent can transfer, while technique and rules differ."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-7:1",
+        "concept-1-a-7:2",
+        "concept-1-a-7:3",
+        "concept-1-a-7:4",
+        "concept-1-a-7:5",
+        "striking-fielding-and-invasion-games:1",
+        "net-games-swimming-and-track-and-field:1",
+        "softball-force-plays-tactics-and-skill-cues:1",
+        "soccer-spacing-restarts-and-decisions:1",
+        "swimming-stroke-identification-and-sequencing:1",
+        "tennis-serving-boundaries-and-opening-space:1",
+        "track-and-field-pacing-relays-and-safe-progressions:1",
+        "volleyball-controlled-contacts-rotation-and-team-play:1",
+        "educational-gymnastics-and-rhythmic-movement:1",
+        "teaching-games-for-understanding-and-small-sided-games:1"
+      ]
     },
     {
       "id": "concept-1-a-8",
@@ -4334,7 +6015,8 @@ window.PraxisCurriculum = {
             "Collect scores before addressing the layout",
             "Move only the recording table"
           ],
-          "explanation": "Spatial separation addresses an immediate foreseeable hazard."
+          "explanation": "Spatial separation addresses an immediate foreseeable hazard.",
+          "key": "concept-1-a-8:1"
         },
         {
           "prompt": "When should a teacher inspect an unfamiliar space and adapt programming?",
@@ -4344,7 +6026,8 @@ window.PraxisCurriculum = {
             "Only when the equipment supplier requests it",
             "Only at the end of a semester"
           ],
-          "explanation": "Inspection and monitoring support prevention before and during activity."
+          "explanation": "Inspection and monitoring support prevention before and during activity.",
+          "key": "concept-1-a-8:2"
         },
         {
           "prompt": "What is the best first action when the striking area overlaps an active walking lane?",
@@ -4354,7 +6037,30 @@ window.PraxisCurriculum = {
             "Position a student in the overlap to warn classmates.",
             "Increase the pace so the lane clears faster."
           ],
-          "explanation": "Removing the overlap addresses the foreseeable exposure directly."
+          "explanation": "Removing the overlap addresses the foreseeable exposure directly.",
+          "key": "concept-1-a-8:3"
+        },
+        {
+          "prompt": "A floor hockey goal repeatedly slides into a walking route. What is the best immediate response?",
+          "choices": [
+            "Stop the activity and secure or remove the goal before resuming.",
+            "Tell students to watch for it while play continues.",
+            "Ask a student to hold it during play.",
+            "Document it after class and finish the game."
+          ],
+          "explanation": "An unsafe condition should be addressed before exposure continues.",
+          "key": "concept-1-a-8:4"
+        },
+        {
+          "prompt": "A teacher can watch one station closely but cannot see a second high-risk station. What change reduces the foreseeable risk?",
+          "choices": [
+            "Reschedule or relocate the second station so effective supervision is possible.",
+            "Put a peer in charge and leave the layout unchanged.",
+            "Ask students to be more careful.",
+            "Run both stations faster to shorten exposure."
+          ],
+          "explanation": "The scheduling or layout should match available supervision.",
+          "key": "concept-1-a-8:5"
         }
       ],
       "example": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks.",
@@ -4383,7 +6089,24 @@ window.PraxisCurriculum = {
           "prompt": "The station layout works until a door opens into the retrieval lane. What is the next step?",
           "model": "Stop using the affected route and move the station or choose another task before students resume."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-8:1",
+        "concept-1-a-8:2",
+        "concept-1-a-8:3",
+        "concept-1-a-8:4",
+        "concept-1-a-8:5",
+        "legal-foundations-history-and-substance-effects:1",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "concept-1-a-9:1",
+        "concept-3-a-11:1",
+        "concept-2-a-3:1",
+        "legal-foundations-history-and-substance-effects:2",
+        "safety-injury-prevention-and-emergency-planning:2",
+        "concept-1-a-9:2",
+        "concept-3-a-11:2",
+        "concept-2-a-3:2"
+      ]
     },
     {
       "id": "concept-1-a-9",
@@ -4431,7 +6154,8 @@ window.PraxisCurriculum = {
             "Greater flexibility",
             "Improved force control"
           ],
-          "explanation": "Timing and judgment directly influence safe decisions in moving environments."
+          "explanation": "Timing and judgment directly influence safe decisions in moving environments.",
+          "key": "concept-1-a-9:1"
         },
         {
           "prompt": "What is the strongest PE response when a student shows sudden unexplained impairment?",
@@ -4441,7 +6165,8 @@ window.PraxisCurriculum = {
             "Require the student to finish before checking",
             "Discuss the assumption publicly with peers"
           ],
-          "explanation": "Safety action and factual communication are appropriate without diagnosing the cause."
+          "explanation": "Safety action and factual communication are appropriate without diagnosing the cause.",
+          "key": "concept-1-a-9:2"
         },
         {
           "prompt": "What action should the teacher take first when an unexplained change makes participation unsafe?",
@@ -4451,7 +6176,118 @@ window.PraxisCurriculum = {
             "Ask the learner to complete a more difficult drill to confirm the impairment.",
             "Require a written reflection before informing designated staff."
           ],
-          "explanation": "The observable safety concern supports immediate action without a diagnosis."
+          "explanation": "The observable safety concern supports immediate action without a diagnosis.",
+          "key": "concept-1-a-9:3"
+        },
+        {
+          "prompt": "A student returns from a break unusually unsteady and slow to respond. What can a PE teacher reasonably conclude from the observations?",
+          "choices": [
+            "There is a safety concern requiring school procedure and objective reporting.",
+            "The student has used a specific substance.",
+            "The student should be given extra exercise to test alertness.",
+            "The student should be asked to explain publicly."
+          ],
+          "explanation": "Observable behavior warrants safety steps but is not a diagnosis or proof of substance use.",
+          "key": "concept-1-a-9:4"
+        },
+        {
+          "prompt": "How could impaired reaction time affect performance in a striking game?",
+          "choices": [
+            "The learner may initiate a response later even when they understand the task.",
+            "The learner automatically has poorer sports knowledge.",
+            "The learner necessarily gains accuracy.",
+            "The equipment becomes harder to see for everyone."
+          ],
+          "explanation": "A delayed response can alter performance independently of tactical understanding.",
+          "key": "concept-1-a-9:5"
+        },
+        {
+          "prompt": "A candidate says a student can safely participate as long as they can name the rules. What capacity is still relevant?",
+          "choices": [
+            "Coordinating movement and responding to changing cues.",
+            "Knowing the school mascot.",
+            "Recalling the unit calendar.",
+            "Choosing which teammate starts."
+          ],
+          "explanation": "Rule knowledge does not establish safe reaction and execution.",
+          "key": "concept-1-a-9:6"
+        },
+        {
+          "prompt": "Why is a single unusual motor error insufficient to identify a substance-related cause?",
+          "choices": [
+            "Fatigue, unfamiliarity, illness, or other conditions can produce similar behavior.",
+            "Motor errors are never observable.",
+            "Performance is unaffected by health.",
+            "Only competitive results count as evidence."
+          ],
+          "explanation": "The same observable behavior can have multiple explanations.",
+          "key": "concept-1-a-9:7"
+        },
+        {
+          "prompt": "A teacher needs to report sudden changes seen during class. What should the record emphasize?",
+          "choices": [
+            "Observable changes, timing, and the action taken.",
+            "A suspected drug presented as a proven fact.",
+            "Public descriptions from classmates.",
+            "A prediction about the learner’s future behavior."
+          ],
+          "explanation": "Objective documentation supports school follow-up without speculation.",
+          "key": "concept-1-a-9:8"
+        },
+        {
+          "prompt": "A learner jokes that a stimulant will improve every aspect of play. What is the best educational response?",
+          "choices": [
+            "Discuss how arousal, judgment, coordination, and safe decision-making can change differently.",
+            "Assume faster reaction guarantees safer participation.",
+            "Tell the student to try it so results can be measured.",
+            "Explain that substances cannot affect movement."
+          ],
+          "explanation": "Performance has multiple components; a change in one does not establish safety or improvement.",
+          "key": "concept-1-a-9:9"
+        },
+        {
+          "prompt": "Which class example most directly shows the importance of following a stop cue for safe participation?",
+          "choices": [
+            "Students stop throwing when another group enters a retrieval lane.",
+            "Students name their favorite unit after class.",
+            "Students memorize a court dimension before practice.",
+            "Students record the date on a worksheet."
+          ],
+          "explanation": "A delayed response to a stop cue can create immediate physical risk.",
+          "key": "concept-1-a-9:10"
+        },
+        {
+          "prompt": "A striking task appears to be unsafe for a learner who cannot maintain balance. What is the first instructional priority?",
+          "choices": [
+            "Discontinue the unsafe participation and contact the appropriate school staff according to procedure.",
+            "Increase object speed to check effort.",
+            "Keep the learner in play and warn others to adapt.",
+            "Make the learner prove the cause before changing the task."
+          ],
+          "explanation": "Act on the observable safety condition first.",
+          "key": "concept-1-a-9:11"
+        },
+        {
+          "prompt": "What classroom activity can teach the link between reaction demands and movement without exposing anyone to a substance?",
+          "choices": [
+            "Compare predictable movement cues with changing cues in an age-appropriate, supervised task.",
+            "Provide a substance to half the class for comparison.",
+            "Assess after-school activity without any task description.",
+            "Require students to disclose personal or family substance use."
+          ],
+          "explanation": "A controlled teaching task illustrates the role of perception and response safely.",
+          "key": "concept-1-a-9:12"
+        },
+        {
+          "prompt": "How should an individual safety incident be discussed with the rest of the class?",
+          "choices": [
+            "Reinforce general procedures without identifying personal information about the learner.",
+            "Share the learner’s record to explain the lesson.",
+            "Ask the class to determine a diagnosis.",
+            "Use the student as a public example of substance use."
+          ],
+          "explanation": "Private information is not necessary to reinforce a classwide safety practice.",
+          "key": "concept-1-a-9:13"
         }
       ],
       "example": "Before a striking lesson, inspect bats and spacing, define the waiting area, and teach when equipment can be picked up. Explain how the procedures reduce predictable risks.",
@@ -4480,7 +6316,24 @@ window.PraxisCurriculum = {
           "prompt": "A peer says the learner must have used a substance. What should be reported?",
           "model": "Report observable behavior and relevant context to designated staff. Leave diagnosis and any investigation to the appropriate personnel."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-a-9:1",
+        "concept-1-a-9:2",
+        "concept-1-a-9:3",
+        "concept-1-a-9:4",
+        "concept-1-a-9:5",
+        "concept-1-a-9:6",
+        "concept-1-a-9:7",
+        "concept-1-a-9:8",
+        "concept-1-a-9:9",
+        "concept-1-a-9:10",
+        "concept-1-a-9:11",
+        "concept-1-a-9:12",
+        "concept-1-a-9:13",
+        "legal-foundations-history-and-substance-effects:1",
+        "concept-1-a-8:1"
+      ]
     },
     {
       "id": "concept-1-b-1",
@@ -4535,7 +6388,8 @@ window.PraxisCurriculum = {
             "Increase speed and distance together without a check",
             "Replace catching practice with a written assignment"
           ],
-          "explanation": "A predictable partner toss raises one manageable demand."
+          "explanation": "A predictable partner toss raises one manageable demand.",
+          "key": "concept-1-b-1:1"
         },
         {
           "prompt": "What evidence best supports moving to a harder level?",
@@ -4545,7 +6399,8 @@ window.PraxisCurriculum = {
             "The calendar has reached the final week",
             "A different student completed the progression"
           ],
-          "explanation": "Consistent prerequisite performance supports a readiness decision."
+          "explanation": "Consistent prerequisite performance supports a readiness decision.",
+          "key": "concept-1-b-1:2"
         },
         {
           "prompt": "Which observation provides the clearest evidence of transfer for a learner who practiced tossing to one fixed distance?",
@@ -4555,7 +6410,30 @@ window.PraxisCurriculum = {
             "An accurate verbal description of the teacher’s demonstration.",
             "A better score after the teacher physically guides the motion."
           ],
-          "explanation": "The new target distance tests whether the movement can be adapted beyond the task used in practice."
+          "explanation": "The new target distance tests whether the movement can be adapted beyond the task used in practice.",
+          "key": "concept-1-b-1:3"
+        },
+        {
+          "prompt": "A learner succeeds in an underhand toss to a nearby target every time. What is a reasonable next progression?",
+          "choices": [
+            "Increase one demand slightly and observe whether control persists.",
+            "Change distance, target size, and speed all at once.",
+            "Require competition immediately.",
+            "Repeat identical trials indefinitely."
+          ],
+          "explanation": "Varying one demand reveals whether the skill holds as difficulty increases.",
+          "key": "concept-1-b-1:4"
+        },
+        {
+          "prompt": "A learner looks smooth at the end of practice. Which check better shows learning after time has passed?",
+          "choices": [
+            "Retest the skill at the next lesson before providing another demonstration.",
+            "Count the number of same-session attempts.",
+            "Ask whether the learner enjoyed practice.",
+            "Show the skill again immediately and give a correction."
+          ],
+          "explanation": "A delayed check measures retention more directly than immediate practice performance.",
+          "key": "concept-1-b-1:5"
         }
       ],
       "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
@@ -4617,7 +6495,24 @@ window.PraxisCurriculum = {
           "prompt": "A learner is accurate in the same drill at the end of practice but struggles when the target moves the next day. What does that show?",
           "model": "It flags difficulty transferring to the moving target. A separate recheck of the original task is needed to tell whether the practiced performance was retained."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-b-1:1",
+        "concept-1-b-1:2",
+        "concept-1-b-1:3",
+        "concept-1-b-1:4",
+        "concept-1-b-1:5",
+        "movement-concepts-and-fundamental-skills:1",
+        "motor-learning-practice-and-perception:1",
+        "development-readiness-and-the-three-domains:1",
+        "concept-1-a-3:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "movement-concepts-and-fundamental-skills:2",
+        "motor-learning-practice-and-perception:2"
+      ]
     },
     {
       "id": "concept-1-b-2",
@@ -4667,7 +6562,8 @@ window.PraxisCurriculum = {
             "A partner reports the student likes PE",
             "A team wins a volleyball game"
           ],
-          "explanation": "Reasoning about an option is direct evidence of tactical understanding."
+          "explanation": "Reasoning about an option is direct evidence of tactical understanding.",
+          "key": "concept-1-b-2:1"
         },
         {
           "prompt": "What does a team score tell you about each student’s three-domain development?",
@@ -4677,7 +6573,8 @@ window.PraxisCurriculum = {
             "It establishes everyone’s movement form",
             "It replaces the need for cognitive checks"
           ],
-          "explanation": "Aggregate scores cannot isolate individual skill, reasoning, or behavior."
+          "explanation": "Aggregate scores cannot isolate individual skill, reasoning, or behavior.",
+          "key": "concept-1-b-2:2"
         },
         {
           "prompt": "Which evidence directly samples cognitive learning about passing lanes?",
@@ -4687,7 +6584,30 @@ window.PraxisCurriculum = {
             "The number of respectful partner comments.",
             "A recording of the learner’s attendance."
           ],
-          "explanation": "The explanation reveals tactical reasoning."
+          "explanation": "The explanation reveals tactical reasoning.",
+          "key": "concept-1-b-2:3"
+        },
+        {
+          "prompt": "A student explains where a pass should go but cannot execute it reliably. What should be recorded?",
+          "choices": [
+            "Evidence of tactical understanding and a separate motor performance result.",
+            "One failing score for both targets.",
+            "Affective mastery based on the explanation.",
+            "No evidence because execution was weak."
+          ],
+          "explanation": "The domains measure different outcomes.",
+          "key": "concept-1-b-2:4"
+        },
+        {
+          "prompt": "Which observation best samples affective learning in partner practice?",
+          "choices": [
+            "The student respectfully alternates roles across several rounds.",
+            "The student names two passing cues.",
+            "The student reaches a target four times.",
+            "The student chooses the correct game rule on paper."
+          ],
+          "explanation": "Consistent role-taking is observable social behavior.",
+          "key": "concept-1-b-2:5"
         }
       ],
       "example": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective).",
@@ -4716,7 +6636,24 @@ window.PraxisCurriculum = {
           "prompt": "A student has accurate passes and frequently interrupts a partner’s practice. What do the records show?",
           "model": "They provide positive evidence on execution and identify a separate cooperation behavior to teach and observe again."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-b-2:1",
+        "concept-1-b-2:2",
+        "concept-1-b-2:3",
+        "concept-1-b-2:4",
+        "concept-1-b-2:5",
+        "development-readiness-and-the-three-domains:1",
+        "three-domains-choose-evidence-that-matches-learning:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "development-readiness-and-the-three-domains:2",
+        "three-domains-choose-evidence-that-matches-learning:2"
+      ]
     },
     {
       "id": "concept-1-b-3",
@@ -4768,7 +6705,8 @@ window.PraxisCurriculum = {
             "The only solution is permanent separation",
             "The target must immediately change to a written test"
           ],
-          "explanation": "Current success identifies a suitable entry point from which to increase demands."
+          "explanation": "Current success identifies a suitable entry point from which to increase demands.",
+          "key": "concept-1-b-3:1"
         },
         {
           "prompt": "Which factor could explain why technique fails only when peers watch?",
@@ -4778,7 +6716,8 @@ window.PraxisCurriculum = {
             "The class must lack appropriate standards",
             "The equipment has necessarily failed"
           ],
-          "explanation": "The pattern suggests a social or psychological demand worth checking."
+          "explanation": "The pattern suggests a social or psychological demand worth checking.",
+          "key": "concept-1-b-3:2"
         },
         {
           "prompt": "Which approach most directly investigates whether inconsistent feeds explain poor catches?",
@@ -4788,7 +6727,30 @@ window.PraxisCurriculum = {
             "Assume all students of that age should catch equally well.",
             "Grade effort without recording the catches."
           ],
-          "explanation": "A comparison with other conditions stable isolates feed predictability."
+          "explanation": "A comparison with other conditions stable isolates feed predictability.",
+          "key": "concept-1-b-3:3"
+        },
+        {
+          "prompt": "Two students of the same age need different ball speeds to track successfully. Which decision best fits readiness?",
+          "choices": [
+            "Offer speeds matched to demonstrated tracking and progress each student from there.",
+            "Assign the same speed based only on age.",
+            "Use the fastest ball to accelerate development.",
+            "Remove object tracking from both tasks."
+          ],
+          "explanation": "Readiness varies within a grade and should be assessed in the task.",
+          "key": "concept-1-b-3:4"
+        },
+        {
+          "prompt": "A student catches well in a quiet lane but misses against a busy visual background. What should the teacher test first?",
+          "choices": [
+            "Adjust background contrast while keeping the catch task comparable.",
+            "Assume the student cannot catch at all.",
+            "Add a harder toss to improve concentration.",
+            "Change the assessment to running."
+          ],
+          "explanation": "Changing one environmental constraint helps locate the barrier.",
+          "key": "concept-1-b-3:5"
         }
       ],
       "example": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective).",
@@ -4850,7 +6812,24 @@ window.PraxisCurriculum = {
           "prompt": "A student catches seated or standing equally well at short range but misses as distance increases. What is a sensible next adjustment?",
           "model": "Use an intermediate distance and comparable feeds, then test whether control holds there."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-b-3:1",
+        "concept-1-b-3:2",
+        "concept-1-b-3:3",
+        "concept-1-b-3:4",
+        "concept-1-b-3:5",
+        "development-readiness-and-the-three-domains:1",
+        "motor-learning-practice-and-perception:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-3-a-10:1",
+        "development-readiness-and-the-three-domains:2",
+        "motor-learning-practice-and-perception:2",
+        "concept-1-a-3:2"
+      ]
     },
     {
       "id": "concept-1-b-4",
@@ -4899,7 +6878,8 @@ window.PraxisCurriculum = {
             "Copy sport terminology into a notebook",
             "Practice a static balance with eyes fixed"
           ],
-          "explanation": "Prediction and response are linked to incoming movement information."
+          "explanation": "Prediction and response are linked to incoming movement information.",
+          "key": "concept-1-b-4:1"
         },
         {
           "prompt": "What sensory information helps a learner know elbow position without looking?",
@@ -4909,7 +6889,8 @@ window.PraxisCurriculum = {
             "Cardiac output",
             "Reaction to a starting whistle only"
           ],
-          "explanation": "Proprioception contributes to awareness of body position and movement."
+          "explanation": "Proprioception contributes to awareness of body position and movement.",
+          "key": "concept-1-b-4:2"
         },
         {
           "prompt": "Which practice best develops anticipation rather than only speed of movement?",
@@ -4919,7 +6900,30 @@ window.PraxisCurriculum = {
             "Tell the receiver the destination of every feed long before the toss.",
             "Grade the longest throw in class."
           ],
-          "explanation": "Anticipation requires using advance information to prepare a response."
+          "explanation": "Anticipation requires using advance information to prepare a response.",
+          "key": "concept-1-b-4:3"
+        },
+        {
+          "prompt": "A receiver moves correctly once a ball is close but starts too late. What practice best targets perception?",
+          "choices": [
+            "Use predictable early flight cues, then vary the feed as cue reading improves.",
+            "Increase throw distance without teaching what to watch.",
+            "Count only the speed of the receiver’s run.",
+            "Tell the receiver the answer before every trial."
+          ],
+          "explanation": "Early information can help a learner prepare movement in time.",
+          "key": "concept-1-b-4:4"
+        },
+        {
+          "prompt": "Which task tests anticipation rather than a preplanned movement?",
+          "choices": [
+            "Choose a receiving direction after reading a partner’s releasing action.",
+            "Move left after being told the destination well before release.",
+            "Repeat a fixed sprint without an object.",
+            "Name a rule from memory."
+          ],
+          "explanation": "Anticipation involves detecting useful advance information.",
+          "key": "concept-1-b-4:5"
         }
       ],
       "example": "A learner catches well with a partner at a fixed distance. Next vary the toss height or distance and check later whether the skill still holds in a simple game.",
@@ -4948,7 +6952,24 @@ window.PraxisCurriculum = {
           "prompt": "A receiver starts correctly but arrives late every time. What should you observe next?",
           "model": "Compare when the learner sees the cue and begins moving with how efficiently the learner travels once moving."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-b-4:1",
+        "concept-1-b-4:2",
+        "concept-1-b-4:3",
+        "concept-1-b-4:4",
+        "concept-1-b-4:5",
+        "motor-learning-practice-and-perception:1",
+        "anatomy-and-body-systems:1",
+        "concept-1-a-1:1",
+        "concept-1-a-2:1",
+        "concept-1-a-5:1",
+        "concept-3-a-1:1",
+        "motor-learning-practice-and-perception:2",
+        "anatomy-and-body-systems:2",
+        "concept-1-a-1:2",
+        "concept-1-a-2:2"
+      ]
     },
     {
       "id": "concept-1-b-5",
@@ -4999,7 +7020,8 @@ window.PraxisCurriculum = {
             "Require community club experience before a unit",
             "Assume one home activity fits all families"
           ],
-          "explanation": "Multiple authentic examples can support learning without presuming identity determines interests."
+          "explanation": "Multiple authentic examples can support learning without presuming identity determines interests.",
+          "key": "concept-1-b-5:1"
         },
         {
           "prompt": "A written sport prompt assumes prior league vocabulary unrelated to the target decision. What should change?",
@@ -5009,7 +7031,8 @@ window.PraxisCurriculum = {
             "Grade prior experience rather than tactical understanding",
             "Remove every opportunity for tactical learning"
           ],
-          "explanation": "Improving access allows the assessment to better represent the intended construct."
+          "explanation": "Improving access allows the assessment to better represent the intended construct.",
+          "key": "concept-1-b-5:2"
         },
         {
           "prompt": "Which approach uses family knowledge while protecting student choice?",
@@ -5019,7 +7042,30 @@ window.PraxisCurriculum = {
             "Require students to purchase traditional equipment.",
             "Grade students on how well they represent a community."
           ],
-          "explanation": "The invitation treats families as sources of knowledge and avoids imposing identities."
+          "explanation": "The invitation treats families as sources of knowledge and avoids imposing identities.",
+          "key": "concept-1-b-5:3"
+        },
+        {
+          "prompt": "A unit incorporates a community game unfamiliar to some students. What should the teacher do first?",
+          "choices": [
+            "Introduce its context and explicitly teach the skill so all students can participate.",
+            "Ask students from that community to explain it for everyone.",
+            "Grade based on prior familiarity.",
+            "Assume every family plays the same version."
+          ],
+          "explanation": "Context and teaching create access without relying on assumptions about individual students.",
+          "key": "concept-1-b-5:4"
+        },
+        {
+          "prompt": "A student suggests a family dance. What response preserves both respect and learning goals?",
+          "choices": [
+            "Invite an optional contribution and connect its movement features to shared criteria.",
+            "Require the student to demonstrate publicly.",
+            "Assign participation grades based on whose tradition is chosen.",
+            "Use the dance without explaining its context."
+          ],
+          "explanation": "Optional participation and a shared goal make the opportunity meaningful and equitable.",
+          "key": "concept-1-b-5:5"
         }
       ],
       "example": "During volleyball, observe platform position (psychomotor), ask students to explain a passing choice (cognitive), and observe whether each partner offers respectful feedback (affective).",
@@ -5048,7 +7094,24 @@ window.PraxisCurriculum = {
           "prompt": "A family suggests an activity using equipment some students lack at home. How can the school use the suggestion?",
           "model": "Use shared school equipment or an equivalent version during PE, and offer optional no-cost ways to extend the activity."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-b-5:1",
+        "concept-1-b-5:2",
+        "concept-1-b-5:3",
+        "concept-1-b-5:4",
+        "concept-1-b-5:5",
+        "development-readiness-and-the-three-domains:1",
+        "collaboration-across-classrooms-and-communities:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-4-a-3:1",
+        "development-readiness-and-the-three-domains:2",
+        "collaboration-across-classrooms-and-communities:2",
+        "concept-1-b-6:2"
+      ]
     },
     {
       "id": "concept-1-b-6",
@@ -5098,7 +7161,8 @@ window.PraxisCurriculum = {
             "An assumption about diagnosis",
             "The skill level of the top group"
           ],
-          "explanation": "Concrete data help identify barriers, assets, and promising accommodations."
+          "explanation": "Concrete data help identify barriers, assets, and promising accommodations.",
+          "key": "concept-1-b-6:1"
         },
         {
           "prompt": "What best follows a team decision to use modified equipment?",
@@ -5108,7 +7172,8 @@ window.PraxisCurriculum = {
             "Ask the student to monitor the whole plan alone",
             "Automatically change every objective"
           ],
-          "explanation": "Implementation and follow-up evidence show whether the selected support works."
+          "explanation": "Implementation and follow-up evidence show whether the selected support works.",
+          "key": "concept-1-b-6:2"
         },
         {
           "prompt": "What evidence is most useful when consulting the student support team?",
@@ -5118,7 +7183,30 @@ window.PraxisCurriculum = {
             "A count of how many classmates participate.",
             "A recommendation to remove the learner from all activity."
           ],
-          "explanation": "Specific observations and prior supports help the team identify the actual barrier."
+          "explanation": "Specific observations and prior supports help the team identify the actual barrier.",
+          "key": "concept-1-b-6:3"
+        },
+        {
+          "prompt": "A student’s classroom cue is ineffective when the gym is noisy. What evidence helps the support team choose a revision?",
+          "choices": [
+            "Observations of cue, location, response, and results with an alternate signal.",
+            "A public list of the student’s diagnoses.",
+            "A guess based on a classmate’s view.",
+            "Only the total number of transitions."
+          ],
+          "explanation": "Specific observations describe an access barrier and how supports perform.",
+          "key": "concept-1-b-6:4"
+        },
+        {
+          "prompt": "Who should take part when a planned support needs formal revision?",
+          "choices": [
+            "The appropriate school team, informed by student, family, and PE evidence.",
+            "Only the student’s peers.",
+            "The PE teacher alone.",
+            "A vendor selected by the teacher."
+          ],
+          "explanation": "Individualized plan decisions belong in the established team process.",
+          "key": "concept-1-b-6:5"
         }
       ],
       "example": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports.",
@@ -5147,7 +7235,24 @@ window.PraxisCurriculum = {
           "prompt": "The visual cue works in the classroom but fails when the learner turns away in the gym. What should the team examine?",
           "model": "Look at visibility and cue placement in the gym, then try an agreed combination that reaches the learner during movement."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-1-b-6:1",
+        "concept-1-b-6:2",
+        "concept-1-b-6:3",
+        "concept-1-b-6:4",
+        "concept-1-b-6:5",
+        "partner-with-families-and-school-specialists:1",
+        "inclusive-assessment-idea-and-section-504:1",
+        "concept-1-b-5:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-4-a-3:1",
+        "partner-with-families-and-school-specialists:2",
+        "inclusive-assessment-idea-and-section-504:2",
+        "concept-1-b-5:2"
+      ]
     },
     {
       "id": "concept-2-a-1",
@@ -5197,7 +7302,8 @@ window.PraxisCurriculum = {
             "The scoring rule for the next game",
             "Any task unrelated to equipment"
           ],
-          "explanation": "The shared error points to one unsafe part of the routine."
+          "explanation": "The shared error points to one unsafe part of the routine.",
+          "key": "concept-2-a-1:1"
         },
         {
           "prompt": "What evidence shows the stop routine is functional?",
@@ -5207,7 +7313,8 @@ window.PraxisCurriculum = {
             "Students say they enjoyed the activity",
             "The teacher has a written rule by the door"
           ],
-          "explanation": "Performance under actual task conditions is the relevant evidence."
+          "explanation": "Performance under actual task conditions is the relevant evidence.",
+          "key": "concept-2-a-1:2"
         },
         {
           "prompt": "Which observation most clearly shows the stop routine worked?",
@@ -5217,7 +7324,30 @@ window.PraxisCurriculum = {
             "The nearest groups stop after the teacher repeats the cue.",
             "The class becomes quieter while some students continue moving."
           ],
-          "explanation": "Successful implementation requires the defined behavior across the space under the actual task conditions."
+          "explanation": "Successful implementation requires the defined behavior across the space under the actual task conditions.",
+          "key": "concept-2-a-1:3"
+        },
+        {
+          "prompt": "Which procedure is most likely to make a stop-and-listen signal reliable?",
+          "choices": [
+            "Model the exact response, rehearse it before activity, and check it across the gym.",
+            "Introduce it only after the first unsafe transition.",
+            "Change the cue each class to maintain novelty.",
+            "Explain it verbally once while students are moving."
+          ],
+          "explanation": "Practice and observable expectations make a routine predictable.",
+          "key": "concept-2-a-1:4"
+        },
+        {
+          "prompt": "What should a teacher adjust when groups stop on cue but keep holding moving equipment?",
+          "choices": [
+            "Explicitly rehearse where equipment goes during the stop routine.",
+            "Replace the signal for everyone.",
+            "Give a unit grade for each error.",
+            "Make the instruction longer each time."
+          ],
+          "explanation": "The part of the routine that failed is equipment placement.",
+          "key": "concept-2-a-1:5"
         }
       ],
       "example": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions.",
@@ -5246,7 +7376,24 @@ window.PraxisCurriculum = {
           "prompt": "Students stop walking quickly but equipment keeps rolling into neighboring lanes. What should you teach again?",
           "model": "Practice securing equipment at the signal. Model the expected action for each type of equipment, then check it during a short trial."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-a-1:1",
+        "concept-2-a-1:2",
+        "concept-2-a-1:3",
+        "concept-2-a-1:4",
+        "concept-2-a-1:5",
+        "routines-active-supervision-and-equitable-practice:1",
+        "teach-and-reteach-gym-routines:1",
+        "concept-2-a-3:1",
+        "concept-2-a-6:1",
+        "concept-2-b-1:1",
+        "routines-active-supervision-and-equitable-practice:2",
+        "teach-and-reteach-gym-routines:2",
+        "concept-2-a-3:2",
+        "concept-2-a-6:2",
+        "concept-2-b-1:2"
+      ]
     },
     {
       "id": "concept-2-a-2",
@@ -5296,7 +7443,8 @@ window.PraxisCurriculum = {
             "An even more public team score",
             "A more complex competition format"
           ],
-          "explanation": "The change is tied to the evaluation climate, not necessarily skill understanding."
+          "explanation": "The change is tied to the evaluation climate, not necessarily skill understanding.",
+          "key": "concept-2-a-2:1"
         },
         {
           "prompt": "What makes a choice instructionally meaningful?",
@@ -5306,7 +7454,8 @@ window.PraxisCurriculum = {
             "Only advanced learners can choose",
             "Students choose their result before practice"
           ],
-          "explanation": "Choice should support autonomy and access while retaining meaningful learning."
+          "explanation": "Choice should support autonomy and access while retaining meaningful learning.",
+          "key": "concept-2-a-2:2"
         },
         {
           "prompt": "Which change best supports competence and autonomy after several throwing misses?",
@@ -5316,7 +7465,30 @@ window.PraxisCurriculum = {
             "Have the learner watch from the side until confidence returns.",
             "Offer a prize only to the farthest thrower."
           ],
-          "explanation": "A reachable challenge supports a sense of progress and the choice gives the learner control over how to begin."
+          "explanation": "A reachable challenge supports a sense of progress and the choice gives the learner control over how to begin.",
+          "key": "concept-2-a-2:3"
+        },
+        {
+          "prompt": "A learner stops participating after repeated misses in public practice. Which first change supports perceived competence?",
+          "choices": [
+            "Offer a reachable challenge and private, specific feedback.",
+            "Publish scores so the student can compare ranks.",
+            "Remove all challenge and keep the student watching.",
+            "Tie participation to peer popularity."
+          ],
+          "explanation": "A feasible challenge provides a credible chance to succeed and improve.",
+          "key": "concept-2-a-2:4"
+        },
+        {
+          "prompt": "Which option strengthens belonging without lowering the skill objective?",
+          "choices": [
+            "Teach equitable partner roles and pair students for meaningful practice.",
+            "Let peers exclude weaker partners.",
+            "Assign isolated practice indefinitely.",
+            "Use public ranking as the main motivator."
+          ],
+          "explanation": "Meaningful roles and peer connection support participation while preserving practice.",
+          "key": "concept-2-a-2:5"
         }
       ],
       "example": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
@@ -5345,7 +7517,24 @@ window.PraxisCurriculum = {
           "prompt": "A student participates in a private practice lane but withdraws during partner practice. What would you try next?",
           "model": "Ask what changed, then teach and monitor supportive partner roles. Provide a partner or small-group option where the student can continue to practice the same skill."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-a-2:1",
+        "concept-2-a-2:2",
+        "concept-2-a-2:3",
+        "concept-2-a-2:4",
+        "concept-2-a-2:5",
+        "motivation-cooperation-and-behavior-support:1",
+        "motivation-belonging-and-individual-behavior-support:1",
+        "concept-2-a-4:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1",
+        "concept-4-a-4:1",
+        "motivation-cooperation-and-behavior-support:2",
+        "motivation-belonging-and-individual-behavior-support:2",
+        "concept-2-a-4:2",
+        "concept-2-a-5:2"
+      ]
     },
     {
       "id": "concept-2-a-3",
@@ -5395,7 +7584,8 @@ window.PraxisCurriculum = {
             "Give the best thrower extra turns",
             "Begin with a longer whole-class lecture"
           ],
-          "explanation": "Parallel lanes increase opportunities when they are safe and monitored."
+          "explanation": "Parallel lanes increase opportunities when they are safe and monitored.",
+          "key": "concept-2-a-3:1"
         },
         {
           "prompt": "How do you check whether increased practice is equitable?",
@@ -5405,7 +7595,8 @@ window.PraxisCurriculum = {
             "Count equipment pieces",
             "Ask the highest-performing group"
           ],
-          "explanation": "Distribution reveals which learners did or did not gain opportunities."
+          "explanation": "Distribution reveals which learners did or did not gain opportunities.",
+          "key": "concept-2-a-3:2"
         },
         {
           "prompt": "Which revision improves practice opportunities while protecting supervision?",
@@ -5415,7 +7606,30 @@ window.PraxisCurriculum = {
             "Change to a single-file tournament.",
             "Let learners retrieve objects whenever they choose across neighboring lanes."
           ],
-          "explanation": "The visible lanes reduce waiting and keep movement routes and supervision manageable."
+          "explanation": "The visible lanes reduce waiting and keep movement routes and supervision manageable.",
+          "key": "concept-2-a-3:3"
+        },
+        {
+          "prompt": "At one station, eight learners wait while one performs. What change best increases useful practice?",
+          "choices": [
+            "Create parallel supervised stations with clear lanes and rotations.",
+            "Increase the length of each individual turn.",
+            "Let learners retrieve equipment through neighboring lanes.",
+            "Track only which group finishes first."
+          ],
+          "explanation": "Parallel practice increases opportunities while preserving safety when spacing and supervision allow.",
+          "key": "concept-2-a-3:4"
+        },
+        {
+          "prompt": "Which observation is most informative when evaluating a new equipment routine?",
+          "choices": [
+            "Compare each student’s practice attempts and lost transition time.",
+            "Count equipment purchases only.",
+            "Ask who likes the ball color.",
+            "Use team score as the sole measure."
+          ],
+          "explanation": "The routine should improve time and opportunities to learn.",
+          "key": "concept-2-a-3:5"
         }
       ],
       "example": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions.",
@@ -5444,7 +7658,24 @@ window.PraxisCurriculum = {
           "prompt": "Attempts rise after you add lanes, but two lanes are hidden behind a divider. What should change?",
           "model": "Reconfigure lanes or reduce simultaneous tasks so supervision covers every lane."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-a-3:1",
+        "concept-2-a-3:2",
+        "concept-2-a-3:3",
+        "concept-2-a-3:4",
+        "concept-2-a-3:5",
+        "routines-active-supervision-and-equitable-practice:1",
+        "active-supervision-and-equitable-practice-time:1",
+        "concept-1-a-8:1",
+        "concept-1-a-9:1",
+        "concept-3-a-11:1",
+        "concept-2-a-1:1",
+        "concept-2-a-6:1",
+        "concept-2-b-1:1",
+        "routines-active-supervision-and-equitable-practice:2",
+        "active-supervision-and-equitable-practice-time:2"
+      ]
     },
     {
       "id": "concept-2-a-4",
@@ -5498,7 +7729,8 @@ window.PraxisCurriculum = {
             "Offer choice only to the best performers",
             "Require the same external activity for all students"
           ],
-          "explanation": "Meaningful choice can preserve the target while increasing ownership."
+          "explanation": "Meaningful choice can preserve the target while increasing ownership.",
+          "key": "concept-2-a-4:1"
         },
         {
           "prompt": "What is the best starting point for a student who lacks after-school transportation?",
@@ -5508,7 +7740,8 @@ window.PraxisCurriculum = {
             "Recommend training only with a varsity team",
             "Measure the student’s popularity in class"
           ],
-          "explanation": "A feasible option targets the observed access barrier."
+          "explanation": "A feasible option targets the observed access barrier.",
+          "key": "concept-2-a-4:2"
         },
         {
           "prompt": "Which response best supports sustained activity when transportation is a barrier?",
@@ -5518,7 +7751,30 @@ window.PraxisCurriculum = {
             "Require participation at the same time every day.",
             "Assume missing sessions shows low motivation."
           ],
-          "explanation": "Matching interest and access supports continued participation."
+          "explanation": "Matching interest and access supports continued participation.",
+          "key": "concept-2-a-4:3"
+        },
+        {
+          "prompt": "A student likes walking but has no transportation after school. Which plan best supports voluntary activity?",
+          "choices": [
+            "Offer an appealing walking option before dismissal or near home with an accessible backup.",
+            "Require attendance at a distant club.",
+            "Rank the student’s family transportation.",
+            "Assume the student is unmotivated."
+          ],
+          "explanation": "The plan fits both interest and actual access.",
+          "key": "concept-2-a-4:4"
+        },
+        {
+          "prompt": "Which goal is most within a learner’s control?",
+          "choices": [
+            "Choose an accessible activity and track whether they try it twice this week.",
+            "Beat every classmate’s pace.",
+            "Receive a free club membership immediately.",
+            "Maintain one exact heart rate every session."
+          ],
+          "explanation": "An action goal can account for differences in access and performance.",
+          "key": "concept-2-a-4:5"
         }
       ],
       "example": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
@@ -5547,7 +7803,24 @@ window.PraxisCurriculum = {
           "prompt": "A learner enjoys an activity but stops because equipment is unavailable. How should the plan change?",
           "model": "Select an accessible variation or substitute that retains the appealing feature, such as social participation."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-a-4:1",
+        "concept-2-a-4:2",
+        "concept-2-a-4:3",
+        "concept-2-a-4:4",
+        "concept-2-a-4:5",
+        "motivation-cooperation-and-behavior-support:1",
+        "motivation-belonging-and-individual-behavior-support:1",
+        "evaluate-a-schoolwide-activity-initiative:1",
+        "concept-2-a-2:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1",
+        "concept-4-a-4:1",
+        "motivation-cooperation-and-behavior-support:2",
+        "motivation-belonging-and-individual-behavior-support:2",
+        "evaluate-a-schoolwide-activity-initiative:2"
+      ]
     },
     {
       "id": "concept-2-a-5",
@@ -5600,7 +7873,8 @@ window.PraxisCurriculum = {
             "Ask students to rank teammates publicly",
             "Use a timed fitness score"
           ],
-          "explanation": "Observable partnering behavior matches the affective target."
+          "explanation": "Observable partnering behavior matches the affective target.",
+          "key": "concept-2-a-5:1"
         },
         {
           "prompt": "A skilled student makes all tactical decisions for the group. Which design fosters cooperation?",
@@ -5610,7 +7884,8 @@ window.PraxisCurriculum = {
             "Increase the bonus for wins",
             "Remove all roles without changing the task"
           ],
-          "explanation": "Rotating roles opens opportunities for peers and makes their contributions visible."
+          "explanation": "Rotating roles opens opportunities for peers and makes their contributions visible.",
+          "key": "concept-2-a-5:2"
         },
         {
           "prompt": "Which action gives the clearest cooperation evidence?",
@@ -5620,7 +7895,30 @@ window.PraxisCurriculum = {
             "The group achieves the highest skill score.",
             "Students wear the same team color."
           ],
-          "explanation": "Role switching and useful feedback directly show the targeted behavior."
+          "explanation": "Role switching and useful feedback directly show the targeted behavior.",
+          "key": "concept-2-a-5:3"
+        },
+        {
+          "prompt": "What makes a partner activity teach cooperation directly?",
+          "choices": [
+            "Each learner has an observable role, practices switching roles, and receives feedback on that behavior.",
+            "The teacher assigns everyone the same shirt color.",
+            "The stronger partner completes the task for both.",
+            "The team’s highest score determines all grades."
+          ],
+          "explanation": "Role design gives students something specific to learn and demonstrate.",
+          "key": "concept-2-a-5:4"
+        },
+        {
+          "prompt": "A disagreement occurs about a peer observation score. What is the best response?",
+          "choices": [
+            "Have each partner restate the observed action using the shared criterion and compare it to a model.",
+            "Give the louder student the point.",
+            "Remove the criterion from the assessment.",
+            "Ask the class to vote on which peer is correct."
+          ],
+          "explanation": "Common evidence and criteria make feedback fair and actionable.",
+          "key": "concept-2-a-5:5"
         }
       ],
       "example": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
@@ -5649,7 +7947,24 @@ window.PraxisCurriculum = {
           "prompt": "A learner lets a partner choose a task once and then takes over every attempt. What evidence is missing?",
           "model": "Observe whether both students get meaningful turns and whether role switching holds across several attempts."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-a-5:1",
+        "concept-2-a-5:2",
+        "concept-2-a-5:3",
+        "concept-2-a-5:4",
+        "concept-2-a-5:5",
+        "motivation-cooperation-and-behavior-support:1",
+        "motivation-belonging-and-individual-behavior-support:1",
+        "partner-with-families-and-school-specialists:1",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-6:1",
+        "concept-4-a-4:1",
+        "motivation-cooperation-and-behavior-support:2",
+        "motivation-belonging-and-individual-behavior-support:2",
+        "partner-with-families-and-school-specialists:2"
+      ]
     },
     {
       "id": "concept-2-a-6",
@@ -5701,7 +8016,8 @@ window.PraxisCurriculum = {
             "“Why did you walk the wrong way yesterday?”",
             "“Your unit score is posted.”"
           ],
-          "explanation": "The reminder is delivered before the predictable transition."
+          "explanation": "The reminder is delivered before the predictable transition.",
+          "key": "concept-2-a-6:1"
         },
         {
           "prompt": "A learner leaves only when unable to begin a task. What is a useful replacement?",
@@ -5711,7 +8027,8 @@ window.PraxisCurriculum = {
             "Leave the class without signaling",
             "Let a partner perform the task in their place"
           ],
-          "explanation": "The replacement gives access to needed help while maintaining the routine."
+          "explanation": "The replacement gives access to needed help while maintaining the routine.",
+          "key": "concept-2-a-6:2"
         },
         {
           "prompt": "Which action best illustrates pre-correction before a recurring equipment problem?",
@@ -5721,7 +8038,30 @@ window.PraxisCurriculum = {
             "Post a new rule after class without rehearsing it.",
             "Remove all active practice from the unit."
           ],
-          "explanation": "Pre-correction prompts the expected action before the situation in which the problem typically occurs."
+          "explanation": "Pre-correction prompts the expected action before the situation in which the problem typically occurs.",
+          "key": "concept-2-a-6:3"
+        },
+        {
+          "prompt": "A group consistently begins collecting balls before the retrieval cue. Which action is pre-correction?",
+          "choices": [
+            "Remind and rehearse the safe retrieval steps immediately before a likely transition.",
+            "Correct students only after they cross the lane.",
+            "Extend the competitive round.",
+            "Post grades before teaching the expectation."
+          ],
+          "explanation": "Pre-correction occurs before a predictable error.",
+          "key": "concept-2-a-6:4"
+        },
+        {
+          "prompt": "Most students follow the routine after reteaching, but one lane still crosses a travel route. What should change first?",
+          "choices": [
+            "Move or clearly separate that lane’s route.",
+            "Assume students need a stronger consequence.",
+            "Repeat an unrelated lesson.",
+            "Have students retrieve more quickly."
+          ],
+          "explanation": "The environmental problem should be corrected directly.",
+          "key": "concept-2-a-6:5"
         }
       ],
       "example": "A class reaches the next station quickly, but balls roll across walking routes. Reteach the sequence “ball in rack, walk around cones, wait behind line.” Rehearse without time pressure, then check both transition time and the number of unsecured balls. Keep the time goal secondary until the safety steps are consistent.",
@@ -5750,7 +8090,24 @@ window.PraxisCurriculum = {
           "prompt": "A teacher reminds students of the routine only after the crowd has formed. Where should the reminder move?",
           "model": "Place the brief reminder just before the station-change signal, then monitor the transition and reinforce the action."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-a-6:1",
+        "concept-2-a-6:2",
+        "concept-2-a-6:3",
+        "concept-2-a-6:4",
+        "concept-2-a-6:5",
+        "teach-and-reteach-gym-routines:1",
+        "motivation-belonging-and-individual-behavior-support:1",
+        "concept-2-a-1:1",
+        "concept-2-a-3:1",
+        "concept-2-b-1:1",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-5:1",
+        "concept-4-a-4:1",
+        "teach-and-reteach-gym-routines:2"
+      ]
     },
     {
       "id": "concept-2-b-1",
@@ -5801,7 +8158,8 @@ window.PraxisCurriculum = {
             "Rely on students to imitate whichever peer stops first",
             "Use a longer explanation after each missed cue"
           ],
-          "explanation": "A consistent accessible signal improves detection in the active setting."
+          "explanation": "A consistent accessible signal improves detection in the active setting.",
+          "key": "concept-2-b-1:1"
         },
         {
           "prompt": "How should a teacher most directly check the meaning of a task instruction?",
@@ -5811,7 +8169,8 @@ window.PraxisCurriculum = {
             "Read directions faster",
             "Check the task only after grading"
           ],
-          "explanation": "A performance check reveals how learners interpreted the instruction."
+          "explanation": "A performance check reveals how learners interpreted the instruction.",
+          "key": "concept-2-b-1:2"
         },
         {
           "prompt": "Which check best shows that directions worked throughout the activity space?",
@@ -5821,7 +8180,30 @@ window.PraxisCurriculum = {
             "A nearby student repeats the directions.",
             "Directions appear on a poster facing away from the activity."
           ],
-          "explanation": "Observed responses in the actual task measure whether communication reached learners."
+          "explanation": "Observed responses in the actual task measure whether communication reached learners.",
+          "key": "concept-2-b-1:3"
+        },
+        {
+          "prompt": "Which communication check best tests whether a signal is accessible during play?",
+          "choices": [
+            "Observe responses from several positions while learners are moving.",
+            "Ask the nearest learner whether it sounds loud.",
+            "Count the number of words in the cue.",
+            "Ask students to write the signal after class."
+          ],
+          "explanation": "Access must be checked under the conditions where the cue is used.",
+          "key": "concept-2-b-1:4"
+        },
+        {
+          "prompt": "A student receives the visual cue but performs the wrong response. What should be reteached first?",
+          "choices": [
+            "The connection between the cue and the observable response.",
+            "A louder audio cue only.",
+            "An unrelated skill demonstration.",
+            "The unit grading scale."
+          ],
+          "explanation": "The signal is detectable; its meaning needs clarification.",
+          "key": "concept-2-b-1:5"
         }
       ],
       "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
@@ -5850,7 +8232,24 @@ window.PraxisCurriculum = {
           "prompt": "Students at one end stop only after seeing their peers stop. What should the teacher investigate?",
           "model": "Check whether cues reach that area and whether they are meaningful to students there, then test an adjustment in motion."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-b-1:1",
+        "concept-2-b-1:2",
+        "concept-2-b-1:3",
+        "concept-2-b-1:4",
+        "concept-2-b-1:5",
+        "communication-and-instructional-feedback:1",
+        "specific-feedback-and-accessible-communication:1",
+        "concept-2-a-1:1",
+        "concept-2-a-3:1",
+        "concept-2-a-6:1",
+        "concept-2-b-2:1",
+        "concept-2-b-3:1",
+        "concept-3-a-3:1",
+        "concept-3-a-10:1",
+        "concept-4-c-1:1"
+      ]
     },
     {
       "id": "concept-2-b-2",
@@ -5903,7 +8302,8 @@ window.PraxisCurriculum = {
             "An intrinsic sensation reported by the learner",
             "Norm-referenced feedback"
           ],
-          "explanation": "It describes how the movement was performed."
+          "explanation": "It describes how the movement was performed.",
+          "key": "concept-2-b-2:1"
         },
         {
           "prompt": "A novice receives four corrections at once and makes no improvement. What is the best next approach?",
@@ -5913,7 +8313,8 @@ window.PraxisCurriculum = {
             "Remove practice opportunities until the student memorizes them",
             "Grade the learner against the highest-performing classmate"
           ],
-          "explanation": "Focused feedback is easier to apply and observe."
+          "explanation": "Focused feedback is easier to apply and observe.",
+          "key": "concept-2-b-2:2"
         },
         {
           "prompt": "Which feedback helps the learner test the next repetition?",
@@ -5923,7 +8324,30 @@ window.PraxisCurriculum = {
             "A ranking based on the previous class.",
             "A detailed review of every joint after each trial."
           ],
-          "explanation": "Specific information and a stable retry connect the correction to observable evidence."
+          "explanation": "Specific information and a stable retry connect the correction to observable evidence.",
+          "key": "concept-2-b-2:3"
+        },
+        {
+          "prompt": "A novice’s pass repeatedly lands short. Which feedback example is knowledge of results?",
+          "choices": [
+            "The ball landed two meters short of the target.",
+            "You contacted the ball with a bent elbow.",
+            "Your platform was tilted downward.",
+            "Your knees were straight at contact."
+          ],
+          "explanation": "Knowledge of results describes the outcome rather than the execution.",
+          "key": "concept-2-b-2:4"
+        },
+        {
+          "prompt": "A learner performs well with constant cues but cannot self-correct on a new feed. What change is strongest?",
+          "choices": [
+            "Fade feedback and have the learner predict what needs adjustment before retrying.",
+            "Add more cues on every repetition.",
+            "Stop checking transfer.",
+            "Ask a different student to perform."
+          ],
+          "explanation": "Fading feedback helps the learner practice identifying their own errors.",
+          "key": "concept-2-b-2:5"
         }
       ],
       "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
@@ -5952,7 +8376,24 @@ window.PraxisCurriculum = {
           "prompt": "The platform is steady and the ball still goes long because the feed is unusually fast. What should feedback address?",
           "model": "Adjust the practice feed or teach force adjustment, using the observed conditions rather than repeating the platform cue."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-b-2:1",
+        "concept-2-b-2:2",
+        "concept-2-b-2:3",
+        "concept-2-b-2:4",
+        "concept-2-b-2:5",
+        "communication-and-instructional-feedback:1",
+        "specific-feedback-and-accessible-communication:1",
+        "motor-learning-practice-and-perception:1",
+        "concept-2-b-1:1",
+        "concept-2-b-3:1",
+        "concept-3-a-3:1",
+        "concept-3-a-10:1",
+        "concept-4-c-1:1",
+        "communication-and-instructional-feedback:2",
+        "specific-feedback-and-accessible-communication:2"
+      ]
     },
     {
       "id": "concept-2-b-3",
@@ -6005,7 +8446,8 @@ window.PraxisCurriculum = {
             "A long explanation after practice ends",
             "A score sheet without instructions"
           ],
-          "explanation": "The task card is concise and accessible at the point of use."
+          "explanation": "The task card is concise and accessible at the point of use.",
+          "key": "concept-2-b-3:1"
         },
         {
           "prompt": "When does another demonstration angle best help?",
@@ -6015,7 +8457,8 @@ window.PraxisCurriculum = {
             "When learners already consistently demonstrate the feature",
             "When the only issue is equipment affordability"
           ],
-          "explanation": "A changed angle clarifies the missing visual information."
+          "explanation": "A changed angle clarifies the missing visual information.",
+          "key": "concept-2-b-3:2"
         },
         {
           "prompt": "Which card best supports an independent start?",
@@ -6025,7 +8468,30 @@ window.PraxisCurriculum = {
             "A QR code as the only direction for all learners.",
             "A photo of elite play with no link to the station task."
           ],
-          "explanation": "The card gives students the information needed to begin, observe, and switch roles."
+          "explanation": "The card gives students the information needed to begin, observe, and switch roles.",
+          "key": "concept-2-b-3:3"
+        },
+        {
+          "prompt": "Learners execute the skill correctly but keep rotating to the wrong station. What should be changed on the card?",
+          "choices": [
+            "Make the route and switch cue visible and rehearse the rotation.",
+            "Add a longer movement description.",
+            "Replace the equipment colors only.",
+            "Remove the first movement demonstration."
+          ],
+          "explanation": "The difficulty concerns route and role information rather than skill execution.",
+          "key": "concept-2-b-3:4"
+        },
+        {
+          "prompt": "When a learner cannot read a posted cue at the station, what should the teacher do?",
+          "choices": [
+            "Provide an accessible cue that communicates the same criterion.",
+            "Give a different unrelated activity.",
+            "Require guessing from the other students.",
+            "Remove feedback for the rest of the unit."
+          ],
+          "explanation": "An accessible format can preserve the intended target.",
+          "key": "concept-2-b-3:5"
         }
       ],
       "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
@@ -6054,7 +8520,24 @@ window.PraxisCurriculum = {
           "prompt": "A diagram labels a ball’s flight but students stand in the retrieval path. What should the card show?",
           "model": "Separate performer, observer, and retrieval positions and rehearse those positions with the group."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-b-3:1",
+        "concept-2-b-3:2",
+        "concept-2-b-3:3",
+        "concept-2-b-3:4",
+        "concept-2-b-3:5",
+        "communication-and-instructional-feedback:1",
+        "specific-feedback-and-accessible-communication:1",
+        "technology-for-feedback-access-and-records:1",
+        "concept-2-b-1:1",
+        "concept-2-b-2:1",
+        "concept-3-a-3:1",
+        "concept-3-a-10:1",
+        "concept-4-c-1:1",
+        "communication-and-instructional-feedback:2",
+        "specific-feedback-and-accessible-communication:2"
+      ]
     },
     {
       "id": "concept-2-b-4",
@@ -6106,7 +8589,8 @@ window.PraxisCurriculum = {
             "State that the student is below average with no evidence",
             "Post an example clip publicly"
           ],
-          "explanation": "Specific private communication invites collaboration and gives the family something useful to act on."
+          "explanation": "Specific private communication invites collaboration and gives the family something useful to act on.",
+          "key": "concept-2-b-4:1"
         },
         {
           "prompt": "Which is the best way to address a minor individual error during a class drill?",
@@ -6116,7 +8600,8 @@ window.PraxisCurriculum = {
             "Stop the class for a general warning unrelated to the error",
             "Use a grade as the only response"
           ],
-          "explanation": "Targeted feedback preserves dignity and supports the next practice attempt."
+          "explanation": "Targeted feedback preserves dignity and supports the next practice attempt.",
+          "key": "concept-2-b-4:2"
         },
         {
           "prompt": "Which response best opens a constructive conversation about missed attempts?",
@@ -6126,7 +8611,30 @@ window.PraxisCurriculum = {
             "Start by explaining what the student must be thinking.",
             "Compare the student by name with a classmate."
           ],
-          "explanation": "The first response is factual, actionable, and appropriately private."
+          "explanation": "The first response is factual, actionable, and appropriately private.",
+          "key": "concept-2-b-4:3"
+        },
+        {
+          "prompt": "A parent asks why their student missed several assessed opportunities. What is the best first reply?",
+          "choices": [
+            "Share the observed conditions and proposed next step privately, and ask for relevant input.",
+            "Post a class ranking to provide context.",
+            "Speculate about the student’s attitude.",
+            "Name classmates involved in the same issue."
+          ],
+          "explanation": "Factual and private communication supports partnership and confidentiality.",
+          "key": "concept-2-b-4:4"
+        },
+        {
+          "prompt": "What information belongs in a written PE progress note?",
+          "choices": [
+            "The observed skill, conditions, supports, and next step.",
+            "A guess about motivation as a settled fact.",
+            "Peer names unrelated to the decision.",
+            "Private health details irrelevant to PE access."
+          ],
+          "explanation": "Relevant evidence helps families and staff respond to learning needs.",
+          "key": "concept-2-b-4:5"
         }
       ],
       "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
@@ -6155,7 +8663,24 @@ window.PraxisCurriculum = {
           "prompt": "A family asks which other students were involved in a difficulty. How should the teacher respond?",
           "model": "Discuss their learner’s experience, the steps being taken, and the applicable school process without identifying peers."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-2-b-4:1",
+        "concept-2-b-4:2",
+        "concept-2-b-4:3",
+        "concept-2-b-4:4",
+        "concept-2-b-4:5",
+        "communication-and-instructional-feedback:1",
+        "partner-with-families-and-school-specialists:1",
+        "concept-1-b-5:1",
+        "concept-1-b-6:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-4-a-3:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "communication-and-instructional-feedback:2"
+      ]
     },
     {
       "id": "concept-3-a-1",
@@ -6211,7 +8736,8 @@ window.PraxisCurriculum = {
             "Grade only the sound of landing without observing movement",
             "Have learners memorize impulse without practicing"
           ],
-          "explanation": "The cue and task apply the concept to an observable movement."
+          "explanation": "The cue and task apply the concept to an observable movement.",
+          "key": "concept-3-a-1:1"
         },
         {
           "prompt": "Which strategy best teaches choosing a support position?",
@@ -6221,7 +8747,8 @@ window.PraxisCurriculum = {
             "A demonstration followed only by a rules test",
             "A full game with no discussion or observation"
           ],
-          "explanation": "A constrained game creates authentic options, and questioning helps learners compare them."
+          "explanation": "A constrained game creates authentic options, and questioning helps learners compare them.",
+          "key": "concept-3-a-1:2"
         },
         {
           "prompt": "Which lesson sequence best connects the science to improved catching?",
@@ -6231,7 +8758,30 @@ window.PraxisCurriculum = {
             "Change feed speed and equipment every trial while scoring improvement.",
             "Teach throwing force during a lesson on controlled receiving."
           ],
-          "explanation": "The sequence turns a mechanism into observable practice and feedback."
+          "explanation": "The sequence turns a mechanism into observable practice and feedback.",
+          "key": "concept-3-a-1:3"
+        },
+        {
+          "prompt": "Students can explain why moving the hands back softens a catch but still let the ball rebound. What is the best next task?",
+          "choices": [
+            "Use predictable easy feeds and measure the change after a brief cue.",
+            "Give another written test as the sole intervention.",
+            "Change to a faster feed and increase distance.",
+            "Skip the skill because they know the principle."
+          ],
+          "explanation": "Knowing a principle and executing a movement require different evidence.",
+          "key": "concept-3-a-1:4"
+        },
+        {
+          "prompt": "A teacher uses a wider stance to improve a student’s landing balance. Which observation shows that the cue worked?",
+          "choices": [
+            "The student maintains control without taking a recovery step in repeated trials.",
+            "The student repeats the cue accurately while seated.",
+            "The student finishes first.",
+            "The student’s jump height increases only."
+          ],
+          "explanation": "The intended change is stability after landing.",
+          "key": "concept-3-a-1:5"
         }
       ],
       "example": "When introducing volleying, progress from self-toss and tap to predictable partner exchanges. Use a small-sided game once students can control the ball and communicate.",
@@ -6260,7 +8810,24 @@ window.PraxisCurriculum = {
           "prompt": "The same cue is used for a catch that never reaches the hands. What should the teacher examine first?",
           "model": "Check tracking and body position before attributing the miss to how the learner absorbs the ball."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-1:1",
+        "concept-3-a-1:2",
+        "concept-3-a-1:3",
+        "concept-3-a-1:4",
+        "concept-3-a-1:5",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "biomechanics-and-kinesiology:1",
+        "motor-learning-practice-and-perception:1",
+        "concept-1-a-1:1",
+        "concept-1-a-2:1",
+        "concept-1-a-5:1",
+        "concept-1-b-4:1",
+        "teaching-strategies-cues-and-task-progressions:2",
+        "biomechanics-and-kinesiology:2",
+        "motor-learning-practice-and-perception:2"
+      ]
     },
     {
       "id": "concept-3-a-2",
@@ -6345,7 +8912,8 @@ window.PraxisCurriculum = {
             "A full game with several new rules at once",
             "More stationary passes under exactly the same conditions"
           ],
-          "explanation": "The simplified game adds one tactical decision while retaining manageable passing conditions."
+          "explanation": "The simplified game adds one tactical decision while retaining manageable passing conditions.",
+          "key": "concept-3-a-2:1"
         },
         {
           "prompt": "What shows a learner should return briefly to an earlier task?",
@@ -6355,7 +8923,8 @@ window.PraxisCurriculum = {
             "The class schedule says to change",
             "The student prefers a different sport"
           ],
-          "explanation": "The repeated breakdown identifies an appropriate variable to scale."
+          "explanation": "The repeated breakdown identifies an appropriate variable to scale.",
+          "key": "concept-3-a-2:2"
         },
         {
           "prompt": "A student consistently strikes from a tee but loses contact when both feed speed and target choice vary. What should the teacher change first?",
@@ -6365,7 +8934,8 @@ window.PraxisCurriculum = {
             "Remove the target and grade only total distance.",
             "Replace striking practice with a written rules quiz."
           ],
-          "explanation": "A predictable feed reduces the contact demand while retaining a decision about placement."
+          "explanation": "A predictable feed reduces the contact demand while retaining a decision about placement.",
+          "key": "concept-3-a-2:3"
         },
         {
           "prompt": "Which instruction varies a movement concept while keeping the striking skill constant?",
@@ -6375,7 +8945,8 @@ window.PraxisCurriculum = {
             "Switch from striking to a run around the gym.",
             "Choose a different sport each day without a shared skill."
           ],
-          "explanation": "The action remains striking while the force demand changes."
+          "explanation": "The action remains striking while the force demand changes.",
+          "key": "concept-3-a-2:4"
         },
         {
           "prompt": "In a passing task, students reach the accuracy criterion with a stationary partner but often miss a partner jogging into space. What change best isolates the next learning demand?",
@@ -6385,7 +8956,30 @@ window.PraxisCurriculum = {
             "Keep both partners stationary and grade their game decisions.",
             "Use full-speed play so movement is more authentic."
           ],
-          "explanation": "A predictable moving target isolates timing and lead distance. Increasing distance or adding a defender would introduce extra demands before the teacher knows which part needs attention."
+          "explanation": "A predictable moving target isolates timing and lead distance. Increasing distance or adding a defender would introduce extra demands before the teacher knows which part needs attention.",
+          "key": "concept-3-a-2:5"
+        },
+        {
+          "prompt": "Students choose the correct open lane but lose ball control when a defender moves faster. What should be adjusted first?",
+          "choices": [
+            "Keep the lane choice and constrain the defender’s speed.",
+            "Remove all decisions and advance the defender.",
+            "Reduce the ball’s size and court size simultaneously.",
+            "Replace the game with rule recitation."
+          ],
+          "explanation": "Lowering one demand preserves the tactical decision while restoring practice quality.",
+          "key": "concept-3-a-2:6"
+        },
+        {
+          "prompt": "Which result best justifies moving from stationary passing to a moving receiver?",
+          "choices": [
+            "Each learner can repeatedly send a controllable pass to the stationary target.",
+            "The strongest learner scores several times.",
+            "The class has completed the scheduled minutes.",
+            "The teacher has introduced the next drill verbally."
+          ],
+          "explanation": "Observable prerequisite control is the appropriate progression criterion.",
+          "key": "concept-3-a-2:7"
         }
       ],
       "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
@@ -6445,7 +9039,24 @@ window.PraxisCurriculum = {
           "prompt": "Transfer the progression to striking a lightweight ball toward open space. Which demand would you introduce first?",
           "model": "Begin with a consistent feed and a broad target so contact and direction can be observed. Then add a choice between two target areas before introducing a moving opponent."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-2:1",
+        "concept-3-a-2:2",
+        "concept-3-a-2:3",
+        "concept-3-a-2:4",
+        "concept-3-a-2:5",
+        "concept-3-a-2:6",
+        "concept-3-a-2:7",
+        "movement-concepts-and-fundamental-skills:1",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "middle-school-lesson-case-invasion-game-tactics:1",
+        "educational-gymnastics-and-rhythmic-movement:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-8:1"
+      ]
     },
     {
       "id": "concept-3-a-3",
@@ -6503,7 +9114,8 @@ window.PraxisCurriculum = {
             "“We all need to try harder.”",
             "“The ball landed behind you,” without a next step"
           ],
-          "explanation": "The action cue tells the learner how to change the next catch."
+          "explanation": "The action cue tells the learner how to change the next catch.",
+          "key": "concept-3-a-3:1"
         },
         {
           "prompt": "What should follow an actionable cue?",
@@ -6513,7 +9125,8 @@ window.PraxisCurriculum = {
             "A change to an unrelated task",
             "Several new cues without time to practice"
           ],
-          "explanation": "A retry shows whether the feedback changed performance."
+          "explanation": "A retry shows whether the feedback changed performance.",
+          "key": "concept-3-a-3:2"
         },
         {
           "prompt": "Two students can hit a stationary target but send the ball behind a moving teammate. Which feedback sequence best tests a correction?",
@@ -6523,7 +9136,30 @@ window.PraxisCurriculum = {
             "Explain several mechanics and change to a heavier ball immediately.",
             "Score the miss and wait until the next unit to discuss it."
           ],
-          "explanation": "The observation names the result, the cue addresses the likely timing error, and a comparable retry lets the teacher see whether it helped."
+          "explanation": "The observation names the result, the cue addresses the likely timing error, and a comparable retry lets the teacher see whether it helped.",
+          "key": "concept-3-a-3:3"
+        },
+        {
+          "prompt": "A teacher gives feedback after a set of five catches rather than after each one. What makes it summary feedback?",
+          "choices": [
+            "It describes a pattern across attempts.",
+            "It is given while the ball is in flight.",
+            "It defines the grading scale.",
+            "It occurs only when a safety rule is broken."
+          ],
+          "explanation": "Summary feedback groups information from several trials.",
+          "key": "concept-3-a-3:4"
+        },
+        {
+          "prompt": "A teacher intervenes only when the pass lands outside the agreed playable range. Which approach is this?",
+          "choices": [
+            "Bandwidth feedback.",
+            "Continuous feedback.",
+            "Random practice.",
+            "Norm-referenced grading."
+          ],
+          "explanation": "Bandwidth feedback is triggered by an error outside a defined range.",
+          "key": "concept-3-a-3:5"
         }
       ],
       "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
@@ -6590,7 +9226,24 @@ window.PraxisCurriculum = {
           "prompt": "A pass goes straight to a defender even though the passer consistently points the plant foot toward the intended receiver. What should the next cue address?",
           "model": "Address the decision. Ask the passer to look for an open lane before setting the plant foot, then repeat a two-option task."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-3:1",
+        "concept-3-a-3:2",
+        "concept-3-a-3:3",
+        "concept-3-a-3:4",
+        "concept-3-a-3:5",
+        "communication-and-instructional-feedback:1",
+        "specific-feedback-and-accessible-communication:1",
+        "concept-2-b-1:1",
+        "concept-2-b-2:1",
+        "concept-2-b-3:1",
+        "concept-3-a-10:1",
+        "concept-4-c-1:1",
+        "communication-and-instructional-feedback:2",
+        "specific-feedback-and-accessible-communication:2",
+        "concept-2-b-1:2"
+      ]
     },
     {
       "id": "concept-3-a-4",
@@ -6647,7 +9300,8 @@ window.PraxisCurriculum = {
             "Hold a static stretch",
             "Report the number of repetitions completed last week"
           ],
-          "explanation": "An unpredictable cue adds the response component central to agility."
+          "explanation": "An unpredictable cue adds the response component central to agility.",
+          "key": "concept-3-a-4:1"
         },
         {
           "prompt": "What makes a fitness lesson both active and cognitive?",
@@ -6657,7 +9311,8 @@ window.PraxisCurriculum = {
             "Students memorize FITT without moving",
             "Students are graded solely on a raw fitness score"
           ],
-          "explanation": "Comparing and explaining effort connects experience to the concept."
+          "explanation": "Comparing and explaining effort connects experience to the concept.",
+          "key": "concept-3-a-4:2"
         },
         {
           "prompt": "Which change directly progresses a balance task without turning it into a speed task?",
@@ -6667,7 +9322,30 @@ window.PraxisCurriculum = {
             "Repeat a brief all-out run.",
             "Increase only the pace of a straight-line relay."
           ],
-          "explanation": "The reach challenges postural control, which is the intended balance demand."
+          "explanation": "The reach challenges postural control, which is the intended balance demand.",
+          "key": "concept-3-a-4:3"
+        },
+        {
+          "prompt": "A balance station records stable reaches. Which revision clearly increases its balance demand?",
+          "choices": [
+            "Narrow the base of support while maintaining controlled reach.",
+            "Require a faster sprint in a straight line.",
+            "Add longer rest to an endurance task.",
+            "Record the number of teammates cheering."
+          ],
+          "explanation": "The modified base challenges stability directly.",
+          "key": "concept-3-a-4:4"
+        },
+        {
+          "prompt": "A learner adds one walking day while retaining the original pace and duration. Which FITT variable changed?",
+          "choices": [
+            "Frequency.",
+            "Intensity.",
+            "Time.",
+            "Type."
+          ],
+          "explanation": "Frequency describes how often the activity occurs.",
+          "key": "concept-3-a-4:5"
         }
       ],
       "example": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion.",
@@ -6696,7 +9374,24 @@ window.PraxisCurriculum = {
           "prompt": "A station labeled agility asks learners to run straight ahead at maximum speed. What change adds the intended demand?",
           "model": "Include a planned or signaled change of direction while maintaining control."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-4:1",
+        "concept-3-a-4:2",
+        "concept-3-a-4:3",
+        "concept-3-a-4:4",
+        "concept-3-a-4:5",
+        "exercise-physiology-and-fitness:1",
+        "high-school-lesson-case-personal-fitness-planning:1",
+        "concept-1-a-4:1",
+        "concept-3-b-3:1",
+        "concept-3-b-6:1",
+        "exercise-physiology-and-fitness:2",
+        "high-school-lesson-case-personal-fitness-planning:2",
+        "concept-1-a-4:2",
+        "concept-3-b-3:2",
+        "concept-3-b-6:2"
+      ]
     },
     {
       "id": "concept-3-a-5",
@@ -6762,7 +9457,8 @@ window.PraxisCurriculum = {
             "Which team wins in the least time",
             "Which activity requires the most complex rules"
           ],
-          "explanation": "Instructional value and safe, equitable access are the controlling considerations."
+          "explanation": "Instructional value and safe, equitable access are the controlling considerations.",
+          "key": "concept-3-a-5:1"
         },
         {
           "prompt": "If an adaptation changes what is assessed, what should the teacher do?",
@@ -6772,7 +9468,8 @@ window.PraxisCurriculum = {
             "Automatically penalize the learner",
             "Disregard the needed accommodation"
           ],
-          "explanation": "Transparent interpretation keeps the evidence tied to what was actually assessed."
+          "explanation": "Transparent interpretation keeps the evidence tied to what was actually assessed.",
+          "key": "concept-3-a-5:2"
         },
         {
           "prompt": "Which evidence best matches an objective about recognizing an open passing lane?",
@@ -6782,7 +9479,30 @@ window.PraxisCurriculum = {
             "A count of total passes completed during an unopposed warm-up.",
             "A peer rating of how hard the student kicked."
           ],
-          "explanation": "Choosing between available and covered options directly samples the intended strategy. The other evidence concerns knowledge, volume, or force."
+          "explanation": "Choosing between available and covered options directly samples the intended strategy. The other evidence concerns knowledge, volume, or force.",
+          "key": "concept-3-a-5:3"
+        },
+        {
+          "prompt": "Which sequence best aligns a current standard, a task, and evidence?",
+          "choices": [
+            "Identify the intended outcome, design practice requiring it, and record student performance against the same criterion.",
+            "Select a favorite sport, grade effort broadly, and add a standard at the end.",
+            "Use the competition rules as the unit goal.",
+            "Use one fitness score for every movement unit."
+          ],
+          "explanation": "Alignment requires an observable link between expectations, practice, and evidence.",
+          "key": "concept-3-a-5:4"
+        },
+        {
+          "prompt": "A former curriculum uses elimination games that reduce opportunities to practice. What should guide a revision?",
+          "choices": [
+            "Keep the target skill and redesign participation to increase meaningful attempts.",
+            "Keep elimination because the activity is traditional.",
+            "Replace skill practice with an attendance check.",
+            "Increase the length of the game without changing who plays."
+          ],
+          "explanation": "The design should provide opportunities for all students to demonstrate learning.",
+          "key": "concept-3-a-5:5"
         }
       ],
       "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
@@ -6814,7 +9534,24 @@ window.PraxisCurriculum = {
           "prompt": "A lesson lists a strategy expectation but the rubric counts how many times the student kicks hard. What would you change?",
           "model": "Arrange a task with an open and closed option and score the choice using a defined observation criterion. If force control is also important, score it separately."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-5:1",
+        "concept-3-a-5:2",
+        "concept-3-a-5:3",
+        "concept-3-a-5:4",
+        "concept-3-a-5:5",
+        "standards-objectives-and-lesson-design:1",
+        "inclusive-assessment-idea-and-section-504:1",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "pe-curriculum-models-and-grade-band-priorities:1",
+        "concept-1-a-6:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-3-a-6:1",
+        "concept-4-a-2:1",
+        "standards-objectives-and-lesson-design:2"
+      ]
     },
     {
       "id": "concept-3-a-6",
@@ -6871,7 +9608,8 @@ window.PraxisCurriculum = {
             "Practice throwing after lunch",
             "Improve a fitness score eventually"
           ],
-          "explanation": "The target states what, under what conditions, and to what standard."
+          "explanation": "The target states what, under what conditions, and to what standard.",
+          "key": "concept-3-a-6:1"
         },
         {
           "prompt": "What assessment fits an objective to explain a tactical choice?",
@@ -6881,7 +9619,8 @@ window.PraxisCurriculum = {
             "Observe only throwing distance",
             "Record whether the student wore gym shoes"
           ],
-          "explanation": "A justification directly measures reasoning about the decision."
+          "explanation": "A justification directly measures reasoning about the decision.",
+          "key": "concept-3-a-6:2"
         },
         {
           "prompt": "Which objective includes the learner behavior, conditions, and success criterion?",
@@ -6891,7 +9630,30 @@ window.PraxisCurriculum = {
             "The teacher will explain how to select a passing lane.",
             "Students will play three-versus-two until the bell."
           ],
-          "explanation": "The first objective states what the learner does, the task conditions, and how success will be judged."
+          "explanation": "The first objective states what the learner does, the task conditions, and how success will be judged.",
+          "key": "concept-3-a-6:3"
+        },
+        {
+          "prompt": "In “Given five feeds, make four controlled catches,” what is the criterion?",
+          "choices": [
+            "Four controlled catches.",
+            "Given five feeds.",
+            "Catches.",
+            "The age of the learner."
+          ],
+          "explanation": "The criterion specifies the performance threshold.",
+          "key": "concept-3-a-6:4"
+        },
+        {
+          "prompt": "Which rewrite makes “Students understand how to support an attacker” measurable?",
+          "choices": [
+            "During three-versus-two play, move to an open passing lane on three of four opportunities.",
+            "Discuss support for several minutes.",
+            "Try hard while playing a game.",
+            "Enjoy playing with a team."
+          ],
+          "explanation": "It states the observable behavior, setup, and success threshold.",
+          "key": "concept-3-a-6:5"
         }
       ],
       "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
@@ -6920,7 +9682,24 @@ window.PraxisCurriculum = {
           "prompt": "Turn “Students will improve teamwork” into one observable objective in the passing unit.",
           "model": "During small-sided play, when a teammate gains possession, the student will move to an open support position on three of four observed chances."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-6:1",
+        "concept-3-a-6:2",
+        "concept-3-a-6:3",
+        "concept-3-a-6:4",
+        "concept-3-a-6:5",
+        "standards-objectives-and-lesson-design:1",
+        "elementary-lesson-case-controlled-landing:1",
+        "high-school-lesson-case-personal-fitness-planning:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-4-a-2:1",
+        "standards-objectives-and-lesson-design:2",
+        "elementary-lesson-case-controlled-landing:2",
+        "high-school-lesson-case-personal-fitness-planning:2"
+      ]
     },
     {
       "id": "concept-3-a-7",
@@ -6989,7 +9768,8 @@ window.PraxisCurriculum = {
             "A series of favored activities with no common goal",
             "A final fitness score for every skill unit"
           ],
-          "explanation": "A coherent sequence builds and measures the intended outcome."
+          "explanation": "A coherent sequence builds and measures the intended outcome.",
+          "key": "concept-3-a-7:1"
         },
         {
           "prompt": "Why include an early check?",
@@ -6999,7 +9779,8 @@ window.PraxisCurriculum = {
             "To replace all later checks",
             "To make team assignments permanent"
           ],
-          "explanation": "Baseline evidence supports intentional differentiation and progress checks."
+          "explanation": "Baseline evidence supports intentional differentiation and progress checks.",
+          "key": "concept-3-a-7:2"
         },
         {
           "prompt": "After Lesson 3, most students choose an open gate but move behind the defender after release. What should Lesson 4 prioritize?",
@@ -7009,7 +9790,30 @@ window.PraxisCurriculum = {
             "Score the unit using only the number of goals.",
             "Extend the pass distance and remove all decisions."
           ],
-          "explanation": "Evidence isolates the weakness to movement after release. Keep the successfully learned pass decision and give focused practice on the next action."
+          "explanation": "Evidence isolates the weakness to movement after release. Keep the successfully learned pass decision and give focused practice on the next action.",
+          "key": "concept-3-a-7:3"
+        },
+        {
+          "prompt": "A unit’s final check asks students to choose an open passing lane in play. What should formative checks sample?",
+          "choices": [
+            "Lane decisions in progressively more representative practice.",
+            "Only stationary accuracy for the entire unit.",
+            "A written safety test as the only evidence.",
+            "How many minutes teams played."
+          ],
+          "explanation": "Earlier checks should build toward the decisions required by the end target.",
+          "key": "concept-3-a-7:4"
+        },
+        {
+          "prompt": "A teacher has five enjoyable activities but no common result. What is the first planning move?",
+          "choices": [
+            "Define the intended achievement and final evidence, then select a sequence that builds toward it.",
+            "Schedule activities by available equipment alone.",
+            "Familiarize students with every game before choosing a goal.",
+            "Use attendance as the common assessment."
+          ],
+          "explanation": "Backward planning makes the unit coherent.",
+          "key": "concept-3-a-7:5"
         }
       ],
       "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
@@ -7097,7 +9901,24 @@ window.PraxisCurriculum = {
           "prompt": "Apply the planning method to underhand striking in an elementary unit. What should come before the final task?",
           "model": "Identify the specific evidence first, such as sending an object into a broad target area from a controlled feed. Build from a stationary or predictable setup to a less predictable feed as learners demonstrate control."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-7:1",
+        "concept-3-a-7:2",
+        "concept-3-a-7:3",
+        "concept-3-a-7:4",
+        "concept-3-a-7:5",
+        "standards-objectives-and-lesson-design:1",
+        "elementary-lesson-case-controlled-landing:1",
+        "middle-school-lesson-case-invasion-game-tactics:1",
+        "high-school-lesson-case-personal-fitness-planning:1",
+        "pe-curriculum-models-and-grade-band-priorities:1",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-9:1",
+        "concept-3-a-6:1",
+        "concept-4-a-2:1"
+      ]
     },
     {
       "id": "concept-3-a-8",
@@ -7170,7 +9991,8 @@ window.PraxisCurriculum = {
             "Make rules optional during competitive play",
             "Replace it with peer scoring of throwing distance"
           ],
-          "explanation": "Safety procedures need clear expectations and rehearsal."
+          "explanation": "Safety procedures need clear expectations and rehearsal.",
+          "key": "concept-3-a-8:1"
         },
         {
           "prompt": "Which decision fits a tactical lesson in a small gym?",
@@ -7180,7 +10002,8 @@ window.PraxisCurriculum = {
             "Judge tactics solely from fitness scores",
             "Remove all decisions without a route back to application"
           ],
-          "explanation": "A smaller representative game retains the decision and fits available space."
+          "explanation": "A smaller representative game retains the decision and fits available space.",
+          "key": "concept-3-a-8:2"
         },
         {
           "prompt": "A teacher specifies three challenge levels and the same striking criterion. Each learner chooses a level, checks performance, and revises their choice. Which style is most evident?",
@@ -7190,7 +10013,8 @@ window.PraxisCurriculum = {
             "Reciprocal.",
             "Guided discovery."
           ],
-          "explanation": "The teacher plans the range of difficulty and the learner chooses an appropriate entry point."
+          "explanation": "The teacher plans the range of difficulty and the learner chooses an appropriate entry point.",
+          "key": "concept-3-a-8:3"
         },
         {
           "prompt": "Both partners have a criterion card, but each performer judges only their own trial. Which style describes the assessment decision?",
@@ -7200,7 +10024,8 @@ window.PraxisCurriculum = {
             "Command.",
             "Divergent discovery."
           ],
-          "explanation": "The assessment decision belongs to the performer. Sharing materials or space with a partner does not make the assessment reciprocal."
+          "explanation": "The assessment decision belongs to the performer. Sharing materials or space with a partner does not make the assessment reciprocal.",
+          "key": "concept-3-a-8:4"
         },
         {
           "prompt": "What adaptation preserves a step-and-release objective in a smaller gym?",
@@ -7210,7 +10035,30 @@ window.PraxisCurriculum = {
             "Grade a worksheet as proof of throwing technique.",
             "Let students throw in every direction to use available space."
           ],
-          "explanation": "The adaptation preserves the motor target while fitting the space."
+          "explanation": "The adaptation preserves the motor target while fitting the space.",
+          "key": "concept-3-a-8:5"
+        },
+        {
+          "prompt": "Learners in a reciprocal station cannot agree on what counts as a controlled pass. What should the teacher do?",
+          "choices": [
+            "Demonstrate and calibrate one observable criterion before resuming.",
+            "Allow each pair to invent its own performance standard.",
+            "Switch the unit goal to fitness.",
+            "Record scores before discussing the disagreement."
+          ],
+          "explanation": "Reciprocal feedback depends on a shared criterion.",
+          "key": "concept-3-a-8:6"
+        },
+        {
+          "prompt": "A half gym cannot safely accommodate the original long throw. Which choice supports the movement objective today?",
+          "choices": [
+            "Use appropriate lighter equipment and shorter fixed-direction lanes for the same step-and-release cues.",
+            "Keep the original distance with groups crossing lanes.",
+            "Grade a rules quiz as proof of the same throwing technique.",
+            "Allow independent overhead throwing toward any wall."
+          ],
+          "explanation": "A smaller task preserves key technique while reducing spatial demands.",
+          "key": "concept-3-a-8:7"
         }
       ],
       "example": "When introducing volleying, progress from self-toss and tap to predictable partner exchanges. Use a small-sided game once students can control the ball and communicate.",
@@ -7270,7 +10118,24 @@ window.PraxisCurriculum = {
           "prompt": "A wall target reflects balls back into another station. How should the teacher respond?",
           "model": "Stop the affected task and use an arrangement that contains rebound and retrieval within a supervised area."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-8:1",
+        "concept-3-a-8:2",
+        "concept-3-a-8:3",
+        "concept-3-a-8:4",
+        "concept-3-a-8:5",
+        "concept-3-a-8:6",
+        "concept-3-a-8:7",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "active-supervision-and-equitable-practice-time:1",
+        "teaching-games-for-understanding-and-small-sided-games:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1"
+      ]
     },
     {
       "id": "concept-3-a-9",
@@ -7330,7 +10195,8 @@ window.PraxisCurriculum = {
             "It has the largest number of activities",
             "It requires expensive equipment"
           ],
-          "explanation": "Resource quality depends on fit, access, and the evidence it enables."
+          "explanation": "Resource quality depends on fit, access, and the evidence it enables.",
+          "key": "concept-3-a-9:1"
         },
         {
           "prompt": "Which written resource best supports tactical reasoning?",
@@ -7340,7 +10206,8 @@ window.PraxisCurriculum = {
             "A roster of team captains",
             "A spreadsheet of warm-up times only"
           ],
-          "explanation": "An applied diagram prompts the intended cognitive decision."
+          "explanation": "An applied diagram prompts the intended cognitive decision.",
+          "key": "concept-3-a-9:2"
         },
         {
           "prompt": "Which evidence best supports adopting a revised tactical activity?",
@@ -7350,7 +10217,30 @@ window.PraxisCurriculum = {
             "It uses equipment that looks professional.",
             "The strongest athletes request a rematch."
           ],
-          "explanation": "Adoption should be based on relevant and equitable evidence of learning opportunity."
+          "explanation": "Adoption should be based on relevant and equitable evidence of learning opportunity.",
+          "key": "concept-3-a-9:3"
+        },
+        {
+          "prompt": "What evidence best supports adopting a new station card that claims to improve independent practice?",
+          "choices": [
+            "Students start correctly and obtain more aligned practice opportunities after using it.",
+            "The card uses more color than the existing handout.",
+            "Its publisher says it suits any class.",
+            "The card is longer than the current explanation."
+          ],
+          "explanation": "Observed implementation and learning opportunities establish fit.",
+          "key": "concept-3-a-9:4"
+        },
+        {
+          "prompt": "A downloaded game produces few target decisions for some students. What should the teacher try?",
+          "choices": [
+            "Pilot a smaller version with role rotation and record individual opportunities.",
+            "Adopt the full activity unchanged because it is widely used.",
+            "Eliminate students who need more practice.",
+            "Grade only the winning team."
+          ],
+          "explanation": "A targeted pilot tests whether the activity supports equitable learning.",
+          "key": "concept-3-a-9:5"
         }
       ],
       "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
@@ -7379,7 +10269,24 @@ window.PraxisCurriculum = {
           "prompt": "A free resource includes expensive equipment. How should the teacher decide whether to substitute materials?",
           "model": "Identify what properties the task requires, then try an available substitute that preserves the intended action and appropriate safety conditions."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-9:1",
+        "concept-3-a-9:2",
+        "concept-3-a-9:3",
+        "concept-3-a-9:4",
+        "concept-3-a-9:5",
+        "standards-objectives-and-lesson-design:1",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "reflection-and-professional-growth:1",
+        "technology-for-feedback-access-and-records:1",
+        "concept-1-a-6:1",
+        "concept-3-a-5:1",
+        "concept-3-a-7:1",
+        "concept-3-a-6:1",
+        "concept-4-a-2:1",
+        "standards-objectives-and-lesson-design:2"
+      ]
     },
     {
       "id": "concept-3-a-10",
@@ -7432,7 +10339,8 @@ window.PraxisCurriculum = {
             "“Move correctly in every joint.”",
             "“Remember the entire performance rubric.”"
           ],
-          "explanation": "A concise observable cue directs attention during movement."
+          "explanation": "A concise observable cue directs attention during movement.",
+          "key": "concept-3-a-10:1"
         },
         {
           "prompt": "If the critical movement is obscured for half the group, what should change?",
@@ -7442,7 +10350,8 @@ window.PraxisCurriculum = {
             "The entire activity objective",
             "Only the volume of music"
           ],
-          "explanation": "A different view makes the target feature accessible."
+          "explanation": "A different view makes the target feature accessible.",
+          "key": "concept-3-a-10:2"
         },
         {
           "prompt": "Which demonstration is most useful when students swing through forearm contact?",
@@ -7452,7 +10361,30 @@ window.PraxisCurriculum = {
             "Give a different cue to every pair before showing the movement.",
             "Read detailed rules without a motor example."
           ],
-          "explanation": "Students can see the relevant feature and apply it in comparable practice."
+          "explanation": "Students can see the relevant feature and apply it in comparable practice.",
+          "key": "concept-3-a-10:3"
+        },
+        {
+          "prompt": "Students copy a large arm swing during a forearm pass. What should the next demonstration highlight?",
+          "choices": [
+            "A steady platform, from an angle where learners can see the forearms at contact.",
+            "Every rule in competitive volleyball.",
+            "Only the velocity of the ball after it lands.",
+            "The movement from behind an obstruction."
+          ],
+          "explanation": "A clear model makes the specific feature visible before students retry.",
+          "key": "concept-3-a-10:4"
+        },
+        {
+          "prompt": "A movement cue is understood in words but disappears once students start practicing. What helps most?",
+          "choices": [
+            "Demonstrate the actual task, cue one feature, and immediately observe a retry.",
+            "Add a page of unrelated terminology.",
+            "Remove the practical check.",
+            "Change the objective to attendance."
+          ],
+          "explanation": "A linked demonstration and retry shows whether the cue changes performance.",
+          "key": "concept-3-a-10:5"
         }
       ],
       "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
@@ -7537,7 +10469,24 @@ window.PraxisCurriculum = {
           "prompt": "A demonstration looks clear to the teacher but students at the back only see the demonstrator’s shoulders. What can change?",
           "model": "Reposition students or repeat the model from another angle and check what they can identify."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-10:1",
+        "concept-3-a-10:2",
+        "concept-3-a-10:3",
+        "concept-3-a-10:4",
+        "concept-3-a-10:5",
+        "communication-and-instructional-feedback:1",
+        "specific-feedback-and-accessible-communication:1",
+        "teaching-strategies-cues-and-task-progressions:1",
+        "concept-1-a-3:1",
+        "concept-1-b-1:1",
+        "concept-1-b-3:1",
+        "concept-3-a-2:1",
+        "concept-3-a-8:1",
+        "concept-1-a-7:1",
+        "concept-2-b-1:1"
+      ]
     },
     {
       "id": "concept-3-a-11",
@@ -7597,7 +10546,8 @@ window.PraxisCurriculum = {
             "The names of team captains",
             "The highest fitness score"
           ],
-          "explanation": "Location-specific roles and access are needed for an effective response."
+          "explanation": "Location-specific roles and access are needed for an effective response.",
+          "key": "concept-3-a-11:1"
         },
         {
           "prompt": "What should happen when a student may have sustained a concussion?",
@@ -7607,7 +10557,8 @@ window.PraxisCurriculum = {
             "Let a teammate decide when the student can play",
             "Continue until symptoms become severe"
           ],
-          "explanation": "A suspected concussion requires the established evaluation and return procedure."
+          "explanation": "A suspected concussion requires the established evaluation and return procedure.",
+          "key": "concept-3-a-11:2"
         },
         {
           "prompt": "Which action follows a possible concussion during a PE game?",
@@ -7617,7 +10568,30 @@ window.PraxisCurriculum = {
             "Return the learner after a short rest if teammates agree.",
             "Ask the learner to finish the unit assessment first."
           ],
-          "explanation": "Suspected concussion calls for removal and appropriate evaluation rather than same-day return."
+          "explanation": "Suspected concussion calls for removal and appropriate evaluation rather than same-day return.",
+          "key": "concept-3-a-11:3"
+        },
+        {
+          "prompt": "A possible concussion is suspected after a collision. The learner says they feel ready after a few minutes. What should the teacher do?",
+          "choices": [
+            "Keep the learner out and follow the school response and return procedures.",
+            "Let the learner finish the activity if they can walk normally.",
+            "Use one successful skill attempt as medical clearance.",
+            "Ask the learner to decide whether to return."
+          ],
+          "explanation": "Suspected concussion requires removal and appropriate follow-up rather than same-day return.",
+          "key": "concept-3-a-11:4"
+        },
+        {
+          "prompt": "Why rehearse an emergency plan before a new activity begins?",
+          "choices": [
+            "To establish adult roles, access and communication procedures, and supervision responsibilities.",
+            "To guarantee injuries will not occur.",
+            "To replace routine equipment checks.",
+            "To act as a fitness assessment."
+          ],
+          "explanation": "Rehearsal reduces uncertainty when rapid coordinated action is required.",
+          "key": "concept-3-a-11:5"
         }
       ],
       "example": "During an emergency drill, name who calls for help, who meets responders, who brings equipment, and who supervises the rest of the class.",
@@ -7646,7 +10620,24 @@ window.PraxisCurriculum = {
           "prompt": "A learner says symptoms have resolved a few minutes after removal. Can the teacher return the learner to play that day?",
           "model": "No. Continue the school’s response and follow healthcare clearance and return procedures."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-a-11:1",
+        "concept-3-a-11:2",
+        "concept-3-a-11:3",
+        "concept-3-a-11:4",
+        "concept-3-a-11:5",
+        "safety-injury-prevention-and-emergency-planning:1",
+        "legal-foundations-history-and-substance-effects:1",
+        "concept-1-a-8:1",
+        "concept-1-a-9:1",
+        "concept-2-a-3:1",
+        "safety-injury-prevention-and-emergency-planning:2",
+        "legal-foundations-history-and-substance-effects:2",
+        "concept-1-a-8:2",
+        "concept-1-a-9:2",
+        "concept-2-a-3:2"
+      ]
     },
     {
       "id": "concept-3-b-1",
@@ -7704,7 +10695,8 @@ window.PraxisCurriculum = {
             "A written quiz on rules only",
             "Attendance at throwing practice"
           ],
-          "explanation": "The checklist tracks the named movement feature for each learner."
+          "explanation": "The checklist tracks the named movement feature for each learner.",
+          "key": "concept-3-b-1:1"
         },
         {
           "prompt": "What does a graph of comparable observations add?",
@@ -7714,7 +10706,8 @@ window.PraxisCurriculum = {
             "A replacement for the underlying observations",
             "A substitute for identifying the task criterion"
           ],
-          "explanation": "A graph makes a recorded pattern visible; it depends on comparable data."
+          "explanation": "A graph makes a recorded pattern visible; it depends on comparable data.",
+          "key": "concept-3-b-1:2"
         },
         {
           "prompt": "Which entry most clearly supports a decision about landing control?",
@@ -7724,7 +10717,30 @@ window.PraxisCurriculum = {
             "A single fitness test result.",
             "The total number of jumps by a team."
           ],
-          "explanation": "The first entry identifies the learner’s performance and the evidence conditions."
+          "explanation": "The first entry identifies the learner’s performance and the evidence conditions.",
+          "key": "concept-3-b-1:3"
+        },
+        {
+          "prompt": "Which recording tool best fits a simple present-or-absent motor cue?",
+          "choices": [
+            "A checklist with the cue defined in observable terms.",
+            "A percentile rank based on class performance.",
+            "A participation grade with no description.",
+            "A survey of athlete preferences."
+          ],
+          "explanation": "A checklist records whether a specific feature occurred.",
+          "key": "concept-3-b-1:4"
+        },
+        {
+          "prompt": "A student is hidden from the observer on two of five attempts. How should those attempts be recorded?",
+          "choices": [
+            "Mark them unobserved and collect additional comparable trials.",
+            "Assign zeros as evidence of poor performance.",
+            "Copy the team’s average score.",
+            "Treat them as correct if the student usually succeeds."
+          ],
+          "explanation": "Missing evidence does not establish whether the behavior was performed.",
+          "key": "concept-3-b-1:5"
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
@@ -7781,7 +10797,24 @@ window.PraxisCurriculum = {
           "prompt": "An observer records a zero when a learner is out of view. How should it be handled?",
           "model": "Mark the observation as missing and collect a new sample rather than scoring a performance that was not seen."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-1:1",
+        "concept-3-b-1:2",
+        "concept-3-b-1:3",
+        "concept-3-b-1:4",
+        "concept-3-b-1:5",
+        "assessment-design-and-instructional-decisions:1",
+        "fitness-assessment-and-responsible-interpretation:1",
+        "elementary-lesson-case-controlled-landing:1",
+        "concept-1-b-2:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "assessment-design-and-instructional-decisions:2"
+      ]
     },
     {
       "id": "concept-3-b-2",
@@ -7830,7 +10863,8 @@ window.PraxisCurriculum = {
             "Run for five minutes at a steady pace",
             "Identify which teammate scored most"
           ],
-          "explanation": "Justifying the option reveals tactical reasoning."
+          "explanation": "Justifying the option reveals tactical reasoning.",
+          "key": "concept-3-b-2:1"
         },
         {
           "prompt": "What gives stronger evidence of respectful feedback?",
@@ -7840,7 +10874,8 @@ window.PraxisCurriculum = {
             "The team’s win-loss record",
             "How often the student completed a sprint"
           ],
-          "explanation": "A repeated observable behavior directly matches the claim."
+          "explanation": "A repeated observable behavior directly matches the claim.",
+          "key": "concept-3-b-2:2"
         },
         {
           "prompt": "Which evidence best supports an affective inference about responsibility?",
@@ -7850,7 +10885,30 @@ window.PraxisCurriculum = {
             "Hitting the ball farther than peers.",
             "Recalling field dimensions accurately."
           ],
-          "explanation": "Repeated accountable behavior gives evidence for the conduct target."
+          "explanation": "Repeated accountable behavior gives evidence for the conduct target.",
+          "key": "concept-3-b-2:3"
+        },
+        {
+          "prompt": "A learner can name rules of fair play but rarely honors assigned turns. What should be assessed next?",
+          "choices": [
+            "Observable turn-taking over several trials.",
+            "A second rule definition only.",
+            "Ball speed in a throwing task.",
+            "The team’s win rate."
+          ],
+          "explanation": "Knowing expected behavior is distinct from demonstrating it.",
+          "key": "concept-3-b-2:4"
+        },
+        {
+          "prompt": "A student explains a correct tactic aloud after struggling with a written response. What can be scored?",
+          "choices": [
+            "The same tactical reasoning criterion, if the response format preserves it.",
+            "Only handwriting skill.",
+            "Only team participation.",
+            "An unrelated fitness measure."
+          ],
+          "explanation": "Response mode can change while the intended cognitive evidence remains comparable.",
+          "key": "concept-3-b-2:5"
         }
       ],
       "example": "A team wins despite several students receiving few passes and one student giving most of the feedback. A team score cannot show which students can pass, explain a tactical option, or provide constructive feedback. Collect individual evidence for each target while students continue to work in groups.",
@@ -7907,7 +10965,24 @@ window.PraxisCurriculum = {
           "prompt": "Students define fair play accurately but ignore the turn order. What should the next observation sample?",
           "model": "Record whether each learner follows the taught turn routine during several comparable rounds."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-2:1",
+        "concept-3-b-2:2",
+        "concept-3-b-2:3",
+        "concept-3-b-2:4",
+        "concept-3-b-2:5",
+        "three-domains-choose-evidence-that-matches-learning:1",
+        "assessment-design-and-instructional-decisions:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "three-domains-choose-evidence-that-matches-learning:2",
+        "assessment-design-and-instructional-decisions:2"
+      ]
     },
     {
       "id": "concept-3-b-3",
@@ -7957,7 +11032,8 @@ window.PraxisCurriculum = {
             "A score for cooperation",
             "A comparison based solely on age-grade peer rank"
           ],
-          "explanation": "The result is compared with a defined fitness criterion."
+          "explanation": "The result is compared with a defined fitness criterion.",
+          "key": "concept-3-b-3:1"
         },
         {
           "prompt": "What is a sound use of baseline fitness results?",
@@ -7967,7 +11043,8 @@ window.PraxisCurriculum = {
             "Grade every PE domain by the score",
             "Repeat maximal testing every day"
           ],
-          "explanation": "The assessment supports instruction and private progress monitoring."
+          "explanation": "The assessment supports instruction and private progress monitoring.",
+          "key": "concept-3-b-3:2"
         },
         {
           "prompt": "What is an appropriate use of a PACER result in a fitness education lesson?",
@@ -7977,7 +11054,30 @@ window.PraxisCurriculum = {
             "Treat it as the score for flexibility.",
             "Use one result to diagnose a health condition."
           ],
-          "explanation": "The result informs aerobic fitness education within the assessment’s limits."
+          "explanation": "The result informs aerobic fitness education within the assessment’s limits.",
+          "key": "concept-3-b-3:3"
+        },
+        {
+          "prompt": "A student receives a FitnessGram criterion-based result. With what should it be compared?",
+          "choices": [
+            "The defined criterion for the assessment.",
+            "The best performer in class.",
+            "The student’s grade-point average.",
+            "Scores on throwing ability."
+          ],
+          "explanation": "Criterion-referenced fitness interpretation compares with a standard rather than classmates.",
+          "key": "concept-3-b-3:4"
+        },
+        {
+          "prompt": "Why practice PACER timing before recording baseline results?",
+          "choices": [
+            "To reduce effects of unfamiliar cues and support consistent administration.",
+            "To teach students to ignore the signal.",
+            "To ensure all learners score identically.",
+            "To substitute practice for consent or access procedures."
+          ],
+          "explanation": "Familiarity improves the interpretability of the baseline under a consistent protocol.",
+          "key": "concept-3-b-3:5"
         }
       ],
       "example": "A student’s PACER performance falls after a testing disruption. Verify procedure and conditions and look for patterns across comparable evidence before interpreting the change.",
@@ -8050,7 +11150,24 @@ window.PraxisCurriculum = {
           "prompt": "Two learners record different lap counts and one followed a different documented protocol. What should the teacher do?",
           "model": "Interpret each through the applicable procedure and avoid a direct comparison without a basis for comparability."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-3:1",
+        "concept-3-b-3:2",
+        "concept-3-b-3:3",
+        "concept-3-b-3:4",
+        "concept-3-b-3:5",
+        "fitness-assessment-and-responsible-interpretation:1",
+        "high-school-lesson-case-personal-fitness-planning:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-6:1",
+        "fitness-assessment-and-responsible-interpretation:2",
+        "high-school-lesson-case-personal-fitness-planning:2",
+        "concept-1-a-4:2",
+        "concept-3-a-4:2",
+        "concept-3-b-6:2"
+      ]
     },
     {
       "id": "concept-3-b-4",
@@ -8111,7 +11228,8 @@ window.PraxisCurriculum = {
             "Norm-referenced by definition",
             "A fitness screening"
           ],
-          "explanation": "The evidence is used to improve ongoing instruction."
+          "explanation": "The evidence is used to improve ongoing instruction.",
+          "key": "concept-3-b-4:1"
         },
         {
           "prompt": "“Performs three of four specified cues” is which kind of interpretation?",
@@ -8121,7 +11239,8 @@ window.PraxisCurriculum = {
             "Only peer-assessed",
             "A standardized norm score"
           ],
-          "explanation": "A defined performance requirement is the comparison."
+          "explanation": "A defined performance requirement is the comparison.",
+          "key": "concept-3-b-4:2"
         },
         {
           "prompt": "A teacher records jump-landing criteria during the final performance and uses the scores to document unit achievement. Which description fits that use?",
@@ -8131,7 +11250,30 @@ window.PraxisCurriculum = {
             "Diagnostic and norm-referenced, because the task involved movement.",
             "Formative only, because the teacher used a rubric."
           ],
-          "explanation": "The purpose was to document achievement, and the comparison was with criteria. The instrument and physical nature of the task do not determine the purpose."
+          "explanation": "The purpose was to document achievement, and the comparison was with criteria. The instrument and physical nature of the task do not determine the purpose.",
+          "key": "concept-3-b-4:3"
+        },
+        {
+          "prompt": "An exit check determines tomorrow’s reteach groups. What makes this use formative?",
+          "choices": [
+            "The evidence is used to change instruction while learning is underway.",
+            "A checklist was used.",
+            "The class took the check at the end of a period.",
+            "The check had five items."
+          ],
+          "explanation": "The use of results determines whether the assessment is formative.",
+          "key": "concept-3-b-4:4"
+        },
+        {
+          "prompt": "A portfolio’s later trials used a larger target than the baseline. What is needed before claiming improved accuracy?",
+          "choices": [
+            "Comparable trials or an explicit interpretation of the changed demand.",
+            "A larger number of images with no conditions recorded.",
+            "A public class ranking.",
+            "Only the student’s final preference."
+          ],
+          "explanation": "Easier conditions can change scores independently of skill growth.",
+          "key": "concept-3-b-4:5"
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
@@ -8219,7 +11361,24 @@ window.PraxisCurriculum = {
           "prompt": "The teacher uses a final rubric to assign a unit grade and notices that almost every student loses an open support position. Can that information guide instruction too?",
           "model": "Yes. It documents achievement for the completed unit and can also inform planning for a future unit. State which interpretation you are making."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-4:1",
+        "concept-3-b-4:2",
+        "concept-3-b-4:3",
+        "concept-3-b-4:4",
+        "concept-3-b-4:5",
+        "assessment-design-and-instructional-decisions:1",
+        "rubrics-rater-calibration-and-bias:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "assessment-design-and-instructional-decisions:2",
+        "rubrics-rater-calibration-and-bias:2"
+      ]
     },
     {
       "id": "concept-3-b-5",
@@ -8269,7 +11428,8 @@ window.PraxisCurriculum = {
             "The results are necessarily unbiased",
             "The drill must be summative"
           ],
-          "explanation": "Consistency alone does not establish that the construct was measured."
+          "explanation": "Consistency alone does not establish that the construct was measured.",
+          "key": "concept-3-b-5:1"
         },
         {
           "prompt": "What improves inter-rater reliability most directly?",
@@ -8279,7 +11439,8 @@ window.PraxisCurriculum = {
             "Choose a more complicated objective",
             "Add unrelated vocabulary demands"
           ],
-          "explanation": "Calibration reduces scoring differences due to inconsistent use of criteria."
+          "explanation": "Calibration reduces scoring differences due to inconsistent use of criteria.",
+          "key": "concept-3-b-5:2"
         },
         {
           "prompt": "Two trained raters consistently agree that a student hit a stationary target, but the objective is selecting an open receiver against opposition. What is the central problem?",
@@ -8289,7 +11450,30 @@ window.PraxisCurriculum = {
             "The results are norm-referenced because two raters scored them.",
             "The student needs fewer chances to perform the task."
           ],
-          "explanation": "The raters agree on what they observed, but the task does not sample the decision described by the objective."
+          "explanation": "The raters agree on what they observed, but the task does not sample the decision described by the objective.",
+          "key": "concept-3-b-5:3"
+        },
+        {
+          "prompt": "Raters agree when scoring stationary target strikes. The objective is choosing open space against opposition. What problem remains?",
+          "choices": [
+            "The task does not provide evidence for the intended decision-making interpretation.",
+            "The rating scale is automatically invalid because teachers agree.",
+            "The task measures affective learning instead.",
+            "The test is norm-referenced because there are two raters."
+          ],
+          "explanation": "Agreement does not establish that a task measures the intended construct.",
+          "key": "concept-3-b-5:4"
+        },
+        {
+          "prompt": "Which change improves consistency without removing the target skill?",
+          "choices": [
+            "Agree on observable criteria and use independently scored examples to calibrate.",
+            "Trade the target skill for a simpler unrelated task.",
+            "Let each rater define success privately.",
+            "Count an unobserved trial as incorrect."
+          ],
+          "explanation": "Common definitions and calibration reduce avoidable differences in judgment.",
+          "key": "concept-3-b-5:5"
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
@@ -8318,7 +11502,24 @@ window.PraxisCurriculum = {
           "prompt": "A consistent step count is used as a grade for quality of cooperation. What is the first concern?",
           "model": "The score lacks evidence for the intended interpretation. A reliable count of steps does not show how a student shares roles or supports teammates."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-5:1",
+        "concept-3-b-5:2",
+        "concept-3-b-5:3",
+        "concept-3-b-5:4",
+        "concept-3-b-5:5",
+        "assessment-design-and-instructional-decisions:1",
+        "rubrics-rater-calibration-and-bias:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-6:1",
+        "concept-3-b-7:1",
+        "assessment-design-and-instructional-decisions:2",
+        "rubrics-rater-calibration-and-bias:2"
+      ]
     },
     {
       "id": "concept-3-b-6",
@@ -8380,7 +11581,8 @@ window.PraxisCurriculum = {
             "Focus on the already-mastered knee-flexion cue only",
             "Base the next lesson solely on participation grades"
           ],
-          "explanation": "The criterion pattern identifies the missing feature."
+          "explanation": "The criterion pattern identifies the missing feature.",
+          "key": "concept-3-b-6:1"
         },
         {
           "prompt": "What makes student goal setting evidence-based?",
@@ -8390,7 +11592,8 @@ window.PraxisCurriculum = {
             "A broad intention with no measure",
             "A task unrelated to the evidence"
           ],
-          "explanation": "A measurable change and check connect the goal to learning."
+          "explanation": "A measurable change and check connect the goal to learning.",
+          "key": "concept-3-b-6:2"
         },
         {
           "prompt": "Most learners choose an available target, but only a minority deliver a playable pass to a moving receiver. What next action best uses the evidence?",
@@ -8400,7 +11603,30 @@ window.PraxisCurriculum = {
             "Raise the difficulty of the defender for every learner.",
             "Combine records into one score and rank the class before teaching again."
           ],
-          "explanation": "The data identify pass execution as a classwide priority. Focusing on that skill gives a clear instructional response and a useful recheck."
+          "explanation": "The data identify pass execution as a classwide priority. Focusing on that skill gives a clear instructional response and a useful recheck.",
+          "key": "concept-3-b-6:3"
+        },
+        {
+          "prompt": "Nearly all learners choose a good passing lane, but eight cannot control the send. What response uses the evidence most directly?",
+          "choices": [
+            "Give targeted execution practice to those learners and recheck the same criterion.",
+            "Reteach lane selection to everyone for the entire period.",
+            "Use a team score to assign a final grade.",
+            "Ignore the pattern because some students succeeded."
+          ],
+          "explanation": "The evidence identifies a specific subset and skill need.",
+          "key": "concept-3-b-6:4"
+        },
+        {
+          "prompt": "Why keep the feed and success criteria comparable during a recheck?",
+          "choices": [
+            "To distinguish instructional improvement from a change in task demands.",
+            "To prevent learners from ever progressing.",
+            "To replace a later transfer check.",
+            "To make every student receive the same score."
+          ],
+          "explanation": "Stable conditions make a particular improvement claim easier to interpret.",
+          "key": "concept-3-b-6:5"
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
@@ -8429,7 +11655,24 @@ window.PraxisCurriculum = {
           "prompt": "Two students have blank entries because their team rarely had the ball. What should the teacher do before grouping them?",
           "model": "Collect another sample with equal opportunities. Missing evidence is an observation problem and does not establish that the learners need remediation."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-6:1",
+        "concept-3-b-6:2",
+        "concept-3-b-6:3",
+        "concept-3-b-6:4",
+        "concept-3-b-6:5",
+        "assessment-design-and-instructional-decisions:1",
+        "high-school-lesson-case-personal-fitness-planning:1",
+        "reflection-and-professional-growth:1",
+        "concept-1-a-4:1",
+        "concept-3-a-4:1",
+        "concept-3-b-3:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1"
+      ]
     },
     {
       "id": "concept-3-b-7",
@@ -8493,7 +11736,8 @@ window.PraxisCurriculum = {
             "Ask everyone to invent separate criteria",
             "Assess only student confidence"
           ],
-          "explanation": "A shared example helps learners use criteria consistently and respectfully."
+          "explanation": "A shared example helps learners use criteria consistently and respectfully.",
+          "key": "concept-3-b-7:1"
         },
         {
           "prompt": "Which peer feedback is most useful?",
@@ -8503,7 +11747,8 @@ window.PraxisCurriculum = {
             "“I gave you a seven.”",
             "“Do better next time.”"
           ],
-          "explanation": "Specific evidence and a next action make the feedback usable."
+          "explanation": "Specific evidence and a next action make the feedback usable.",
+          "key": "concept-3-b-7:2"
         },
         {
           "prompt": "What gives students the strongest basis for assessing their own passing after peer practice?",
@@ -8513,7 +11758,30 @@ window.PraxisCurriculum = {
             "Copying the peer’s mark without discussing the observed action.",
             "Using the number of points their team scored as an individual skill grade."
           ],
-          "explanation": "Self-assessment requires evidence against a criterion and a decision about improvement. Confidence and team points can supply context but do not establish the individual skill."
+          "explanation": "Self-assessment requires evidence against a criterion and a decision about improvement. Confidence and team points can supply context but do not establish the individual skill.",
+          "key": "concept-3-b-7:3"
+        },
+        {
+          "prompt": "A partner says “good job” after every pass. What training would improve the quality of feedback?",
+          "choices": [
+            "Model one observable cue and have pairs practice scoring sample attempts.",
+            "Tell students to make more enthusiastic comments.",
+            "Have students report only their favorite drill.",
+            "Allow peers to invent new goals during the assessment."
+          ],
+          "explanation": "Examples and a shared cue give peer comments a factual basis.",
+          "key": "concept-3-b-7:4"
+        },
+        {
+          "prompt": "Which action is self-assessment rather than peer assessment?",
+          "choices": [
+            "The performer compares their own trial to the announced criterion and identifies a correction.",
+            "A partner records the performer’s technique.",
+            "A teacher rates a live demonstration.",
+            "The class compares team standings."
+          ],
+          "explanation": "Self-assessment is evaluation of one’s own performance.",
+          "key": "concept-3-b-7:5"
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
@@ -8542,7 +11810,24 @@ window.PraxisCurriculum = {
           "prompt": "Students agree with their friends on every trial even when the cue is missing. How could the teacher improve the next observation?",
           "model": "Return to shared examples, compare independent judgments, and shorten the observation to a single visible action before students exchange feedback again."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-7:1",
+        "concept-3-b-7:2",
+        "concept-3-b-7:3",
+        "concept-3-b-7:4",
+        "concept-3-b-7:5",
+        "assessment-design-and-instructional-decisions:1",
+        "rubrics-rater-calibration-and-bias:1",
+        "video-feedback-and-reflective-improvement:1",
+        "concept-1-b-2:1",
+        "concept-3-b-1:1",
+        "concept-3-b-2:1",
+        "concept-3-b-4:1",
+        "concept-3-b-5:1",
+        "concept-3-b-6:1",
+        "assessment-design-and-instructional-decisions:2"
+      ]
     },
     {
       "id": "concept-3-b-8",
@@ -8600,7 +11885,8 @@ window.PraxisCurriculum = {
             "Accept only naming the equipment",
             "Have a peer provide the answer"
           ],
-          "explanation": "Response mode changes while the reasoning criterion stays the same."
+          "explanation": "Response mode changes while the reasoning criterion stays the same.",
+          "key": "concept-3-b-8:1"
         },
         {
           "prompt": "Why record the conditions of an adapted assessment?",
@@ -8610,7 +11896,8 @@ window.PraxisCurriculum = {
             "To eliminate the need to observe movement",
             "To make all modifications count as identical"
           ],
-          "explanation": "Conditions define how a score can reasonably be interpreted."
+          "explanation": "Conditions define how a score can reasonably be interpreted.",
+          "key": "concept-3-b-8:2"
         },
         {
           "prompt": "Which adjustment maintains the receiving assessment target?",
@@ -8620,7 +11907,30 @@ window.PraxisCurriculum = {
             "Replace receiving with naming equipment.",
             "Give a grade based only on time present."
           ],
-          "explanation": "The support makes information accessible while preserving the learner’s movement."
+          "explanation": "The support makes information accessible while preserving the learner’s movement.",
+          "key": "concept-3-b-8:3"
+        },
+        {
+          "prompt": "A learner can explain an open lane orally but has difficulty writing the explanation. What preserves the assessment target?",
+          "choices": [
+            "Accept an oral explanation judged against the same reasoning criteria.",
+            "Replace the reasoning task with running speed.",
+            "Grade handwriting as part of selecting a lane.",
+            "Mark the task missing without offering the approved support."
+          ],
+          "explanation": "The response format can vary while tactical reasoning remains the target.",
+          "key": "concept-3-b-8:4"
+        },
+        {
+          "prompt": "An audible ball works in a quiet room but is masked during a busy lesson. What should the teacher do?",
+          "choices": [
+            "Revisit the access barrier in the actual environment with the learner and use an effective agreed support.",
+            "Keep the ineffective support because it worked elsewhere.",
+            "Have a peer catch for the learner and count the result.",
+            "Score the missed trials as evidence of inability."
+          ],
+          "explanation": "Effective accommodations depend on whether the relevant cue is available in the actual setting.",
+          "key": "concept-3-b-8:5"
         }
       ],
       "example": "If the goal is accurately sending an object toward a target, use a high-contrast target or an appropriate object to remove access barriers. If the target is a particular movement pattern, first consider whether an adaptation changes the pattern being assessed.",
@@ -8649,7 +11959,24 @@ window.PraxisCurriculum = {
           "prompt": "A high-contrast ball permits controlled receiving in one gym but blends into the surface in another. What should the teacher do?",
           "model": "Check contrast in the second setting with the learner and use an effective agreed support before assessing."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-8:1",
+        "concept-3-b-8:2",
+        "concept-3-b-8:3",
+        "concept-3-b-8:4",
+        "concept-3-b-8:5",
+        "inclusive-assessment-idea-and-section-504:1",
+        "partner-with-families-and-school-specialists:1",
+        "concept-1-b-5:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-3-b-9:1",
+        "concept-4-a-3:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "inclusive-assessment-idea-and-section-504:2"
+      ]
     },
     {
       "id": "concept-3-b-9",
@@ -8701,7 +12028,8 @@ window.PraxisCurriculum = {
             "Remove the student from PE indefinitely",
             "Publish concerns for peer advice"
           ],
-          "explanation": "Evidence and the authorized school process support appropriate evaluation and decisions."
+          "explanation": "Evidence and the authorized school process support appropriate evaluation and decisions.",
+          "key": "concept-3-b-9:1"
         },
         {
           "prompt": "Which statement about IDEA and Section 504 fits the role of a PE teacher?",
@@ -8711,7 +12039,8 @@ window.PraxisCurriculum = {
             "Provide PE access only after a student earns it",
             "Use the same support plan for every learner"
           ],
-          "explanation": "The teacher contributes evidence and implements plans through authorized processes."
+          "explanation": "The teacher contributes evidence and implements plans through authorized processes.",
+          "key": "concept-3-b-9:2"
         },
         {
           "prompt": "What is the teacher’s appropriate role when a student’s existing supports are insufficient during PE?",
@@ -8721,7 +12050,30 @@ window.PraxisCurriculum = {
             "Stop implementing all supports until a new plan is approved.",
             "Exclude the student from PE while the concern is discussed."
           ],
-          "explanation": "The teacher contributes observations and implements supports while the team handles formal decisions."
+          "explanation": "The teacher contributes observations and implements supports while the team handles formal decisions.",
+          "key": "concept-3-b-9:3"
+        },
+        {
+          "prompt": "What should a PE teacher do when required support does not seem effective during a unit?",
+          "choices": [
+            "Implement the existing plan, collect observations, and consult the appropriate team.",
+            "Cancel the support independently.",
+            "Make an eligibility determination from class performance alone.",
+            "Remove the student from PE."
+          ],
+          "explanation": "The responsible team reviews plans with evidence from the teacher.",
+          "key": "concept-3-b-9:4"
+        },
+        {
+          "prompt": "What is a useful referral observation?",
+          "choices": [
+            "Describe the task, access barrier, provided support, and response across comparable opportunities.",
+            "List classmates’ unsupported opinions.",
+            "Offer a diagnosis based on one missed cue.",
+            "Report only the student’s fitness score."
+          ],
+          "explanation": "A record of conditions and responses supports team decisions.",
+          "key": "concept-3-b-9:5"
         }
       ],
       "example": "If the goal is accurately sending an object toward a target, use a high-contrast target or an appropriate object to remove access barriers. If the target is a particular movement pattern, first consider whether an adaptation changes the pattern being assessed.",
@@ -8750,7 +12102,24 @@ window.PraxisCurriculum = {
           "prompt": "PE access difficulties continue even when the planned written cue is available. What should the teacher bring to the team?",
           "model": "Bring evidence from actual transitions, student input about the barrier, and observations of promising supports to inform team review."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-3-b-9:1",
+        "concept-3-b-9:2",
+        "concept-3-b-9:3",
+        "concept-3-b-9:4",
+        "concept-3-b-9:5",
+        "inclusive-assessment-idea-and-section-504:1",
+        "partner-with-families-and-school-specialists:1",
+        "concept-1-b-5:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-4-a-3:1",
+        "inclusive-assessment-idea-and-section-504:2",
+        "partner-with-families-and-school-specialists:2",
+        "concept-1-b-5:2"
+      ]
     },
     {
       "id": "concept-4-a-1",
@@ -8800,7 +12169,8 @@ window.PraxisCurriculum = {
             "The price of equipment only",
             "Wins in a varsity league"
           ],
-          "explanation": "Disaggregated observations show who is served and who faces barriers."
+          "explanation": "Disaggregated observations show who is served and who faces barriers.",
+          "key": "concept-4-a-1:1"
         },
         {
           "prompt": "What makes a cross-discipline problem actionable?",
@@ -8810,7 +12180,8 @@ window.PraxisCurriculum = {
             "A program with no assigned roles",
             "A public ranking of classrooms without context"
           ],
-          "explanation": "Clarity of roles and evidence allows coordinated action."
+          "explanation": "Clarity of roles and evidence allows coordinated action.",
+          "key": "concept-4-a-1:2"
         },
         {
           "prompt": "Which action best shows collaboration on an indoor activity initiative?",
@@ -8820,7 +12191,30 @@ window.PraxisCurriculum = {
             "Grade students on participation in classrooms where the program has not started.",
             "Compare only the amount of equipment each grade owns."
           ],
-          "explanation": "Shared planning, implementation, and review make the schoolwide initiative a jointly managed effort."
+          "explanation": "Shared planning, implementation, and review make the schoolwide initiative a jointly managed effort.",
+          "key": "concept-4-a-1:3"
+        },
+        {
+          "prompt": "What makes an indoor recess movement pilot a schoolwide collaboration?",
+          "choices": [
+            "PE and classroom staff agree on goals, roles, and evidence of participation.",
+            "One teacher emails a plan without consulting anyone.",
+            "One class purchases extra equipment.",
+            "The principal counts posters only."
+          ],
+          "explanation": "Shared responsibilities and evidence make the effort coordinated.",
+          "key": "concept-4-a-1:4"
+        },
+        {
+          "prompt": "One grade rarely offers an activity that works when it is offered. What is the first concern?",
+          "choices": [
+            "Implementation barriers such as scheduling or staff support.",
+            "Proof that the activity fails for all learners.",
+            "The need to change every movement immediately.",
+            "The need to assign grades for nonparticipation."
+          ],
+          "explanation": "Low delivery is different from low participation during implementation.",
+          "key": "concept-4-a-1:5"
         }
       ],
       "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
@@ -8849,7 +12243,24 @@ window.PraxisCurriculum = {
           "prompt": "One grade has successful participation and another rarely offers the activity. What would you ask before redesigning the activities?",
           "model": "Ask whether the second grade had comparable scheduling, space, and staff support. Low delivery calls for a different response from low participation when the activity is offered."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-a-1:1",
+        "concept-4-a-1:2",
+        "concept-4-a-1:3",
+        "concept-4-a-1:4",
+        "concept-4-a-1:5",
+        "collaboration-across-classrooms-and-communities:1",
+        "evaluate-a-schoolwide-activity-initiative:1",
+        "concept-4-a-2:1",
+        "concept-4-a-3:1",
+        "concept-4-a-4:1",
+        "concept-4-b-1:1",
+        "collaboration-across-classrooms-and-communities:2",
+        "evaluate-a-schoolwide-activity-initiative:2",
+        "concept-4-a-2:2",
+        "concept-4-a-3:2"
+      ]
     },
     {
       "id": "concept-4-a-2",
@@ -8909,7 +12320,8 @@ window.PraxisCurriculum = {
             "Play a game with no discussion or analysis",
             "Replace both targets with team points"
           ],
-          "explanation": "The graph and pacing justification show two distinct outcomes."
+          "explanation": "The graph and pacing justification show two distinct outcomes.",
+          "key": "concept-4-a-2:1"
         },
         {
           "prompt": "Why decide scoring criteria with the other teacher?",
@@ -8919,7 +12331,8 @@ window.PraxisCurriculum = {
             "To eliminate movement tasks",
             "To make the project harder to access"
           ],
-          "explanation": "Joint criteria explain what each discipline contributes and how learning is assessed."
+          "explanation": "Joint criteria explain what each discipline contributes and how learning is assessed.",
+          "key": "concept-4-a-2:2"
         },
         {
           "prompt": "Which task best integrates math with PE while keeping pacing central?",
@@ -8929,7 +12342,30 @@ window.PraxisCurriculum = {
             "Grade each learner only on how fast they completed the route.",
             "Show students a finished graph without asking them to use it in movement."
           ],
-          "explanation": "The data become feedback for a second movement attempt, so both subject goals shape what learners do."
+          "explanation": "The data become feedback for a second movement attempt, so both subject goals shape what learners do.",
+          "key": "concept-4-a-2:3"
+        },
+        {
+          "prompt": "Which task intentionally integrates math with PE pacing?",
+          "choices": [
+            "Graph comparable splits, explain the pattern, then revise and test a pacing strategy.",
+            "Finish unrelated arithmetic at the side of the gym.",
+            "Grade only speed after showing a graph.",
+            "Run without any measured intervals or reflection."
+          ],
+          "explanation": "Each subject contributes evidence used to guide the physical task.",
+          "key": "concept-4-a-2:4"
+        },
+        {
+          "prompt": "What evidence should be scored separately in an interdisciplinary lesson?",
+          "choices": [
+            "The movement outcome and the partner subject’s learning outcome.",
+            "Shoe color and attendance.",
+            "The teacher’s comfort with both subjects.",
+            "The total minutes used for instruction only."
+          ],
+          "explanation": "Separate criteria clarify what learners achieved in each subject.",
+          "key": "concept-4-a-2:5"
         }
       ],
       "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
@@ -8958,7 +12394,24 @@ window.PraxisCurriculum = {
           "prompt": "How could science and PE share a lesson about force absorption during catching?",
           "model": "Students can compare a rigid catch with giving with the hands, explain how the stopping time changes, and then demonstrate a controlled catch. Collect separate evidence for the explanation and the movement."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-a-2:1",
+        "concept-4-a-2:2",
+        "concept-4-a-2:3",
+        "concept-4-a-2:4",
+        "concept-4-a-2:5",
+        "collaboration-across-classrooms-and-communities:1",
+        "standards-objectives-and-lesson-design:1",
+        "concept-3-a-5:1",
+        "concept-3-a-6:1",
+        "concept-3-a-7:1",
+        "concept-3-a-9:1",
+        "concept-4-a-1:1",
+        "concept-4-a-3:1",
+        "concept-4-a-4:1",
+        "concept-4-b-1:1"
+      ]
     },
     {
       "id": "concept-4-a-3",
@@ -9017,7 +12470,8 @@ window.PraxisCurriculum = {
             "Send another student’s results as a model",
             "Share the concern publicly"
           ],
-          "explanation": "Specific private information supports an evidence-based partnership."
+          "explanation": "Specific private information supports an evidence-based partnership.",
+          "key": "concept-4-a-3:1"
         },
         {
           "prompt": "What should happen after a team assigns roles?",
@@ -9027,7 +12481,8 @@ window.PraxisCurriculum = {
             "Assign all responsibility to the student",
             "Document only who attended the meeting"
           ],
-          "explanation": "Follow-through connects the relationship to student outcomes."
+          "explanation": "Follow-through connects the relationship to student outcomes.",
+          "key": "concept-4-a-3:2"
         },
         {
           "prompt": "Families explain that students miss the club because the last bus leaves at dismissal. What first revision responds most directly?",
@@ -9037,7 +12492,30 @@ window.PraxisCurriculum = {
             "Require all students to attend to increase the club’s reach.",
             "Publish individual attendance records to motivate participation."
           ],
-          "explanation": "The pilot addresses the reported barrier and collects evidence about whether it improves access."
+          "explanation": "The pilot addresses the reported barrier and collects evidence about whether it improves access.",
+          "key": "concept-4-a-3:3"
+        },
+        {
+          "prompt": "Families report that transportation limits after-school club participation. What should the school test first?",
+          "choices": [
+            "A supervised activity option available before dismissal with participation tracked.",
+            "More announcements of the same inaccessible schedule.",
+            "A stricter attendance requirement.",
+            "Public disclosure of which families lack transportation."
+          ],
+          "explanation": "The pilot should address the identified access barrier.",
+          "key": "concept-4-a-3:4"
+        },
+        {
+          "prompt": "Which activity invites meaningful family input?",
+          "choices": [
+            "Ask about preferred times, accessible options, and ways to participate before planning.",
+            "Tell families all decisions have been made and request only signatures.",
+            "Ask learners to guess family needs publicly.",
+            "Send individual attendance data to every family."
+          ],
+          "explanation": "Input before decisions helps a plan fit family circumstances.",
+          "key": "concept-4-a-3:5"
         }
       ],
       "example": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports.",
@@ -9066,7 +12544,24 @@ window.PraxisCurriculum = {
           "prompt": "A community organization offers equipment but its planned event venue is inaccessible to some families. What should the school do?",
           "model": "Identify the specific access barriers with families, then agree on an accessible site or another way to use the equipment. Document who is responsible for each change."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-a-3:1",
+        "concept-4-a-3:2",
+        "concept-4-a-3:3",
+        "concept-4-a-3:4",
+        "concept-4-a-3:5",
+        "partner-with-families-and-school-specialists:1",
+        "collaboration-across-classrooms-and-communities:1",
+        "concept-1-b-5:1",
+        "concept-1-b-6:1",
+        "concept-2-b-4:1",
+        "concept-3-b-8:1",
+        "concept-3-b-9:1",
+        "concept-4-a-1:1",
+        "concept-4-a-2:1",
+        "concept-4-a-4:1"
+      ]
     },
     {
       "id": "concept-4-a-4",
@@ -9124,7 +12619,8 @@ window.PraxisCurriculum = {
             "One team wins more frequently",
             "More equipment is purchased"
           ],
-          "explanation": "Unique attendance across groups measures breadth of access."
+          "explanation": "Unique attendance across groups measures breadth of access.",
+          "key": "concept-4-a-4:1"
         },
         {
           "prompt": "What should guide an after-school activity redesign when transportation is a barrier?",
@@ -9134,7 +12630,8 @@ window.PraxisCurriculum = {
             "Compare participants only by skill",
             "Switch activities while keeping the barrier unchanged"
           ],
-          "explanation": "The change should target the identified access problem."
+          "explanation": "The change should target the identified access problem.",
+          "key": "concept-4-a-4:2"
         },
         {
           "prompt": "Which measure best shows whether a new lunch activity reaches students with limited after-school access?",
@@ -9144,7 +12641,30 @@ window.PraxisCurriculum = {
             "The number of competitive wins recorded that month.",
             "The total number of staff who received the announcement."
           ],
-          "explanation": "The measure connects the intended audience to actual participation. Supplies, wins, and announcements do not establish reach."
+          "explanation": "The measure connects the intended audience to actual participation. Supplies, wins, and announcements do not establish reach.",
+          "key": "concept-4-a-4:3"
+        },
+        {
+          "prompt": "How should students be assessed on an outside-school activity plan when home resources differ?",
+          "choices": [
+            "Assess planning and reflection with feasible options for each learner.",
+            "Grade access to paid facilities.",
+            "Require the same equipment for every plan.",
+            "Rank families by total activity time."
+          ],
+          "explanation": "The intended planning skill can be shown across differing environments.",
+          "key": "concept-4-a-4:4"
+        },
+        {
+          "prompt": "Which measure shows whether a lunch activity reached students who could not stay after school?",
+          "choices": [
+            "Participation and repeat participation among students who reported the barrier.",
+            "The purchase price of supplies.",
+            "The number of school announcements.",
+            "The performance of the most athletic students."
+          ],
+          "explanation": "The measure connects participation to the intended audience.",
+          "key": "concept-4-a-4:5"
         }
       ],
       "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
@@ -9173,7 +12693,24 @@ window.PraxisCurriculum = {
           "prompt": "The school has a popular after-school sports program. How could it extend activity opportunities for students who avoid competitive sports or cannot stay?",
           "model": "Add choices such as a school-day walking or rolling group and a noncompetitive indoor activity option. Ask students about timing and interest, and check whether the additional options reach them."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-a-4:1",
+        "concept-4-a-4:2",
+        "concept-4-a-4:3",
+        "concept-4-a-4:4",
+        "concept-4-a-4:5",
+        "collaboration-across-classrooms-and-communities:1",
+        "evaluate-a-schoolwide-activity-initiative:1",
+        "concept-2-a-2:1",
+        "concept-2-a-4:1",
+        "concept-2-a-5:1",
+        "concept-2-a-6:1",
+        "concept-4-a-1:1",
+        "concept-4-a-2:1",
+        "concept-4-a-3:1",
+        "concept-4-b-1:1"
+      ]
     },
     {
       "id": "concept-4-b-1",
@@ -9232,7 +12769,8 @@ window.PraxisCurriculum = {
             "Change several variables and do not recheck",
             "Use another class’s grade without checking the task"
           ],
-          "explanation": "Reflection connects evidence, revision, and verification."
+          "explanation": "Reflection connects evidence, revision, and verification.",
+          "key": "concept-4-b-1:1"
         },
         {
           "prompt": "What evidence best supports a question about unequal opportunity?",
@@ -9242,7 +12780,8 @@ window.PraxisCurriculum = {
             "The number of cones set out",
             "A teacher’s broad impression of energy"
           ],
-          "explanation": "Individual counts show who received opportunities and who did not."
+          "explanation": "Individual counts show who received opportunities and who did not.",
+          "key": "concept-4-b-1:2"
         },
         {
           "prompt": "A teacher wants to know whether shorter explanations increase practice opportunities. Which approach gives the clearest evidence?",
@@ -9252,7 +12791,30 @@ window.PraxisCurriculum = {
             "Compare the best athlete’s performance across different units.",
             "Use the planned lesson duration as the sole measure."
           ],
-          "explanation": "Comparable lessons and counts of actual opportunities answer the instructional question more directly than impressions or planned time."
+          "explanation": "Comparable lessons and counts of actual opportunities answer the instructional question more directly than impressions or planned time.",
+          "key": "concept-4-b-1:3"
+        },
+        {
+          "prompt": "A teacher notices few touches for some learners after changing to small teams. What should be recorded before revising again?",
+          "choices": [
+            "Opportunities per learner and the conditions under which they occur.",
+            "The score of the highest-performing team only.",
+            "Whether the teacher liked the new arrangement.",
+            "A classwide average without individual observations."
+          ],
+          "explanation": "Distribution data can reveal barriers hidden in overall totals.",
+          "key": "concept-4-b-1:4"
+        },
+        {
+          "prompt": "Which reflective question can be answered with a targeted observation?",
+          "choices": [
+            "Did supported role rotation increase passing decisions per learner?",
+            "Was I a good teacher this year?",
+            "Did everyone enjoy all movement?",
+            "Is this the best game for every grade?"
+          ],
+          "explanation": "A focused question names an observable outcome and a specific intervention.",
+          "key": "concept-4-b-1:5"
         }
       ],
       "example": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
@@ -9281,7 +12843,24 @@ window.PraxisCurriculum = {
           "prompt": "Your first observation shows some students get few touches. Your second uses a different activity, class size, and rule set. What should you conclude?",
           "model": "Treat the comparison cautiously. Repeat the revised routine with a more comparable task, or state the other changes when describing the result."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-b-1:1",
+        "concept-4-b-1:2",
+        "concept-4-b-1:3",
+        "concept-4-b-1:4",
+        "concept-4-b-1:5",
+        "reflection-and-professional-growth:1",
+        "video-feedback-and-reflective-improvement:1",
+        "concept-4-a-1:1",
+        "concept-4-a-2:1",
+        "concept-4-a-3:1",
+        "concept-4-a-4:1",
+        "concept-4-b-2:1",
+        "concept-3-b-6:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1"
+      ]
     },
     {
       "id": "concept-4-b-2",
@@ -9342,7 +12921,8 @@ window.PraxisCurriculum = {
             "Implement every recommendation at once without review",
             "Buy new equipment before identifying the need"
           ],
-          "explanation": "Applying and examining one change connects professional learning to outcomes."
+          "explanation": "Applying and examining one change connects professional learning to outcomes.",
+          "key": "concept-4-b-2:1"
         },
         {
           "prompt": "Which peer observation request is strongest for a feedback goal?",
@@ -9352,7 +12932,8 @@ window.PraxisCurriculum = {
             "Count every spoken word without context",
             "Report only the final game score"
           ],
-          "explanation": "A focused request produces information tied to the improvement target."
+          "explanation": "A focused request produces information tied to the improvement target.",
+          "key": "concept-4-b-2:2"
         },
         {
           "prompt": "Which follow-up best evaluates professional learning intended to improve rubric scoring consistency?",
@@ -9362,7 +12943,30 @@ window.PraxisCurriculum = {
             "Replace the learning target before scoring again.",
             "Select only the clips teachers already agreed about."
           ],
-          "explanation": "A fresh shared sample tests whether the revised approach transfers to new observations and addresses the original source of inconsistency."
+          "explanation": "A fresh shared sample tests whether the revised approach transfers to new observations and addresses the original source of inconsistency.",
+          "key": "concept-4-b-2:3"
+        },
+        {
+          "prompt": "Which evidence best evaluates a workshop intended to improve scoring agreement?",
+          "choices": [
+            "Independent ratings on a new common sample before and after calibration.",
+            "The number of slides in the workshop.",
+            "A satisfaction poll alone.",
+            "The number of registered participants."
+          ],
+          "explanation": "Independent comparisons test the desired professional practice change.",
+          "key": "concept-4-b-2:4"
+        },
+        {
+          "prompt": "A team finds a useful teaching strategy in a video. What should happen next?",
+          "choices": [
+            "Adapt it to a specific problem, test it, and examine student evidence.",
+            "Adopt it schoolwide without a pilot.",
+            "Collect the title as proof of improvement.",
+            "Change the learning target to fit the tool."
+          ],
+          "explanation": "Professional growth is assessed through implementation and results.",
+          "key": "concept-4-b-2:5"
         }
       ],
       "example": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
@@ -9391,7 +12995,24 @@ window.PraxisCurriculum = {
           "prompt": "A workshop demonstrates a device that most schools in the district do not own. How could the team still use the training?",
           "model": "Identify the teaching principle the device demonstrates, try an available tool or routine that supports the same goal, and compare student evidence before and after."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-b-2:1",
+        "concept-4-b-2:2",
+        "concept-4-b-2:3",
+        "concept-4-b-2:4",
+        "concept-4-b-2:5",
+        "reflection-and-professional-growth:1",
+        "collaboration-across-classrooms-and-communities:1",
+        "concept-4-b-1:1",
+        "concept-3-b-6:1",
+        "concept-4-c-1:1",
+        "concept-4-c-2:1",
+        "reflection-and-professional-growth:2",
+        "collaboration-across-classrooms-and-communities:2",
+        "concept-4-b-1:2",
+        "concept-3-b-6:2"
+      ]
     },
     {
       "id": "concept-4-c-1",
@@ -9453,7 +13074,8 @@ window.PraxisCurriculum = {
             "When all movement is replaced with video viewing",
             "When a video is graded for length regardless of purpose"
           ],
-          "explanation": "A focused replay supports action and measurable learning."
+          "explanation": "A focused replay supports action and measurable learning.",
+          "key": "concept-4-c-1:1"
         },
         {
           "prompt": "Which alternative preserves a video-based skill-feedback goal?",
@@ -9463,7 +13085,8 @@ window.PraxisCurriculum = {
             "Device ownership verification",
             "A score for video editing"
           ],
-          "explanation": "The alternative provides equivalent cue evidence and a new performance opportunity."
+          "explanation": "The alternative provides equivalent cue evidence and a new performance opportunity.",
+          "key": "concept-4-c-1:2"
         },
         {
           "prompt": "Which tool best helps a learner examine whether the forearm platform stayed steady from setup through contact?",
@@ -9473,7 +13096,30 @@ window.PraxisCurriculum = {
             "The team’s final point total.",
             "A survey about whether the student enjoyed the activity."
           ],
-          "explanation": "The replay can capture the specific movement. Counts, points, and preferences measure other aspects of the experience."
+          "explanation": "The replay can capture the specific movement. Counts, points, and preferences measure other aspects of the experience.",
+          "key": "concept-4-c-1:3"
+        },
+        {
+          "prompt": "Which tool best supports checking a passing decision against a defender?",
+          "choices": [
+            "A short video that shows the passer, possible receivers, and the defender.",
+            "A wrist step count.",
+            "A close view of the passer’s shoes only.",
+            "A final team score."
+          ],
+          "explanation": "The full field of view contains evidence of the choice.",
+          "key": "concept-4-c-1:4"
+        },
+        {
+          "prompt": "A school lacks tablets for every pair. What alternative preserves a movement-feedback objective?",
+          "choices": [
+            "Have peers use the same observable criterion and provide a focused retry.",
+            "Grade device access.",
+            "Remove the skill check.",
+            "Assign a technology vocabulary worksheet only."
+          ],
+          "explanation": "The relevant function is observation and feedback rather than the device itself.",
+          "key": "concept-4-c-1:5"
         }
       ],
       "example": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation.",
@@ -9502,7 +13148,24 @@ window.PraxisCurriculum = {
           "prompt": "A teacher wants to decide whether students select an open passing lane. Where should a short video be framed?",
           "model": "Include the passer, candidate receivers, and defender. A close-up of the passer’s feet may show technique but cannot establish which lanes were available."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-c-1:1",
+        "concept-4-c-1:2",
+        "concept-4-c-1:3",
+        "concept-4-c-1:4",
+        "concept-4-c-1:5",
+        "technology-for-feedback-access-and-records:1",
+        "video-feedback-and-reflective-improvement:1",
+        "concept-2-b-1:1",
+        "concept-2-b-2:1",
+        "concept-2-b-3:1",
+        "concept-3-a-3:1",
+        "concept-3-a-10:1",
+        "concept-4-b-1:1",
+        "concept-4-b-2:1",
+        "concept-3-b-6:1"
+      ]
     },
     {
       "id": "concept-4-c-2",
@@ -9565,7 +13228,8 @@ window.PraxisCurriculum = {
             "The device necessarily measures all skills",
             "A larger class would make technique visible in step count"
           ],
-          "explanation": "An instrument may be useful for activity volume while lacking evidence about form."
+          "explanation": "An instrument may be useful for activity volume while lacking evidence about form.",
+          "key": "concept-4-c-2:1"
         },
         {
           "prompt": "Which is an appropriate use of digital records?",
@@ -9575,7 +13239,8 @@ window.PraxisCurriculum = {
             "Require personal video uploads to an open folder",
             "Use device ownership as a grade criterion"
           ],
-          "explanation": "Use approved handling and keep records tied to the educational purpose."
+          "explanation": "Use approved handling and keep records tied to the educational purpose.",
+          "key": "concept-4-c-2:2"
         },
         {
           "prompt": "Which entry is most useful for planning a follow-up lesson and communicating privately with a family?",
@@ -9585,7 +13250,96 @@ window.PraxisCurriculum = {
             "A public list of everyone’s pass counts.",
             "A screenshot of the teacher’s personal notes with other students’ names visible."
           ],
-          "explanation": "The first entry captures the task conditions, evidence, and planned action. It can support instruction and appropriately focused communication."
+          "explanation": "The first entry captures the task conditions, evidence, and planned action. It can support instruction and appropriately focused communication.",
+          "key": "concept-4-c-2:3"
+        },
+        {
+          "prompt": "Which data should a teacher record to plan follow-up on passing?",
+          "choices": [
+            "The task conditions, criterion result, and intended next step.",
+            "Identifiable student information unrelated to instruction.",
+            "A public list of class scores.",
+            "Every video indefinitely, regardless of purpose."
+          ],
+          "explanation": "Useful records support the instructional decision without unnecessary detail.",
+          "key": "concept-4-c-2:4"
+        },
+        {
+          "prompt": "A family requests individual fitness results. How should the teacher share them?",
+          "choices": [
+            "Through an approved private channel, with criteria and a next step.",
+            "Post the results in a public team forum.",
+            "Send the entire class sheet so the family can compare.",
+            "Ask students to read out their scores."
+          ],
+          "explanation": "The individual’s results should be shared privately with appropriate recipients.",
+          "key": "concept-4-c-2:5"
+        },
+        {
+          "prompt": "Which record most directly supports fair reassessment after a learner missed part of a lesson?",
+          "choices": [
+            "Identify which criterion was not observed and schedule a comparable opportunity.",
+            "Enter a zero automatically for every unobserved attempt.",
+            "Replace the skill score with team standings.",
+            "Record only attendance and assume skill levels."
+          ],
+          "explanation": "A missing observation should be kept distinct from evidence of an unsuccessful attempt.",
+          "key": "concept-4-c-2:6"
+        },
+        {
+          "prompt": "A teacher wants to compare video clips across a unit. What metadata improves the comparison?",
+          "choices": [
+            "Task conditions, date, observable criterion, and camera view.",
+            "Names of every person in the background.",
+            "A public popularity score.",
+            "The brand of device only."
+          ],
+          "explanation": "Comparable conditions and a defined criterion help interpret a change.",
+          "key": "concept-4-c-2:7"
+        },
+        {
+          "prompt": "Why review a school app’s sharing settings before storing class results?",
+          "choices": [
+            "To restrict records to authorized recipients and the intended purpose.",
+            "To ensure families can compare every learner’s scores.",
+            "To make accounts easier to share across schools.",
+            "To replace the need to interpret the results."
+          ],
+          "explanation": "Appropriate access protects student information.",
+          "key": "concept-4-c-2:8"
+        },
+        {
+          "prompt": "A teacher wants to share schoolwide fitness participation with a community partner. What should the report ordinarily show?",
+          "choices": [
+            "Aggregate participation data relevant to the project.",
+            "Named results of every student by event.",
+            "Individual health accommodations.",
+            "Unrelated class discipline history."
+          ],
+          "explanation": "Aggregated results can support planning without unnecessary individual disclosure.",
+          "key": "concept-4-c-2:9"
+        },
+        {
+          "prompt": "Which communication is most useful after a fitness baseline?",
+          "choices": [
+            "A private description of the result under the applicable criteria and one feasible next step.",
+            "A public ranking with no interpretation.",
+            "A classwide prediction about health based on the baseline.",
+            "A message containing only an unexplained number."
+          ],
+          "explanation": "Context and a specific action make a result useful for learning.",
+          "key": "concept-4-c-2:10"
+        },
+        {
+          "prompt": "When two digital files disagree about the same student’s skill result, what is the best first action?",
+          "choices": [
+            "Verify the original observation and conditions before updating the approved record.",
+            "Publish both files to ask families to decide.",
+            "Always choose the higher result.",
+            "Delete every prior observation."
+          ],
+          "explanation": "Confirm evidence and context before changing a student record.",
+          "key": "concept-4-c-2:11"
         }
       ],
       "example": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation.",
@@ -9614,7 +13368,24 @@ window.PraxisCurriculum = {
           "prompt": "A coach offers a public team app for posting PE fitness results. What should the teacher do?",
           "model": "Use the approved private school workflow for individual results. If the class needs overall feedback, share a general pattern without identifying students and explain the next lesson focus."
         }
-      }
+      },
+      "reviewKeys": [
+        "concept-4-c-2:1",
+        "concept-4-c-2:2",
+        "concept-4-c-2:3",
+        "concept-4-c-2:4",
+        "concept-4-c-2:5",
+        "concept-4-c-2:6",
+        "concept-4-c-2:7",
+        "concept-4-c-2:8",
+        "concept-4-c-2:9",
+        "concept-4-c-2:10",
+        "concept-4-c-2:11",
+        "technology-for-feedback-access-and-records:1",
+        "video-feedback-and-reflective-improvement:1",
+        "concept-4-b-1:1",
+        "concept-4-b-2:1"
+      ]
     }
   ],
   "sources": {
@@ -11860,5 +15631,300 @@ window.PraxisCurriculum = {
       "category": 4,
       "key": "mock:120"
     }
-  ]
+  ],
+  "anatomyPractice": {
+    "bones": {
+      "title": "Bones",
+      "name": "Anterior and posterior skeleton",
+      "image": "./praxis-skeleton-atlas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:701_Axial_Skeleton-01.jpg",
+      "credit": "OpenStax College · CC BY 3.0",
+      "license": "https://creativecommons.org/licenses/by/3.0/",
+      "size": [
+        835,
+        850
+      ],
+      "crop": [
+        63,
+        9,
+        287,
+        809
+      ],
+      "targets": [
+        [
+          "clavicle",
+          177,
+          146,
+          "The clavicle spans the upper chest between the sternum and shoulder."
+        ],
+        [
+          "sternum",
+          209,
+          207,
+          "The sternum is in the midline at the front of the rib cage."
+        ],
+        [
+          "rib",
+          178,
+          223,
+          "The ribs curve around the thorax."
+        ],
+        [
+          "humerus",
+          120,
+          237,
+          "The humerus is the upper-arm bone between shoulder and elbow."
+        ],
+        [
+          "radius",
+          326,
+          366,
+          "In anatomical position the radius is on the thumb side of the forearm."
+        ],
+        [
+          "ulna",
+          316,
+          341,
+          "The ulna is on the little-finger side of the forearm."
+        ],
+        [
+          "carpals",
+          91,
+          406,
+          "The carpals are the small bones at the wrist."
+        ],
+        [
+          "metacarpals",
+          88,
+          427,
+          "The metacarpals form the palm between the wrist and fingers."
+        ],
+        [
+          "hand phalanges",
+          89,
+          456,
+          "The phalanges are the bones of the fingers and thumb."
+        ],
+        [
+          "sacrum",
+          211,
+          354,
+          "The sacrum sits between the hip bones below the lumbar vertebrae."
+        ],
+        [
+          "femur",
+          174,
+          473,
+          "The femur is the thigh bone above the knee."
+        ],
+        [
+          "patella",
+          244,
+          548,
+          "The patella lies at the front of the knee."
+        ],
+        [
+          "tibia",
+          183,
+          645,
+          "The tibia is the larger, medial lower-leg bone."
+        ],
+        [
+          "fibula",
+          171,
+          679,
+          "The fibula is the slender, lateral bone of the lower leg."
+        ],
+        [
+          "tarsals",
+          187,
+          738,
+          "The tarsal bones occupy the ankle and hindfoot region."
+        ],
+        [
+          "metatarsals",
+          189,
+          761,
+          "The metatarsals extend forward from the tarsals toward the toes."
+        ],
+        [
+          "foot phalanges",
+          198,
+          792,
+          "The phalanges are the toe bones distal to the metatarsals."
+        ]
+      ]
+    },
+    "front": {
+      "title": "Front muscles",
+      "name": "Anterior muscle plate",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Anterior_View_of_Muscles.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Anterior_View_of_Muscles.jpg",
+      "credit": "OpenStax, cropped by CFCF · CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "size": [
+        596,
+        666
+      ],
+      "crop": [
+        124,
+        8,
+        317,
+        590
+      ],
+      "targets": [
+        [
+          "deltoid",
+          212,
+          132,
+          "The deltoid caps the shoulder and its middle portion abducts the arm."
+        ],
+        [
+          "pectoralis major",
+          246,
+          158,
+          "The pectoralis major spans the front of the chest and horizontally adducts the arm."
+        ],
+        [
+          "biceps brachii",
+          364,
+          181,
+          "The biceps brachii is on the front of the upper arm and helps flex the elbow and supinate the forearm."
+        ],
+        [
+          "rectus abdominis",
+          279,
+          227,
+          "The rectus abdominis runs vertically along the front of the trunk."
+        ],
+        [
+          "external abdominal oblique",
+          236,
+          253,
+          "The external oblique occupies the lateral abdominal wall."
+        ],
+        [
+          "rectus femoris",
+          259,
+          359,
+          "The rectus femoris is the central superficial quadriceps muscle. It crosses the hip and knee."
+        ],
+        [
+          "vastus lateralis",
+          236,
+          371,
+          "The vastus lateralis lies on the outer part of the quadriceps."
+        ],
+        [
+          "vastus medialis",
+          298,
+          397,
+          "The vastus medialis lies on the inner front of the lower thigh near the knee."
+        ]
+      ]
+    },
+    "back": {
+      "title": "Back muscles",
+      "name": "Posterior muscle plate",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Posterior_View_of_Muscles.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Posterior_View_of_Muscles.jpg",
+      "credit": "OpenStax, cropped by CFCF · CC BY-SA 4.0",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "size": [
+        577,
+        666
+      ],
+      "crop": [
+        130,
+        25,
+        278,
+        578
+      ],
+      "targets": [
+        [
+          "trapezius",
+          288,
+          159,
+          "The trapezius covers the upper back and acts on the scapula."
+        ],
+        [
+          "infraspinatus",
+          222,
+          171,
+          "The infraspinatus occupies the posterior scapula below its spine."
+        ],
+        [
+          "triceps brachii",
+          197,
+          217,
+          "The triceps brachii is on the back of the upper arm and extends the elbow."
+        ],
+        [
+          "latissimus dorsi",
+          300,
+          223,
+          "The latissimus dorsi covers much of the lower and lateral back."
+        ],
+        [
+          "gluteal region",
+          235,
+          307,
+          "The gluteus maximus normally lies superficially over the buttock; this plate shows a dissected view."
+        ],
+        [
+          "hamstring group",
+          297,
+          357,
+          "The hamstrings occupy the back of the thigh and contribute to knee flexion."
+        ],
+        [
+          "gastrocnemius region",
+          300,
+          429,
+          "The gastrocnemius occupies the superficial upper calf; this plate shows portions dissected to expose deeper tissue."
+        ]
+      ]
+    },
+    "structure": {
+      "title": "Muscle structure",
+      "name": "Biceps cutaway",
+      "image": "./praxis-muscle-structure.svg?v=cutaway-1",
+      "size": [
+        1160,
+        595
+      ],
+      "crop": [
+        171,
+        185,
+        933,
+        315
+      ],
+      "targets": [
+        [
+          "whole muscle",
+          356,
+          362,
+          "The whole muscle is an organ containing fascicles, connective tissue, vessels, and nerves."
+        ],
+        [
+          "fascicle",
+          695,
+          256,
+          "A fascicle is a bundle of skeletal muscle fibers."
+        ],
+        [
+          "muscle fiber",
+          982,
+          302,
+          "A muscle fiber is one muscle cell, pulled out of its fascicle in this diagram."
+        ],
+        [
+          "myofibril",
+          958,
+          477,
+          "A myofibril lies inside a muscle cell and contains repeating sarcomeres."
+        ]
+      ]
+    }
+  }
 };

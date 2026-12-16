@@ -1,6 +1,6 @@
 "use strict";
 
-const { concepts, lessons, sources, videos, mock } = window.PraxisCurriculum;
+const { concepts, lessons, sources, videos, mock, anatomyPractice } = window.PraxisCurriculum;
 const categories = [
   { id: 1, roman: "I", title: "Content Knowledge and Student Growth and Development", short: "Content & development", weight: 30, count: 36 },
   { id: 2, roman: "II", title: "Management, Motivation, and Communication", short: "Management & motivation", weight: 25, count: 30 },
@@ -19,6 +19,8 @@ const topicRoute = topic => (topic.group ? "concept/" : "lesson/") + topic.id;
 const bank = topics.flatMap(lesson => lesson.questions.map((question, index) => ({
   ...question, key: lesson.id + ":" + (index + 1), lesson: lesson.id, category: lesson.category,
 })));
+const questionByKey = new Map(bank.map(question => [question.key, question]));
+const reviewQuestions = topic => topic.reviewKeys.map(key => questionByKey.get(key));
 const storageKey = "pe-praxis-5091-v1";
 let storageEnabled = true;
 let saved = { plan: {}, attempts: [], missed: [] };
@@ -283,6 +285,69 @@ function appliedCase(resource, code) {
       '</ol>' : '') + '</section>';
 }
 
+let anatomyRound;
+function anatomyChoices(plate, target) {
+  const selected = [target];
+  const remaining = shuffled(plate.targets.map((_, index) => index).filter(index => index !== target));
+  const distance = (a, b) => Math.hypot(plate.targets[a][1] - plate.targets[b][1], plate.targets[a][2] - plate.targets[b][2]);
+  const clearance = candidate => Math.min(...selected.map(marker => distance(marker, candidate)));
+  while (selected.length < 4) {
+    remaining.sort((a, b) => clearance(b) - clearance(a));
+    selected.push(remaining.shift());
+  }
+  return shuffled(selected);
+}
+function startAnatomyRound(plateId) {
+  const plate = anatomyPractice[plateId];
+  const order = shuffled(plate.targets.map((_, index) => index));
+  anatomyRound = { plateId, order, index: 0, correct: 0, response: null, choices: anatomyChoices(plate, order[0]) };
+}
+function anatomyExercise() {
+  if (!anatomyRound) startAnatomyRound("bones");
+  return '<section class="subsection concept-check" aria-labelledby="anatomy-heading"><h2 id="anatomy-heading">Identify anatomy on a diagram</h2>' +
+    '<p>Choose a diagram and select the numbered marker that best matches each prompt. If needed, use the labels on the study figures above. Use Tab and Enter to select a marker from the keyboard.</p>' +
+    '<div class="actions" aria-label="Anatomy diagrams">' +
+    Object.entries(anatomyPractice).map(([id, plate]) => '<button type="button" class="button" data-anatomy-plate="' + id +
+      '" aria-pressed="' + (anatomyRound.plateId === id) + '">' + html(plate.title) + '</button>').join("") +
+    '</div><div id="anatomy-activity">' + anatomyActivity() + '</div></section>';
+}
+function anatomyActivity() {
+  const { plateId, order, index, correct, response, choices } = anatomyRound;
+  const plate = anatomyPractice[plateId];
+  if (index === order.length) return '<p class="feedback" tabindex="-1" id="anatomy-prompt" role="status">' + correct + ' of ' +
+    order.length + ' identified on the first try. Review the diagrams and try again.</p>' +
+    '<button class="button" type="button" data-anatomy-plate="' + plateId + '">Repeat this diagram</button>';
+  const target = order[index];
+  const [name, , , explanation] = plate.targets[target];
+  const [left, top, width, height] = plate.crop;
+  const [imageWidth, imageHeight] = plate.size;
+  const frame = '<div class="anatomy-frame" style="aspect-ratio:' + width + '/' + height + '">' +
+    '<img src="' + html(plate.image) + '" alt="' + html(plate.name) + '" loading="lazy" style="width:' + 100 * imageWidth / width +
+    '%;height:' + 100 * imageHeight / height + '%;left:' + -100 * left / width + '%;top:' + -100 * top / height + '%">' +
+    choices.map((choice, marker) => {
+      const [, x, y] = plate.targets[choice];
+      const state = response === null ? "" : choice === target ? " correct" : choice === response ? " missed" : "";
+      return '<button type="button" class="anatomy-marker' + state + '" data-anatomy-guess="' + choice +
+        '" aria-label="Marker ' + (marker + 1) + '" style="left:' + 100 * (x - left) / width +
+        '%;top:' + 100 * (y - top) / height + '%"' + (response === null ? '' : ' disabled') + '>' +
+        (marker + 1) + '</button>';
+    }).join("") + '</div>';
+  return '<p class="meta">Identification ' + (index + 1) + ' of ' + order.length + '</p>' +
+    '<h3 tabindex="-1" id="anatomy-prompt">Find the ' + html(name) + '</h3>' + frame +
+    (response === null ? '' : '<p class="feedback" role="status">' + (response === target ? 'Correct. ' : 'The correct position is marker ' +
+      (choices.indexOf(target) + 1) + '. ') + html(explanation) + '</p>' +
+      '<button class="button primary" type="button" data-anatomy-next>' +
+      (index + 1 === order.length ? 'See identification score' : 'Next identification') + '</button>') +
+    (plate.source ? '<p class="meta">Cropped study view. ' + link(plate.source, plate.credit) + ' · ' + link(plate.license, "License") + '</p>' : '');
+}
+function refreshAnatomy(headingFocus) {
+  const activity = main.querySelector("#anatomy-activity");
+  activity.innerHTML = anatomyActivity();
+  main.querySelectorAll("[data-anatomy-plate][aria-pressed]").forEach(button =>
+    button.setAttribute("aria-pressed", String(button.dataset.anatomyPlate === anatomyRound.plateId)));
+  activity.querySelector(headingFocus ? "#anatomy-prompt" : "[data-anatomy-next]")?.focus();
+}
+
 function conceptPage(concept) {
   if (!concept) return notFound();
   const category = categories[concept.category - 1];
@@ -296,10 +361,12 @@ function conceptPage(concept) {
     '</h1><p class="meta concept-meta">Workbook cell ' + html(concept.cell) + ' · ' +
     concept.videoIds.length + (concept.videoIds.length === 1 ? ' video' : ' videos') + '</p>' +
     '<div class="concept-objective"><strong>Study focus</strong><p>' + html(concept.topic) + '</p></div>' +
+    (concept.codes === "1.A.5" ? '<div class="actions"><button type="button" class="button primary" data-anatomy-open>Try diagram identification</button></div>' : '') +
     concept.sections.map(([heading, body]) => '<section class="subsection reading-block"><h2>' + html(heading) +
       '</h2><p>' + html(body) + '</p></section>').join("") +
     (concept.appliedCase ? appliedCase(concept.appliedCase, concept.codes) : '') +
     (concept.workedReferences ?? []).map(workedReference).join("") +
+    (concept.codes === "1.A.5" ? anatomyExercise() : "") +
     '<aside><h2>Apply it in PE</h2><p>' + html(concept.example) + '</p></aside>' +
     '<section class="subsection reading-block"><h2>Background and connections</h2>' +
     concept.context.map(p => '<p>' + html(p) + '</p>').join("") + '</section>' +
@@ -318,10 +385,11 @@ function conceptPage(concept) {
       concept.related.map(id => '<li><a href="#lesson/' + id + '">' + html(topicById.get(id).title) + '</a></li>').join("") +
     '</ul></details>' +
     '<section class="subsection concept-check" aria-labelledby="check-heading"><h2 id="check-heading">Check your understanding</h2>' +
-    '<p>Choose an answer for each question, then review the explanations.</p>' +
-    (prior ? '<p class="meta">Last check: ' + prior.right + ' of ' + prior.total + ' correct.</p>' : '') +
+    '<p>' + concept.reviewKeys.length + ' questions, including related applications. Review any misses, then try mixed or timed practice to see if you can apply the ideas across topics.</p>' +
+    (prior ? '<p class="meta">Last check: ' + prior.right + ' of ' + prior.total + ' correct.' +
+      (prior.total !== concept.reviewKeys.length ? ' This lesson now has a longer review.' : '') + '</p>' : '') +
     '<form id="concept-check" data-concept="' + concept.id + '">' +
-    concept.questions.map((question, index) => {
+    reviewQuestions(concept).map((question, index) => {
       const choices = shuffled([0, 1, 2, 3]);
       return '<fieldset><legend>' + html(question.prompt) + '</legend>' + choices.map(choice =>
         '<label class="choice"><input type="radio" name="check-' + index + '" value="' + choice +
@@ -337,21 +405,25 @@ function scoreConcept(form) {
   if (!concept?.group) return;
   const missed = new Set(saved.missed);
   let right = 0;
-  const feedback = concept.questions.map((question, index) => {
+  const questions = reviewQuestions(concept);
+  const feedback = questions.map((question, index) => {
     const choice = form.elements.namedItem("check-" + index).value;
     const correct = choice === "0";
-    const key = concept.id + ":" + (index + 1);
+    const key = question.key;
     if (correct) {
       right++;
       missed.delete(key);
     } else missed.add(key);
-    return '<li><strong>' + (correct ? 'Correct. ' : 'Correct answer: ' + sentence(question.choices[0]) + ' ') +
-      '</strong>' + html(question.explanation) + '</li>';
+    const related = question.lesson !== concept.id ? topicById.get(question.lesson) : null;
+    return '<li><p><strong>' + html(question.prompt) + '</strong></p><p><strong>' +
+      (correct ? 'Correct. ' : 'Correct answer: ' + sentence(question.choices[0]) + ' ') +
+      '</strong>' + html(question.explanation) + '</p>' +
+      (related && !correct ? '<p><a href="#' + topicRoute(related) + '">Review ' + html(related.title) + '</a></p>' : '') + '</li>';
   });
   saved.missed = [...missed];
-  updatePlan(concept.id, "check", { right, total: concept.questions.length });
+  updatePlan(concept.id, "check", { right, total: questions.length });
   form.querySelector("#check-feedback").innerHTML = '<div class="feedback"><strong>' + right + ' of ' +
-    concept.questions.length + ' correct</strong><ol class="refs">' + feedback.join("") + '</ol></div>';
+    questions.length + ' correct</strong><ol class="refs">' + feedback.join("") + '</ol></div>';
 }
 function lessonPage(lesson) {
   if (!lesson) return notFound();
@@ -367,7 +439,7 @@ function lessonPage(lesson) {
     '<section class="subsection"><h2>Workbook concept pages</h2><ul class="refs">' +
     concepts.filter(concept => concept.related.includes(lesson.id)).map(concept => '<li><a href="#' +
       topicRoute(concept) + '">' + html(concept.codes + ' · ' + concept.title) + '</a></li>').join("") + '</ul></section>' +
-    '<div class="actions">' + startButton("Practice this lesson", "lesson:" + lesson.id, true) +
+    '<div class="actions">' + startButton("Practice this lesson · " + lesson.reviewKeys.length + " questions", "lesson:" + lesson.id, true) +
     '<button class="button" type="button" data-complete="' + lesson.id + '" aria-pressed="' + Boolean(saved.plan[lesson.id]?.done) +
     '">' + (saved.plan[lesson.id]?.done ? "Lesson complete" : "Mark complete") + '</button></div></article></div>';
 }
@@ -532,7 +604,7 @@ function begin(mode) {
     const category = type === "category" ? categories.find(item => item.id === Number(key)) : null;
     if (!lesson && !category) return;
     settings = { title: lesson?.title || category.short };
-    chosen = shuffled(bank.filter(question => lesson ? question.lesson === key : question.category === category.id));
+    chosen = lesson ? shuffled(reviewQuestions(lesson)) : shuffled(bank.filter(question => question.category === category.id));
   }
   if (!chosen.length) return;
   quiz = {
@@ -712,6 +784,23 @@ main.addEventListener("change", event => {
 main.addEventListener("click", event => {
   const trigger = event.target.closest("button");
   if (!trigger) return;
+  if (trigger.hasAttribute("data-anatomy-open")) main.querySelector("#anatomy-prompt")?.focus();
+  if (trigger.dataset.anatomyPlate) {
+    startAnatomyRound(trigger.dataset.anatomyPlate);
+    refreshAnatomy(true);
+  }
+  if (trigger.dataset.anatomyGuess !== undefined && anatomyRound.response === null) {
+    anatomyRound.response = Number(trigger.dataset.anatomyGuess);
+    if (anatomyRound.response === anatomyRound.order[anatomyRound.index]) anatomyRound.correct++;
+    refreshAnatomy(false);
+  }
+  if (trigger.hasAttribute("data-anatomy-next") && anatomyRound.response !== null) {
+    anatomyRound.index++;
+    anatomyRound.response = null;
+    const next = anatomyRound.order[anatomyRound.index];
+    if (next !== undefined) anatomyRound.choices = anatomyChoices(anatomyPractice[anatomyRound.plateId], next);
+    refreshAnatomy(true);
+  }
   if (trigger.dataset.start) begin(trigger.dataset.start);
   if (trigger.hasAttribute("data-next") && quiz) advance();
   if (trigger.hasAttribute("data-jump")) jump(Number(trigger.dataset.jump));
