@@ -11199,16 +11199,36 @@ window.PraxisCurriculum = {
       ],
       "sections": [
         [
-          "Classify by purpose and interpretation",
-          "Formative assessment informs adjustments during learning; summative assessment describes achievement at a point in time. A checklist can be used either way. Authentic assessment asks learners to apply knowledge or skill in a meaningful context. Portfolios can show a pattern of work when tasks and criteria are documented."
+          "Purpose and timing",
+          "Diagnostic assessment identifies what students already know or can do and reveals gaps, such as throwing cues students need to practice. Baseline assessment (pre-assessment) records a starting point, such as successful passes out of ten before a unit. Formative assessment guides next steps during learning, such as changing a practice task after observing passes. Summative assessment evaluates achievement at the end of instruction, such as scoring a final serving task. Progress monitoring repeats a measure over time, such as checking the same balance criteria weekly."
         ],
         [
-          "Distinguish score references",
-          "Criterion-referenced interpretation compares performance with defined expectations. Norm-referenced interpretation compares it with a reference population. A standardized instrument prescribes administration or scoring conditions. Standardization alone does not determine whether the result is used formatively or summatively."
+          "How scores are interpreted",
+          "Criterion-referenced assessment compares performance with defined expectations, such as demonstrating three of four throwing cues. Norm-referenced assessment compares a score with a reference group, such as an age-based percentile. Ipsative (self-referenced) assessment compares current performance with the student's own earlier performance, such as improving from four to seven accurate passes out of ten."
         ],
         [
-          "Select a useful design",
-          "An analytic rubric separates features such as form, control, and selection. A holistic rubric summarizes an integrated performance. If the teacher needs to identify a next cue, an analytic record is often more actionable. If the goal is tactical choice, use a setting where a decision is actually required."
+          "How evidence is collected",
+          "Formal assessment uses a planned task and a defined way to collect or score evidence, such as a scheduled dribbling assessment scored with a rubric. Informal assessment gathers evidence through routine observation or questioning, such as asking a student why they moved wide during play. Selected-response assessment asks students to choose from provided options, such as selecting a pass on a game diagram. Constructed-response assessment asks students to generate an answer, such as explaining how to create a passing lane."
+        ],
+        [
+          "Demonstrations and collections of work",
+          "Performance assessment asks students to demonstrate a skill or complete a task, such as serving a volleyball for an observer. Authentic assessment asks students to apply learning in a realistic or meaningful context, such as choosing where to move during a modified game. Portfolio assessment uses a purposeful collection of work, such as early and later skill videos with a reflection. Standardized assessment uses consistent administration and scoring procedures, such as a fitness assessment given under a prescribed protocol."
+        ],
+        [
+          "Who evaluates the work",
+          "Teacher assessment uses teacher judgment, such as recording each student's striking cues. Peer assessment uses classmates' judgments against shared criteria, such as partners checking throwing cues. Self-assessment asks students to evaluate their own work using criteria, such as reviewing a serve video and choosing one cue to practice."
+        ],
+        [
+          "What learning is assessed",
+          "Cognitive assessment measures knowledge, reasoning, and decision-making, such as explaining why moving wide opened a passing lane. Psychomotor assessment measures physical skill execution, such as delivering an accurate pass. Affective assessment measures attitudes, values, and related behaviors through evidence such as using respectful language to resolve a disagreement in play."
+        ],
+        [
+          "Common PE scoring tools",
+          "A checklist records whether a criterion was observed. A rating scale records frequency or quality. An analytic rubric scores criteria separately, such as preparation, contact, and follow-through. A holistic rubric assigns one overall score. An anecdotal record documents a specific observation in a brief note. A quantitative measure records a number, such as distance, time, or successful attempts."
+        ],
+        [
+          "Praxis example",
+          "A teacher scores each student's movement to create a passing lane in keep-away using a rubric and uses the results to plan the next practice. The assessment is formative by purpose, criterion-referenced by score interpretation, a performance assessment by method, and authentic by context. Asking why the student moved provides additional evidence of cognitive learning."
         ],
         [
           "Classify by use of evidence",
