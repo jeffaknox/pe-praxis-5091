@@ -3590,9 +3590,25 @@ window.PraxisCurriculum = {
               "https://www.physio-pedia.com/External_Abdominal_Oblique"
             ]
           ],
-          "figure": [
-            "./praxis-muscle-map.svg",
-            "Original front and back schematics showing the approximate locations of major muscle groups."
+          "atlas": [
+            {
+              "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Anterior_View_of_Muscles.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:Anterior_View_of_Muscles.jpg",
+              "title": "Anterior muscles",
+              "hint": "Locate the pectoralis major, biceps, rectus abdominis, and quadriceps.",
+              "license": "4.0",
+              "shareAlike": true,
+              "credit": "OpenStax, cropped by CFCF"
+            },
+            {
+              "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Posterior_View_of_Muscles.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:Posterior_View_of_Muscles.jpg",
+              "title": "Posterior muscles",
+              "hint": "Locate the trapezius, latissimus dorsi, triceps, hamstrings, and gastrocnemius.",
+              "license": "4.0",
+              "shareAlike": true,
+              "credit": "OpenStax, cropped by CFCF"
+            }
           ]
         },
         {
@@ -3930,10 +3946,6 @@ window.PraxisCurriculum = {
             ]
           ],
           "after": "Check yourself by naming each bone on the diagram, then describe its location relative to a neighboring bone. For example, the fibula is lateral to the tibia and the metatarsals are distal to the tarsals.",
-          "figure": [
-            "./praxis-skeletal-map.svg",
-            "Original front-view schematic labeled with the 22 bones and bone groups in the table."
-          ],
           "links": [
             [
               "Human Anatomy, 6/e by Kent Van De Graaff: skeletal anatomy quiz (legacy link)",
@@ -3947,6 +3959,24 @@ window.PraxisCurriculum = {
               "OpenStax skeletal system chapters",
               "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction"
             ]
+          ],
+          "atlas": [
+            {
+              "image": "./praxis-skeleton-atlas.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:701_Axial_Skeleton-01.jpg",
+              "title": "Whole skeleton",
+              "hint": "Compare the front and back views. Find the sternum from the front and the scapula and vertebrae from the back.",
+              "license": "3.0",
+              "credit": "OpenStax College"
+            },
+            {
+              "image": "https://upload.wikimedia.org/wikipedia/commons/1/1d/808_Hip_Bone.jpg",
+              "source": "https://commons.wikimedia.org/wiki/File:808_Hip_Bone.jpg",
+              "title": "Hip bone detail",
+              "hint": "Find the ilium, ischium, and pubis and use the whole-skeleton plate to locate the sacrum.",
+              "license": "3.0",
+              "credit": "OpenStax College"
+            }
           ]
         }
       ],

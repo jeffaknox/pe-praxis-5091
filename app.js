@@ -75,9 +75,10 @@ function home() {
     '<h1>PE Praxis<br>Study Guide</h1><p>Read the concepts in the 5091 outline, watch worked examples, and check what you learned at the end of each page.</p>' +
     '<div class="actions">' + button("Browse concept pages", "study", true) + startButton("Take the diagnostic", "diagnostic") +
     '</div></div><div class="hero-image" role="img" aria-label="Physical education teacher demonstrating a skill in a school gym"></div></section>' +
-    '<section class="strip" aria-label="Study guide at a glance"><div><strong>' + concepts.length + ' concept pages</strong><span>Readings, videos, and a quiz on each page</span></div>' +
-    '<div><strong>' + (bank.length + mock.length) + ' original questions</strong><span>Lesson practice and a separate full-length exam</span></div>' +
-    '<div><strong>120 questions · 2 hours</strong><span>Official exam format</span></div></section>' +
+    '<nav class="strip" aria-label="Study shortcuts">' +
+    '<a href="#study"><strong>Browse ' + concepts.length + ' concepts</strong><span>Read a lesson and check your understanding</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
+    '<a href="#practice"><strong>Practice with ' + (bank.length + mock.length) + ' questions</strong><span>Choose a diagnostic, drill, or review set</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
+    '<a href="#exam-practice"><strong>Full-length practice exam</strong><span>120 questions · 2 hours</span><span class="strip-arrow" aria-hidden="true">→</span></a></nav>' +
     '<section aria-labelledby="categories"><div class="heading"><h2 id="categories">Study by Category</h2>' +
     '<p>Use the exam weights to plan your time, then spend extra time on the topics you miss.</p></div>' +
     '<div class="grid category-grid">' + categories.map(categoryCard).join("") + '</div></section>';
@@ -236,6 +237,18 @@ function referenceTable(headers, rows) {
       cells.map(value => '<td>' + html(value) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div>';
 }
 
+function anatomyAtlas(plates) {
+  return '<div class="anatomy-atlas">' + plates.map(plate =>
+    '<figure class="atlas-plate"><h3>' + html(plate.title) + '</h3><p>' + html(plate.hint) + '</p>' +
+    '<a class="atlas-image" href="' + html(plate.image) + '" target="_blank" rel="noopener noreferrer">' +
+    '<img loading="lazy" src="' + html(plate.image) + '" alt="' + html(plate.title + ' anatomy plate with labels') + '">' +
+    '<span>Open full-size ' + html(plate.title.toLowerCase()) + ' ↗</span></a><figcaption>' +
+    link(plate.source, plate.credit) + ' · ' +
+    link("https://creativecommons.org/licenses/" + (plate.shareAlike ? "by-sa/" : "by/") + plate.license + "/",
+      (plate.shareAlike ? "CC BY-SA " : "CC BY ") + plate.license) +
+    '</figcaption></figure>').join("") + '</div>';
+}
+
 function workedReference(resource) {
   const flow = resource.flow ? '<h3>Blood flow through the body</h3><ol class="circulation-flow">' +
     resource.flow.map(stop => '<li>' + html(stop) + '</li>').join("") + '</ol>' : '';
@@ -247,7 +260,7 @@ function workedReference(resource) {
     html(resource.figure[0]) + '" alt="' + html(resource.figure[1]) + '"><figcaption>' +
     html(resource.figure[1]) + '</figcaption></figure>' : '';
   return '<section class="subsection reading-block"><h2>' + html(resource.title) + '</h2>' +
-    figure + referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
+    figure + (resource.atlas ? anatomyAtlas(resource.atlas) : "") + referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
 }
 
 const passingUnit = [
@@ -360,6 +373,10 @@ function practiceCard(title, description, mode, disabled = false) {
   return '<section class="card practice-card"><h2>' + html(title) + '</h2><p>' + html(description) +
     '</p><div class="actions">' + (disabled ? '<span class="meta">Available after you miss a question.</span>' :
       startButton("Start " + title.toLowerCase(), mode, mode === "diagnostic")) + '</div></section>';
+}
+function examPractice() {
+  return intro("Full-length practice exam", "This 120-question, two-hour practice exam uses a separate question pool matched to the four ETS category weights. Review explanations after submitting.") +
+    '<div class="actions">' + startButton("Start full-length exam", "full", true) + button("See other practice options", "practice") + '</div>';
 }
 function practice() {
   return intro("Practice", "Use original selected-response questions to test both recall and classroom decisions. The full-length exam uses a separate question pool. Scores are raw practice results, not ETS scaled scores.") +
@@ -644,17 +661,17 @@ function render() {
   clearInterval(clock);
   const route = location.hash.slice(1) || "home";
   const [page, id] = route.split("/");
-  const navPage = ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology"].includes(page) ? "practice" : page;
+  const navPage = ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { home, study, practice, plan, register: registrationPage, sa: saPage, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
+  const pages = { home, study, practice, plan, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage };
   main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
-  if (page === "practice" && quiz) {
+  if (["practice", "exam-practice"].includes(page) && quiz) {
     main.insertAdjacentHTML("afterbegin", '<p class="panel">A practice session is in progress. ' + button("Resume practice", "quiz") + '</p>');
   }
   if (page === "quiz" && quiz?.deadline) {

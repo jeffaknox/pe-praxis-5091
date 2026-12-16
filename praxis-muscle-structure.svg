@@ -1,10 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 355" role="img" aria-labelledby="title desc">
-<title id="title">From muscle to myofibril</title><desc id="desc">An original nested-scale diagram showing a whole muscle, fascicle, muscle fiber, and myofibril.</desc>
-<style>text{font:18px system-ui,sans-serif;fill:#173b40} .title{font:bold 33px system-ui} .caption{font:17px system-ui} .label{font:bold 18px system-ui} .lead{fill:none;stroke:#648083;stroke-width:1.5} .bone{fill:#e9d8ac;stroke:#695c45;stroke-width:2} .fine{fill:none;stroke:#695c45;stroke-width:3;stroke-linecap:round}</style>
-<rect width="900" height="355" rx="24" fill="#f4faf9"/><text class="title" x="35" y="55">From muscle to myofibril</text><text class="caption" x="36" y="86">Each step shows a smaller structure inside the one before it.</text>
-<g stroke="#772a37" stroke-width="3"><path fill="#c75a64" d="M58 181 C97 180 107 125 165 125 C207 124 213 169 252 181 C210 191 207 238 165 237 C108 237 96 184 58 181Z"/>
-<circle cx="347" cy="180" r="52" fill="#df8d91"/><circle cx="542" cy="180" r="41" fill="#e9a5a8"/><circle cx="740" cy="180" r="23" fill="#b04b5b"/></g>
-<g fill="#a74754"><circle cx="325" cy="164" r="9"/><circle cx="347" cy="158" r="9"/><circle cx="369" cy="164" r="9"/><circle cx="322" cy="189" r="9"/><circle cx="347" cy="180" r="9"/><circle cx="370" cy="189" r="9"/><circle cx="347" cy="204" r="9"/><circle cx="522" cy="168" r="3.8"/><circle cx="540" cy="163" r="3.8"/><circle cx="559" cy="168" r="3.8"/><circle cx="523" cy="187" r="3.8"/><circle cx="541" cy="182" r="3.8"/><circle cx="560" cy="187" r="3.8"/><circle cx="541" cy="200" r="3.8"/></g>
-<g fill="none" stroke="#496863" stroke-width="3"><path d="M261 180h25l-8-6m8 6-8 6 M414 180h70l-8-6m8 6-8 6 M600 180h104l-8-6m8 6-8 6"/></g>
-<text class="label" x="108" y="285">Whole muscle</text><text class="label" x="308" y="285">Fascicle</text><text class="label" x="490" y="285">Muscle fiber</text><text class="label" x="700" y="285">Myofibril</text>
-<text x="97" y="316">Contains bundles</text><text x="278" y="316">Bundle of fibers</text><text x="483" y="316">One muscle cell</text><text x="646" y="316">Contractile structures</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="485" viewBox="0 0 960 485" role="img" aria-labelledby="title desc">
+  <title id="title">Organization of skeletal muscle</title>
+  <desc id="desc">Four magnifications show a whole muscle made of fascicles, a fascicle made of muscle fibers, a muscle fiber made of myofibrils, and a banded myofibril made of repeating sarcomeres.</desc>
+  <defs>
+    <linearGradient id="muscle" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#faafa5"/><stop offset=".48" stop-color="#b94e52"/><stop offset="1" stop-color="#732830"/>
+    </linearGradient>
+    <linearGradient id="tendon" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f7e9d2"/><stop offset="1" stop-color="#bea890"/>
+    </linearGradient>
+    <pattern id="bands" width="19" height="16" patternUnits="userSpaceOnUse">
+      <path fill="#743143" d="M0 0h4v16H0zm13 0h3v16h-3z"/><path fill="#e88f91" d="M4 0h3v16H4zm12 0h3v16h-3z"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto">
+      <path d="m0 0 8 4-8 4Z" fill="#496362"/>
+    </marker>
+    <g id="bundle">
+      <ellipse rx="8" ry="9" fill="#f5a19b" stroke="#963b47" stroke-width="1.2"/>
+      <circle cx="-2.5" cy="-2.8" r="1.8" fill="#ad4a53"/><circle cx="2.5" cy="2.5" r="1.8" fill="#ad4a53"/>
+    </g>
+    <style>
+      text{font-family:system-ui,sans-serif;fill:#143439}.title{font-size:30px;font-weight:720}.sub{font-size:17px;fill:#486568}
+      .head{font-size:22px;font-weight:700}.copy{font-size:16px;fill:#486568}
+      .leader{fill:none;stroke:#496362;stroke-width:1.6}
+    </style>
+  </defs>
+  <rect width="960" height="485" rx="18" fill="#f3f8f7"/>
+  <text class="title" x="32" y="54">Organization of skeletal muscle</text>
+  <text class="sub" x="32" y="84">Each view magnifies one structure in the preceding view.</text>
+  <path d="M32 106H928" stroke="#cadad7"/>
+  <g transform="translate(28 146)">
+    <text class="head" x="8" y="0">Whole muscle</text>
+    <path d="M0 112H52L61 132H0Z" fill="url(#tendon)" stroke="#9a8470"/>
+    <path d="M28 113C75 95 80 58 133 63C162 65 174 90 174 121C174 151 158 174 132 177C83 177 74 147 28 130Z" fill="url(#muscle)" stroke="#833740" stroke-width="2"/>
+    <path d="M38 118C85 102 101 75 142 79M41 123C85 117 114 104 144 104M40 127C82 135 106 151 144 149" fill="none" stroke="#f7a9a3" stroke-width="2" opacity=".8"/>
+    <ellipse cx="152" cy="121" rx="27" ry="48" fill="#fee0d4" stroke="#833740" stroke-width="2"/>
+    <g transform="translate(152 121)">
+      <use href="#bundle" y="-32"/><use href="#bundle" x="-11" y="-16"/><use href="#bundle" x="11" y="-16"/>
+      <use href="#bundle" x="-11" y="4"/><use href="#bundle" x="11" y="4"/><use href="#bundle" y="23"/>
+    </g>
+    <path class="leader" d="M20 136v66h12"/><text class="copy" x="37" y="207">Tendon</text>
+    <text class="copy" x="8" y="252">Connective tissue surrounds</text><text class="copy" x="8" y="274">bundles of muscle fibers.</text>
+  </g>
+  <path class="leader" d="M216 267h38" marker-end="url(#arrow)"/>
+  <g transform="translate(258 146)">
+    <text class="head" x="8" y="0">Fascicle</text>
+    <path d="M21 91h120v60H21c-24 0-24-60 0-60z" fill="url(#muscle)" stroke="#833740"/>
+    <path d="M13 103h121M9 113h122M9 124h122M12 136h121" stroke="#ffd0c2" stroke-width="2"/>
+    <ellipse cx="143" cy="121" rx="24" ry="30" fill="#fee0d4" stroke="#833740" stroke-width="2"/>
+    <g fill="#c05e65" stroke="#9c3945"><circle cx="142" cy="103" r="5"/><circle cx="133" cy="115" r="5"/><circle cx="151" cy="116" r="5"/><circle cx="142" cy="127" r="5"/><circle cx="150" cy="138" r="5"/><circle cx="132" cy="135" r="4"/></g>
+    <path class="leader" d="M147 134v65h-25"/><text class="copy" x="15" y="205">Individual fibers</text>
+    <text class="copy" x="8" y="252">A fascicle is a bundle</text><text class="copy" x="8" y="274">of muscle cells.</text>
+  </g>
+  <path class="leader" d="M437 267h43" marker-end="url(#arrow)"/>
+  <g transform="translate(486 146)">
+    <text class="head" x="8" y="0">Muscle fiber</text>
+    <path d="M22 99h125v44H22c-19 0-19-44 0-44z" fill="url(#muscle)" stroke="#833740"/>
+    <path d="M29 101v40m15-40v40m15-40v40m15-40v40m15-40v40m15-40v40m15-40v40" stroke="#f8b2ac" stroke-width="3" opacity=".7"/>
+    <ellipse cx="147" cy="121" rx="17" ry="22" fill="#fcd6cb" stroke="#833740"/>
+    <g fill="#a13b51"><circle cx="147" cy="107" r="2.6"/><circle cx="151" cy="115" r="2.6"/><circle cx="142" cy="115" r="2.6"/><circle cx="139" cy="123" r="2.6"/><circle cx="147" cy="123" r="2.6"/><circle cx="155" cy="124" r="2.6"/><circle cx="143" cy="132" r="2.6"/><circle cx="152" cy="133" r="2.6"/></g>
+    <path class="leader" d="M149 135v64h-19"/><text class="copy" x="34" y="205">Myofibrils</text>
+    <text class="copy" x="8" y="252">One muscle cell contains</text><text class="copy" x="8" y="274">many myofibrils.</text>
+  </g>
+  <path class="leader" d="M669 267h43" marker-end="url(#arrow)"/>
+  <g transform="translate(719 146)">
+    <text class="head" x="8" y="0">Myofibril</text>
+    <rect x="11" y="113" width="171" height="16" rx="4" fill="url(#bands)" stroke="#833740"/>
+    <path class="leader" d="M57 138v10h19v-10m-9 10v51h12"/><text class="copy" x="84" y="205">Sarcomere</text>
+    <text class="copy" x="8" y="252">Sarcomeres repeat along</text><text class="copy" x="8" y="274">each myofibril.</text>
+  </g>
+</svg>
