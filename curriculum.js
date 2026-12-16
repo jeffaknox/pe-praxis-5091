@@ -3746,61 +3746,76 @@ window.PraxisCurriculum = {
           ],
           "rows": [
             [
-              "Anterior (ventral in humans)",
-              "Toward the front in standard human anatomical position.",
-              "The patella is anterior to the knee joint."
+              "Anterior (ventral in upright humans)",
+              "Toward the front of the body.",
+              "The toes are anterior to the heel."
             ],
             [
-              "Posterior (dorsal in humans)",
-              "Toward the back.",
-              "The popliteus is posterior to the patella."
+              "Posterior (dorsal in upright humans)",
+              "Toward the back of the body.",
+              "The popliteus muscle is posterior to the patella."
             ],
             [
               "Superior (cranial)",
-              "Toward the head or above.",
-              "The eyes are superior to the mouth."
+              "Above or closer to the head.",
+              "The orbits (eye sockets) are superior to the mouth (oris)."
             ],
             [
               "Inferior (caudal)",
-              "Toward the feet or below in an upright human.",
+              "Below or toward the tail end. In the upright trunk, caudal is toward the coccyx.",
               "The pelvis is inferior to the abdomen."
             ],
             [
-              "Medial",
-              "Toward the midsagittal plane.",
-              "The great toe (hallux) is medial to the other toes."
+              "Lateral",
+              "Farther away from the body’s midline.",
+              "The thumb (pollex) is lateral to the other fingers when the palms face forward."
             ],
             [
-              "Lateral",
-              "Away from the midsagittal plane.",
-              "The thumb is lateral to the little finger in anatomical position."
+              "Medial",
+              "Closer to the body’s midline.",
+              "The great toe (hallux) is the most medial toe."
             ],
             [
               "Proximal",
-              "Nearer the limb’s attachment to the trunk.",
-              "The upper arm is proximal to the forearm."
+              "Closer to the point of attachment or to the trunk along a limb.",
+              "The upper arm (brachium) is proximal to the forearm (antebrachium)."
             ],
             [
               "Distal",
-              "Farther from the limb’s attachment.",
-              "The lower leg is distal to the thigh."
+              "Farther from the point of attachment or the trunk along a limb.",
+              "The lower leg (crus) is distal to the thigh; the tibia lies distal to the femur."
             ],
             [
               "Superficial",
               "Closer to the body surface.",
-              "Skin is superficial to bone."
+              "The skin is superficial to the bones."
             ],
             [
               "Deep",
               "Farther from the body surface.",
               "The brain is deep to the skull."
+            ],
+            [
+              "Ventral and dorsal",
+              "Ventral is belly-side; dorsal is back-side. These correspond to anterior and posterior in upright human anatomy.",
+              "On a four-legged animal, the belly lies ventral to the spine. The back lies dorsal to the belly. Neither term means toward the head."
             ]
           ],
-          "after": "Use anatomical position as the reference: standing upright, facing forward, arms at the sides, palms forward. Use the person’s own right and left. Ventral means belly-side and dorsal means back-side; those correspond to anterior and posterior in upright humans. In a four-legged animal, belly-side is not the headward direction.",
+          "after": "Directional terms describe one structure in relation to another. Use anatomical position as the reference: upright, facing forward, arms at the sides, and palms forward. An observer facing someone sees that person’s right on the observer’s left. Study each opposite pair, then reverse a comparison to check yourself. For example, if skin is superficial to bone, bone is deep to skin.",
           "links": [
             [
               "OpenStax anatomical terminology",
               "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+            ]
+          ],
+          "figures": [
+            [
+              "./praxis-directional-position.svg",
+              "Front and side views show superior, inferior, medial, lateral, anterior, and posterior relative to anatomical position."
+            ],
+            [
+              "./praxis-directional-relationships.svg",
+              "An arm shows proximal and distal, a tissue cross-section shows superficial and deep, and a four-legged animal shows dorsal and ventral."
             ]
           ]
         },

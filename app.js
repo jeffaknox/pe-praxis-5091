@@ -256,11 +256,13 @@ function workedReference(resource) {
     resource.links.map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul>' : '';
   const download = resource.download ? '<p><a class="button" download href="' + html(resource.download[1]) + '">' +
     html(resource.download[0]) + '</a></p>' : '';
-  const figure = resource.figure ? '<figure class="study-figure"><img loading="lazy" src="' +
-    html(resource.figure[0]) + '" alt="' + html(resource.figure[1]) + '"><figcaption>' +
-    html(resource.figure[1]) + '</figcaption></figure>' : '';
+  const figures = resource.figures ?? (resource.figure ? [resource.figure] : []);
+  const illustrations = figures.map(([url, caption]) =>
+    '<figure class="study-figure"><a href="' + html(url) + '" target="_blank" rel="noopener noreferrer">' +
+    '<img loading="lazy" src="' + html(url) + '" alt="' + html(caption) + '">' +
+    '<span>Open full-size illustration ↗</span></a><figcaption>' + html(caption) + '</figcaption></figure>').join("");
   return '<section class="subsection reading-block"><h2>' + html(resource.title) + '</h2>' +
-    figure + (resource.atlas ? anatomyAtlas(resource.atlas) : "") + referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
+    illustrations + (resource.atlas ? anatomyAtlas(resource.atlas) : "") + referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
 }
 
 const passingUnit = [
