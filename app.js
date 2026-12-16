@@ -114,6 +114,8 @@ function saPage() {
     '<section class="panel subsection sa-feature"><h2>Start here: Assistive technology ranking</h2>' +
     '<p>Practice ranking supports from least to most effective. Identify the learning goal and the barrier first, then compare how well each choice supports safe, independent participation.</p>' +
     '<div class="actions">' + button("Try the ranking exercises", "assistive-technology", true) + '</div></section>' +
+    '<section class="panel subsection"><h2>Follow a complete PE unit</h2><p>Use a five-lesson passing unit to connect objectives, progressions, feedback, and assessment.</p>' +
+    '<div class="actions">' + button("Open the worked unit", "concept/concept-3-a-7") + '</div></section>' +
     saTopics.map(([section, items]) => '<section class="subsection sa-topics"><h2>' + html(section) + '</h2><div class="grid">' +
       items.map(([label, code, summary]) => {
         const concept = concepts.find(concept => concept.codes === code);
@@ -239,6 +241,24 @@ function workedReference(resource) {
     referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + references + '</section>';
 }
 
+const passingUnit = [
+  ["Set the objective", "3.A.6"], ["Sequence the practices", "3.A.2"],
+  ["Give feedback", "3.A.3"], ["Set up peer and self-assessment", "3.B.7"],
+  ["Compare formative and summative uses", "3.B.4"], ["Plan the next lesson from results", "3.B.6"],
+];
+
+function appliedCase(resource, code) {
+  return '<section class="subsection reading-block applied-case"><h2>' + html(resource.title) + '</h2>' +
+    resource.sections.map(([heading, body]) => '<h3>' + html(heading) + '</h3><p>' + html(body) + '</p>').join("") +
+    '<aside><h3>Try it in another situation</h3><p>' + html(resource.transfer.prompt) +
+    '</p><details><summary>Compare with a model response</summary><p>' + html(resource.transfer.model) + '</p></details></aside>' +
+    '<h3>Watch and apply</h3>' + videoEntry(resource.video) +
+    (code === "3.A.7" ? '<h3>Follow the unit planning decisions</h3><ol class="refs">' +
+      passingUnit.map(([name, target]) => '<li><a href="#' +
+        topicRoute(concepts.find(concept => concept.codes === target)) + '">' + html(name) + '</a></li>').join("") +
+      '</ol>' : '') + '</section>';
+}
+
 function conceptPage(concept) {
   if (!concept) return notFound();
   const category = categories[concept.category - 1];
@@ -254,12 +274,14 @@ function conceptPage(concept) {
     '<div class="concept-objective"><strong>Study focus</strong><p>' + html(concept.topic) + '</p></div>' +
     concept.sections.map(([heading, body]) => '<section class="subsection reading-block"><h2>' + html(heading) +
       '</h2><p>' + html(body) + '</p></section>').join("") +
+    (concept.appliedCase ? appliedCase(concept.appliedCase, concept.codes) : '') +
     (concept.workedReference ? workedReference(concept.workedReference) : '') +
     '<aside><h2>Apply it in PE</h2><p>' + html(concept.example) + '</p></aside>' +
     '<section class="subsection reading-block"><h2>Background and connections</h2>' +
     concept.context.map(p => '<p>' + html(p) + '</p>').join("") + '</section>' +
-    '<section class="subsection"><h2>Watch and apply</h2>' +
-    concept.videoIds.map(videoEntry).join("") + '</section>' +
+    (concept.videoIds.some(id => id !== concept.appliedCase?.video) ?
+      '<section class="subsection"><h2>' + (concept.appliedCase ? 'More videos to study' : 'Watch and apply') + '</h2>' +
+      concept.videoIds.filter(id => id !== concept.appliedCase?.video).map(videoEntry).join("") + '</section>' : '') +
     (concept.supplements?.length ? '<section class="subsection"><h2>Applied lessons</h2><div class="grid">' +
       concept.supplements.map(id => topicCard(topicById.get(id))).join("") + '</div></section>' : '') +
     (["3.B.8", "4.C.1", "4.C.2"].includes(concept.codes) ?

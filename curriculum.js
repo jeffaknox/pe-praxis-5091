@@ -2760,13 +2760,45 @@ window.PraxisCurriculum = {
             "Lock all joints at contact"
           ],
           "explanation": "Giving increases stopping time and reduces average force for the same momentum change."
+        },
+        {
+          "prompt": "What changes when a learner stops the same incoming ball over twice as much time?",
+          "choices": [
+            "Average net stopping force falls while the net impulse needed to stop it remains the same.",
+            "The ball needs twice as much impulse.",
+            "Average net stopping force stays the same and momentum doubles.",
+            "The ball accelerates forward after being stopped."
+          ],
+          "explanation": "Impulse equals change in momentum. With the same start and end, doubling the time cuts the average force magnitude in half."
         }
       ],
       "example": "Compare catching a ball with stiff arms and catching while bringing it toward the body. Ask candidates to explain the same change in momentum over different stopping times.",
       "context": [
         "A stable position generally has a wider base of support and a lower center of mass, with the line of gravity within the base. In movement, stability and mobility are traded off. A player deliberately shifts weight outside the current base to initiate a step.",
         "Torque depends on force and the perpendicular moment arm. Holding a load farther from the joint generally increases the torque the muscles must counter. In a throw, a coordinated step and trunk rotation help transfer momentum to the arm and hand. The segments need to contribute in a coordinated sequence."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Explain why giving with the hands helps a catch",
+        "video": "impulse",
+        "sections": [
+          [
+            "Compare like conditions",
+            "Two students stop the same ball traveling at the same speed. One stops it abruptly with stiff arms. The other lets the hands move backward before the ball comes to rest. The change in the ball’s momentum is about the same. Spreading the change over more time reduces the average net force required to stop the ball."
+          ],
+          [
+            "Use numbers to test the reasoning",
+            "Imagine a 0.5 kilogram ball moving at 4 meters per second. Its initial momentum is 2 kilogram meters per second. Bringing it to rest requires a net impulse of magnitude 2 newton seconds. If the stop takes 0.1 second, the average net force magnitude is 20 newtons. If it takes 0.2 second, the average is 10 newtons. Real catches have changing force across the interval; the example compares averages."
+          ],
+          [
+            "Transfer the principle carefully",
+            "The same reasoning helps explain why controlled flexion can spread the deceleration during a landing. When mass or approach speed changes, momentum changes too, so force cannot be compared from stopping time alone. In instruction, choose a catch task with a predictable feed and a cue such as “soft hands,” then observe whether the learner receives the ball without losing control."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Two balls are caught over the same stopping time, but one has twice the incoming momentum. How do the average stopping forces compare?",
+          "model": "Under the same assumptions about stopping to rest, the ball with twice the initial momentum requires twice the average net force magnitude."
+        }
+      }
     },
     {
       "id": "concept-1-a-3",
@@ -2926,6 +2958,16 @@ window.PraxisCurriculum = {
             "Practicing a short written reaction task"
           ],
           "explanation": "Power involves producing force rapidly, and an explosive jump is a direct application."
+        },
+        {
+          "prompt": "A student keeps the same three brisk walking days and pace but adds five minutes to each session. Which FITT component was intentionally changed?",
+          "choices": [
+            "Time.",
+            "Frequency.",
+            "Intensity.",
+            "Type."
+          ],
+          "explanation": "The bout is longer while the number of sessions, planned pace, and mode stay the same."
         }
       ],
       "example": "A student wants to improve the ability to repeat moderate work over several minutes. Design a starting activity, explain how to progress it gradually, and identify an indicator of effort such as perceived exertion.",
@@ -2963,6 +3005,28 @@ window.PraxisCurriculum = {
           ]
         ],
         "after": "Only time changes in this example. That is a gradual progression toward an aerobic endurance goal. Changing all four variables at once makes it harder to tell why effort or performance changed."
+      },
+      "appliedCase": {
+        "title": "Use FITT and energy-system reasoning in a walking unit",
+        "video": "fitt",
+        "sections": [
+          [
+            "Distinguish the dominant contribution from an exclusive pathway",
+            "A short maximal acceleration makes heavy demands on the ATP-phosphocreatine system. Repeated high-intensity work also depends on glycolytic energy supply, while longer sustainable activity draws more heavily on oxidative metabolism. All systems contribute. Intensity, duration, and recovery change their relative roles."
+          ],
+          [
+            "Use a simple intervention",
+            "A student completes three 12-minute brisk walks a week at a sustainable effort. Changing to three 16-minute walks changes time while keeping frequency and type stable. Adding a fourth 12-minute walk changes frequency. Adding brief faster intervals changes intensity during those intervals. Tracking one planned change at a time helps the student describe how the program progressed."
+          ],
+          [
+            "Distinguish acute responses from adaptations",
+            "Heart rate and ventilation rise during a brisk walk to support increased metabolic demand. These responses occur during the bout. With repeated training, the same submaximal task may feel easier and require a lower heart rate for the same external workload. For a class assignment, assess whether students can explain and apply a plan with appropriate effort rather than scoring an individual based solely on a physiological response."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A learner substitutes cycling for walking at the same weekly frequency and duration. Which FITT variable changed, and what additional detail would help judge the workload?",
+          "model": "Type changed. An effort indicator or comparable measure of intensity helps judge whether workload was maintained."
+        }
       }
     },
     {
@@ -3460,6 +3524,16 @@ window.PraxisCurriculum = {
             "A different student completed the progression"
           ],
           "explanation": "Consistent prerequisite performance supports a readiness decision."
+        },
+        {
+          "prompt": "Which observation provides the clearest evidence of transfer for a learner who practiced tossing to one fixed distance?",
+          "choices": [
+            "Successful tosses to a previously unpracticed target distance in a subsequent lesson.",
+            "A correct toss on the last trial of the original blocked drill.",
+            "An accurate verbal description of the teacher’s demonstration.",
+            "A better score after the teacher physically guides the motion."
+          ],
+          "explanation": "The new target distance tests whether the movement can be adapted beyond the task used in practice."
         }
       ],
       "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
@@ -3497,6 +3571,28 @@ window.PraxisCurriculum = {
           ]
         ],
         "after": "These are separate design decisions. A student can practice different distances in blocks. A successful drill shows acquisition during practice. Check retention later on the learned task and transfer in a changed situation. For example, ask learners to repeat the serve next class, then serve toward a new target during modified play."
+      },
+      "appliedCase": {
+        "title": "From blocked practice to a flexible skill",
+        "video": "motorstages",
+        "sections": [
+          [
+            "Choose a starting task based on evidence",
+            "A beginner learning an underhand toss may need to focus on one cue and repeat at a predictable distance. A learner who succeeds reliably there can try different target distances or decide when and where to release in a simple game. Use readiness and performance evidence to select the next task. Age and experience inform the decision but do not predict every learner’s needs."
+          ],
+          [
+            "Separate practice performance from learning",
+            "Blocked practice repeats a task variant before moving on. It can help beginners understand the movement and show quick gains within the session. Interleaving different variants may make the session look less fluent because learners must plan each response. Judge learning with a delayed retention check and a transfer task that differs from the practice setup."
+          ],
+          [
+            "Use two follow-up observations",
+            "Recheck the familiar underhand toss on another day to sample retention. Then change the target angle or introduce a choice of target to sample transfer. Keep track of which condition changed. A learner may retain a practiced pattern but need more varied tasks before applying it in a novel situation."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A learner is accurate in the same drill at the end of practice but struggles when the target moves the next day. What does that show?",
+          "model": "It flags difficulty transferring to the moving target. A separate recheck of the original task is needed to tell whether the practiced performance was retained."
+        }
       }
     },
     {
@@ -3895,13 +3991,45 @@ window.PraxisCurriculum = {
             "The teacher has a written rule by the door"
           ],
           "explanation": "Performance under actual task conditions is the relevant evidence."
+        },
+        {
+          "prompt": "Which observation most clearly shows the stop routine worked?",
+          "choices": [
+            "Students stop movement and secure equipment across the activity area when the agreed cue occurs.",
+            "Students say they remember the rule at the start of class.",
+            "The nearest groups stop after the teacher repeats the cue.",
+            "The class becomes quieter while some students continue moving."
+          ],
+          "explanation": "Successful implementation requires the defined behavior across the space under the actual task conditions."
         }
       ],
       "example": "One ball per team leaves most students waiting. Split the task into several small courts, use predictable rotations, and observe whether each student gets meaningful repetitions.",
       "context": [
         "Teach routines before they are needed. Model how to enter the space, get equipment, stop on signal, rotate, and return equipment. Rehearse, observe, give feedback, and revisit weak routines. Predictable routines free time for learning.",
         "Active supervision combines moving, scanning, and interacting. Position yourself so students and higher-risk zones remain visible. Use brief pre-corrections before transitions and reinforce specific behaviors. If a problem recurs, review the environment and the clarity of the routine before assuming intent."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Teach and test a stop signal before game play",
+        "video": "stopping",
+        "sections": [
+          [
+            "Define actions you can see",
+            "In an elementary PE unit, teach a combined visual and auditory signal. Students stop traveling, secure or set down equipment as instructed, and orient toward the source of the next direction. Demonstrate with a ball in hand and while moving. Ask learners to show the sequence before the first full activity."
+          ],
+          [
+            "Rehearse under gradually harder conditions",
+            "Practice in personal space without equipment, then while walking, then with balls in a clearly bounded practice lane. Check whether all students received the cue. If learners near the far end miss it, vary the signal position or use a support shown to reach them. Clarify where attention should go before equipment is collected."
+          ],
+          [
+            "Measure the routine as a class skill",
+            "Record how many students act within the agreed time and whether equipment is secured. Look for differences by location and activity condition. Rehearse the exact part that breaks down and give feedback that describes the expected action. A loud cue followed by repeated reminders may stop a class eventually without teaching the routine."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Students stop walking quickly but equipment keeps rolling into neighboring lanes. What should you teach again?",
+          "model": "Practice securing equipment at the signal. Model the expected action for each type of equipment, then check it during a short trial."
+        }
+      }
     },
     {
       "id": "concept-2-a-2",
@@ -3962,13 +4090,45 @@ window.PraxisCurriculum = {
             "Students choose their result before practice"
           ],
           "explanation": "Choice should support autonomy and access while retaining meaningful learning."
+        },
+        {
+          "prompt": "Which change best supports competence and autonomy after several throwing misses?",
+          "choices": [
+            "Offer a choice of reachable target distances and use evidence to help the learner select the next challenge.",
+            "Display everyone’s throwing scores from highest to lowest.",
+            "Have the learner watch from the side until confidence returns.",
+            "Offer a prize only to the farthest thrower."
+          ],
+          "explanation": "A reachable challenge supports a sense of progress and the choice gives the learner control over how to begin."
         }
       ],
       "example": "A student avoids a task after publicly finishing last. Offer two levels serving the same goal, use private progress tracking, and acknowledge strategies that helped improve performance.",
       "context": [
         "Students are more likely to engage when tasks are attainable, progress is visible, they have meaningful choices, and they feel connected to others. A mastery climate emphasizes improvement, effort applied to a strategy, and learning from errors. Goals can be private, specific, and revised after feedback.",
         "Positive behavior support starts with clearly described expectations plus opportunities to practice. Behavior-specific praise names the helpful behavior. When concerns persist, use observations of what happened before, during, and after the behavior, then teach and reinforce a useful replacement behavior."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Support motivation after repeated misses",
+        "video": "motivation",
+        "sections": [
+          [
+            "Identify what the student is experiencing",
+            "A learner steps out of a throwing station after several misses and a public comparison of scores. Ask privately what made the station difficult. The learner may need a reachable challenge, some choice over how to practice, or assurance that partners will interact respectfully. Each need suggests a different change."
+          ],
+          [
+            "Design choice with a common target",
+            "Offer two target sizes and allow the learner to select an appropriate starting distance. Keep the objective of a controlled throw. Use a short personal goal such as reaching a broad target in three of five attempts and provide clear evidence when the learner improves. Rotate partner roles so everyone participates and learns how to give respectful feedback."
+          ],
+          [
+            "Check engagement and skill",
+            "Observe whether the student resumes trying, stays involved, and improves on the cue. Give specific recognition for an effective action such as following through toward the target. Move to a new challenge when the learner is ready. Increased participation matters, and the teacher should also check what the student is learning during that participation."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A student participates in a private practice lane but withdraws during partner practice. What would you try next?",
+          "model": "Ask what changed, then teach and monitor supportive partner roles. Provide a partner or small-group option where the student can continue to practice the same skill."
+        }
+      }
     },
     {
       "id": "concept-2-a-3",
@@ -4239,13 +4399,45 @@ window.PraxisCurriculum = {
             "Let a partner perform the task in their place"
           ],
           "explanation": "The replacement gives access to needed help while maintaining the routine."
+        },
+        {
+          "prompt": "Which action best illustrates pre-correction before a recurring equipment problem?",
+          "choices": [
+            "Prompt and demonstrate the collector role immediately before students rotate.",
+            "Wait for crowding and apply a consequence to every group.",
+            "Post a new rule after class without rehearsing it.",
+            "Remove all active practice from the unit."
+          ],
+          "explanation": "Pre-correction prompts the expected action before the situation in which the problem typically occurs."
         }
       ],
       "example": "A class reaches the next station quickly, but balls roll across walking routes. Reteach the sequence “ball in rack, walk around cones, wait behind line.” Rehearse without time pressure, then check both transition time and the number of unsecured balls. Keep the time goal secondary until the safety steps are consistent.",
       "context": [
         "Write routines as observable actions. For a stop signal, specify what students do with equipment, where they look, and what they do before restarting. Demonstrate the entire sequence in the activity space, rehearse at walking speed, then practice with equipment. Check students can respond under realistic noise and movement.",
         "Diagnose the pattern before intervening. If most students miss a new routine or need repeated reminders at one station, check modeling, signal access, and task demands. If nearly everyone follows it and one student struggles, use a discreet prompt and investigate access or other individual needs. Use a dual sound and visual signal when the whole class cannot reliably detect sound alone."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Respond to predictable problems at equipment stations",
+        "video": "precorrection",
+        "sections": [
+          [
+            "Locate the trigger",
+            "Students crowd the equipment cart and several begin playing before the next task is ready. Observe when it happens: the signal to change stations leads everyone toward one cart with unclear roles. Change the setup by giving each station an equipment bin and teaching which partner retrieves the item."
+          ],
+          [
+            "Prompt the expected behavior before the transition",
+            "Before the next rotation, state the action briefly: “One collector, partner waits at the cone.” Have a pair demonstrate and rehearse. Move through the area, scan, and acknowledge the action as it occurs. Correct a mistake briefly and give the student a chance to repeat the expected action."
+          ],
+          [
+            "Use the pattern to adjust support",
+            "Compare crowding, waiting time, and premature equipment use across rotations. If most students improve and one group still struggles, check whether its route is unclear or its equipment bin is in the wrong place. Use individual prompts or environmental changes when appropriate. Persistent behavior may require coordinated follow-up through school procedures."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A teacher reminds students of the routine only after the crowd has formed. Where should the reminder move?",
+          "model": "Place the brief reminder just before the station-change signal, then monitor the transition and reinforce the action."
+        }
+      }
     },
     {
       "id": "concept-2-b-1",
@@ -4609,7 +4801,8 @@ window.PraxisCurriculum = {
         "movement",
         "motorstages",
         "forearm",
-        "onenote-0YUTrIW1eYg"
+        "onenote-0YUTrIW1eYg",
+        "soccer"
       ],
       "sources": [
         "fms",
@@ -4670,6 +4863,16 @@ window.PraxisCurriculum = {
             "The student prefers a different sport"
           ],
           "explanation": "The repeated breakdown identifies an appropriate variable to scale."
+        },
+        {
+          "prompt": "In a passing task, students reach the accuracy criterion with a stationary partner but often miss a partner jogging into space. What change best isolates the next learning demand?",
+          "choices": [
+            "Use the same distance and a receiver who walks along a predictable path.",
+            "Move both partners farther apart and allow a defender to intercept.",
+            "Keep both partners stationary and grade their game decisions.",
+            "Use full-speed play so movement is more authentic."
+          ],
+          "explanation": "A predictable moving target isolates timing and lead distance. Increasing distance or adding a defender would introduce extra demands before the teacher knows which part needs attention."
         }
       ],
       "example": "A class explores jumping with different pathways and levels. Ask students to describe what changed while the underlying locomotor skill stayed constant.",
@@ -4702,6 +4905,28 @@ window.PraxisCurriculum = {
           ]
         ],
         "after": "If a serial sequence breaks down at one transition, isolate that transition briefly, then reconnect the parts. If a continuous skill depends on steady rhythm, practice enough of the whole movement to establish the rhythm."
+      },
+      "appliedCase": {
+        "title": "Passing progression: from a predictable target to a decision",
+        "video": "soccer",
+        "sections": [
+          [
+            "Start with the intended performance",
+            "In the middle school invasion-games unit, a student must deliver a controllable pass to an available teammate and move to a new support position. A crisp pass against a wall shows some control. It cannot show whether the student can select a teammate or create a passing angle. Plan backward from the decision required in a small-sided game."
+          ],
+          [
+            "Change one demand at a time",
+            "Start with two partners passing through a wide gate at a distance that lets both students succeed. Ask for four controllable passes in five attempts before increasing distance. Next, keep the distance and ask the receiver to move into either of two open gates. Then use a walking defender to close one lane and have the passer select the other. End with three attackers against two defenders in a bounded area. Keep the same two criteria throughout: a controllable pass and a passing option the defender has not blocked."
+          ],
+          [
+            "Use the breakdown to choose the next task",
+            "If passes become inaccurate as soon as a defender appears, compare performance with a predictable moving receiver. If accuracy is still weak there, adjust the pass distance or receiver speed. If accuracy returns but choices remain poor against a defender, keep the distance stable and simplify the defensive decision by limiting the defender to one lane. The progression should follow the problem students are having."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Transfer the progression to striking a lightweight ball toward open space. Which demand would you introduce first?",
+          "model": "Begin with a consistent feed and a broad target so contact and direction can be observed. Then add a choice between two target areas before introducing a moving opponent."
+        }
       }
     },
     {
@@ -4771,13 +4996,45 @@ window.PraxisCurriculum = {
             "Several new cues without time to practice"
           ],
           "explanation": "A retry shows whether the feedback changed performance."
+        },
+        {
+          "prompt": "Two students can hit a stationary target but send the ball behind a moving teammate. Which feedback sequence best tests a correction?",
+          "choices": [
+            "Note where the pass arrived, cue “lead the runner,” and observe another pass in the same setup.",
+            "Tell them to keep trying and advance to a larger game.",
+            "Explain several mechanics and change to a heavier ball immediately.",
+            "Score the miss and wait until the next unit to discuss it."
+          ],
+          "explanation": "The observation names the result, the cue addresses the likely timing error, and a comparable retry lets the teacher see whether it helped."
         }
       ],
       "example": "Replace “Try harder” with “Plant your opposite foot before releasing.” Have the student try again, then ask what changed.",
       "context": [
         "Signals, gestures, demonstrations, short verbal cues, and task cards can reinforce one another. Pair an audible stop signal with a visual signal when access or acoustics matter. Check that students can explain or demonstrate the task instead of relying on a group yes-or-no answer.",
         "Specific feedback identifies an observable action and gives the learner a next step. Connect the cue to the learning goal. Feedback may be immediate for a hazard. For refining an established skill, give time for self-assessment before adding a cue. Avoid giving several corrections at once to a beginner."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Feedback that changes a pass",
+        "video": "pefeedback",
+        "sections": [
+          [
+            "Diagnose before cueing",
+            "Watch two or three repetitions from an angle where you can see the ball and both players. A pass may miss because the foot is poorly oriented, because the receiver did not get open, or because the passer waited too long. Each requires a different response. When students repeatedly pass behind a moving receiver, first verify that they can send the ball accurately to a stationary target."
+          ],
+          [
+            "Connect information to a retry",
+            "Knowledge of results tells students where the pass went: it arrived behind the receiver. Knowledge of performance describes an action: your eyes dropped to the ball before the receiver changed direction. Give one cue tied to the diagnosed issue, such as “lead the runner,” then keep the setup stable for the next repetition. Compare the next pass with the original. If the student thinks the cue helped, ask what evidence supports that judgment."
+          ],
+          [
+            "Fade help after a useful change",
+            "An immediate stop is appropriate when an action creates a safety hazard. When practice is safe, give students a moment to notice the result, then offer feedback on the next attempt or after a few repetitions. Reduce feedback as students learn to detect their own errors. If feedback is given on every attempt indefinitely, students have less practice making their own adjustments."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A pass goes straight to a defender even though the passer consistently points the plant foot toward the intended receiver. What should the next cue address?",
+          "model": "Address the decision. Ask the passer to look for an open lane before setting the plant foot, then repeat a two-option task."
+        }
+      }
     },
     {
       "id": "concept-3-a-4",
@@ -4928,6 +5185,16 @@ window.PraxisCurriculum = {
             "Disregard the needed accommodation"
           ],
           "explanation": "Transparent interpretation keeps the evidence tied to what was actually assessed."
+        },
+        {
+          "prompt": "Which evidence best matches an objective about recognizing an open passing lane?",
+          "choices": [
+            "Records of the passing choices each student made when a defender could close one lane.",
+            "A grade for remembering the dimensions of the playing area.",
+            "A count of total passes completed during an unopposed warm-up.",
+            "A peer rating of how hard the student kicked."
+          ],
+          "explanation": "Choosing between available and covered options directly samples the intended strategy. The other evidence concerns knowledge, volume, or force."
         }
       ],
       "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
@@ -4937,7 +5204,29 @@ window.PraxisCurriculum = {
       ],
       "supplements": [
         "pe-curriculum-models-and-grade-band-priorities"
-      ]
+      ],
+      "appliedCase": {
+        "title": "From a standard to a defensible lesson",
+        "video": "standards",
+        "sections": [
+          [
+            "Read the whole expectation",
+            "Begin with the applicable Tennessee grade-level expectation and record its exact code and language. Identify what students must do and under what conditions. Use SHAPE America’s national standards and grade-span indicators to inform the broader progression. For example, an expectation that involves applying offensive strategies needs an opportunity to make a decision against opposition, even if the teacher simplifies the opponent’s movement."
+          ],
+          [
+            "Keep three pieces aligned",
+            "In the passing unit, the teacher writes a lesson objective for finding an open lane. The practice task creates two possible passing lanes, one closed by a defender. The check records whether each student selected the available lane. A completed attendance sheet or total number of passes cannot show how the student chose a lane. Even an accurate pass can count as a poor decision if it was sent toward the covered teammate."
+          ],
+          [
+            "Evaluate the learning opportunity",
+            "Check who gets to perform the assessed action under the conditions in the objective. A tournament may give confident students most of the touches. A short rotation in three-versus-two play gives the teacher a clearer way to observe each student. Select task modifications that retain the target, such as wider space and controlled defenders when decision making is the objective."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A lesson lists a strategy expectation but the rubric counts how many times the student kicks hard. What would you change?",
+          "model": "Arrange a task with an open and closed option and score the choice using a defined observation criterion. If force control is also important, score it separately."
+        }
+      }
     },
     {
       "id": "concept-3-a-6",
@@ -5005,13 +5294,45 @@ window.PraxisCurriculum = {
             "Record whether the student wore gym shoes"
           ],
           "explanation": "A justification directly measures reasoning about the decision."
+        },
+        {
+          "prompt": "Which objective includes the learner behavior, conditions, and success criterion?",
+          "choices": [
+            "With two passing options and a walking defender, the student will choose the open lane on four of five trials.",
+            "Students will understand good passes.",
+            "The teacher will explain how to select a passing lane.",
+            "Students will play three-versus-two until the bell."
+          ],
+          "explanation": "The first objective states what the learner does, the task conditions, and how success will be judged."
         }
       ],
       "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
       "context": [
         "A standard describes broader learning. An objective specifies what learners will do, under what conditions, and with what level of success. Choose an assessment that measures the stated behavior, then plan the tasks and feedback that prepare students to produce that evidence.",
         "A unit sequences prerequisite performance, guided practice, and application. When planning for differences in readiness, offer different task demands that retain the same target. Distinguish a purposeful modification from simply giving students more activity time."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Write an objective you can observe for each student",
+        "video": "standards",
+        "sections": [
+          [
+            "Work from the broader goal",
+            "A program goal might be for students to use skills and tactics in varied movement contexts. A unit target narrows that goal to selecting a useful pass and creating a support angle in a small-sided game. A daily objective narrows it again to the performance students will practice and the evidence the teacher can sample today."
+          ],
+          [
+            "State behavior, condition, and criterion",
+            "In three-versus-two practice with one defender assigned to close a lane, the student will choose the unblocked passing lane on four of five opportunities. The behavior is the learner’s choice, the condition is the practice setup, and the criterion defines sufficient evidence. Set an appropriate number of trials given class time. An objective using “understand” needs an action that lets a teacher observe the understanding."
+          ],
+          [
+            "Plan the collection before class",
+            "Use a quick tally sheet with each learner’s name and five boxes. Arrange short rotations so all learners get opportunities to make the decision. Record unobserved trials as missing. If the lesson includes a separate motor goal such as a playable pass, record it separately so the teacher can distinguish a good decision with poor execution from a poor decision with strong execution."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Turn “Students will improve teamwork” into one observable objective in the passing unit.",
+          "model": "During small-sided play, when a teammate gains possession, the student will move to an open support position on three of four observed chances."
+        }
+      }
     },
     {
       "id": "concept-3-a-7",
@@ -5091,6 +5412,16 @@ window.PraxisCurriculum = {
             "To make team assignments permanent"
           ],
           "explanation": "Baseline evidence supports intentional differentiation and progress checks."
+        },
+        {
+          "prompt": "After Lesson 3, most students choose an open gate but move behind the defender after release. What should Lesson 4 prioritize?",
+          "choices": [
+            "Teach and check relocation to an available support angle after the pass.",
+            "Return everyone to stationary passing for the entire lesson.",
+            "Score the unit using only the number of goals.",
+            "Extend the pass distance and remove all decisions."
+          ],
+          "explanation": "Evidence isolates the weakness to movement after release. Keep the successfully learned pass decision and give focused practice on the next action."
         }
       ],
       "example": "Objective: Given five partner tosses, catch at least four using hands ready and absorption on contact. Observe each student during practice, then adapt the toss distance if it is obscuring the target skill.",
@@ -5100,7 +5431,29 @@ window.PraxisCurriculum = {
       ],
       "supplements": [
         "pe-curriculum-models-and-grade-band-priorities"
-      ]
+      ],
+      "appliedCase": {
+        "title": "Plan a five-lesson invasion-games unit backward",
+        "video": "formative",
+        "sections": [
+          [
+            "Set the final evidence before choosing activities",
+            "For an illustrative middle school unit, ask each learner to make a playable pass to an available teammate and move to offer support in three-versus-two play. Observe several possessions and score the pass decision, ball control, and supporting movement separately. Describe a playable pass as one the receiver can control within a step. Agree on what counts as a new support angle before teaching the unit."
+          ],
+          [
+            "Build five connected lessons",
+            "Lesson 1 checks passing and receiving through gates so the teacher can adjust distance and ball choice. Lesson 2 adds a moving receiver while partners keep a predictable route. Lesson 3 uses two gates and one walking defender to make the choice visible. Lesson 4 adds support after release in three-versus-two play, with a peer observer tracking one cue. Lesson 5 uses the same game structure for final evidence. Arrange short roles and rotations so all students have several opportunities."
+          ],
+          [
+            "Plan one day in detail",
+            "For Lesson 3, write an objective such as: Given two passing gates and a walking defender, the student will choose the unblocked gate on four of five observed trials. Demonstrate one good choice and one intercepted choice. Have students rehearse the rotation and stopping signal. Sample five decisions per student across the lesson, then use the results to place students in the next task. A group that struggles with decisions can use a defender restricted to one lane. A group that succeeds can add movement after the pass."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Apply the planning method to underhand striking in an elementary unit. What should come before the final task?",
+          "model": "Identify the specific evidence first, such as sending an object into a broad target area from a controlled feed. Build from a stationary or predictable setup to a less predictable feed as learners demonstrate control."
+        }
+      }
     },
     {
       "id": "concept-3-a-8",
@@ -5799,6 +6152,16 @@ window.PraxisCurriculum = {
             "A standardized norm score"
           ],
           "explanation": "A defined performance requirement is the comparison."
+        },
+        {
+          "prompt": "A teacher records jump-landing criteria during the final performance and uses the scores to document unit achievement. Which description fits that use?",
+          "choices": [
+            "Summative and criterion-referenced, if scores are compared with the stated landing criteria.",
+            "Formative and norm-referenced, because all students were observed.",
+            "Diagnostic and norm-referenced, because the task involved movement.",
+            "Formative only, because the teacher used a rubric."
+          ],
+          "explanation": "The purpose was to document achievement, and the comparison was with criteria. The instrument and physical nature of the task do not determine the purpose."
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
@@ -5826,6 +6189,28 @@ window.PraxisCurriculum = {
           ]
         ],
         "after": "The format stayed the same. The decision about how to use the evidence changed."
+      },
+      "appliedCase": {
+        "title": "Use the same observation for two assessment purposes",
+        "video": "formative",
+        "sections": [
+          [
+            "Start with the decision the evidence will support",
+            "On Lesson 3, the teacher records each learner’s five decisions about an open lane. When the results determine tomorrow’s grouping or next task, the observation serves a formative purpose. In Lesson 5, records collected against final performance criteria document how well the learner met the unit target. That use is summative. The same tool can serve both purposes at different times."
+          ],
+          [
+            "Separate assessment purpose from task design",
+            "A three-versus-two performance task is authentic because it asks students to use a movement skill and a tactical decision in context. A short exit prompt can check whether a student recognizes an open lane on a diagram, providing cognitive evidence. Together they help distinguish recognizing a good option from executing it while playing. A final performance can be authentic and summative at the same time."
+          ],
+          [
+            "Decide what comparison belongs in the report",
+            "A criterion-referenced result compares performance with a preannounced standard such as making four of five appropriate lane choices. A norm-referenced interpretation compares performance with a reference group. A student can meet the criterion even when classmates score higher. Give students a clear description of the skill and the evidence rather than relying only on rank."
+          ]
+        ],
+        "transfer": {
+          "prompt": "The teacher uses a final rubric to assign a unit grade and notices that almost every student loses an open support position. Can that information guide instruction too?",
+          "model": "Yes. It documents achievement for the completed unit and can also inform planning for a future unit. State which interpretation you are making."
+        }
       }
     },
     {
@@ -5887,13 +6272,45 @@ window.PraxisCurriculum = {
             "Add unrelated vocabulary demands"
           ],
           "explanation": "Calibration reduces scoring differences due to inconsistent use of criteria."
+        },
+        {
+          "prompt": "Two trained raters consistently agree that a student hit a stationary target, but the objective is selecting an open receiver against opposition. What is the central problem?",
+          "choices": [
+            "The evidence does not support the intended interpretation about decision making.",
+            "The raters necessarily lack reliability because the task is simple.",
+            "The results are norm-referenced because two raters scored them.",
+            "The student needs fewer chances to perform the task."
+          ],
+          "explanation": "The raters agree on what they observed, but the task does not sample the decision described by the objective."
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
       "context": [
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Diagnose a measurement problem before using the score",
+        "video": "rubric",
+        "sections": [
+          [
+            "Check what the task can actually measure",
+            "A teacher wants to grade whether learners choose an available pass in a game. A stationary target test may produce consistent scores, but it does not offer a passing choice. To support the intended interpretation, assess the decision in a task with an open and a closed option. If the teacher also wants to know whether the pass was controllable, score that feature separately."
+          ],
+          [
+            "Improve scoring consistency",
+            "Two observers disagree about whether a teammate counts as open. Define a playable lane and use several examples to calibrate scoring. Keep the viewing position and number of opportunities comparable. Ask the observers to score a fresh sample independently. Agreement after discussion is useful for training, while independent agreement helps show whether the criteria are clear enough to apply consistently."
+          ],
+          [
+            "Consider access and opportunity",
+            "Compare whether every learner could receive the cue, use the equipment, and make enough decisions to show the target. A game that seldom gives some learners possession can yield incomplete evidence. Create a short rotation that guarantees comparable chances and use supports that preserve the intended decision."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A consistent step count is used as a grade for quality of cooperation. What is the first concern?",
+          "model": "The score lacks evidence for the intended interpretation. A reliable count of steps does not show how a student shares roles or supports teammates."
+        }
+      }
     },
     {
       "id": "concept-3-b-6",
@@ -5966,13 +6383,45 @@ window.PraxisCurriculum = {
             "A task unrelated to the evidence"
           ],
           "explanation": "A measurable change and check connect the goal to learning."
+        },
+        {
+          "prompt": "Most learners choose an available target, but only a minority deliver a playable pass to a moving receiver. What next action best uses the evidence?",
+          "choices": [
+            "Practice leading a moving receiver, then recheck control with the same criterion.",
+            "Reteach all offensive decisions for a full lesson.",
+            "Raise the difficulty of the defender for every learner.",
+            "Combine records into one score and rank the class before teaching again."
+          ],
+          "explanation": "The data identify pass execution as a classwide priority. Focusing on that skill gives a clear instructional response and a useful recheck."
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
       "context": [
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Turn assessment results into tomorrow’s tasks",
+        "video": "formative",
+        "sections": [
+          [
+            "Disaggregate the errors by criterion",
+            "In a 24-student class, suppose 19 students choose an open lane, 10 deliver a controllable pass to a moving partner, and 9 relocate to a useful angle. A single average can hide these different patterns. Inspect each learner’s record as well as the class totals. Check that groups received comparable opportunities and that missing observations are marked as missing."
+          ],
+          [
+            "Choose the smallest useful change",
+            "When an error appears across the class, give a short reteach and another opportunity to try. When a few learners have the error, provide targeted practice while others work on the next skill. For this class, start with a demonstration of a lead pass and quick practice with a predictable moving receiver. Keep students who already meet that criterion in a decision task that emphasizes supporting movement."
+          ],
+          [
+            "Recheck under comparable conditions",
+            "Use the same definition of a controllable pass and the same distance during the recheck. If the teacher changes the ball or the level of opposition, record it so the comparison is interpretable. Have students name one personal target and collect a small amount of evidence during practice. If improvement appears in the drill, sample again in three-versus-two play to see whether it carries over."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Two students have blank entries because their team rarely had the ball. What should the teacher do before grouping them?",
+          "model": "Collect another sample with equal opportunities. Missing evidence is an observation problem and does not establish that the learners need remediation."
+        }
+      }
     },
     {
       "id": "concept-3-b-7",
@@ -6047,13 +6496,45 @@ window.PraxisCurriculum = {
             "“Do better next time.”"
           ],
           "explanation": "Specific evidence and a next action make the feedback usable."
+        },
+        {
+          "prompt": "What gives students the strongest basis for assessing their own passing after peer practice?",
+          "choices": [
+            "Comparing recorded trial evidence with the announced criterion and naming a correction.",
+            "Rating how confident they feel without observing a trial.",
+            "Copying the peer’s mark without discussing the observed action.",
+            "Using the number of points their team scored as an individual skill grade."
+          ],
+          "explanation": "Self-assessment requires evidence against a criterion and a decision about improvement. Confidence and team points can supply context but do not establish the individual skill."
         }
       ],
       "example": "Two teachers score the same clips differently. Compare anchors, agree what each level looks like, score another set independently, and check for agreement.",
       "context": [
         "Formative assessment informs next steps during learning; summative assessment describes achievement after a sequence. An observation can serve either purpose. Authentic assessment captures application in a meaningful context, such as shot choice during a modified game. A portfolio can document change over time.",
         "Validity concerns whether an interpretation is supported for the intended use. Reliability concerns consistency across occasions or raters. Bias arises when irrelevant factors systematically interfere with access or interpretation. Standardize observation conditions and calibrate raters with examples."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Teach observers to collect evidence and give one cue",
+        "video": "reciprocal",
+        "sections": [
+          [
+            "Train observers on one feature first",
+            "For the passing unit, start with “the receiver could control the pass within one step.” Show a clear yes example, a clear no example, and a borderline example. Let pairs score the examples independently, then compare reasons. Calibrate before students collect evidence on one another. A peer who writes “pretty good” has not yet applied the criterion."
+          ],
+          [
+            "Use a predictable partner routine",
+            "One student performs three trials while the observer records each result. The observer shares one fact and one cue, for example, “Two passes arrived behind me. Next time, lead the runner.” The performer tries again and records what changed. Rotate roles on a signal. Provide an accessible recording format and model how to speak about the action respectfully."
+          ],
+          [
+            "Make self-assessment a decision",
+            "Ask the performer to compare first and second sets of attempts and decide what to keep or change. Students who disagree with an observer can replay a trial or ask the teacher to watch. Use peer results to guide practice and allow the teacher to collect and verify evidence used for important grading decisions."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Students agree with their friends on every trial even when the cue is missing. How could the teacher improve the next observation?",
+          "model": "Return to shared examples, compare independent judgments, and shorten the observation to a single visible action before students exchange feedback again."
+        }
+      }
     },
     {
       "id": "concept-3-b-8",
@@ -6258,13 +6739,45 @@ window.PraxisCurriculum = {
             "A public ranking of classrooms without context"
           ],
           "explanation": "Clarity of roles and evidence allows coordinated action."
+        },
+        {
+          "prompt": "Which action best shows collaboration on an indoor activity initiative?",
+          "choices": [
+            "Agree with classroom and support staff on roles, pilot a feasible routine, and review shared participation evidence.",
+            "Email a list of activities and assume every classroom will implement it.",
+            "Grade students on participation in classrooms where the program has not started.",
+            "Compare only the amount of equipment each grade owns."
+          ],
+          "explanation": "Shared planning, implementation, and review make the schoolwide initiative a jointly managed effort."
         }
       ],
       "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
       "context": [
         "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
         "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Solve a schoolwide activity problem with other departments",
+        "video": "cspap",
+        "sections": [
+          [
+            "Define the shared problem",
+            "Students report that indoor recess often gives them no meaningful opportunity to move. Prepare a baseline that describes available spaces, frequency of indoor days, and participation by location. Meet with classroom teachers, administrators, and student support staff to identify a feasible routine and accessibility needs. Invite students to explain what makes an option possible or appealing."
+          ],
+          [
+            "Assign roles that fit expertise",
+            "PE staff can help design brief activities for small spaces and teach safe movement cues. Classroom teachers can identify transitions where the activity fits. Administrators can clarify supervision and common procedures. Student support staff and students can identify barriers and suggest accessible choices. Agree on a pilot and a simple definition of participation before launching it."
+          ],
+          [
+            "Measure whether the change reaches students",
+            "Track how often the option is offered, how many students can take part, and what barriers remain. Frequent offering with low participation suggests a design or access issue. Low offering suggests a scheduling or implementation issue. Ask the team to revise the part supported by the evidence and run a second short pilot."
+          ]
+        ],
+        "transfer": {
+          "prompt": "One grade has successful participation and another rarely offers the activity. What would you ask before redesigning the activities?",
+          "model": "Ask whether the second grade had comparable scheduling, space, and staff support. Low delivery calls for a different response from low participation when the activity is offered."
+        }
+      }
     },
     {
       "id": "concept-4-a-2",
@@ -6335,13 +6848,45 @@ window.PraxisCurriculum = {
             "To make the project harder to access"
           ],
           "explanation": "Joint criteria explain what each discipline contributes and how learning is assessed."
+        },
+        {
+          "prompt": "Which task best integrates math with PE while keeping pacing central?",
+          "choices": [
+            "Collect equal-distance split times, interpret the pattern, and repeat the activity using a revised pace.",
+            "End PE early so students can finish unrelated multiplication problems.",
+            "Grade each learner only on how fast they completed the route.",
+            "Show students a finished graph without asking them to use it in movement."
+          ],
+          "explanation": "The data become feedback for a second movement attempt, so both subject goals shape what learners do."
         }
       ],
       "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
       "context": [
         "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
         "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Teach pacing and data interpretation together",
+        "video": "mathmovement",
+        "sections": [
+          [
+            "Write a learning target for each subject",
+            "In a middle school pacing lesson, students aim to maintain an individually chosen, sustainable pace across three equal intervals. The mathematics goal is to compare times across intervals and explain what the pattern shows. A student may interpret the graph correctly but still start too fast. Assess both outcomes so the math score does not stand in for the physical education outcome."
+          ],
+          [
+            "Design the activity around repeated movement",
+            "Pairs alternate mover and timer over a marked route. Students record three intervals, graph the times, and use the shape of the graph to set a target for a new attempt. For example, times of 48, 59, and 71 seconds suggest progressive slowing over equal distances. A learner might start more conservatively and aim for three closer splits. The numbers illustrate pacing within one learner’s chosen activity and do not rank learners across activities."
+          ],
+          [
+            "Make the evidence usable",
+            "Score the mathematics explanation for linking equal distances and changing times. Score the PE outcome for using the feedback to adjust a pacing strategy. Permit individually appropriate forms of movement and keep route conditions stable within each student’s two attempts. Coordinate with the math teacher so the representation is age-appropriate and does not consume most of the movement lesson."
+          ]
+        ],
+        "transfer": {
+          "prompt": "How could science and PE share a lesson about force absorption during catching?",
+          "model": "Students can compare a rigid catch with giving with the hands, explain how the stopping time changes, and then demonstrate a controlled catch. Collect separate evidence for the explanation and the movement."
+        }
+      }
     },
     {
       "id": "concept-4-a-3",
@@ -6411,13 +6956,45 @@ window.PraxisCurriculum = {
             "Document only who attended the meeting"
           ],
           "explanation": "Follow-through connects the relationship to student outcomes."
+        },
+        {
+          "prompt": "Families explain that students miss the club because the last bus leaves at dismissal. What first revision responds most directly?",
+          "choices": [
+            "Pilot an activity option students can attend before that bus leaves and track use by bus riders.",
+            "Continue the same schedule and send more sign-up reminders.",
+            "Require all students to attend to increase the club’s reach.",
+            "Publish individual attendance records to motivate participation."
+          ],
+          "explanation": "The pilot addresses the reported barrier and collects evidence about whether it improves access."
         }
       ],
       "example": "A learner participates in catching drills but rarely plays the receiving role in games. Ask about the learner’s preferences, share observations privately with the team, and test a slower ball and short receiving lanes. Compare touches and successful catches before and after the supports.",
       "context": [
         "Start with observable evidence, a student strength, and a specific question. Ask the student and family about what helps the student participate and invite input through accessible channels. Share individual results privately and use understandable language about the learning goal.",
         "Bring a focused question to the relevant school team. For PE access, describe the activity, environment, supports already tried, and what changed when those supports were used. Coordinate with general and adapted PE staff and other relevant specialists through established procedures. Implement the applicable plan and gather evidence of participation and learning."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Build a family and community partnership around access",
+        "video": "family",
+        "sections": [
+          [
+            "Listen before choosing a solution",
+            "A school wants more students to join a free movement club. Participation is low among students who take the bus. Ask students and families about dismissal schedules, transportation, accessibility, preferred communication channels, and interests. Use a brief survey and offer a second way to respond so families who cannot attend a meeting can still contribute."
+          ],
+          [
+            "Separate individual and program communication",
+            "Send general club schedules, accessibility information, and contact details through the usual school channels. If a family asks about a particular student’s participation, share observations and next steps through the approved private channel. Use descriptive language such as “your child participated in five short bouts after choosing a walking partner,” then ask what choices have worked in other settings."
+          ],
+          [
+            "Give every partner a role and a way to evaluate it",
+            "A recreation provider can identify no-cost facilities, the school can check staffing and pickup routines, and families can identify barriers that are easy for staff to miss. Pilot one option, collect participation by access barrier without publicly identifying students, and ask whether the change helped. If transportation remains the problem, a lunch or before-school option may reach students a longer after-school session misses."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A community organization offers equipment but its planned event venue is inaccessible to some families. What should the school do?",
+          "model": "Identify the specific access barriers with families, then agree on an accessible site or another way to use the equipment. Document who is responsible for each change."
+        }
+      }
     },
     {
       "id": "concept-4-a-4",
@@ -6486,13 +7063,45 @@ window.PraxisCurriculum = {
             "Switch activities while keeping the barrier unchanged"
           ],
           "explanation": "The change should target the identified access problem."
+        },
+        {
+          "prompt": "Which measure best shows whether a new lunch activity reaches students with limited after-school access?",
+          "choices": [
+            "Participation and repeat participation among students who previously reported an after-school access barrier.",
+            "The amount of equipment purchased by the school.",
+            "The number of competitive wins recorded that month.",
+            "The total number of staff who received the announcement."
+          ],
+          "explanation": "The measure connects the intended audience to actual participation. Supplies, wins, and announcements do not establish reach."
         }
       ],
       "example": "A family activity event has low participation. Ask families about timing, cost, and transportation, then test an accessible option and compare participation.",
       "context": [
         "Physical education can reinforce learning across subjects when both goals remain visible. For example, students collect activity data and construct a graph with a math class, then use the graph to make a PE-related decision. Plan the outcome and evidence with the collaborating teacher.",
         "A comprehensive school physical activity program can include PE, activity during the school day, opportunities before and after school, staff involvement, and family and community engagement. Ask which students have access and what practical constraints limit participation."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Extend physical activity beyond the PE period",
+        "video": "afterschool",
+        "sections": [
+          [
+            "Plan for opportunity and choice",
+            "Promoting activity beyond PE means helping students find choices they can continue. Offer options that work with different interests, activity levels, mobility needs, schedules, and spaces. Examples include an activity break at home, a walking or rolling loop during lunch, a free recreation program, and a before-school movement option. Discuss availability, supervision, and safe locations before asking students to make a plan."
+          ],
+          [
+            "Teach a transferable planning routine",
+            "Have students choose one enjoyable activity, identify where and when it is realistic, and write a backup option. A student who wants to play outside after dinner may choose a short indoor movement routine when weather or access makes that difficult. Let learners reflect on consistency and enjoyment rather than grading the resources they have at home."
+          ],
+          [
+            "Check reach as well as participation",
+            "A club’s total enrollment does not tell you which groups could attend. Check who takes part, who returns, and which barriers persist. Invite input from students who did not join. A schoolwide effort can include PE, activity during the school day, before- and after-school opportunities, staff involvement, and family and community engagement."
+          ]
+        ],
+        "transfer": {
+          "prompt": "The school has a popular after-school sports program. How could it extend activity opportunities for students who avoid competitive sports or cannot stay?",
+          "model": "Add choices such as a school-day walking or rolling group and a noncompetitive indoor activity option. Ask students about timing and interest, and check whether the additional options reach them."
+        }
+      }
     },
     {
       "id": "concept-4-b-1",
@@ -6562,13 +7171,45 @@ window.PraxisCurriculum = {
             "A teacher’s broad impression of energy"
           ],
           "explanation": "Individual counts show who received opportunities and who did not."
+        },
+        {
+          "prompt": "A teacher wants to know whether shorter explanations increase practice opportunities. Which approach gives the clearest evidence?",
+          "choices": [
+            "Compare opportunities per student in similar lessons before and after shortening the explanation.",
+            "Ask only whether students liked the revised lesson.",
+            "Compare the best athlete’s performance across different units.",
+            "Use the planned lesson duration as the sole measure."
+          ],
+          "explanation": "Comparable lessons and counts of actual opportunities answer the instructional question more directly than impressions or planned time."
         }
       ],
       "example": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
       "context": [
         "A reflective cycle connects planning, teaching, assessment, and revision. Begin with a question about learning or participation. Gather evidence, look for patterns, test a feasible change, and check the result. Reflection is strongest when changes are tied to evidence.",
         "Useful evidence includes brief observation counts, skill samples, student explanations, video of instruction when allowed, and colleague observations. Avoid drawing broad conclusions from one incident. Use comparable evidence before and after a change."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Reflect on what changed in student performance",
+        "video": "teacherreflection",
+        "sections": [
+          [
+            "Ask a question you can answer with evidence",
+            "Replace “Did class go well?” with “Did rotating attackers every two possessions give each student a chance to make a passing decision?” Track opportunities per learner during two comparable tasks. Also watch who initiates play. An increase in total passes can hide a group of students who still receive few opportunities."
+          ],
+          [
+            "Distinguish observations from explanations",
+            "“Six students had no observed decision in four minutes” is an observation. “They dislike PE” is an interpretation that needs evidence. A rotation rule, group size, unclear role card, or peer behavior could produce the same result. Ask students about their experience and compare it with what you observed before deciding what caused the pattern."
+          ],
+          [
+            "Make one revision and look again",
+            "Give every learner a scheduled turn to start play, then repeat the observation under similar conditions. Record any new issue, such as extra waiting during transitions. If opportunities increase but decision quality falls, keep the participation improvement and simplify one tactical demand. A useful reflection names the evidence, the change, the follow-up evidence, and the next question."
+          ]
+        ],
+        "transfer": {
+          "prompt": "Your first observation shows some students get few touches. Your second uses a different activity, class size, and rule set. What should you conclude?",
+          "model": "Treat the comparison cautiously. Repeat the revised routine with a more comparable task, or state the other changes when describing the result."
+        }
+      }
     },
     {
       "id": "concept-4-b-2",
@@ -6640,13 +7281,45 @@ window.PraxisCurriculum = {
             "Report only the final game score"
           ],
           "explanation": "A focused request produces information tied to the improvement target."
+        },
+        {
+          "prompt": "Which follow-up best evaluates professional learning intended to improve rubric scoring consistency?",
+          "choices": [
+            "Have the teachers independently score a new set of common examples and compare agreement with their baseline.",
+            "Count how many teachers attended the training.",
+            "Replace the learning target before scoring again.",
+            "Select only the clips teachers already agreed about."
+          ],
+          "explanation": "A fresh shared sample tests whether the revised approach transfers to new observations and addresses the original source of inconsistency."
         }
       ],
       "example": "Notice that a few students handle the ball most of the time. Track touches per student, introduce smaller groups, then track touches again and compare who gained opportunities.",
       "context": [
         "A reflective cycle connects planning, teaching, assessment, and revision. Begin with a question about learning or participation. Gather evidence, look for patterns, test a feasible change, and check the result. Reflection is strongest when changes are tied to evidence.",
         "Useful evidence includes brief observation counts, skill samples, student explanations, video of instruction when allowed, and colleague observations. Avoid drawing broad conclusions from one incident. Use comparable evidence before and after a change."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Make professional learning change a PE lesson",
+        "video": "plc",
+        "sections": [
+          [
+            "Start with a problem of practice",
+            "A PE teacher finds large differences in how two staff members score the same landing skills. A useful professional learning goal is to improve agreement on observable landing criteria. Relevant support could come from a PE colleague, an adapted PE specialist, a professional learning community, or a workshop focused on performance assessment."
+          ],
+          [
+            "Test the resource and rehearse together",
+            "Bring several examples of observable landing actions. Independently score each example with the rubric, compare where judgments differ, and rewrite a vague descriptor such as “good technique” as specific actions the observer can see. Agree on viewing angle and what to do if a critical action is obscured."
+          ],
+          [
+            "Use evidence of implementation and effect",
+            "Try the revised rubric during a short shared observation and look at agreement across cases. Then ask whether the new descriptors help students understand feedback and improve. Attendance at a workshop documents participation. A change in scoring agreement and clearer instructional decisions provides evidence connected to the original need."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A workshop demonstrates a device that most schools in the district do not own. How could the team still use the training?",
+          "model": "Identify the teaching principle the device demonstrates, try an available tool or routine that supports the same goal, and compare student evidence before and after."
+        }
+      }
     },
     {
       "id": "concept-4-c-1",
@@ -6719,13 +7392,45 @@ window.PraxisCurriculum = {
             "A score for video editing"
           ],
           "explanation": "The alternative provides equivalent cue evidence and a new performance opportunity."
+        },
+        {
+          "prompt": "Which tool best helps a learner examine whether the forearm platform stayed steady from setup through contact?",
+          "choices": [
+            "A short replay from an angle that clearly shows both forearms and ball contact.",
+            "A pedometer count from the full PE period.",
+            "The team’s final point total.",
+            "A survey about whether the student enjoyed the activity."
+          ],
+          "explanation": "The replay can capture the specific movement. Counts, points, and preferences measure other aspects of the experience."
         }
       ],
       "example": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation.",
       "context": [
         "Choose technology around an instructional purpose. A short replay can help students compare one movement cue with their own performance. A digital checklist can collect observations and reveal which criterion needs reteaching. Use technology when it improves access, evidence, or feedback within the lesson.",
         "Plan device positioning, safety, accessibility, and an equivalent option when students cannot use a device. A student who cannot view a video may use a peer cue card or teacher observation to gather comparable evidence."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Choose technology for the evidence the lesson needs",
+        "video": "forearm",
+        "sections": [
+          [
+            "Match the tool to the target",
+            "A teacher wants to assess a student’s forearm platform angle during a pass. A brief side-view clip can make the movement visible, while a step counter only estimates movement volume. Choose a tool only after defining the action or decision students are learning. The same device can serve different purposes depending on what it captures and how students use the evidence."
+          ],
+          [
+            "Plan the feedback loop",
+            "In a partner station, show a model, let the learner attempt the skill, and record only the few repetitions needed for the criterion. Ask the learner to find one observable feature and choose a cue for the next attempt. Use a consistent viewing angle. If filming time reduces movement opportunities, sample fewer trials or use a brief live observation with the same criterion."
+          ],
+          [
+            "Use assistive technology when access is the issue",
+            "For the rolling-ball scenario, an audible ball or a high-contrast ball changes how the student perceives movement. The teacher still checks the intended receiving skill. Compare supports in the actual space and with student input. A tool that works in a quiet gym may work poorly around several active stations. Provide an accessible process and an alternative when a tool cannot be used."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A teacher wants to decide whether students select an open passing lane. Where should a short video be framed?",
+          "model": "Include the passer, candidate receivers, and defender. A close-up of the passer’s feet may show technique but cannot establish which lanes were available."
+        }
+      }
     },
     {
       "id": "concept-4-c-2",
@@ -6799,13 +7504,45 @@ window.PraxisCurriculum = {
             "Use device ownership as a grade criterion"
           ],
           "explanation": "Use approved handling and keep records tied to the educational purpose."
+        },
+        {
+          "prompt": "Which entry is most useful for planning a follow-up lesson and communicating privately with a family?",
+          "choices": [
+            "Three of five controllable passes to a walking partner in today’s drill, with lead-pass practice planned next.",
+            "Participation grade of B with no criteria recorded.",
+            "A public list of everyone’s pass counts.",
+            "A screenshot of the teacher’s personal notes with other students’ names visible."
+          ],
+          "explanation": "The first entry captures the task conditions, evidence, and planned action. It can support instruction and appropriately focused communication."
         }
       ],
       "example": "Partners record one landing clip on a school-approved device where permitted. Students compare knee and hip flexion with a model using a single cue, practice again, and record one observation.",
       "context": [
         "Choose technology around an instructional purpose. A short replay can help students compare one movement cue with their own performance. A digital checklist can collect observations and reveal which criterion needs reteaching. Use technology when it improves access, evidence, or feedback within the lesson.",
         "Plan device positioning, safety, accessibility, and an equivalent option when students cannot use a device. A student who cannot view a video may use a peer cue card or teacher observation to gather comparable evidence."
-      ]
+      ],
+      "appliedCase": {
+        "title": "Record useful PE evidence and share it appropriately",
+        "video": "privacy",
+        "sections": [
+          [
+            "Capture only what you need for the decision",
+            "An assessment record can contain the date, the task, the criterion, the observation result, and the next step. A code such as “4 of 5 passes controllable to a moving receiver” is usable because the condition is explicit. “Passing: 80” loses that context. Keep separate spaces for a missing observation and an observed incorrect performance."
+          ],
+          [
+            "Choose the audience before sharing",
+            "Families can receive an explanation of an individual learner’s performance and next step through a school-approved private channel. A general class announcement can share the unit overview and an example practice cue. A staff discussion may use an aggregated pattern when individual identification is unnecessary. A convenient public leaderboard exposes individual results without helping students understand their next task."
+          ],
+          [
+            "Review the tool and the workflow",
+            "Use district-approved tools and check which users can view or export records. If a video or app is optional, offer a comparable way to show learning. Decide what needs to be retained under school procedures and avoid copying identifiable records into unrelated apps or personal accounts. Before sending anything, verify recipients and confirm the specific evidence matches the intended student."
+          ]
+        ],
+        "transfer": {
+          "prompt": "A coach offers a public team app for posting PE fitness results. What should the teacher do?",
+          "model": "Use the approved private school workflow for individual results. If the class needs overall feedback, share a general pattern without identifying students and explain the next lesson focus."
+        }
+      }
     }
   ],
   "sources": {
