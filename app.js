@@ -631,11 +631,13 @@ function accountPage() {
       '" minlength="' + length + '" required></label>';
     controls = status + '<h2>Sign in</h2><form data-account-form="sign-in">' + email + password("current-password", 1) +
       '<div class="actions"><button class="button primary">Sign in</button></div></form>' +
-      '<section class="subsection"><h2>Create an optional account</h2><p>Use the same email and password on each device to pick up where you left off.</p>' +
-      '<form data-account-form="create">' + email + password("new-password", 8) +
-      '<div class="actions"><button class="button">Create account</button></div></form></section>' +
-      '<details class="subsection"><summary>Forgot your password?</summary><form data-account-form="reset">' + email +
-      '<div class="actions"><button class="button">Send reset link</button></div></form></details>';
+      (state.publicRegistration ?
+        '<section class="subsection"><h2>Create an optional account</h2><p>Use the same email and password on each device to pick up where you left off.</p>' +
+        '<form data-account-form="create">' + email + password("new-password", 8) +
+        '<div class="actions"><button class="button">Create account</button></div></form></section>' +
+        '<details class="subsection"><summary>Forgot your password?</summary><form data-account-form="reset">' + email +
+        '<div class="actions"><button class="button">Send reset link</button></div></form></details>' :
+        '<p>Student account creation and password-reset emails will open after email delivery is set up. You can continue as a guest.</p>');
   }
   return '<div class="narrow">' + intro("Study guide account", "Sign in or continue as a guest.") +
     '<section class="panel reading-block">' + benefits + controls + guest + '</section></div>';

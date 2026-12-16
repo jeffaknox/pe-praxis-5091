@@ -138,6 +138,7 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
     if (!ready || !client || busy) return;
     const { email, password } = Object.fromEntries(new FormData(form));
     const requested = form.dataset.accountForm;
+    if (["create", "reset"].includes(requested) && !config.publicRegistration) return;
     form.reset();
     busy = true;
     try {
@@ -203,5 +204,5 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
     }
   }
 
-  return { connect, changed, submit, action, state: () => ({ configured, ready, status, user, recovery, conflict: current?.conflict, canImport: current?.loaded && current.revision === 0 && !current.dirty && Boolean(guestProgress()) }) };
+  return { connect, changed, submit, action, state: () => ({ configured, ready, status, user, recovery, publicRegistration: config.publicRegistration === true, conflict: current?.conflict, canImport: current?.loaded && current.revision === 0 && !current.dirty && Boolean(guestProgress()) }) };
 };
