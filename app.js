@@ -44,6 +44,7 @@ let selectedCategory = 0;
 const html = value => String(value ?? "").replace(/[&<>"']/g, char => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
 })[char]);
+const sentence = value => html(/[.!?]$/.test(value) ? value : value + ".");
 const link = (url, label) => '<a href="' + html(url) + '" target="_blank" rel="noopener noreferrer">' + html(label) + '</a>';
 const button = (label, target, primary = false) =>
   '<a class="button' + (primary ? " primary" : "") + '" href="#' + target + '">' + html(label) + '</a>';
@@ -321,7 +322,7 @@ function scoreConcept(form) {
       right++;
       missed.delete(key);
     } else missed.add(key);
-    return '<li><strong>' + (correct ? 'Correct. ' : 'Correct answer: ' + html(question.choices[0]) + '. ') +
+    return '<li><strong>' + (correct ? 'Correct. ' : 'Correct answer: ' + sentence(question.choices[0]) + ' ') +
       '</strong>' + html(question.explanation) + '</li>';
   });
   saved.missed = [...missed];
@@ -536,7 +537,7 @@ function quizPage() {
         (reviewed ? ' disabled' : quiz.full ? '' : ' required') + '><span>' + html(option) + '</span></label>';
     }).join("") + '</fieldset>' +
     (showFeedback ? '<p class="feedback" role="status"><strong>' + (response === correct ? 'Correct. ' : 'Correct answer: ' +
-      html(correct) + '. ') + '</strong>' + html(item.explanation) + '</p>' : '') +
+      sentence(correct) + ' ') + '</strong>' + html(item.explanation) + '</p>' : '') +
     (quiz.full ? '<div class="actions"><button type="button" class="button" data-jump="' +
       (quiz.index - 1) + '"' + (quiz.index === 0 ? ' disabled' : '') + '>Previous</button>' +
       '<button type="button" class="button" data-flag aria-pressed="' + Boolean(quiz.flags[quiz.index]) + '">' +
@@ -620,7 +621,7 @@ function resultPage() {
     '<section class="panel subsection"><h2>Question review</h2><ol class="quiz-results">' +
     results.items.map(item => '<li><h3>' + html(item.prompt) + '</h3><p><strong>' + (item.correct ? 'Correct' : 'Review needed') +
       '</strong> · Your answer: ' + html(item.response || 'Unanswered') + '</p><p><strong>Correct answer: ' +
-      html(item.choices[0]) + '.</strong> ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
+      sentence(item.choices[0]) + '</strong> ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
       '">Study ' + html(topicById.get(item.lesson).title) + '</a></li>').join("") + '</ol></section></div>';
 }
 function tick() {
