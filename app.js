@@ -243,8 +243,11 @@ function workedReference(resource) {
     resource.links.map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul>' : '';
   const download = resource.download ? '<p><a class="button" download href="' + html(resource.download[1]) + '">' +
     html(resource.download[0]) + '</a></p>' : '';
+  const figure = resource.figure ? '<figure class="study-figure"><img loading="lazy" src="' +
+    html(resource.figure[0]) + '" alt="' + html(resource.figure[1]) + '"><figcaption>' +
+    html(resource.figure[1]) + '</figcaption></figure>' : '';
   return '<section class="subsection reading-block"><h2>' + html(resource.title) + '</h2>' +
-    referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
+    figure + referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
 }
 
 const passingUnit = [

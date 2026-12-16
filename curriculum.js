@@ -3099,6 +3099,16 @@ window.PraxisCurriculum = {
           "explanation": "Power involves producing force rapidly, and an explosive jump is a direct application."
         },
         {
+          "prompt": "A learner counts 23 pulse beats in 10 seconds just after activity. What is the estimated heart rate?",
+          "choices": [
+            "138 beats per minute.",
+            "92 beats per minute.",
+            "115 beats per minute.",
+            "230 beats per minute."
+          ],
+          "explanation": "Ten seconds is one sixth of a minute. Multiply 23 by 6 to estimate 138 bpm."
+        },
+        {
           "prompt": "A student keeps the same three brisk walking days and pace but adds five minutes to each session. Which FITT component was intentionally changed?",
           "choices": [
             "Time.",
@@ -3145,6 +3155,57 @@ window.PraxisCurriculum = {
             ]
           ],
           "after": "Only time changes in this example. That is a gradual progression toward an aerobic endurance goal. Changing all four variables at once makes it harder to tell why effort or performance changed."
+        },
+        {
+          "title": "Heart rate: measure, calculate, interpret",
+          "headers": [
+            "Concept",
+            "How to use it",
+            "Worked example"
+          ],
+          "rows": [
+            [
+              "Heart rate and pulse",
+              "Heart rate is beats per minute (bpm). A pulse is the pressure wave you feel in an artery. For class practice, use the radial pulse on the thumb side of the wrist. Rest your index and middle fingertips lightly on it.",
+              "Count 12 beats in 10 seconds and multiply by 6 to estimate 72 bpm."
+            ],
+            [
+              "Count length",
+              "Use a longer count at rest for a steadier estimate. With a timed sample, multiply by 60 divided by the number of seconds. Start a brief post-activity count promptly and note when it was taken.",
+              "A 15-second count of 31 yields 124 bpm. A delay can lower the estimate as the heart rate recovers."
+            ],
+            [
+              "Resting heart rate",
+              "Record under similar quiet conditions. Age, fitness, temperature, stress, illness, and medication can affect the reading. Adult reference ranges should not be used to grade children.",
+              "Compare the same person’s repeated measurements, while recognizing normal variation."
+            ],
+            [
+              "Exercise and recovery",
+              "The heart generally beats faster during activity as oxygen delivery demands rise. After stopping, it trends back toward resting levels. Compare measurements taken after the same activity and at the same time point.",
+              "Compare a reading immediately after walking with another taken one minute after stopping."
+            ],
+            [
+              "Age-predicted maximum and target zone",
+              "For an adult learning example, the AHA uses 220 minus age as a rough maximum estimate. Multiply that estimate by the selected intensity percentages. Real maximum rates vary.",
+              "At age 20, estimated maximum is 200 bpm. A 50–70% example zone is 100–140 bpm."
+            ],
+            [
+              "Talk test and perceived effort",
+              "Use a relative-intensity check alongside pulse. During moderate activity a learner can generally talk but not sing; during vigorous activity speaking more than a few words is difficult.",
+              "A student says a full sentence while moving briskly and needs a pause before singing. That fits the moderate talk-test example."
+            ]
+          ],
+          "after": "Use pulse-taking to teach estimation, intensity, and recovery. It is not a classroom diagnosis or a universal target for children. Follow student plans and school procedures for individual exercise limits or concerning symptoms.",
+          "links": [
+            [
+              "American Heart Association target heart rates",
+              "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/target-heart-rates/"
+            ],
+            [
+              "CDC measuring physical activity intensity",
+              "https://www.cdc.gov/physical-activity-basics/measuring/index.html"
+            ]
+          ]
         }
       ],
       "appliedCase": {
@@ -3258,6 +3319,36 @@ window.PraxisCurriculum = {
             "It plantarflexes the ankle."
           ],
           "explanation": "Rectus femoris crosses both hip and knee. The vasti cross the knee and extend it."
+        },
+        {
+          "prompt": "Which bone is lateral to the tibia in anatomical position?",
+          "choices": [
+            "Fibula.",
+            "Radius.",
+            "Patella.",
+            "Ulna."
+          ],
+          "explanation": "The fibula runs along the outer side of the lower leg."
+        },
+        {
+          "prompt": "A student bends the elbow and rotates the forearm until the palm faces up. Which action turned the palm?",
+          "choices": [
+            "Supination.",
+            "Pronation.",
+            "Inversion.",
+            "Opposition."
+          ],
+          "explanation": "Supination rotates the forearm so the palm faces up when the elbow is bent."
+        },
+        {
+          "prompt": "What distinguishes circumduction from isolated rotation around a long axis?",
+          "choices": [
+            "The distal end traces a circle through a sequence of different joint actions.",
+            "The limb stays in one direction and turns only around its axis.",
+            "The scapula can only slide upward.",
+            "The elbow must remain fully extended for every example."
+          ],
+          "explanation": "Circumduction combines movements in more than one plane rather than turn alone."
         },
         {
           "prompt": "Which explanation correctly connects lungs, blood, and the active muscles?",
@@ -3440,19 +3531,15 @@ window.PraxisCurriculum = {
             [
               "Skeletal muscle structure: whole muscle, fascicle, fiber, and myofibril",
               "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
-            ],
-            [
-              "Muscle structure illustration with the dumbbell example",
-              "https://uomus.edu.iq/img/lectures21/MUCLecture_2024_5142483.pdf#page=11"
-            ],
-            [
-              "Front and back musculature anatomy chart",
-              "https://pics.unipma.ac.id/content/pengumuman/04_17_01_2024_12_50_37Pedoman%20Skripsi%20revisi%20tahun%202022_compressed.pdf#page=98"
             ]
           ],
           "download": [
             "Muscular System Anatomy.pptx",
             "./muscular-system-anatomy.pptx"
+          ],
+          "figure": [
+            "./praxis-muscle-structure.svg",
+            "Original schematic showing whole muscle, a fascicle, one muscle fiber, and a myofibril."
           ]
         },
         {
@@ -3502,6 +3589,10 @@ window.PraxisCurriculum = {
               "External abdominal oblique",
               "https://www.physio-pedia.com/External_Abdominal_Oblique"
             ]
+          ],
+          "figure": [
+            "./praxis-muscle-map.svg",
+            "Original front and back schematics showing the approximate locations of major muscle groups."
           ]
         },
         {
@@ -3627,6 +3718,234 @@ window.PraxisCurriculum = {
             [
               "University of Michigan HyperMuscle (legacy link)",
               "http://www.med.umich.edu/lrc/hypermuscle/hyper.html"
+            ]
+          ]
+        },
+        {
+          "title": "Anatomical position and directional terms",
+          "headers": [
+            "Term",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Anterior (ventral in humans)",
+              "Toward the front in standard human anatomical position.",
+              "The patella is anterior to the knee joint."
+            ],
+            [
+              "Posterior (dorsal in humans)",
+              "Toward the back.",
+              "The popliteus is posterior to the patella."
+            ],
+            [
+              "Superior (cranial)",
+              "Toward the head or above.",
+              "The eyes are superior to the mouth."
+            ],
+            [
+              "Inferior (caudal)",
+              "Toward the feet or below in an upright human.",
+              "The pelvis is inferior to the abdomen."
+            ],
+            [
+              "Medial",
+              "Toward the midsagittal plane.",
+              "The great toe (hallux) is medial to the other toes."
+            ],
+            [
+              "Lateral",
+              "Away from the midsagittal plane.",
+              "The thumb is lateral to the little finger in anatomical position."
+            ],
+            [
+              "Proximal",
+              "Nearer the limb’s attachment to the trunk.",
+              "The upper arm is proximal to the forearm."
+            ],
+            [
+              "Distal",
+              "Farther from the limb’s attachment.",
+              "The lower leg is distal to the thigh."
+            ],
+            [
+              "Superficial",
+              "Closer to the body surface.",
+              "Skin is superficial to bone."
+            ],
+            [
+              "Deep",
+              "Farther from the body surface.",
+              "The brain is deep to the skull."
+            ]
+          ],
+          "after": "Use anatomical position as the reference: standing upright, facing forward, arms at the sides, palms forward. Use the person’s own right and left. Ventral means belly-side and dorsal means back-side; those correspond to anterior and posterior in upright humans. In a four-legged animal, belly-side is not the headward direction.",
+          "links": [
+            [
+              "OpenStax anatomical terminology",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology"
+            ]
+          ]
+        },
+        {
+          "title": "Terms of movement: recognize the joint action",
+          "headers": [
+            "Movement",
+            "What changes",
+            "PE or everyday example"
+          ],
+          "rows": [
+            [
+              "Flexion and extension",
+              "Flexion generally decreases the joint angle; extension increases it. They usually occur in the sagittal plane around a side-to-side axis.",
+              "The elbow bends during a curl. The knee bends as the heel moves back during a leg curl."
+            ],
+            [
+              "Hyperextension",
+              "Extension beyond the ordinary anatomical limit or range for the joint.",
+              "A joint forced farther in extension than its usual range differs from a controlled straightening."
+            ],
+            [
+              "Abduction and adduction",
+              "Abduction moves a limb away from the midline; adduction brings it toward the midline. These usually occur in the frontal plane around a front-to-back axis.",
+              "Arms move out and up during a jumping jack, then return toward the sides."
+            ],
+            [
+              "Finger and toe abduction or adduction",
+              "Digits spread from or return toward their own reference axis: the middle finger for the hand and second toe for the foot.",
+              "Spread the fingers; then bring them together."
+            ],
+            [
+              "Thumb flexion and abduction",
+              "The thumb’s orientation differs from the other fingers. Flexion moves it across the palm’s plane; abduction moves it out from that plane. Extension and adduction reverse those movements.",
+              "Move the thumb across the palm, return, then lift it away from the palm."
+            ],
+            [
+              "Lateral flexion",
+              "The neck or trunk bends to one side without requiring a turn.",
+              "Bend the trunk to the right while the chest remains forward."
+            ],
+            [
+              "Circumduction",
+              "Sequential flexion, abduction, extension, and adduction, or the reverse, create a circular path at the distal end.",
+              "Draw a large circle with the hand by moving at the shoulder."
+            ],
+            [
+              "Medial and lateral rotation",
+              "The limb turns around its long axis. Its front surface turns toward the midline in medial rotation and away in lateral rotation.",
+              "With the elbow at the side and bent, turn the upper arm inward or outward."
+            ],
+            [
+              "Pronation and supination",
+              "The forearm rotates. With the elbow bent at the side, the palm turns down in pronation and up in supination.",
+              "Turn the palm up to hold a bowl of soup. In pronation, the radius crosses the ulna."
+            ],
+            [
+              "Dorsiflexion and plantarflexion",
+              "At the ankle, dorsiflexion brings the top of the foot toward the shin; plantarflexion points it away.",
+              "Lift the forefoot while standing on the heels, or rise onto the balls of the feet."
+            ],
+            [
+              "Inversion and eversion",
+              "Inversion turns the sole toward the midline; eversion turns it away. They primarily involve joints of the hindfoot.",
+              "Describe the direction the sole faces, rather than how far the foot points down or up."
+            ],
+            [
+              "Opposition and reposition",
+              "Opposition brings the thumb pad toward a finger pad. Reposition returns it.",
+              "Pinch a button and then release and return the thumb."
+            ],
+            [
+              "Protrusion and retrusion",
+              "A structure moves forward or backward.",
+              "Move the lower jaw forward, then return it."
+            ],
+            [
+              "Protraction and retraction",
+              "The scapula glides forward around the rib cage or back toward the spine.",
+              "Reach both hands forward to spread the shoulder blades, then gently draw them back."
+            ],
+            [
+              "Elevation and depression",
+              "A structure moves up or down.",
+              "Shrug the shoulder blades upward, then lower them."
+            ]
+          ],
+          "after": "Describe the joint, the movement, and the phase. Near takeoff in a jump, the hip and knee extend and the ankle plantarflexes. During a landing, hip and knee flexion can be controlled by active extensors. Movements in real activities often combine planes.",
+          "links": [
+            [
+              "OpenStax types of body movements",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements"
+            ]
+          ]
+        },
+        {
+          "title": "Skeletal anatomy: bones to identify",
+          "headers": [
+            "Region",
+            "Bones",
+            "How to orient yourself"
+          ],
+          "rows": [
+            [
+              "Shoulder girdle",
+              "Clavicle, scapula",
+              "Clavicle crosses the upper front chest. Scapula lies on the back of the rib cage."
+            ],
+            [
+              "Upper arm and forearm",
+              "Humerus, radius, ulna",
+              "Humerus is the upper arm. In anatomical position, the radius is on the thumb side and the ulna on the little-finger side."
+            ],
+            [
+              "Hand",
+              "Carpals, metacarpals, phalanges",
+              "Carpals form the wrist, metacarpals support the palm, and phalanges form the digits."
+            ],
+            [
+              "Trunk",
+              "Ribs, vertebrae, sternum",
+              "Ribs curve around the chest, vertebrae form the spinal column, and the sternum lies in the front midline."
+            ],
+            [
+              "Pelvis",
+              "Ilium, ischium, pubis, sacrum",
+              "The ilium is the broad upper hip bone, the ischium its lower rear portion, and the pubis its front portion. The sacrum is the triangular base of the spine between the hip bones."
+            ],
+            [
+              "Thigh and knee",
+              "Femur, patella",
+              "The femur is the thigh bone; the patella sits on the front of the knee."
+            ],
+            [
+              "Lower leg",
+              "Tibia, fibula",
+              "The tibia is the larger medial bone. The fibula is the slender lateral bone."
+            ],
+            [
+              "Foot",
+              "Tarsals, metatarsals, phalanges",
+              "Tarsals occupy the ankle and rear or middle foot, metatarsals run toward the toes, and phalanges form the toes."
+            ]
+          ],
+          "after": "Check yourself by naming each bone on the diagram, then describe its location relative to a neighboring bone. For example, the fibula is lateral to the tibia and the metatarsals are distal to the tarsals.",
+          "figure": [
+            "./praxis-skeletal-map.svg",
+            "Original front-view schematic labeled with the 22 bones and bone groups in the table."
+          ],
+          "links": [
+            [
+              "Human Anatomy, 6/e by Kent Van De Graaff: skeletal anatomy quiz (legacy link)",
+              "http://highered.mheducation.com/sites/0072907932/student_view0/chapter_7/multiple_choice_quiz.html"
+            ],
+            [
+              "WTCS Medical Terminology: skeletal system",
+              "https://wtcs.pressbooks.pub/wtcsmedicalterminology/chapter/haawina-12-the-skeletal-system/"
+            ],
+            [
+              "OpenStax skeletal system chapters",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-introduction"
             ]
           ]
         }
