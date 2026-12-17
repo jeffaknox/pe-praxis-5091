@@ -8,6 +8,26 @@ const nesInstructionLessons = [
   "instructional-feedback-in-pe", "classroom-management-in-pe",
 ].map(id => nesLessonById.get(id));
 
+const nesCompanionLessons = {
+  "physical-literacy": ["physical-literacy-in-practice", "movement-concepts-and-mechanics"],
+  "motor-learning": ["motor-practice-and-feedback", "movement-concepts-and-mechanics"],
+  "game-families": ["territorial-games-and-tactics", "net-wall-striking-and-target"],
+  "sport-technique": ["sport-cues-and-progression", "net-wall-striking-and-target"],
+  "dance-and-cooperation": ["dance-rhythm-and-composition", "cooperative-challenges-and-debrief"],
+  "outdoor-and-aquatic": ["outdoor-aquatic-and-recreation"],
+  "exercise-science": ["body-systems-and-energy", "fitness-monitoring-and-adaptation"],
+  "training-principles": ["fitness-components-and-training", "fitness-monitoring-and-adaptation"],
+  "fitness-planning": ["design-personal-fitness-plans", "interpret-fitness-and-body-composition"],
+  "nutrition-and-habits": ["nutrition-media-and-active-living", "design-personal-fitness-plans"],
+  "social-learning": ["motivation-and-self-management", "relationships-and-conflict-resolution", "reflection-and-critical-thinking"],
+  "program-design": ["standards-units-and-wscc", "assessment-tools-and-evidence"],
+  "inclusive-teaching": nesInstructionLessons.map(lesson => lesson.id),
+  "differentiation-and-teaching-decisions": nesInstructionLessons.map(lesson => lesson.id),
+  "assessment-decisions": ["assessment-tools-and-evidence", "instructional-feedback-in-pe"],
+  "risk-and-responsibility": ["risk-management-and-emergency-action", "student-rights-and-professional-judgment"],
+  "advocacy-and-sources": ["advocacy-partnerships-and-media-literacy", "student-rights-and-professional-judgment"],
+};
+
 function licensureHome() {
   return '<section class="hero"><div class="hero-copy"><h1>PE Teacher Licensure Study Guide</h1>' +
     '<p>Choose your exam to study its topics and practice applying them in K–12 physical education.</p></div>' +
@@ -137,15 +157,16 @@ function nesLessonPage(lesson) {
   const sharedTopics = lesson.shared?.map(id => topicById.get(id)) ?? [];
   const appliedTopics = lesson.appliedReading?.map(id => topicById.get(id)) ?? [];
   const answers = saved.nes.lessons[lesson.id] ?? {};
+  const companions = (nesCompanionLessons[lesson.id] ?? []).map(id => nesLessonById.get(id));
   return '<div class="narrow"><nav class="nes-crumbs" aria-label="NES study path"><a href="#nes">NES Physical Education</a>' +
     '<span aria-hidden="true">›</span><a href="#nes/domain/' + domain.id + '">' + html(domain.title) +
     '</a><span aria-hidden="true">›</span><a href="#nes/competency/' + lesson.code +
     '">Competency ' + lesson.code + '</a></nav><article class="lesson concept-page"><span class="kicker">Competency ' + lesson.code + ' · ' +
     html(competencyTitle) + '</span><h1>' + html(lesson.title) + '</h1>' +
     '<div class="concept-objective"><strong>Study focus</strong><p>' + html(lesson.focus) + '</p></div>' +
-    (lesson.id === "inclusive-teaching" ?
+    (companions.length ?
       '<section class="subsection"><h2>Study each topic in depth</h2><ul class="refs">' +
-      nesInstructionLessons.map(item => '<li><a href="#nes/lesson/' + item.id + '">' + html(item.title) +
+      companions.map(item => '<li><a href="#nes/lesson/' + item.id + '">' + html(item.title) +
         '</a></li>').join("") + '</ul></section>' : '') +
     nesReading(lesson.sections) +
     (lesson.application ? '<aside><h2>Apply it in PE</h2><p>' + html(lesson.application) + '</p></aside>' : '') +
