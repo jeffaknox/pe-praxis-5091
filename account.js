@@ -51,7 +51,7 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
     pending = pending.then(async () => {
       record.queued = false;
       if (current !== record || record.conflict || !record.dirty) return;
-      const snapshot = readProgress();
+      const snapshot = JSON.parse(JSON.stringify(readProgress()));
       const nextRevision = record.revision + 1;
       const table = client.from("praxis_progress");
       const { data, error } = await (record.revision === 0
@@ -69,10 +69,10 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
         return;
       }
       record.revision = data.revision;
-      record.dirty = false;
+      record.dirty = JSON.stringify(snapshot) !== JSON.stringify(readProgress());
       saveMetadata(record);
-      notify("Progress synced.");
-      if (JSON.stringify(snapshot) !== JSON.stringify(readProgress())) changed();
+      notify(record.dirty ? "Syncing newer changes…" : "Progress synced.");
+      if (record.dirty) queueSync();
     }).catch(() => {
       record.queued = false;
       if (current === record) notify("Cloud sync failed. Retry from Account.");
