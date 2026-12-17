@@ -25,7 +25,7 @@ const storageKey = "pe-praxis-5091-v1";
 let storageEnabled = true;
 let profileKey = storageKey;
 const sessionKey = storageKey + "-session";
-const emptyProgress = () => ({ plan: {}, attempts: [], missed: [], seenPractice: [] });
+const emptyProgress = () => ({ plan: {}, attempts: [], missed: [], seenPractice: [], nes: { lessons: {}, checkpointDraft: {} } });
 function stored(key) {
   try { return JSON.parse(localStorage.getItem(key)); }
   catch { storageEnabled = false; return null; }
@@ -606,9 +606,9 @@ function assessmentProgress() {
 }
 function accountPage() {
   const state = account?.state() || {};
-  const benefits = '<p>An optional account keeps your diagnostic and full-length exam results, personalized study plan, lesson progress, and in-progress answers available when you switch devices. You can use every lesson and practice activity as a guest.</p>';
+  const benefits = '<p>Use one optional account to sync progress across devices. Praxis 5091 saves its study plan, lesson progress, and practice results. NES 516 saves its lesson quiz answers, checkpoint draft, and latest checkpoint results. Both guides are available to guests.</p>';
   const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
-  const guest = '<div class="actions">' + button("Continue to My Study Plan", "plan") + '</div>';
+  const guest = '<div class="actions">' + button("Praxis study plan", "plan") + button("NES progress", "nes/progress") + '</div>';
   let controls;
   if (!state.configured) {
     controls = '<p>Account sign-in is awaiting setup. You can keep studying as a guest, with progress saved in this browser.</p>';
@@ -1004,6 +1004,11 @@ main.addEventListener("change", event => {
     document.querySelector("#topic-results").innerHTML = topicRows();
   }
   if (item.dataset.field) updatePlan(item.dataset.lesson, item.dataset.field, item.type === "checkbox" ? item.checked : item.value);
+  if (item.form?.id === "nes-checkpoint" && item.type === "radio" && item.checked) {
+    const index = Number(item.name.slice(4));
+    saved.nes.checkpointDraft[index] = Number(item.value);
+    persist();
+  }
   if (item.name === "choice" && quiz) {
     quiz.selected = Number(item.value);
     if (quiz.full) {
@@ -1019,12 +1024,25 @@ main.addEventListener("click", event => {
   if (nesAnswer && !nesAnswer.hasAttribute("aria-disabled")) {
     const [branch, kind, id] = location.hash.slice(1).split("/");
     if (branch === "nes" && kind === "lesson") {
-      answerNesQuestion(nesAnswer, nesLessons.find(lesson => lesson.id === id));
+      const lesson = nesLessons.find(item => item.id === id);
+      if (lesson) {
+        const answers = saved.nes.lessons[id] ??= {};
+        answers[Number(nesAnswer.dataset.nesQuestion)] = Number(nesAnswer.dataset.nesAnswer);
+        answerNesQuestion(nesAnswer, lesson);
+        persist();
+      }
     }
     return;
   }
   const trigger = event.target.closest("button");
   if (!trigger) return;
+  if (trigger.dataset.nesRetry) {
+    delete saved.nes.lessons[trigger.dataset.nesRetry];
+    persist();
+    render();
+    main.querySelector("[data-nes-answer]")?.focus();
+    return;
+  }
   if (trigger.dataset.accountAction) {
     account?.action(trigger.dataset.accountAction).catch(() => {
       const status = main.querySelector('[role="status"]');
@@ -1094,9 +1112,10 @@ main.addEventListener("submit", event => {
     const formData = new FormData(event.target);
     const responses = nesCheckpoint.map((_, index) => formData.get("nes-" + index));
     if (responses.every(response => response !== null)) {
-      main.innerHTML = nesCheckpointResults(responses);
-      window.scrollTo(0, 0);
-      main.focus({ preventScroll: true });
+      saved.nes.checkpointResult = responses.map(Number);
+      saved.nes.checkpointDraft = {};
+      persist();
+      location.hash = "nes/results";
     }
     return;
   }
