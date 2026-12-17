@@ -188,7 +188,7 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 
 .nes-domain-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .nes-crumbs { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; margin-bottom: .75rem; }
-[data-praxis-nav][hidden] { display: none; }
+[data-praxis-nav][hidden], [data-nes-nav][hidden] { display: none; }
 
 @media (max-width: 760px) {
   .nes-domain-grid { grid-template-columns: 1fr; }

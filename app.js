@@ -962,13 +962,19 @@ function render() {
   clearInterval(clock);
   const route = location.hash.slice(1) || "exams";
   const [page, id, detail] = route.split("/");
-  const examSelection = page === "exams";
+  const sharedPage = ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
   document.querySelectorAll("[data-praxis-nav]").forEach(item => {
-    item.hidden = nesPage || examSelection;
+    item.hidden = nesPage || sharedPage;
+  });
+  document.querySelectorAll("[data-nes-nav]").forEach(item => {
+    item.hidden = !nesPage;
   });
   document.querySelector("#exam-sources").href = nesPage ? "#nes/about" : "#sources";
-  const navPage = ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
+  const nesNav = { study: "nes-study", domain: "nes-study", lesson: "nes-study",
+    practice: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
+    progress: "nes-progress" };
+  const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
@@ -1023,12 +1029,19 @@ main.addEventListener("click", event => {
   const nesAnswer = event.target.closest("[data-nes-answer]");
   if (nesAnswer && !nesAnswer.hasAttribute("aria-disabled")) {
     const [branch, kind, id] = location.hash.slice(1).split("/");
-    if (branch === "nes" && kind === "lesson") {
+    if (branch === "nes" && kind === "mixed") {
+      const answers = saved.nes.mixedAnswers ??= {};
+      const index = Number(nesAnswer.dataset.nesQuestion);
+      answers[index] = Number(nesAnswer.dataset.nesAnswer);
+      answerNesQuestion(nesAnswer, nesMixedPractice[index].slice(1));
+      persist();
+      updateNesMixedCount();
+    } else if (branch === "nes" && kind === "lesson") {
       const lesson = nesLessons.find(item => item.id === id);
       if (lesson) {
         const answers = saved.nes.lessons[id] ??= {};
         answers[Number(nesAnswer.dataset.nesQuestion)] = Number(nesAnswer.dataset.nesAnswer);
-        answerNesQuestion(nesAnswer, lesson);
+        answerNesQuestion(nesAnswer, lesson.questions[Number(nesAnswer.dataset.nesQuestion)]);
         persist();
       }
     }
@@ -1036,6 +1049,13 @@ main.addEventListener("click", event => {
   }
   const trigger = event.target.closest("button");
   if (!trigger) return;
+  if (trigger.hasAttribute("data-nes-mixed-retry")) {
+    saved.nes.mixedAnswers = {};
+    persist();
+    render();
+    main.querySelector("[data-nes-answer]")?.focus();
+    return;
+  }
   if (trigger.dataset.nesRetry) {
     delete saved.nes.lessons[trigger.dataset.nesRetry];
     persist();

@@ -20,9 +20,13 @@ const nesStandards = "https://shapeamerica.org/standards/pe/new-pe-standards/";
 function nesHome() {
   return '<section class="hero"><div class="hero-copy"><span class="kicker">National Evaluation Series · 516</span>' +
     '<h1>NES Physical Education</h1><p>Study by Pearson competency, work through K–12 examples, and check your understanding after each lesson.</p>' +
-    '<div class="actions">' + button("Start studying", "nes/domain/movement", true) + button("Take the checkpoint", "nes/checkpoint") + button("My NES progress", "nes/progress") + button("About the exam", "nes/about") +
+    '<div class="actions">' + button("Start studying", "nes/study", true) + button("NES Practice", "nes/practice") + button("My NES progress", "nes/progress") + button("About the exam", "nes/about") +
     '</div></div><div class="hero-image" role="img" aria-label="Physical education class in a school gym"></div></section>' +
-    '<section aria-labelledby="nes-domains"><div class="heading"><h2 id="nes-domains">Study by domain</h2>' +
+    nesDomainCards();
+}
+
+function nesDomainCards(heading = "h2") {
+  return '<section aria-labelledby="nes-domains"><div class="heading"><' + heading + ' id="nes-domains">Study by domain</' + heading + '>' +
     '<p>Use the approximate score weights to plan study time.</p></div><div class="grid nes-domain-grid">' +
     nesDomains.map(domain => '<a class="card category-card" href="#nes/domain/' + domain.id + '">' +
       '<span class="weight">' + domain.weight + '%</span><h3>' + html(domain.title) +
@@ -85,19 +89,8 @@ function nesLessonPage(lesson) {
       lesson.videos.map(videoEntry).join("") + '</section>' : '') +
     '<section class="subsection concept-check" aria-labelledby="nes-check-heading"><h2 id="nes-check-heading">Check your understanding</h2>' +
     '<p>Select an answer to see the explanation.</p>' +
-    lesson.questions.map((question, index) => {
-      const [prompt, choices] = question;
-      const answer = answers[index];
-      const answered = Number.isInteger(answer);
-      return '<fieldset><legend>' + html(prompt) + '</legend>' +
-        shuffled([0, 1, 2, 3]).map(choice => {
-          const resultClass = !answered ? '' : choice === 0 ? ' correct' : choice === answer ? ' missed' : '';
-          return '<button class="choice concept-answer' + resultClass + '" type="button" data-nes-answer="' +
-            choice + '" data-nes-question="' + index + '"' + (answered ? ' disabled' : '') + '>' +
-            html(choices[choice]) + '</button>';
-        }).join("") + '<div data-nes-feedback aria-live="polite">' +
-        (answered ? nesAnswerFeedback(question, answer) : '') + '</div></fieldset>';
-    }).join("") + (Object.keys(answers).length ?
+    lesson.questions.map((question, index) => nesQuestion(question, index, answers[index])).join("") +
+    (Object.keys(answers).length ?
       '<div class="actions"><button class="button" type="button" data-nes-retry="' + lesson.id +
       '">Retry lesson quiz</button></div>' : '') + '</section>' +
     '<p class="meta">Alignment: ' + link(nesFramework, "Pearson NES 516 framework") + '</p>' +
@@ -109,6 +102,9 @@ function nesLessonPage(lesson) {
 function nesRoute(kind, id) {
   if (!kind) return nesHome();
   if (kind === "about" && !id) return nesAbout();
+  if (kind === "study" && !id) return nesDomainCards("h1");
+  if (kind === "practice" && !id) return nesPracticePage();
+  if (kind === "mixed" && !id) return nesMixedPage();
   if (kind === "checkpoint" && !id) return nesCheckpointPage();
   if (kind === "progress" && !id) return nesProgressPage();
   if (kind === "results" && !id) {
@@ -125,10 +121,22 @@ function nesRoute(kind, id) {
   return intro("NES page unavailable", "Choose a study domain to continue.") + button("NES study guide", "nes", true);
 }
 
-function answerNesQuestion(trigger, lesson) {
-  if (!lesson || trigger.disabled) return;
+function nesQuestion(question, index, answer, reference = "") {
+  const [prompt, choices] = question;
+  const answered = Number.isInteger(answer);
+  return '<fieldset><legend>' + html(prompt) + '</legend>' +
+    shuffled([0, 1, 2, 3]).map(choice => {
+      const resultClass = !answered ? '' : choice === 0 ? ' correct' : choice === answer ? ' missed' : '';
+      return '<button class="choice concept-answer' + resultClass + '" type="button" data-nes-answer="' +
+        choice + '" data-nes-question="' + index + '"' + (answered ? ' disabled' : '') + '>' +
+        html(choices[choice]) + '</button>';
+    }).join("") + '<div data-nes-feedback aria-live="polite">' +
+    (answered ? nesAnswerFeedback(question, answer) : '') + '</div>' + reference + '</fieldset>';
+}
+
+function answerNesQuestion(trigger, question) {
+  if (trigger.disabled) return;
   const field = trigger.closest("fieldset");
-  const question = lesson.questions[Number(trigger.dataset.nesQuestion)];
   const answer = Number(trigger.dataset.nesAnswer);
   field.querySelectorAll("[data-nes-answer]").forEach(option => {
     option.classList.toggle("correct", option.dataset.nesAnswer === "0");
@@ -191,6 +199,8 @@ function nesProgressPage() {
       'Use the checkpoint to identify which competencies to review.') + '</p><div class="actions">' +
     button(draftCount ? "Resume checkpoint" : "Take checkpoint", "nes/checkpoint", true) +
     (saved.nes.checkpointResult ? button("View latest results", "nes/results") : '') + '</div></section>' +
+    '<section class="panel subsection"><h2>Mixed practice</h2><p>' + html(nesMixedCount()) +
+    '</p><div class="actions">' + button("Open mixed practice", "nes/mixed") + '</div></section>' +
     '<section class="panel subsection"><h2>Lesson quizzes</h2><ul class="refs">' + nesLessons.map(lesson => {
       const answers = saved.nes.lessons[lesson.id] ?? {};
       const answered = Object.values(answers);
@@ -200,4 +210,38 @@ function nesProgressPage() {
           ' · ' + answered.length + ' of ' + lesson.questions.length + ' answered') + '</li>';
     }).join("") + '</ul><p class="meta">' + html(status) + '</p><div class="actions">' +
     button("Account", "account") + '</div></section></div>';
+}
+
+function nesPracticePage() {
+  return intro("NES 516 Practice", "Choose a short check of your strengths or work through a separate set of questions with immediate explanations.") +
+    '<div class="grid"><a class="card topic" href="#nes/checkpoint"><h2>Study checkpoint</h2>' +
+    '<p>16 questions across all eight competencies. See your results and study suggestions after submitting.</p></a>' +
+    '<a class="card topic" href="#nes/mixed"><h2>Mixed practice</h2><p>' + nesMixedPractice.length +
+    ' questions across the three NES domains. See the explanation after each answer.</p></a></div>' +
+    '<div class="actions">' + button("My NES Progress", "nes/progress") +
+    button("Find a lesson quiz", "nes/study") + '</div>';
+}
+
+function nesMixedCount() {
+  const answers = Object.values(saved.nes.mixedAnswers ?? {});
+  return answers.length + ' of ' + nesMixedPractice.length + ' answered · ' +
+    answers.filter(answer => answer === 0).length + ' correct';
+}
+
+function updateNesMixedCount() {
+  const count = main.querySelector("#nes-mixed-count");
+  if (count) count.textContent = nesMixedCount();
+}
+
+function nesMixedPage() {
+  const answers = saved.nes.mixedAnswers ?? {};
+  return '<div class="narrow"><a class="breadcrumb" href="#nes/practice">NES Practice</a>' +
+    intro("NES 516 Mixed Practice", "Apply what you know across all three test domains. Select an answer to see the explanation.") +
+    '<article class="lesson concept-check"><p id="nes-mixed-count" role="status">' + html(nesMixedCount()) + '</p>' +
+    nesMixedPractice.map(([code, ...question], index) => {
+      const [, domainId, title] = nesCompetencies.find(([id]) => id === code);
+      const reference = '<p class="meta"><a href="#nes/domain/' + domainId + '">' + html(code + ' · ' + title) + '</a></p>';
+      return nesQuestion(question, index, answers[index], reference);
+    }).join("") +
+    '<div class="actions"><button class="button" type="button" data-nes-mixed-retry>Restart mixed practice</button></div></article></div>';
 }
