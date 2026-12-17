@@ -28,6 +28,45 @@ const nesCompanionLessons = {
   "advocacy-and-sources": ["advocacy-partnerships-and-media-literacy", "student-rights-and-professional-judgment"],
 };
 
+function nesLessonQuestions(lesson) {
+  return [...lesson.questions, ...nesSharedStudy.lessons[lesson.id].questions.map(key => {
+    const question = nesSharedStudy.extraQuestions[key] ?? questionByKey.get(key);
+    return [question.prompt, question.choices, question.explanation];
+  })];
+}
+
+function nesLessonAnswered(lesson, questions = nesLessonQuestions(lesson)) {
+  const answers = saved.nes.lessons[lesson.id] ?? {};
+  return questions.flatMap((_, index) => Number.isInteger(answers[index]) ? [answers[index]] : []);
+}
+
+function updateNesLessonCount(lesson) {
+  const element = main.querySelector("#nes-lesson-count");
+  if (!element) return;
+  const questions = nesLessonQuestions(lesson);
+  const answered = nesLessonAnswered(lesson, questions);
+  element.textContent = answered.length + ' of ' + questions.length + ' answered · ' +
+    answered.filter(answer => answer === 0).length + ' correct';
+}
+
+function nesWorkedStudyCase(resource) {
+  return '<section class="subsection reading-block applied-case"><h2>Work through a PE case</h2><p>' +
+    html(resource.scenario) + '</p><aside><h3>Decide and justify</h3><p>' + html(resource.decision) +
+    '</p><details><summary>Compare with a model response</summary><p>' + html(resource.model) +
+    '</p></details></aside><aside><h3>Apply your reasoning to a new situation</h3><p>' + html(resource.transfer) +
+    '</p><details><summary>Compare with a model response</summary><p>' + html(resource.transferModel) +
+    '</p></details></aside></section>';
+}
+
+function nesSharedReading(topic, showOpen = false, includeCase = false) {
+  const content = topic.sections ? nesReading(topic.sections) : topic.reading.map(lessonParagraph).join("");
+  return '<details class="subsection extra-reading"' + (showOpen ? ' open' : '') + '><summary>' +
+    html(topic.title) + '</summary>' + content +
+    (includeCase && topic.workedReferences?.length ? topic.workedReferences.map(workedReference).join("") : '') +
+    (includeCase && topic.appliedCase ? appliedCase(topic.appliedCase, "", false) :
+      topic.scenario ? '<aside><h3>Apply it in PE</h3><p>' + html(topic.scenario) + '</p></aside>' : '') + '</details>';
+}
+
 function licensureHome() {
   return '<section class="hero"><div class="hero-copy"><h1>PE Teacher Licensure Study Guide</h1>' +
     '<p>Choose your exam to study its topics and practice applying them in K–12 physical education.</p></div>' +
@@ -96,10 +135,11 @@ function nesCompetencyPage([code, domainId, title]) {
   const generalLessons = expanded.filter(lesson => !focusLessons.includes(lesson));
   const questions = expanded.reduce((sum, lesson) => sum + lesson.questions.length, 0);
   const cards = lessons => lessons.map(lesson => {
-    const answers = Object.keys(saved.nes.lessons[lesson.id] ?? {}).length;
+    const lessonQuestions = nesLessonQuestions(lesson);
+    const answers = nesLessonAnswered(lesson, lessonQuestions).length;
     return '<a class="card topic" href="#nes/lesson/' + lesson.id + '"><h3>' + html(lesson.title) +
       '</h3><p>' + html(lesson.focus) + '</p><span class="meta">' + answers +
-      ' of ' + lesson.questions.length + ' questions answered</span></a>';
+      ' of ' + lessonQuestions.length + ' questions answered</span></a>';
   }).join("");
   return '<a class="breadcrumb" href="#nes/domain/' + domain.id + '">' + html(domain.title) + '</a>' +
     intro(title, 'NES 516 · Competency ' + code) +
@@ -108,7 +148,7 @@ function nesCompetencyPage([code, domainId, title]) {
     '<section><div class="heading"><h2>' + (focusLessons.length ? 'Planning and assessment' : 'Study the competency') +
     '</h2></div><div class="grid">' + cards(generalLessons) +
     '</div></section><section class="subsection panel"><h2>Competency review</h2>' +
-    '<p>Work through all ' + questions + ' questions in one place. Answers you enter here also count toward the lesson quizzes.</p>' +
+    '<p>Work through all ' + questions + ' core questions in one place. Answer the additional questions on each lesson page to complete its 15-question quiz.</p>' +
     '<div class="actions">' + button("Review competency " + code, "nes/competency-review/" + code, true) +
     '</div></section><section><div class="heading"><h2>Additional lessons and examples</h2></div><div class="grid">' +
     cards(related) + '</div></section>';
@@ -117,7 +157,7 @@ function nesCompetencyPage([code, domainId, title]) {
 function nesCompetencyReview([code, , title]) {
   const lessons = nesCompetencyLessons.filter(lesson => lesson.code === code);
   const total = lessons.reduce((sum, lesson) => sum + lesson.questions.length, 0);
-  const answered = lessons.flatMap(lesson => Object.values(saved.nes.lessons[lesson.id] ?? {}));
+  const answered = lessons.flatMap(lesson => nesLessonAnswered(lesson, lesson.questions));
   return '<div class="narrow"><a class="breadcrumb" href="#nes/competency/' + code + '">Competency ' + code +
     '</a>' + intro("Competency " + code + " Review", title) +
     '<section class="lesson concept-check"><p id="nes-competency-count" role="status">' +
@@ -136,7 +176,7 @@ function updateNesCompetencyCount(code) {
   const count = main.querySelector("#nes-competency-count");
   if (!count) return;
   const lessons = nesCompetencyLessons.filter(lesson => lesson.code === code);
-  const answered = lessons.flatMap(lesson => Object.values(saved.nes.lessons[lesson.id] ?? {}));
+  const answered = lessons.flatMap(lesson => nesLessonAnswered(lesson, lesson.questions));
   const total = lessons.reduce((sum, lesson) => sum + lesson.questions.length, 0);
   count.textContent = answered.length + ' of ' + total + ' answered · ' +
     answered.filter(value => value === 0).length + ' correct';
@@ -154,8 +194,16 @@ function nesLessonPage(lesson) {
   const position = lessons.indexOf(lesson);
   const previous = lessons[position - 1];
   const next = lessons[position + 1];
-  const sharedTopics = lesson.shared?.map(id => topicById.get(id)) ?? [];
-  const appliedTopics = lesson.appliedReading?.map(id => topicById.get(id)) ?? [];
+  const support = nesSharedStudy.lessons[lesson.id];
+  const readings = [...new Set([...support.topics, ...(lesson.shared ?? []), ...(lesson.appliedReading ?? [])])].map(id => topicById.get(id));
+  const questions = nesLessonQuestions(lesson);
+  const answered = nesLessonAnswered(lesson, questions);
+  const referenceLinks = new Map(lesson.references ?? []);
+  readings.flatMap(topic => topic.sources).forEach(key => {
+    if (sources[key]) referenceLinks.set(...sources[key]);
+  });
+  const videoIds = [...new Map([...support.videos, ...(lesson.videos ?? [])]
+    .map(key => [videoCatalog[key][2], key])).values()];
   const answers = saved.nes.lessons[lesson.id] ?? {};
   const companions = (nesCompanionLessons[lesson.id] ?? []).map(id => nesLessonById.get(id));
   return '<div class="narrow"><nav class="nes-crumbs" aria-label="NES study path"><a href="#nes">NES Physical Education</a>' +
@@ -164,28 +212,30 @@ function nesLessonPage(lesson) {
     '">Competency ' + lesson.code + '</a></nav><article class="lesson concept-page"><span class="kicker">Competency ' + lesson.code + ' · ' +
     html(competencyTitle) + '</span><h1>' + html(lesson.title) + '</h1>' +
     '<div class="concept-objective"><strong>Study focus</strong><p>' + html(lesson.focus) + '</p></div>' +
+    '<div class="actions" aria-label="Lesson shortcuts"><button class="button" type="button" data-nes-go="nes-watch">Videos</button>' +
+    '<button class="button" type="button" data-nes-go="nes-check-heading">15-question quiz</button></div>' +
     (companions.length ?
       '<section class="subsection"><h2>Study each topic in depth</h2><ul class="refs">' +
       companions.map(item => '<li><a href="#nes/lesson/' + item.id + '">' + html(item.title) +
         '</a></li>').join("") + '</ul></section>' : '') +
     nesReading(lesson.sections) +
-    (lesson.application ? '<aside><h2>Apply it in PE</h2><p>' + html(lesson.application) + '</p></aside>' : '') +
-    sharedTopics.map(topic => '<details class="subsection extra-reading"><summary>Read more · ' +
-      html(topic.title) + '</summary>' + nesReading(topic.sections) + '</details>').join("") +
-    appliedTopics.map(topic => '<details class="subsection extra-reading"><summary>Applied reading · ' +
-      html(topic.title) + '</summary>' + topic.reading.map(paragraph => paragraph.startsWith("### ") ?
-        '<h2>' + html(paragraph.slice(4)) + '</h2>' : '<p>' + html(paragraph) + '</p>').join("") +
-      '</details>').join("") +
-    (lesson.videos?.length ? '<section class="subsection"><h2>Watch and apply</h2>' +
-      lesson.videos.map(videoEntry).join("") + '</section>' : '') +
-    '<section class="subsection concept-check" aria-labelledby="nes-check-heading"><h2 id="nes-check-heading">Check your understanding</h2>' +
-    '<p>Select an answer to see the explanation.</p>' +
-    lesson.questions.map((question, index) => nesQuestion(question, index, answers[index])).join("") +
+    (nesSharedStudy.cases[lesson.id] ? nesWorkedStudyCase(nesSharedStudy.cases[lesson.id]) :
+      lesson.application ? '<aside><h2>Apply it in PE</h2><p>' + html(lesson.application) + '</p></aside>' : '') +
+    '<section class="subsection"><h2>Read and work through examples</h2>' +
+    readings.map((topic, index) => nesSharedReading(topic, index === 0 && Boolean(lesson.application),
+      index === 0 || Boolean(topic.workedReferences?.length && lesson.id === "body-systems-and-energy"))).join("") + '</section>' +
+    '<section class="subsection"><h2 id="nes-watch" tabindex="-1">Watch and apply</h2>' +
+    '<p>Use the focus prompt to connect each video to the lesson, then try the quiz below.</p>' +
+    videoIds.map(videoEntry).join("") + '</section>' +
+    '<section class="subsection concept-check" aria-labelledby="nes-check-heading"><h2 id="nes-check-heading" tabindex="-1">Check your understanding</h2>' +
+    '<p>Select an answer to see the explanation.</p><p id="nes-lesson-count" role="status">' +
+    answered.length + ' of ' + questions.length + ' answered · ' + answered.filter(answer => answer === 0).length +
+    ' correct</p>' + questions.map((question, index) => nesQuestion(question, index, answers[index])).join("") +
     (Object.keys(answers).length ?
       '<div class="actions"><button class="button" type="button" data-nes-retry="' + lesson.id +
       '">Retry lesson quiz</button></div>' : '') + '</section>' +
-    (lesson.references?.length ? '<section class="subsection"><h2>References</h2><ul class="refs">' +
-      lesson.references.map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul></section>' : '') +
+    (referenceLinks.size ? '<details class="subsection extra-reading"><summary>References</summary><ul class="refs">' +
+      [...referenceLinks].map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul></details>' : '') +
     '<p class="meta">Alignment: ' + link(nesFramework, "Pearson NES 516 framework") + '</p>' +
     '<div class="actions">' + (previous ? button("Previous lesson", "nes/lesson/" + previous.id) : '') +
     (next ? button("Next lesson", "nes/lesson/" + next.id, true) : button("Back to competency " + lesson.code, "nes/competency/" + lesson.code, true)) +
@@ -298,7 +348,7 @@ function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your N
 
 function nesProgressPage() {
   const completed = allNesLessons.filter(lesson =>
-    lesson.questions.every((_, index) => Number.isInteger(saved.nes.lessons[lesson.id]?.[index]))).length;
+    nesLessonAnswered(lesson).length === nesLessonQuestions(lesson).length).length;
   const draftCount = Object.keys(saved.nes.checkpointDraft).length;
   const state = account?.state();
   const status = state?.user ? state.status :
@@ -316,12 +366,12 @@ function nesProgressPage() {
     (Object.keys(saved.nes.mixedAnswers ?? {}).length ? button("Earlier mixed practice", "nes/mixed/previous") : '') +
     '</div></section>' +
     '<section class="panel subsection"><h2>Lesson quizzes</h2><ul class="refs">' + allNesLessons.map(lesson => {
-      const answers = saved.nes.lessons[lesson.id] ?? {};
-      const answered = Object.values(answers);
+      const questions = nesLessonQuestions(lesson);
+      const answered = nesLessonAnswered(lesson, questions);
       return '<li><a href="#nes/lesson/' + lesson.id + '">' + html(lesson.title) + '</a>' +
-        (answered.length === lesson.questions.length ?
+        (answered.length === questions.length ?
           ' · ' + answered.filter(answer => answer === 0).length + ' of ' + answered.length + ' correct' :
-          ' · ' + answered.length + ' of ' + lesson.questions.length + ' answered') + '</li>';
+          ' · ' + answered.length + ' of ' + questions.length + ' answered') + '</li>';
     }).join("") + '</ul><p class="meta">' + html(status) + '</p><div class="actions">' +
     button("Account", "account") + '</div></section></div>';
 }

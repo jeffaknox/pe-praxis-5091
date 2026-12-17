@@ -1,6 +1,7 @@
 "use strict";
 
 const { concepts, lessons, sources, videos, mock, assessmentSections, statistics, anatomyPractice } = window.PraxisCurriculum;
+const videoCatalog = { ...videos, ...nesSharedStudy.videos };
 const categories = [
   { id: 1, roman: "I", title: "Content Knowledge and Student Growth and Development", short: "Content & development", weight: 30, count: 36 },
   { id: 2, roman: "II", title: "Management, Motivation, and Communication", short: "Management & motivation", weight: 25, count: 30 },
@@ -213,7 +214,7 @@ function study() {
       html(category.short) + '</option>').join("") + '</select></label></div><div id="topic-results" aria-live="polite">' + topicRows() + '</div>';
 }
 function videoEntry(key) {
-  const [title, creator, id, prompt, start] = videos[key];
+  const [title, creator, id, prompt, start] = videoCatalog[key];
   return '<div class="video"><h3>' + html(title) + '</h3>' + (creator ? '<p class="meta">' + html(creator) + '</p>' : '') + '<p>' + html(prompt) +
     '</p><details data-video="' + html(key) + '"><summary>Play video</summary><div class="video-player"></div></details>' +
     link("https://www.youtube.com/watch?v=" + id + (start ? "&t=" + start + "s" : ""), "Open on YouTube") + '</div>';
@@ -332,7 +333,7 @@ const passingUnit = [
   ["Compare formative and summative uses", "3.B.4"], ["Plan the next lesson from results", "3.B.6"],
 ];
 
-function appliedCase(resource, code) {
+function appliedCase(resource, code, showVideo = true) {
   return '<section class="subsection reading-block applied-case"><h2>' + html(resource.title) + '</h2>' +
     resource.sections.map(([heading, body]) => '<h3>' + html(heading) + '</h3><p>' + html(body) + '</p>').join("") +
     (resource.decisions ?? []).map(decision =>
@@ -342,7 +343,7 @@ function appliedCase(resource, code) {
       '</aside>').join("") +
     '<aside><h3>Try it in another situation</h3><p>' + html(resource.transfer.prompt) +
     '</p><details><summary>Compare with a model response</summary><p>' + html(resource.transfer.model) + '</p></details></aside>' +
-    '<h3>Watch and apply</h3>' + videoEntry(resource.video) +
+    (showVideo ? '<h3>Watch and apply</h3>' + videoEntry(resource.video) : '') +
     (code === "3.A.7" ? '<h3>Follow the unit planning decisions</h3><ol class="refs">' +
       passingUnit.map(([name, target]) => '<li><a href="#' +
         topicRoute(concepts.find(concept => concept.codes === target)) + '">' + html(name) + '</a></li>').join("") +
@@ -1055,18 +1056,26 @@ main.addEventListener("click", event => {
     } else if (branch === "nes" && (kind === "lesson" || kind === "competency-review")) {
       const lesson = nesLessonById.get(kind === "lesson" ? id : nesAnswer.dataset.nesReviewLesson);
       const index = Number(nesAnswer.dataset.nesQuestion);
-      if (lesson?.questions[index]) {
+      const questions = lesson ? (kind === "lesson" ? nesLessonQuestions(lesson) : lesson.questions) : [];
+      if (questions[index]) {
         const answers = saved.nes.lessons[lesson.id] ??= {};
         answers[index] = Number(nesAnswer.dataset.nesAnswer);
-        answerNesQuestion(nesAnswer, lesson.questions[index]);
+        answerNesQuestion(nesAnswer, questions[index]);
         persist();
         if (kind === "competency-review") updateNesCompetencyCount(id);
+        else updateNesLessonCount(lesson);
       }
     }
     return;
   }
   const trigger = event.target.closest("button");
   if (!trigger) return;
+  if (trigger.dataset.nesGo) {
+    const target = document.getElementById(trigger.dataset.nesGo);
+    target?.focus();
+    target?.scrollIntoView({ block: "start" });
+    return;
+  }
   if (trigger.dataset.nesStart) {
     startNesAssessment(trigger.dataset.nesStart);
     return;
@@ -1101,9 +1110,12 @@ main.addEventListener("click", event => {
   if (trigger.hasAttribute("data-nes-competency-retry")) {
     const code = location.hash.split("/")[2];
     const lessons = nesCompetencyLessons.filter(lesson => lesson.code === code);
-    if (lessons.some(lesson => saved.nes.lessons[lesson.id]) &&
-        window.confirm("Restart this competency review and clear the corresponding lesson quiz answers?")) {
-      lessons.forEach(lesson => { delete saved.nes.lessons[lesson.id]; });
+    if (lessons.some(lesson => nesLessonAnswered(lesson, lesson.questions).length) &&
+        window.confirm("Restart the core questions in this competency review?")) {
+      lessons.forEach(lesson => {
+        const answers = saved.nes.lessons[lesson.id];
+        if (answers) lesson.questions.forEach((_, index) => { delete answers[index]; });
+      });
       persist();
       render();
       main.querySelector("[data-nes-answer]")?.focus();
@@ -1228,7 +1240,7 @@ main.addEventListener("toggle", event => {
   if (!details.open || !details.dataset.video) return;
   const holder = details.querySelector(".video-player");
   if (holder.firstChild) return;
-  const [title, , id, , start] = videos[details.dataset.video];
+  const [title, , id, , start] = videoCatalog[details.dataset.video];
   const iframe = document.createElement("iframe");
   iframe.title = title;
   iframe.src = "https://www.youtube-nocookie.com/embed/" + id + (start ? "?start=" + start : "");
