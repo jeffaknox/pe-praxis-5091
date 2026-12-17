@@ -679,7 +679,7 @@ const examResources = {
 
 function registrationPage() {
   return '<div class="narrow"><article class="lesson exam-guide"><h1>Registration and Study Strategies</h1>' +
-    '<p class="subsection"><strong>This website is designed for ETS Praxis 5091.</strong> The lessons, diagnostic, personalized study plan, and full-length practice exam follow the Praxis blueprint. If you choose Pearson’s National Evaluation Series (NES) Physical Education 516, use this site for overlapping PE concepts and Pearson’s framework and practice materials for exam-specific preparation.</p>' +
+    '<p class="subsection"><strong>Choose the guide for your exam.</strong> <a href="#home">Praxis 5091</a> includes a diagnostic and full-length practice. <a href="#nes">NES 516</a> includes competency-based lessons, quizzes, and a short study checkpoint.</p>' +
     '<section class="subsection reading-block"><h2>Compare Praxis 5091 and NES 516</h2>' +
     '<p>Tennessee educator preparation programs list both assessments for the K–12 PE content requirement when an exam is required. Confirm the test code, score deadline, and any other requirements with your preparation program before paying. If you seek licensure in another state, check that state’s requirements separately.</p>' +
     referenceTable(["Feature", "ETS Praxis 5091", "Pearson NES 516"], [
@@ -699,7 +699,7 @@ function registrationPage() {
     '<p>' + link(sources.ets[1],"ETS 5091 Study Companion") + ' · ' + link(examResources.nesPrepare,"Pearson 516 framework, sample questions, and practice") + '</p>' +
     '<h3>Advantages and trade-offs</h3><ul class="refs">' +
     '<li><strong>Praxis 5091.</strong> Choose it if you want your practice to match the diagnostic, pacing, and full-length exam on this site. The trade-offs are more questions in the same testing time and a slightly higher listed fee. Eligible candidates can check the ETS fee waiver below.</li>' +
-    '<li><strong>NES 516.</strong> Consider it if you prefer fewer questions in the same testing time, a lower listed fee, or the included Pearson practice test. Check at-home testing dates early. Use Pearson’s samples and framework to check readiness, since this site’s full-length practice follows Praxis pacing and coverage.</li></ul></section>' +
+    '<li><strong>NES 516.</strong> Consider it if you prefer fewer questions in the same testing time, a lower listed fee, or the included Pearson practice test. Check at-home testing dates early. Use the NES lessons and study checkpoint to plan your review, then use Pearson’s official practice to prepare for the test format.</li></ul></section>' +
     '<section class="subsection reading-block"><h2>Before you book either exam</h2><ol class="refs">' +
     '<li>Confirm the exam, qualifying score, and score deadline with your program. Carson-Newman candidates should check their program instructions.</li>' +
     '<li>Review accommodations and any available fee assistance before scheduling or paying.</li>' +
@@ -960,16 +960,22 @@ function tick() {
 }
 function render() {
   clearInterval(clock);
-  const route = location.hash.slice(1) || "home";
-  const [page, id] = route.split("/");
+  const route = location.hash.slice(1) || "exams";
+  const [page, id, detail] = route.split("/");
+  const examSelection = page === "exams";
+  const nesPage = page === "nes";
+  document.querySelectorAll("[data-praxis-nav]").forEach(item => {
+    item.hidden = nesPage || examSelection;
+  });
+  document.querySelector("#exam-sources").href = nesPage ? "#nes/about" : "#sources";
   const navPage = ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
-  main.innerHTML = page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
+  const pages = { exams: licensureHome, home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
+  main.innerHTML = nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
   if (["practice", "exam-practice", "plan"].includes(page) && quiz) {
@@ -1009,6 +1015,14 @@ main.addEventListener("change", event => {
   }
 });
 main.addEventListener("click", event => {
+  const nesAnswer = event.target.closest("[data-nes-answer]");
+  if (nesAnswer && !nesAnswer.hasAttribute("aria-disabled")) {
+    const [branch, kind, id] = location.hash.slice(1).split("/");
+    if (branch === "nes" && kind === "lesson") {
+      answerNesQuestion(nesAnswer, nesLessons.find(lesson => lesson.id === id));
+    }
+    return;
+  }
   const trigger = event.target.closest("button");
   if (!trigger) return;
   if (trigger.dataset.accountAction) {
@@ -1075,6 +1089,17 @@ function answerPracticeQuestion() {
 }
 
 main.addEventListener("submit", event => {
+  if (event.target.id === "nes-checkpoint") {
+    event.preventDefault();
+    const formData = new FormData(event.target);
+    const responses = nesCheckpoint.map((_, index) => formData.get("nes-" + index));
+    if (responses.every(response => response !== null)) {
+      main.innerHTML = nesCheckpointResults(responses);
+      window.scrollTo(0, 0);
+      main.focus({ preventScroll: true });
+    }
+    return;
+  }
   if (event.target.dataset.accountForm) {
     event.preventDefault();
     account?.submit(event.target);
