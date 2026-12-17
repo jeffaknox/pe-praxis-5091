@@ -1889,5 +1889,413 @@ const nesCompetencyLessons = [
     ],
     "references": [],
     "focus": "Use credible evidence and partnerships to increase access and help students evaluate PE, fitness, and wellness information."
+  },
+  {
+    "code": "0007",
+    "id": "differentiation-in-physical-education",
+    "title": "Differentiation in Physical Education",
+    "sections": [
+      [
+        "Begin with the learning goal",
+        "Differentiation is purposeful variation in what students work on, how they practice, how they demonstrate learning, or how learning is organized. Start with the intended construct. If the goal is creating an open passing lane, students can work with different levels of defender pressure and still demonstrate that tactic. If the goal is an overhand throw, letting a student roll the ball changes the movement taught and assessed. A roll can be a useful lead-up or an individually appropriate objective, but it would provide different evidence.\n\nDescribe the objective before changing a task. “In a three-versus-two game, move into a visible passing lane on four of five opportunities” tells you which features should remain recognizable. In comparison, “play basketball well” gives little guidance about whether to vary the game, the role, the implement, or the assessment."
+      ],
+      [
+        "Vary content, process, and product",
+        "Content is what students learn. In a striking unit one group may practice finding the contact point on a stationary ball while another learns to place a moving ball into an open area. Both tasks belong to the same developmental progression, but each group is working on a different immediate learning target. Process is how they practice. For a shared forearm pass objective, students can use a self-toss, a partner feed, or a feed that requires moving one step. Product is how they show learning. Students might explain why they chose a passing route using a diagram or a short verbal explanation when the intended target is tactical reasoning.\n\nThe learning environment can also vary. Use visual boundaries, quiet instruction points, deliberate partner groupings, and stations that reduce congestion. Interests can help students choose an activity mode when that choice preserves the objective. Readiness is current performance relative to a task and can change quickly. Avoid assigning a student a permanent ability label based on one observation."
+      ],
+      [
+        "Choose among scaffolding, tiering, and flexible grouping",
+        "A scaffold is temporary. Demonstrate the entire skill, cue one critical element, add a visual marker if useful, and fade these supports as the learner gains control. Tiering offers tasks of different complexity for a shared outcome. A teacher might use no defender, a guided defender, and live pressure. The target stays visible in all three tiers.\n\nFlexible groups change when evidence changes. Group by the current learning need, a shared strategy, or a purposeful partner role. Reassess and regroup after a few opportunities. Avoid sending the same learners to a permanent beginner station. For students already meeting the objective, increase decision complexity or transfer demands instead of assigning more repetitions of the same task."
+      ],
+      [
+        "Change constraints deliberately",
+        "A practical way to plan in PE is to examine space, task, equipment, and people. Change space by widening a passing lane or shortening a throw. Change task by limiting a defender's movement or emphasizing a single movement decision. Change equipment through size, weight, texture, or speed. Change people by adding a supporting teammate or using a predictable feeder.\n\nWhere possible, change just one important constraint at a time to learn what helped. A slower ball, wider target, and shorter distance may all support success, but when introduced together they obscure the limiting demand. Sometimes several supports are needed for safe access; document what was used and which conditions are appropriate for the next assessment."
+      ],
+      [
+        "Elementary example: catching",
+        "The target is controlling an incoming object with the hands. The teacher notices that several learners turn away when a ball approaches at head height. She begins with predictable slow feeds at chest height using a soft object and models tracking and giving at contact. Students who can track that feed consistently move to a slightly varied trajectory. Students already proficient practice adjusting to a bounce. Random fast throws would increase uncertainty before the first group has a stable receiving pattern.\n\nUse a short observation checklist: moves into line, watches the object, and secures it under control. If a learner sees the ball but arrives late, the next adjustment concerns movement timing. If the learner gets into position but bats the ball away, the next cue concerns hand position or absorbing force. Regroup by the current problem rather than by a broad skill label."
+      ],
+      [
+        "Middle school example: tactical understanding",
+        "In a territorial games unit, the goal is to create a passing lane. The first tier uses a slowly moving defender who stays within a marked strip. The next tier allows the defender to move freely. An advanced tier adds a second defender and asks the attackers to adjust when the first passing option closes. The teacher uses the same observation prompt across tiers: did the off-ball player move into a lane the passer could see and use?\n\nA student can use a larger ball or a neutral feeder if throwing power would otherwise conceal the tactical choice. The teacher records the conditions with the result because success under guided pressure does not automatically demonstrate success against two live defenders."
+      ],
+      [
+        "High school example: personal fitness planning",
+        "The target is selecting and monitoring an appropriate moderate effort. Students choose brisk walking, cycling on available equipment, or an accessible continuous movement option. Use perceived exertion or a talk-test target where appropriate so the modes can serve the same learning goal. A student needing support may use a short log with prompts; a learner ready to extend can compare which option is most practical to continue outside school and justify a revision."
+      ],
+      [
+        "Assess, adjust, and reassess",
+        "Gather a brief baseline, identify the most plausible barrier, choose a change, and observe another comparable opportunity. Decide in advance what evidence would justify fading a scaffold or increasing complexity. To avoid mistaking access for mastery, label both the task condition and the learning evidence. A meaningful adjustment helps the learner perform the intended skill or demonstrate the intended understanding, and gives the teacher information about what to teach next."
+      ]
+    ],
+    "questions": [
+      [
+        "In a striking unit, learners all work on controlled placement. One group hits from a tee and another hits a predictable toss. What is varied most directly?",
+        [
+          "The practice process and task demand",
+          "The common placement objective",
+          "The success criterion used to observe placement",
+          "The reporting schedule"
+        ],
+        "Varying feed conditions changes how learners practice while retaining the placement target."
+      ],
+      [
+        "A student can already create a passing lane against a guided defender. Which extension tests the same learning in a more demanding situation?",
+        [
+          "Ask the learner to adjust after a second defender closes the first lane",
+          "Require additional identical trials against the same defender",
+          "Move the student to a station about sport history",
+          "Change the score to count total passes regardless of movement"
+        ],
+        "A second defender requires the same tactical thinking under more complex conditions."
+      ],
+      [
+        "Beginners can catch a slow toss but struggle when both distance and speed increase. What gives the clearest diagnostic information?",
+        [
+          "Keep the original distance and raise speed slightly while observing control",
+          "Increase speed and distance again and add a defender",
+          "Let the students pick an unrelated challenge",
+          "Switch the assessment to running speed"
+        ],
+        "Changing one demand makes it easier to determine which constraint affects catching."
+      ],
+      [
+        "Which change would alter the construct when the objective is a controlled overhand throw?",
+        [
+          "Assess a student's roll as evidence of meeting the throwing criterion",
+          "Use a softer ball while observing arm action and control",
+          "Shorten the throwing distance while retaining the movement pattern",
+          "Use a target that makes the student's intended line visible"
+        ],
+        "Rolling can be a worthwhile skill, but it does not demonstrate the overhand throwing pattern."
+      ],
+      [
+        "A student uses a floor marker to set the feet and now consistently uses the stance without checking it. What next step best uses scaffolding?",
+        [
+          "Fade the marker and verify the stance in a comparable task",
+          "Add two markers and require the student to use all of them each trial",
+          "Remove all opportunities to practice the skill",
+          "Assign the learner to a permanent supported group"
+        ],
+        "A scaffold should fade when evidence shows increasing independence."
+      ]
+    ],
+    "references": [
+      [
+        "Vanderbilt IRIS Center: Differentiated Instruction",
+        "https://iris.peabody.vanderbilt.edu/module/di/cresource/"
+      ],
+      [
+        "SHAPE America: The Essential Components of Physical Education",
+        "https://www.shapeamerica.org/wp-content/uploads/TheEssentialComponentsOfPhysicalEducation.pdf"
+      ]
+    ],
+    "focus": "Use evidence of readiness and access to vary the route to a shared learning goal, then check whether the change improved learning."
+  },
+  {
+    "code": "0007",
+    "id": "accommodations-and-access-in-pe",
+    "title": "Accommodations, Adapted PE, and Access",
+    "sections": [
+      [
+        "Start with the task and the individual",
+        "An accommodation changes how a student accesses instruction, participates, or demonstrates learning while preserving the intended expectation. A modification changes the expectation itself. Whether a change is an accommodation depends on what is being taught and measured. A quieter setting may provide access to a balance task. Replacing an assessed movement performance with a description of the movement changes the evidence. If the objective is explaining the movement, a verbal response or accessible diagram may be equivalent to a written response.\n\nStart by examining the task, the setting, the learner's input, observed performance, and the applicable individualized plan. A learner label does not tell the teacher which equipment, cue, or positioning will work. Ask what keeps this student from attempting or demonstrating this objective in these conditions."
+      ],
+      [
+        "Differentiate universal design, individualized support, and services",
+        "Universal Design for Learning anticipates variability in advance. CAST describes three areas: engagement, representation, and action and expression. In PE, a teacher might offer choices among safe practice conditions, combine a model with a concise verbal cue, and permit a diagram or oral explanation when the goal is conceptual. These design choices can help many students, while some learners still need specific individualized supports.\n\nUnder IDEA's PE regulation, physical education services are provided for eligible children as specified, with specially designed PE when prescribed by the IEP. Section 504 addresses disability discrimination and access in covered programs. An IEP addresses eligible special education needs and services; a Section 504 plan may document individualized aids, services, or accommodations for access. Follow the applicable plan and work with designated staff. Adapted PE describes specially designed instruction when appropriate; it is not defined by a single piece of equipment, room, or disability label."
+      ],
+      [
+        "Design across access needs",
+        "For visual access, consider contrast, lighting, a tactile or auditory cue, a predictable layout, or an accessible orientation to the space. A high-contrast ball may help only when the background can be chosen appropriately. An audible ball may be useful when the sound can be distinguished from other activity. For hearing access, provide a visible signal, gesture, captioned demonstration, or clear sight line. Confirm that the student can identify the start and stop procedures.\n\nFor mobility and object control, review access to surfaces, reachable targets, feasible distances, and usable equipment. A lighter paddle or reachable target may preserve the movement goal. Alternate control through a different body action or adapted equipment can provide appropriate evidence when the student's objective is written accordingly. Coordinate transfer or positioning supports with the appropriate staff and the learner's plan. Avoid automatically assigning an observer role if an active option addresses the same goal."
+      ],
+      [
+        "Language, sensory access, and processing",
+        "A spoken direction in a crowded gym is a demanding listening task. Show the first action from a visible position, use a short cue and clear sequence, and have the student demonstrate the start of the task. Video captions, pictures, translated terms when available, or a peer model can supplement instruction. For a learner processing several directions at once, post a short sequence, teach one phase at a time, and use a predictable transition cue.\n\nFor English learners, distinguish proficiency in English from knowledge of PE. A learner can mark a safe route on a diagram or demonstrate a tactical choice without giving a long explanation in English when language production is outside the objective. Teach the relevant PE vocabulary intentionally while allowing valid evidence of the movement or concept."
+      ],
+      [
+        "Select assistive technology by function and context",
+        "Compare choices using the target activity, ease of independent use, reliability in the actual environment, safety, and compatibility with the plan. For a start signal, a visual card works only when the student has a clear sight line and is attending to it. A vibration cue might be useful in some contexts if appropriate, permitted, and available. Consider training, maintenance, and whether the tool adds an unnecessary task. A trial in the real gym is more informative than assuming a device will work from its description.\n\nA useful exam strategy is to rank options by how directly each addresses the stated barrier. If a learner misses a cue because they cannot see the teacher during play, a clearer spoken explanation given from the same place may not solve the problem. A visible signal positioned within the learner's actual attention area can be a stronger choice. Check the response in the activity before settling on one tool."
+      ],
+      [
+        "Match the assessment to the objective",
+        "A student may demonstrate passing angle with a diagram when the target is explaining tactics. If the target is moving to create that angle, observe movement with an appropriate activity adaptation. Select the same relevant scoring criterion when the objective is shared, document any changes to conditions, and follow the student's approved plan. For fitness testing, check the test protocol and allowable alternatives before comparing results. Share individual data privately."
+      ],
+      [
+        "Worked examples across grade levels",
+        "Elementary PE: A learner tracks a brightly colored playground ball against a uniform wall but loses it against a cluttered background. Change the background and object contrast, orient the learner to the station, and look for improved tracking and control. The goal of receiving under control stays visible.\n\nMiddle school PE: A learner misses voice-only start signals during a game. Rehearse a visible signal, position it where it can be seen, and ask the learner to show the response. Check whether it works when other teams are active. High school PE: A learner explains the FITT principle accurately using a diagram but encounters a barrier in a timed written response. If the goal is explaining the concept and the plan permits, use an accessible response mode and score the same conceptual elements."
+      ],
+      [
+        "Coordinate, implement, and check progress",
+        "Before the lesson, identify who prepares the support, who teaches its use, and how staff will know whether it works. During the lesson, observe the relevant action and note the conditions in which the student could or could not demonstrate it. Afterward, use the evidence to talk with the learner and designated staff. If an accommodation specified by a plan appears ineffective or impractical in a new setting, bring the evidence to the appropriate team instead of dropping it on your own.\n\nUse supports to build access and independence where possible. A peer can model how to navigate a station, then step back so the learner can make the decisions. Equipment adapted for access should be available when needed, set up before practice, and used in a way that maintains the learner's active role. An adult or peer completing the task for the student usually provides little evidence of the student's own learning."
+      ]
+    ],
+    "questions": [
+      [
+        "A learner explains a give-and-go accurately with a diagram. Which adjustment preserves a cognitive objective that asks the learner to explain the tactic?",
+        [
+          "Accept the diagram and a brief accessible explanation scored for the same tactical features",
+          "Give a fitness score instead of evaluating the tactic",
+          "Change the expectation to merely naming a sport",
+          "Let a classmate answer for the learner"
+        ],
+        "The response format can change while preserving the evidence of tactical understanding."
+      ],
+      [
+        "Which choice best addresses inconsistent access to a voice-only stop signal?",
+        [
+          "Teach and test a visible stop signal in the learner's actual field of view",
+          "Repeat the original signal from farther away",
+          "Provide a written rule sheet without rehearsal",
+          "Ask peers to physically stop the learner each time"
+        ],
+        "The alternative signal directly addresses the barrier and needs to be verified during activity."
+      ],
+      [
+        "A learner's IEP describes specially designed PE. What is the appropriate planning step?",
+        [
+          "Review the IEP, coordinate with the designated team, and use the specified services and goals",
+          "Replace the plan with the class objective",
+          "Assign an observer role for the semester",
+          "Choose a support solely from the learner's disability label"
+        ],
+        "Applicable plan requirements and individualized evidence guide services and participation."
+      ],
+      [
+        "Which option is a proactive universal design choice for a whole class?",
+        [
+          "Teach a new task with a visible model, short verbal cues, and a clear floor diagram",
+          "Wait until several students fail and give the fastest ones a different task",
+          "Use only written explanations and waive the movement objective",
+          "Privately rank students by their expected need for help"
+        ],
+        "Multiple representations provide access in advance while retaining the task."
+      ],
+      [
+        "An audible ball helps a learner in a quiet room but not when several classes share the gym. What should guide the next decision?",
+        [
+          "Evaluate the competing sound and trial a suitable alternative under the actual conditions",
+          "Conclude that audible equipment never helps the learner",
+          "Increase task speed at once to reveal the error",
+          "Use the equipment because it worked in the earlier room"
+        ],
+        "A support is effective in relation to the real task and environment, not just in isolation."
+      ]
+    ],
+    "references": [
+      [
+        "CAST: About Universal Design for Learning",
+        "https://www.cast.org/resources/about-universal-design-for-learning/"
+      ],
+      [
+        "U.S. Department of Education: IDEA physical education regulation",
+        "https://sites.ed.gov/idea/regs/b/b/300.108"
+      ],
+      [
+        "U.S. Department of Education: Section 504 resource guide",
+        "https://www.ed.gov/sites/ed/files/about/offices/list/ocr/docs/504-resource-guide-201612.pdf"
+      ]
+    ],
+    "focus": "Identify an access barrier, select or implement an appropriate support, and preserve the intended evidence of learning."
+  },
+  {
+    "code": "0007",
+    "id": "instructional-feedback-in-pe",
+    "title": "Instructional Feedback in Physical Education",
+    "sections": [
+      [
+        "Classify information by source",
+        "Intrinsic feedback comes from sensory information available to the learner. A student sees where a pass goes, feels weight shift during a landing, or hears the sound of contact. Augmented feedback adds information from another source, such as a teacher's cue, a peer's observation, a slow-motion recording, or a score display. Learners need practice interpreting intrinsic information because the teacher will not always be present when they perform a skill.\n\nAsk the learner what they felt or saw, then compare their perception with the observed movement. For example: “Where did you feel your weight at contact?” If the learner accurately detects the problem, use a short cue to test a correction. If they cannot detect it yet, a contrasting demonstration or replay can make the information easier to interpret."
+      ],
+      [
+        "Distinguish timing from content",
+        "Concurrent feedback occurs while the action is taking place. A poolside visual cue during repeated practice can call attention to a posture or rhythm. Terminal feedback occurs after execution and may be immediate, delayed briefly, or summarized over trials. A short delay can allow self-assessment before the teacher comments. Terminal feedback is also practical for brief movements that finish before the learner can safely process a verbal cue.\n\nKnowledge of results describes the outcome: “Three of five serves landed short.” Knowledge of performance describes how the movement was executed: “Your contact point was behind your front foot.” These labels answer different questions from concurrent or terminal. A comment after the serve about the contact point is terminal knowledge of performance. A display that reports the number of controlled contacts maintained during a rally can provide concurrent knowledge of results."
+      ],
+      [
+        "Diagnose, correct, and reinforce",
+        "Descriptive feedback tells what occurred. Prescriptive feedback suggests a change. Corrective feedback addresses an error or missed criterion, ideally with an actionable cue and a retry. Reinforcing feedback identifies an effective behavior worth repeating. “Good job” may encourage participation, but “You moved toward the pass before receiving it” gives information about what to keep. When the student does not meet the target, identify the limiting feature before prescribing a change. A short result statement alone can be useful when learners know how to adjust; beginners may need guidance about the movement process.\n\nDistinguish informational feedback from behavior-specific praise. “You gave your partner time to respond before taking the next turn” can reinforce a relationship skill. Effective feedback treats the performance or decision as changeable. Avoid shifting attention to public comparisons or fixed judgments about ability."
+      ],
+      [
+        "Choose frequency, focus, and amount",
+        "Frequent cues can help a novice notice an important error or follow a safety procedure. Constant reminders can also make a learner dependent on them. Use gradually reduced feedback when learners detect and correct their own errors. Summary feedback covers a short set of trials. Bandwidth feedback depends on an established tolerance, with correction outside the acceptable range. Self-controlled feedback allows learners to request additional information when appropriate.\n\nUse one priority cue for a brief retry. A cue with an external focus directs attention to the effect of the action, such as “push the ground away” or “send the ball through the window.” An internal focus directs attention to a body action, such as “extend the elbow.” Both can be used purposefully. Choose language that addresses the observed problem and suits the student's experience. For an immediate safety concern, intervene promptly and reassess the organization before treating it as a routine feedback problem."
+      ],
+      [
+        "Integrate visual and peer feedback",
+        "A short video can clarify the timing of a movement if the student knows what to look for. Show one attempt, ask the learner to identify the criterion, and allow another trial. Use approved recording and storage practices. Peer observers need clear criteria, practice with examples and nonexamples, and a short sentence pattern such as “I saw ___; next try ___.” Peer feedback is more useful when roles rotate and the performer acts on one observation."
+      ],
+      [
+        "Worked examples across grade levels",
+        "Elementary PE: A learner sends every beanbag short. State the outcome and observe the release. If a shortened swing is the main limitation, give one cue about following through toward the target. Let the student throw again at a similar distance. If the next throws reach the target, reinforce the movement feature rather than merely praising the result.\n\nMiddle school PE: A student catches a pass and stops moving, leaving the next player unsupported. Ask the student to identify what happened after releasing the ball, then give a cue about moving into a new visible lane. Reobserve the off-ball action in the next possession. High school PE: A learner landing from a jump sees from a video that both knees show little flexion. Use one observable landing criterion and compare a second attempt from the same height. A delayed trial without video helps check whether learning lasted."
+      ],
+      [
+        "Match the feedback to the exam scenario",
+        "Ask who supplied the information, when it arrived, what it described, and what the student needed next. “The attempt missed” gives a result. “Your platform opened on contact” describes performance. “Keep the platform angled toward the target” prescribes a change. An assessment question may ask which action is best for guiding improvement, rather than which label classifies a comment. In that case look for a relevant, specific cue followed by a chance to use it."
+      ],
+      [
+        "Compare pairs that look alike",
+        "When the teacher says “you hit the left side of the target,” the student learns the outcome. When the teacher says “you rotated your wrist toward the left,” the student learns about execution. One can lead to the other, but the description determines the label. A posted rubric is a criterion the learner can use; feedback is information relating a particular performance to that criterion. A score such as “two of four” gives limited information unless the learner knows which criterion is being scored.\n\nFeedback before the first attempt is a cue or instruction because there is no performance yet to evaluate. A cue before the next attempt can function as prescriptive feedback if it follows observation of the prior attempt. Verbal, visual, and sensory channels describe how information is delivered. Those channels do not determine whether the information is about the movement outcome or the movement process."
+      ]
+    ],
+    "questions": [
+      [
+        "After a jump, a recording shows a student that their hips and knees moved very little during landing. Which classification is most accurate?",
+        [
+          "Terminal augmented knowledge of performance",
+          "Concurrent intrinsic knowledge of results",
+          "Terminal intrinsic knowledge of results",
+          "Concurrent augmented knowledge of results"
+        ],
+        "The recording adds information after the attempt and shows the movement pattern."
+      ],
+      [
+        "A student misses the target and knows it. The teacher sees that the release was late. Which feedback best helps the next repetition?",
+        [
+          "Release while your hand is still moving toward the target, then try again",
+          "You missed again",
+          "Your partner put more throws on target",
+          "Keep practicing without changing anything"
+        ],
+        "The learner already knows the outcome. A correction aimed at the release addresses the observed error."
+      ],
+      [
+        "A teacher comments only when a pass deviates from a clearly defined target zone. What schedule is being used?",
+        [
+          "Bandwidth feedback",
+          "Continuous concurrent feedback",
+          "Intrinsic feedback only",
+          "Feedback before every trial"
+        ],
+        "Bandwidth feedback is triggered when performance falls outside a defined tolerance."
+      ],
+      [
+        "How should a teacher prepare students to give peer feedback on a new landing task?",
+        [
+          "Teach an observable criterion, compare examples together, and let learners apply one observation on a retry",
+          "Tell observers to use whatever standard seems reasonable",
+          "Ask partners to rank the best and worst teammate",
+          "Stop after the peer comment without another attempt"
+        ],
+        "A visible shared criterion and an opportunity to act make peer feedback usable."
+      ],
+      [
+        "A learner now identifies and corrects missed contacts without teacher prompts. What helps verify lasting independence?",
+        [
+          "Fade augmented feedback and observe a later uncued attempt",
+          "Continue giving the correction on every attempt indefinitely",
+          "Only score attempts with the teacher beside the learner",
+          "Replace contact practice with a written quiz about rules"
+        ],
+        "Uncued later performance provides evidence of retention and independence."
+      ]
+    ],
+    "references": [
+      [
+        "SHAPE America: The Essential Components of Physical Education",
+        "https://www.shapeamerica.org/wp-content/uploads/TheEssentialComponentsOfPhysicalEducation.pdf"
+      ]
+    ],
+    "focus": "Identify what a learner needs to know, choose the feedback timing and focus, and check the response on the next attempt."
+  },
+  {
+    "code": "0007",
+    "id": "classroom-management-in-pe",
+    "title": "Classroom Management and Motivation in PE",
+    "sections": [
+      [
+        "Prevent problems through task design",
+        "Effective management begins before students enter. Set the learning target, establish safe boundaries, consider how equipment will be distributed, and place waiting or recovery areas away from active play. Make the space easy to scan. Predict where movement paths will cross, which students may have difficulty hearing or seeing instructions, and what procedures will prevent congestion. A crowded line, a poorly explained role, or a task that rarely permits success can present as a behavior problem.\n\nSeparate routine and expectation. A routine describes exactly what to do, such as freezing, setting the ball down, and facing a signal. An expectation describes a standard of conduct, such as using equipment safely and helping peers participate. Teach, rehearse, and revisit both. A rule posted on the wall does not by itself establish a reliable movement routine."
+      ],
+      [
+        "Plan entry, instruction, and transitions",
+        "An entry task can start promptly with familiar equipment and a low-risk activity. Teach how students find spaces or groups, where equipment is stored, when retrieval begins, and what to do if a station is full. Keep instructions concise, state the purpose, model the critical action, and ask a learner to show the first step before releasing the group. Position learners so they can see the demonstration without standing in a throwing or striking lane.\n\nUse a stop signal that students can perceive under actual conditions. Rehearse what to do when it appears. For stations, communicate rotation direction and timing, and show the safe path. Set out equipment in advance or assign a simple retrieval role to avoid one long line. Analyze transition loss with observation: how long did the class take to start purposeful practice and where was time lost?"
+      ],
+      [
+        "Use active supervision and pre-correction",
+        "Active supervision includes moving, scanning, and interacting. Stand where you can see the most important risk, change position when sight lines are blocked, and scan students away from the group receiving feedback. Maintain awareness during equipment retrieval, restroom or water transitions, and station changes. Pair supervision with teaching students how to manage their own choices.\n\nPre-correction is a brief reminder before a predictable difficulty. Before a striking station begins, remind students that only the hitter enters the marked area and retrieval starts after the signal. Correcting a behavior after it happens remains necessary when appropriate, but a pre-correction teaches what to do before students are exposed to the difficulty."
+      ],
+      [
+        "Respond to behavior and protect participation",
+        "A calm response names the expected action and invites a quick return to practice. Use a short private prompt when appropriate. If unsafe conduct persists, stop the activity and follow school procedures. Look for patterns across repeated incidents: what happened immediately before, what the learner did, and what followed. These observations guide a change to task difficulty, communication, supervision, or support. Coordinate with designated staff when a behavior plan or individual support applies.\n\nAvoid tying physical activity to humiliation or assigning exercise as a penalty for ordinary misconduct. Elimination games can remove practice from the learners who need it most. If competition supports the objective, use smaller-sided formats and quick, purposeful reentry. Teach responsible conduct explicitly and reinforce the behavior with specific information."
+      ],
+      [
+        "Increase meaningful practice opportunities",
+        "Compare time scheduled with time spent learning the intended skill. A class can be moving without practicing the lesson's objective. Academic learning time in PE emphasizes appropriate engagement and successful practice relative to the task. Use pairs, small groups, enough equipment, and clear roles to reduce delays. Make a short sample observation of how many attempts each learner gets, who takes leading roles, and who waits. A relay may look orderly while giving many students only a single brief attempt.\n\nChoose tasks that are relevant and appropriately challenging. Give bounded choices when students can meet the same goal in several ways. Use self-referenced progress and feedback rather than repeated public comparison. Emphasize meaningful activity and accessible participation while adjusting demand to the developmental level."
+      ],
+      [
+        "Worked examples across grade levels",
+        "Elementary PE: The exit from a rolling station crosses the return path to the baskets. Move the basket, mark a separate path, teach “roll, stop, collect,” and rehearse without balls before trying the full task. Watch the new crossing point and correct any confusion early.\n\nMiddle school PE: Two highly skilled students monopolize possession in five-versus-five games. Move to smaller games, use conditions that reward support and participation, and tally each player's meaningful decisions. Do not award participation points without observing actual opportunities. High school PE: In a fitness circuit, learners lose time waiting for equipment and become frustrated by fixed workloads. Set up parallel options with equivalent objectives, teach a visible rotation, and let learners select an appropriate workload using clear effort criteria."
+      ],
+      [
+        "Evaluate management by what students do",
+        "A lesson is running well when students know where to go, can act safely, and spend time on the intended learning. Review a specific measure such as transition length, repetitions per learner, equitable opportunities, or adherence to a safety routine. Change one organizational feature and compare. If repeated disruption appears only after long queues, redesign the flow and see whether behavior and practice time improve before assuming the class needs harsher consequences."
+      ],
+      [
+        "Decide whether to teach, reorganize, or intervene",
+        "Use the evidence to choose the level of response. If nearly the entire class goes to the wrong area on a transition, reteach the signal and route. If turns are clear but everyone spends most of the lesson waiting, reorganize space or equipment. If one student needs a different access cue, verify the individualized support. If an activity becomes immediately unsafe, stop it and address the risk before conducting a longer discussion.\n\nEffective class management also preserves the lesson's learning objective. For example, a separate waiting sideline can reduce crowding, but keeping half a class on that line for the rest of the lesson can remove practice opportunities. Pair safety changes with a plan for meaningful reentry, then observe whether the new structure improves both safety and repetitions."
+      ]
+    ],
+    "questions": [
+      [
+        "Which move is an example of pre-correction at an indoor striking station?",
+        [
+          "Before the first trial, remind learners where to wait and rehearse retrieval on the signal",
+          "Pause after a student enters the swing zone and records a warning",
+          "Give general praise while students leave the facility at the end",
+          "Ask an observer to rate each student's swing"
+        ],
+        "Pre-correction states and rehearses the safe behavior before the predictable risk occurs."
+      ],
+      [
+        "A relay has orderly lines but most students get one brief practice attempt. What redesign best addresses the learning issue?",
+        [
+          "Use several short, supervised parallel tasks with sufficient equipment and repeated attempts",
+          "Lengthen the relay course while keeping the same number of lines",
+          "Give points to the first finisher and keep the format",
+          "Use the same relay and grade students for quiet waiting"
+        ],
+        "The goal is meaningful opportunities to practice, not the appearance of order."
+      ],
+      [
+        "Which teacher action best illustrates active supervision?",
+        [
+          "Move among stations, scan areas outside the current conversation, and position near the greatest risk",
+          "Stand at a fixed desk and record names without monitoring the room",
+          "Focus on one high-performing student for the entire lesson",
+          "Use posters as the only means of monitoring station flow"
+        ],
+        "Moving, scanning, and interacting allow the teacher to respond to conditions across the activity space."
+      ],
+      [
+        "Several students leave a line whenever it takes a long time to reach the only implement. What is the most productive first analysis?",
+        [
+          "Study the waiting time and redesign access before using stronger consequences",
+          "Conclude that all students who leave the line lack motivation",
+          "Remove meaningful practice for students who have to wait",
+          "Assume adding more written rules will address every cause"
+        ],
+        "The repeated behavior is associated with a task organization barrier that can be addressed directly."
+      ],
+      [
+        "Which evidence best shows a revised transition improved the lesson?",
+        [
+          "Students start the intended movement task sooner and correctly follow the equipment procedure",
+          "The instructions use more words than before",
+          "The teacher speaks louder while giving directions",
+          "The class travels farther between stations"
+        ],
+        "A useful transition improves both time to meaningful practice and adherence to the taught procedure."
+      ]
+    ],
+    "references": [
+      [
+        "Vanderbilt IRIS Center: Active Supervision",
+        "https://iris.peabody.vanderbilt.edu/fss/active-supervision/"
+      ],
+      [
+        "SHAPE America: The Essential Components of Physical Education",
+        "https://www.shapeamerica.org/wp-content/uploads/TheEssentialComponentsOfPhysicalEducation.pdf"
+      ]
+    ],
+    "focus": "Build predictable routines, safe supervision, and equitable opportunities for meaningful movement and learning."
   }
 ];

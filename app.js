@@ -1102,7 +1102,7 @@ main.addEventListener("click", event => {
     const code = location.hash.split("/")[2];
     const lessons = nesCompetencyLessons.filter(lesson => lesson.code === code);
     if (lessons.some(lesson => saved.nes.lessons[lesson.id]) &&
-        window.confirm("Restart the 15-question review and clear the corresponding lesson quiz answers?")) {
+        window.confirm("Restart this competency review and clear the corresponding lesson quiz answers?")) {
       lessons.forEach(lesson => { delete saved.nes.lessons[lesson.id]; });
       persist();
       render();
