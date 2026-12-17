@@ -972,6 +972,7 @@ function render() {
   });
   document.querySelector("#exam-sources").href = nesPage ? "#nes/about" : "#sources";
   const nesNav = { study: "nes-study", domain: "nes-study", lesson: "nes-study",
+    competency: "nes-study", "competency-review": "nes-study",
     practice: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
     session: "nes-practice", review: "nes-practice",
     progress: "nes-progress" };
@@ -1051,13 +1052,15 @@ main.addEventListener("click", event => {
       answerNesQuestion(nesAnswer, nesMixedPractice[index].slice(1));
       persist();
       updateNesMixedCount();
-    } else if (branch === "nes" && kind === "lesson") {
-      const lesson = nesLessons.find(item => item.id === id);
-      if (lesson) {
-        const answers = saved.nes.lessons[id] ??= {};
-        answers[Number(nesAnswer.dataset.nesQuestion)] = Number(nesAnswer.dataset.nesAnswer);
-        answerNesQuestion(nesAnswer, lesson.questions[Number(nesAnswer.dataset.nesQuestion)]);
+    } else if (branch === "nes" && (kind === "lesson" || kind === "competency-review")) {
+      const lesson = nesLessonById.get(kind === "lesson" ? id : nesAnswer.dataset.nesReviewLesson);
+      const index = Number(nesAnswer.dataset.nesQuestion);
+      if (lesson?.questions[index]) {
+        const answers = saved.nes.lessons[lesson.id] ??= {};
+        answers[index] = Number(nesAnswer.dataset.nesAnswer);
+        answerNesQuestion(nesAnswer, lesson.questions[index]);
         persist();
+        if (kind === "competency-review") updateNesCompetencyCount(id);
       }
     }
     return;
@@ -1093,6 +1096,18 @@ main.addEventListener("click", event => {
     persist();
     render();
     main.querySelector("[data-nes-answer]")?.focus();
+    return;
+  }
+  if (trigger.hasAttribute("data-nes-competency-retry")) {
+    const code = location.hash.split("/")[2];
+    const lessons = nesCompetencyLessons.filter(lesson => lesson.code === code);
+    if (lessons.some(lesson => saved.nes.lessons[lesson.id]) &&
+        window.confirm("Restart the 15-question review and clear the corresponding lesson quiz answers?")) {
+      lessons.forEach(lesson => { delete saved.nes.lessons[lesson.id]; });
+      persist();
+      render();
+      main.querySelector("[data-nes-answer]")?.focus();
+    }
     return;
   }
   if (trigger.dataset.nesRetry) {
