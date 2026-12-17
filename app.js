@@ -606,7 +606,7 @@ function assessmentProgress() {
 }
 function accountPage() {
   const state = account?.state() || {};
-  const benefits = '<p>Use one optional account to sync progress across devices. Praxis 5091 saves its study plan, lesson progress, and practice results. NES 516 saves its lesson quiz answers, checkpoint draft, and latest checkpoint results. Both guides are available to guests.</p>';
+  const benefits = '<p>Use one optional account to sync progress across devices. Praxis 5091 saves its study plan, lesson progress, and practice results. NES 516 saves lesson quiz answers, in-progress practice and assessments, and the latest results for each set. Both guides are available to guests.</p>';
   const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
   const guest = '<div class="actions">' + button("Praxis study plan", "plan") + button("NES progress", "nes/progress") + '</div>';
   let controls;
@@ -973,6 +973,7 @@ function render() {
   document.querySelector("#exam-sources").href = nesPage ? "#nes/about" : "#sources";
   const nesNav = { study: "nes-study", domain: "nes-study", lesson: "nes-study",
     practice: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
+    session: "nes-practice", review: "nes-practice",
     progress: "nes-progress" };
   const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
@@ -986,6 +987,10 @@ function render() {
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
   if (["practice", "exam-practice", "plan"].includes(page) && quiz) {
     main.insertAdjacentHTML("afterbegin", '<p class="panel">A practice session is in progress. ' + button("Resume practice", "quiz") + '</p>');
+  }
+  if (nesPage && id === "session" && detail === "exam") {
+    tickNesExam();
+    if (saved.nes.assessments?.sessions.exam) clock = setInterval(tickNesExam, 1000);
   }
   if (page === "quiz" && quiz?.deadline) {
     tick();
@@ -1015,6 +1020,16 @@ main.addEventListener("change", event => {
     saved.nes.checkpointDraft[index] = Number(item.value);
     persist();
   }
+  if (item.form?.id === "nes-assessment-answer" && item.name === "answer" && item.checked) {
+    const mode = location.hash.split("/")[2];
+    if (mode !== "mixed") {
+      saveNesAssessmentAnswer(mode, Number(item.value));
+      const summary = main.querySelector(".page-intro p");
+      const session = saved.nes.assessments?.sessions[mode];
+      if (summary && session) summary.textContent = "Question " + (session.index + 1) + " of " +
+        session.order.length + " · " + Object.keys(session.answers).length + " answered";
+    }
+  }
   if (item.name === "choice" && quiz) {
     quiz.selected = Number(item.value);
     if (quiz.full) {
@@ -1029,7 +1044,7 @@ main.addEventListener("click", event => {
   const nesAnswer = event.target.closest("[data-nes-answer]");
   if (nesAnswer && !nesAnswer.hasAttribute("aria-disabled")) {
     const [branch, kind, id] = location.hash.slice(1).split("/");
-    if (branch === "nes" && kind === "mixed") {
+    if (branch === "nes" && kind === "mixed" && id === "previous") {
       const answers = saved.nes.mixedAnswers ??= {};
       const index = Number(nesAnswer.dataset.nesQuestion);
       answers[index] = Number(nesAnswer.dataset.nesAnswer);
@@ -1049,6 +1064,30 @@ main.addEventListener("click", event => {
   }
   const trigger = event.target.closest("button");
   if (!trigger) return;
+  if (trigger.dataset.nesStart) {
+    startNesAssessment(trigger.dataset.nesStart);
+    return;
+  }
+  if (trigger.dataset.nesStep !== undefined || trigger.dataset.nesJump !== undefined || trigger.hasAttribute("data-nes-finish")) {
+    const mode = location.hash.split("/")[2];
+    const session = saved.nes.assessments?.sessions[mode];
+    if (!session) return;
+    if (session.deadline && session.deadline <= Date.now()) {
+      finishNesAssessment(mode);
+    } else if (trigger.hasAttribute("data-nes-finish")) {
+      const remaining = session.order.length - Object.keys(session.answers).length;
+      if (!remaining || window.confirm("Submit with " + remaining + " unanswered questions?")) finishNesAssessment(mode);
+    } else {
+      const next = trigger.dataset.nesJump !== undefined ? Number(trigger.dataset.nesJump) :
+        session.index + Number(trigger.dataset.nesStep);
+      session.index = Math.max(0, Math.min(session.order.length - 1, next));
+      persist();
+      render();
+      window.scrollTo(0, 0);
+      main.focus({ preventScroll: true });
+    }
+    return;
+  }
   if (trigger.hasAttribute("data-nes-mixed-retry")) {
     saved.nes.mixedAnswers = {};
     persist();
@@ -1127,6 +1166,18 @@ function answerPracticeQuestion() {
 }
 
 main.addEventListener("submit", event => {
+  if (event.target.id === "nes-assessment-answer") {
+    event.preventDefault();
+    if (location.hash !== "#nes/session/mixed") return;
+    const choice = new FormData(event.target).get("answer");
+    const session = saved.nes.assessments?.sessions.mixed;
+    if (choice !== null && session && session.answers[session.index] === undefined) {
+      saveNesAssessmentAnswer("mixed", Number(choice));
+      render();
+      (main.querySelector('[data-nes-step="1"]:enabled') ?? main.querySelector("[data-nes-finish]"))?.focus();
+    }
+    return;
+  }
   if (event.target.id === "nes-checkpoint") {
     event.preventDefault();
     const formData = new FormData(event.target);

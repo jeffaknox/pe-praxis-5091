@@ -103,8 +103,14 @@ function nesRoute(kind, id) {
   if (!kind) return nesHome();
   if (kind === "about" && !id) return nesAbout();
   if (kind === "study" && !id) return nesDomainCards("h1");
-  if (kind === "practice" && !id) return nesPracticePage();
-  if (kind === "mixed" && !id) return nesMixedPage();
+  if (kind === "practice" && !id) return nesAssessmentMenu();
+  if (kind === "mixed" && !id) {
+    return intro("NES 516 Mixed Practice", "Each set draws 19 questions across all three NES domains.") +
+      nesSetCard("mixed", "Draw from 100 original questions with immediate explanations.");
+  }
+  if (kind === "mixed" && id === "previous") return nesMixedPage();
+  if (kind === "session" && Object.hasOwn(nesModes, id)) return nesAssessmentPage(id);
+  if (kind === "review" && Object.hasOwn(nesModes, id)) return nesAssessmentReview(id);
   if (kind === "checkpoint" && !id) return nesCheckpointPage();
   if (kind === "progress" && !id) return nesProgressPage();
   if (kind === "results" && !id) {
@@ -163,24 +169,31 @@ function nesCheckpointPage() {
       '</fieldset>').join("") + '<button class="button primary" type="submit">Review my answers</button></form></div>';
 }
 
-function nesCheckpointResults(responses) {
-  const outcomes = nesCheckpoint.map((item, index) => ({ item, choice: Number(responses[index]) }));
+function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your NES checkpoint results") {
+  const outcomes = bank.map((item, index) => ({ item, choice: Number(responses[index]) }));
   const correct = outcomes.filter(answer => answer.choice === 0).length;
   const review = nesCompetencies.map(([code, , title]) => {
     const items = outcomes.filter(answer => answer.item[0] === code);
     const missed = items.filter(answer => answer.choice !== 0).length;
     return { code, title, missed, total: items.length };
-  }).sort((a, b) => b.missed - a.missed);
+  }).filter(item => item.total).sort((a, b) => b.missed / b.total - a.missed / a.total);
   return '<div class="narrow"><a class="breadcrumb" href="#nes">NES Physical Education</a>' +
-    intro("Your NES checkpoint results", correct + ' of ' + outcomes.length + ' correct. Use the results to plan your review.') +
-    '<section class="lesson"><h2>What to study next</h2><ul class="refs">' +
+    intro(heading, correct + ' of ' + outcomes.length + ' correct. Use the results to plan your review.') +
+    '<section class="lesson"><h2>Results by domain</h2><ul class="refs">' +
+    nesDomains.map(domain => {
+      const codes = new Set(nesCompetencies.filter(([, id]) => id === domain.id).map(([code]) => code));
+      const items = outcomes.filter(({ item }) => codes.has(item[0]));
+      return items.length ? '<li>' + html(domain.title) + ' · ' +
+        items.filter(answer => answer.choice === 0).length + ' of ' + items.length + ' correct</li>' : '';
+    }).join("") + '</ul></section>' +
+    '<section class="lesson subsection"><h2>What to study next</h2><ul class="refs">' +
     review.map(({ code, title, missed, total }) => '<li><strong>' + html(title) + '</strong> · ' +
       (total - missed) + ' of ' + total + ' correct' +
       (missed ? '<ul>' + nesLessons.filter(lesson => lesson.code === code).map(lesson =>
         '<li><a href="#nes/lesson/' + lesson.id + '">' + html(lesson.title) + '</a></li>').join("") + '</ul>' : '') +
       '</li>').join("") + '</ul></section><section class="lesson subsection"><h2>Review your answers</h2><ol class="refs">' +
     outcomes.map(({ item: [, prompt, choices, explanation], choice }) =>
-      '<li class="subsection"><strong>' + html(prompt) + '</strong><p>Your answer: ' + sentence(choices[choice]) +
+      '<li class="subsection"><strong>' + html(prompt) + '</strong><p>Your answer: ' + (choice < 0 ? 'Unanswered.' : sentence(choices[choice])) +
       '</p><p><strong>' + (choice === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
       '</strong> ' + html(explanation) + '</p></li>').join("") + '</ol></section></div>';
 }
@@ -199,8 +212,11 @@ function nesProgressPage() {
       'Use the checkpoint to identify which competencies to review.') + '</p><div class="actions">' +
     button(draftCount ? "Resume checkpoint" : "Take checkpoint", "nes/checkpoint", true) +
     (saved.nes.checkpointResult ? button("View latest results", "nes/results") : '') + '</div></section>' +
-    '<section class="panel subsection"><h2>Mixed practice</h2><p>' + html(nesMixedCount()) +
-    '</p><div class="actions">' + button("Open mixed practice", "nes/mixed") + '</div></section>' +
+    '<section class="panel subsection"><h2>Practice and assessment results</h2><div class="actions">' +
+    button("Open NES Practice", "nes/practice") + Object.entries(nesModes).filter(([mode]) =>
+      saved.nes.assessments?.results[mode]).map(([mode, config]) => button(config.title + " Results", "nes/review/" + mode)).join("") +
+    (Object.keys(saved.nes.mixedAnswers ?? {}).length ? button("Earlier mixed practice", "nes/mixed/previous") : '') +
+    '</div></section>' +
     '<section class="panel subsection"><h2>Lesson quizzes</h2><ul class="refs">' + nesLessons.map(lesson => {
       const answers = saved.nes.lessons[lesson.id] ?? {};
       const answered = Object.values(answers);
@@ -210,16 +226,6 @@ function nesProgressPage() {
           ' · ' + answered.length + ' of ' + lesson.questions.length + ' answered') + '</li>';
     }).join("") + '</ul><p class="meta">' + html(status) + '</p><div class="actions">' +
     button("Account", "account") + '</div></section></div>';
-}
-
-function nesPracticePage() {
-  return intro("NES 516 Practice", "Choose a short check of your strengths or work through a separate set of questions with immediate explanations.") +
-    '<div class="grid"><a class="card topic" href="#nes/checkpoint"><h2>Study checkpoint</h2>' +
-    '<p>16 questions across all eight competencies. See your results and study suggestions after submitting.</p></a>' +
-    '<a class="card topic" href="#nes/mixed"><h2>Mixed practice</h2><p>' + nesMixedPractice.length +
-    ' questions across the three NES domains. See the explanation after each answer.</p></a></div>' +
-    '<div class="actions">' + button("My NES Progress", "nes/progress") +
-    button("Find a lesson quiz", "nes/study") + '</div>';
 }
 
 function nesMixedCount() {
