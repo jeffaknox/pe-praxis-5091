@@ -3084,5 +3084,1391 @@ const nesCompetencyLessons = [
     ],
     "references": [],
     "focus": "Choose tools, resources and cross-curricular learning experiences based on instructional purpose, access and privacy."
+  },
+  {
+    "code": "0002",
+    "id": "basketball-skills-and-tactics",
+    "title": "Basketball: skills, rules, and tactics",
+    "sections": [
+      [
+        "Ball control",
+        "Dribble with fingertips, keep the ball near the body, and look ahead. A chest pass uses a step toward the receiver and extension toward the target; use a bounce pass when a defender blocks the direct lane. Shooting progresses from near the basket to greater distance, emphasizing balance, eyes on target, elbow alignment and follow-through."
+      ],
+      [
+        "Rules and decisions",
+        "Traveling involves illegal movement of the pivot foot or steps without a legal dribble. A player generally cannot resume dribbling after ending a dribble. Use simplified boundaries and restart rules in beginner games. On offense spread out, cut into open space and support the ball; on defense stay between the attacker and target."
+      ],
+      [
+        "Teaching sequence",
+        "Begin with individual ball control, then partner passing, then a two-on-one activity where students decide whether to pass or advance. Move to three-on-three with frequent touches and no elimination. Match ball size and basket height to learners."
+      ],
+      [
+        "Assessment",
+        "Observe control, pass accuracy and shot technique separately from decisions. In a two-on-one, tally whether the ball carrier chooses the open teammate or open route. Use feedback about the actual decision and allow another trial."
+      ]
+    ],
+    "questions": [
+      [
+        "What is the purpose of a diagonal cut away from a defender?",
+        [
+          "Create a passing lane",
+          "End a legal dribble",
+          "Cause a traveling violation",
+          "Increase the basket height"
+        ],
+        "Moving into open space creates a receiving option."
+      ],
+      [
+        "Which cue promotes controlled dribbling?",
+        [
+          "Use fingertips and look ahead",
+          "Strike the ball with a closed fist",
+          "Watch only the floor",
+          "Hold the ball above the head between bounces"
+        ],
+        "Fingertip control and scanning support ball handling."
+      ],
+      [
+        "A student stops dribbling, holds the ball and begins dribbling again. What rule is involved?",
+        [
+          "Double dribble",
+          "Goal tending",
+          "Backcourt violation",
+          "Jump ball"
+        ],
+        "Restarting a completed dribble is generally illegal."
+      ],
+      [
+        "Which task helps beginners choose between passing and advancing?",
+        [
+          "Two attackers against one defender",
+          "Free throws in a long line",
+          "A written scorekeeping exercise",
+          "A full-court sprint with no ball"
+        ],
+        "An overload creates a manageable tactical decision."
+      ],
+      [
+        "Which observation best assesses off-ball offense?",
+        [
+          "Moves to an open lane when a teammate has possession",
+          "Counts the number of team baskets",
+          "Names the regulation court length",
+          "Runs fastest in a fitness test"
+        ],
+        "Off-ball positioning is a tactical skill."
+      ]
+    ],
+    "references": [],
+    "focus": "Develop controlled dribbling, passing, shooting and movement away from defenders."
+  },
+  {
+    "code": "0002",
+    "id": "soccer-skills-and-tactics",
+    "title": "Soccer: ball control, passing, and game tactics",
+    "sections": [
+      [
+        "Control and passing",
+        "Use the inside of the foot for a controlled short pass, plant beside the ball and follow toward the target. Cushion an incoming ball by withdrawing the receiving surface. Dribble with gentle touches, scanning for pressure and space. Increase speed and changing direction after control improves."
+      ],
+      [
+        "Game organization",
+        "A throw-in follows the ball crossing a touchline; a corner kick or goal kick follows the ball crossing the goal line outside the goal depending on which team last touched it. In simplified school play establish contact limits and explain local modifications. Avoid unsafe challenges."
+      ],
+      [
+        "Tactical decisions",
+        "On attack use width and depth to create passing triangles. Defenders protect the route toward goal, delay the attacker and communicate cover. Small-sided games provide more chances to read the play."
+      ],
+      [
+        "Practice and assess",
+        "Progress from stationary partner passes to receiving on the move and two-on-one. Record accuracy and whether the receiver moves into open space. A pass that looks technically good can still be a poor choice if the teammate is covered."
+      ]
+    ],
+    "questions": [
+      [
+        "Which surface is often used for a controlled short pass?",
+        [
+          "Inside of the foot",
+          "Heel on every attempt",
+          "Sole while jumping",
+          "Outside of the knee"
+        ],
+        "The broad inside surface supports accuracy."
+      ],
+      [
+        "What action helps cushion an incoming pass?",
+        [
+          "Withdraw the receiving foot slightly",
+          "Lock the receiving leg rigidly",
+          "Kick as hard as possible at contact",
+          "Turn away from the ball"
+        ],
+        "Absorbing force helps keep the ball under control."
+      ],
+      [
+        "What restart normally follows a ball crossing the touchline?",
+        [
+          "Throw-in",
+          "Goal kick",
+          "Corner kick",
+          "Penalty kick"
+        ],
+        "The touchline restart is a throw-in under standard rules."
+      ],
+      [
+        "What is a defensive player's first priority when an attacker approaches goal?",
+        [
+          "Protect the route to goal and delay penetration",
+          "Chase the ball regardless of position",
+          "Move away from goal",
+          "Attempt a risky sliding challenge"
+        ],
+        "Delay gives teammates time to provide cover."
+      ],
+      [
+        "What shows tactical growth in a three-on-three game?",
+        [
+          "Recognizing an open passing option under pressure",
+          "Memorizing a team mascot",
+          "Completing a stationary stretch",
+          "Increasing shoe size"
+        ],
+        "Choosing an open teammate demonstrates game understanding."
+      ]
+    ],
+    "references": [],
+    "focus": "Explain soccer rules and practice receiving, passing, attacking space and defending safely."
+  },
+  {
+    "code": "0002",
+    "id": "volleyball-skills-and-rotation",
+    "title": "Volleyball: contacts, serving, and rotation",
+    "sections": [
+      [
+        "Contacts",
+        "The forearm pass uses a flat platform formed by the forearms, stable base and leg extension toward target. A set uses raised hands and coordinated extension; avoid holding or throwing. An introductory underhand serve uses a stable stance, controlled swing and contact with a firm hand."
+      ],
+      [
+        "Rules",
+        "Teams ordinarily have up to three contacts to return the ball, with rule-specific treatment of a block. A receiving team that wins the right to serve rotates clockwise. A rally ends when the ball lands out or a team commits a fault. Simplify court dimensions and net height for school practice."
+      ],
+      [
+        "Progression",
+        "Start with self-toss and controlled partner feeds. Move to pass toward a setter target, partner pass-set sequences and a short-court game allowing appropriate beginner modifications. Teach calling the ball and recovering to ready position."
+      ],
+      [
+        "Evidence",
+        "Observe platform angle, movement to the ball and controlled direction. For teamwork use a checklist of communication, coverage and use of multiple contacts. Avoid rewarding power at the expense of controlled placement."
+      ]
+    ],
+    "questions": [
+      [
+        "How does a student form a passing platform?",
+        [
+          "Join the hands and align the forearms",
+          "Swing separated arms independently",
+          "Contact with the fingertips below the waist",
+          "Keep elbows sharply bent at contact"
+        ],
+        "A stable flat platform helps direct the ball."
+      ],
+      [
+        "In standard volleyball, when does a receiving team rotate?",
+        [
+          "When it gains the right to serve",
+          "After every contact",
+          "After every timeout",
+          "Only at the end of the set"
+        ],
+        "The receiving team rotates on gaining service."
+      ],
+      [
+        "Which progression prepares students for team contacts?",
+        [
+          "Pass to target, then pass-set sequence, then short-court play",
+          "Start with full-power spikes",
+          "Begin with long-distance sprints",
+          "Skip receiving practice"
+        ],
+        "Progressive contacts build control before game pressure."
+      ],
+      [
+        "A player sends every ball directly over despite an open setter. What should instruction emphasize?",
+        [
+          "Team contact sequence and tactical selection",
+          "Only maximal jump height",
+          "Only the score",
+          "Removing all teammate communication"
+        ],
+        "A purposeful series of contacts supports an attack."
+      ],
+      [
+        "Which cue helps prepare for an underhand serve?",
+        [
+          "Step toward the target and swing smoothly",
+          "Turn away from target",
+          "Throw the ball high behind the head",
+          "Hold the ball through the swing"
+        ],
+        "A stable transfer and controlled contact support accuracy."
+      ]
+    ],
+    "references": [],
+    "focus": "Teach safe, controlled contacts and explain team positioning, rotation and rally decisions."
+  },
+  {
+    "code": "0002",
+    "id": "tennis-and-pickleball",
+    "title": "Tennis and pickleball: serves, strokes, and court decisions",
+    "sections": [
+      [
+        "Tennis",
+        "The serve travels diagonally into the opposite service box. Singles and doubles use different side boundaries. Groundstrokes follow a bounce; a volley is struck before the bounce. Teach ready position, early preparation, comfortable contact in front and controlled follow-through."
+      ],
+      [
+        "Pickleball",
+        "A legal service travels diagonally under the applicable serving rules; the two-bounce rule requires a bounce on each side after the serve before volleying. The non-volley zone restricts volleying while in the zone or touching its boundary. Confirm the current rule set for formal competition; simplify for beginners."
+      ],
+      [
+        "Tactics",
+        "Move the opponent into open space, recover to a useful court position and choose depth or angle according to opponent position. A placed shot often achieves more than a hard shot. Use low-compression balls, paddles, shorter courts and predictable feeds."
+      ],
+      [
+        "Assessment",
+        "Record whether the learner prepares early and directs a ball toward a target. Then add purposeful choice: hit toward an open space and recover. Use individual practice and pairs rather than extended waiting."
+      ]
+    ],
+    "questions": [
+      [
+        "Where should a tennis serve land?",
+        [
+          "Diagonally opposite service box",
+          "Any doubles alley",
+          "Directly behind the server",
+          "Anywhere outside the court"
+        ],
+        "A legal serve targets the opposite service box."
+      ],
+      [
+        "What does the two-bounce rule require in pickleball?",
+        [
+          "Each side lets the ball bounce once after the serve before volleying",
+          "Every shot bounces twice",
+          "The serve bounces on the server's side",
+          "All volleys are prohibited"
+        ],
+        "Both the serve and return must bounce before volleys."
+      ],
+      [
+        "What does a volley mean?",
+        [
+          "Strike the ball before it bounces",
+          "Strike only after two bounces",
+          "Catch the ball and throw it",
+          "Serve from the baseline exclusively"
+        ],
+        "A volley is a contact before a bounce."
+      ],
+      [
+        "A learner hits consistently but stays near the sideline. Which cue is useful?",
+        [
+          "Recover to useful court coverage",
+          "Stay wherever the last ball landed",
+          "Always hit harder",
+          "Stand beside the net regardless of play"
+        ],
+        "Recovery prepares the learner for the next shot."
+      ],
+      [
+        "Which equipment adjustment promotes beginning rallies?",
+        [
+          "Low-compression ball and shorter court",
+          "Heavier racket and longer court",
+          "Faster balls and full court only",
+          "Remove targets entirely"
+        ],
+        "Slower flight and smaller space make control achievable."
+      ]
+    ],
+    "references": [],
+    "focus": "Distinguish net-game rules and choose developmentally appropriate racket-skill progressions."
+  },
+  {
+    "code": "0002",
+    "id": "softball-and-baseball",
+    "title": "Softball and baseball: striking, fielding, and force plays",
+    "sections": [
+      [
+        "Striking",
+        "Use a balanced side-on stance, track the ball, rotate the hips and swing through a controlled contact zone. Begin with a tee, progress to a predictable feed and vary location later. Teach safe bat handling and clearly marked waiting areas."
+      ],
+      [
+        "Fielding",
+        "For a ground ball, move into its path with a low ready position and hands prepared. Transfer to a controlled throw, stepping toward target with the opposite foot. A fielder should know which base or teammate is the useful target before the ball arrives."
+      ],
+      [
+        "Rules and tactics",
+        "A force exists when a runner must advance because the batter becomes a runner or another runner must advance behind them. At a forced base a fielder can touch the base while possessing the ball before the runner arrives. If no force applies, a tag may be required. A caught fly ball requires runners to follow tag-up rules."
+      ],
+      [
+        "Practice and assess",
+        "Use soft equipment and multiple stations with safe spacing. Combine fielding and decision practice by placing runners in varied situations. Observe the fielding cue and choice of base separately."
+      ]
+    ],
+    "questions": [
+      [
+        "With a runner on first and a ground ball, where is a force play available on that runner?",
+        [
+          "Second base",
+          "Third base regardless of advancement",
+          "Home plate regardless of advancement",
+          "The pitcher's mound"
+        ],
+        "The runner on first must advance to second."
+      ],
+      [
+        "What is a useful cue for fielding a ground ball?",
+        [
+          "Get low and move into its path",
+          "Stay upright and wait",
+          "Turn away from its path",
+          "Catch with elbows locked overhead"
+        ],
+        "A low ready position supports receiving a rolling ball."
+      ],
+      [
+        "Which progression helps develop safe batting contact?",
+        [
+          "Tee, predictable feed, then varied feed",
+          "Begin with fast pitching",
+          "Have several batters swing shoulder to shoulder",
+          "Start with full games only"
+        ],
+        "Predictable contact conditions build control."
+      ],
+      [
+        "When a force does not apply, what often must a fielder do to retire an advancing runner?",
+        [
+          "Tag the runner with the possessed ball",
+          "Touch any base without the ball",
+          "Roll the ball out of bounds",
+          "Call the runner's name"
+        ],
+        "A tag is generally required when there is no force."
+      ],
+      [
+        "What is most useful to assess in a fielding decision activity?",
+        [
+          "Choice of appropriate base and controlled throw",
+          "The total score alone",
+          "Uniform color",
+          "How hard every throw is"
+        ],
+        "Both skill execution and decision quality matter."
+      ]
+    ],
+    "references": [],
+    "focus": "Apply striking and fielding cues, runner decisions and safe organizational practices."
+  },
+  {
+    "code": "0002",
+    "id": "golf-and-target-games",
+    "title": "Golf and target games: accuracy, scoring, and technique",
+    "sections": [
+      [
+        "Golf scoring",
+        "Count strokes taken to complete a hole; par provides a benchmark. A birdie is one under par and a bogey one over. Teach safe spacing, waiting for a clear landing area and appropriate club selection before introducing course play."
+      ],
+      [
+        "Putting and chipping",
+        "Putting emphasizes a stable stance, aligned clubface, smooth pendulum-like motion and distance control. A chip generally uses shorter swing and controlled trajectory. Progress from short putts to targets at varied distances rather than starting with a full drive."
+      ],
+      [
+        "Transfer",
+        "Bowling, bocce and other target activities share the problem of choosing force and direction. Bowling uses an approach and controlled release toward a target; bocce emphasizes placement relative to the target ball. Teach scoring rules specific to the game."
+      ],
+      [
+        "Assessment",
+        "Check target accuracy and consistency over repeated trials. Ask the learner to predict an adjustment after a miss, then test it. Adapt equipment and distance while maintaining the aiming objective."
+      ]
+    ],
+    "questions": [
+      [
+        "A player completes a par-four hole in three strokes. What is the score relative to par?",
+        [
+          "Birdie",
+          "Bogey",
+          "Double bogey",
+          "Par"
+        ],
+        "One stroke under par is a birdie."
+      ],
+      [
+        "Which cue suits beginner putting?",
+        [
+          "Smooth motion and aligned clubface",
+          "Swing as hard as possible",
+          "Look away from the target line",
+          "Use a full overhead swing"
+        ],
+        "Putting emphasizes direction and distance control."
+      ],
+      [
+        "What common problem do golf, bowling and bocce present?",
+        [
+          "Control force and direction toward a target",
+          "Maintain possession against a defender",
+          "Return a ball over a net every rally",
+          "Advance runners to bases"
+        ],
+        "All are target-oriented activities."
+      ],
+      [
+        "A putt consistently stops short of its target. What adjustment is most direct?",
+        [
+          "Increase appropriate stroke amplitude slightly",
+          "Aim at a completely unrelated direction",
+          "Change scoring rules",
+          "Swing maximally on every attempt"
+        ],
+        "A slight force adjustment addresses distance."
+      ],
+      [
+        "What safety step is essential before a student swings a golf club?",
+        [
+          "Verify the swing and landing areas are clear",
+          "Have all peers stand within reach",
+          "Swing without warning in a crowded lane",
+          "Use the longest club indoors"
+        ],
+        "Clear space prevents foreseeable contact injuries."
+      ]
+    ],
+    "references": [],
+    "focus": "Use accuracy, force, aim and scoring principles in golf and related target activities."
+  },
+  {
+    "code": "0003",
+    "id": "swimming-strokes-and-water-safety",
+    "title": "Swimming: strokes, sequencing, and water safety",
+    "sections": [
+      [
+        "Stroke recognition",
+        "Front crawl alternates arm recovery with flutter kick and rhythmic side breathing. Backstroke uses alternating arms and flutter kick in a supine position. Breaststroke uses coordinated symmetrical arm action and whip kick, with a glide. Butterfly combines simultaneous arms and dolphin kick."
+      ],
+      [
+        "Sequence instruction",
+        "Establish water comfort, safe entry and exit and floating according to the learner's readiness. Teach supported kicking and breathing before integrating complex coordination. Use short bouts with appropriate rest and close supervision."
+      ],
+      [
+        "Safety practices",
+        "Follow facility rules, qualified lifeguard and school supervision requirements, designated depths and emergency plans. A flotation device is a support whose suitability depends on activity, fit and approval. Do not assume a swimmer's confidence demonstrates competence."
+      ],
+      [
+        "Assessment",
+        "Observe breathing timing, body position and movement sequence under safe conditions. Use a controlled environment and individualized progression. Avoid pushing learners into depth or tasks beyond their demonstrated ability."
+      ]
+    ],
+    "questions": [
+      [
+        "Which stroke uses simultaneous arm recovery and a dolphin kick?",
+        [
+          "Butterfly",
+          "Backstroke",
+          "Front crawl",
+          "Elementary walking"
+        ],
+        "Butterfly coordinates simultaneous arm action and dolphin kick."
+      ],
+      [
+        "Which stroke uses a whip kick and glide?",
+        [
+          "Breaststroke",
+          "Backstroke",
+          "Front crawl",
+          "Butterfly"
+        ],
+        "Breaststroke links symmetrical arm and leg actions with glide."
+      ],
+      [
+        "What is an appropriate first step for an anxious beginner?",
+        [
+          "Establish safe water comfort in an appropriate supervised area",
+          "Require a deep-water endurance swim",
+          "Start with a timed butterfly race",
+          "Remove supervision once the learner enters"
+        ],
+        "Water readiness and supervision come before complex skills."
+      ],
+      [
+        "A front-crawl learner raises the head forward to breathe and loses body alignment. What cue addresses the issue?",
+        [
+          "Rotate to the side to breathe with body control",
+          "Hold the breath indefinitely",
+          "Lift the entire torso",
+          "Stop kicking every time"
+        ],
+        "Controlled side breathing helps maintain alignment."
+      ],
+      [
+        "Which evidence best guides progression to a harder aquatic task?",
+        [
+          "Observed performance and readiness under supervised conditions",
+          "A friend's assurance alone",
+          "Age alone",
+          "An unrelated sprint score"
+        ],
+        "Demonstrated water competence informs safe progression."
+      ]
+    ],
+    "references": [],
+    "focus": "Recognize stroke patterns, teach safe aquatic progressions and identify appropriate supervision."
+  },
+  {
+    "code": "0003",
+    "id": "track-field-and-relay-skills",
+    "title": "Track and field: running, jumping, throwing, and relays",
+    "sections": [
+      [
+        "Running",
+        "Sprinting uses purposeful acceleration, posture and coordinated arm action. Endurance running requires sustainable pace; teach learners how to monitor effort and adjust rather than racing every interval. Use marked lanes and clearly defined running directions."
+      ],
+      [
+        "Relays",
+        "Teach baton handling with stationary exchanges before moving exchanges. A receiving runner presents a predictable target and coordinates speed with the outgoing runner. Follow the current event's exchange rules; classroom practice can use a generous marked zone."
+      ],
+      [
+        "Jumping and throwing",
+        "Teach controlled takeoff and landing before adding speed or height. For throws set a clear direction, establish retrieval signals and use appropriate implements. Keep learners outside the throwing and landing area until the teacher signals safe retrieval."
+      ],
+      [
+        "Assessment",
+        "Observe technique and pacing consistency along with outcomes. Compare an individual's split times and perceived effort; measure exchange success under comparable conditions. Adapt distance, implement and task to readiness."
+      ]
+    ],
+    "questions": [
+      [
+        "Which progression is appropriate for learning baton exchange?",
+        [
+          "Stationary exchange then walking then controlled running exchange",
+          "Full-speed exchanges before any explanation",
+          "Throw the baton across lanes",
+          "Use unpredictable directions from the beginning"
+        ],
+        "Gradual speed increases build timing and safety."
+      ],
+      [
+        "A learner runs the first lap very fast and slows dramatically. Which concept needs attention?",
+        [
+          "Pacing",
+          "Static flexibility alone",
+          "Net-game rotation",
+          "Scoring a target game"
+        ],
+        "Sustainable effort helps maintain performance."
+      ],
+      [
+        "When may students retrieve throwing implements?",
+        [
+          "After the area is clear and the designated signal is given",
+          "Immediately after their individual throw",
+          "While others are throwing",
+          "Whenever they hear applause"
+        ],
+        "A common signal protects the throwing area."
+      ],
+      [
+        "What helps a learner land safely after a jump?",
+        [
+          "Controlled flexion and stable balance",
+          "Locking knees on impact",
+          "Landing with eyes closed",
+          "Twisting rapidly on contact"
+        ],
+        "Flexion and balance help absorb force."
+      ],
+      [
+        "Which evidence helps evaluate relay timing?",
+        [
+          "Successful exchanges within the marked area at comparable speeds",
+          "Total class attendance",
+          "Number of batons owned",
+          "A written definition alone"
+        ],
+        "Observed exchanges reveal the coordination skill."
+      ]
+    ],
+    "references": [],
+    "focus": "Teach pacing, relay exchanges and safe track and field skill progressions."
+  },
+  {
+    "code": "0004",
+    "id": "skeletal-muscular-anatomy",
+    "title": "Skeletal and muscular anatomy for PE",
+    "sections": [
+      [
+        "Bones and joints",
+        "The axial skeleton includes skull, spine and rib cage; appendicular structures include shoulder and pelvic girdles and limbs. Identify humerus, radius, ulna, femur, tibia and fibula. Synovial joints allow movement; the knee primarily flexes and extends while the shoulder allows movement across multiple planes."
+      ],
+      [
+        "Muscle actions",
+        "Skeletal muscles pull through tendons. During elbow flexion the elbow flexors shorten against resistance; controlled lowering involves eccentric action. A static hold may involve isometric action. Antagonists and synergists work together to control motion."
+      ],
+      [
+        "Anatomical terms",
+        "Flexion generally decreases joint angle; extension increases it. Abduction moves a limb away from the body's midline and adduction moves toward it. Rotation occurs around an axis; distinguish sagittal, frontal and transverse planes."
+      ],
+      [
+        "Application",
+        "Observe a squat, throw or landing and name the key joint action and muscular demand. Use the reference diagrams below to locate structures and connect them with technique. Avoid using a muscle action term without identifying the movement phase."
+      ]
+    ],
+    "questions": [
+      [
+        "Which bone is in the upper arm?",
+        [
+          "Humerus",
+          "Femur",
+          "Tibia",
+          "Ulna"
+        ],
+        "The humerus extends between shoulder and elbow."
+      ],
+      [
+        "Which action moves the leg away from the midline?",
+        [
+          "Abduction",
+          "Adduction",
+          "Flexion exclusively",
+          "Pronation"
+        ],
+        "Abduction moves away from the midline."
+      ],
+      [
+        "During a controlled lowering phase of a biceps curl, the elbow flexors act how?",
+        [
+          "Eccentrically",
+          "Concentrically throughout",
+          "Without tension",
+          "Only as ligaments"
+        ],
+        "Eccentric action produces tension while lengthening."
+      ],
+      [
+        "Which movement mainly occurs in the sagittal plane?",
+        [
+          "Forward lunge",
+          "Side cartwheel",
+          "Horizontal torso rotation",
+          "Lateral arm abduction"
+        ],
+        "Forward lunge involves primarily flexion and extension."
+      ],
+      [
+        "Which structure attaches skeletal muscle to bone?",
+        [
+          "Tendon",
+          "Ligament",
+          "Articular cartilage",
+          "Synovial fluid"
+        ],
+        "Tendons transmit muscle force to bone."
+      ]
+    ],
+    "references": [],
+    "focus": "Recognize major bones, muscle groups, joint actions and contraction types in movement."
+  },
+  {
+    "code": "0004",
+    "id": "cardiorespiratory-and-energy-systems",
+    "title": "Cardiorespiratory physiology and energy systems",
+    "sections": [
+      [
+        "Circulation",
+        "Blood returns from the body to the right heart, travels to lungs, returns to the left heart and enters systemic circulation. Cardiac output is heart rate times stroke volume. Ventilation exchanges gases in the lungs, and oxygen delivery supports working muscles."
+      ],
+      [
+        "Energy",
+        "ATP powers muscular work. The phosphagen system supports brief high-power efforts, glycolysis supplies ATP during intense efforts, and oxidative metabolism supports sustained activity. All systems contribute; their relative contributions change with duration and intensity."
+      ],
+      [
+        "Responses and adaptation",
+        "During exercise heart rate and ventilation generally increase. With endurance training, stroke volume and the ability to sustain a workload can improve. Distinguish immediate responses from adaptations over time. Use perceived exertion and talk test alongside heart rate."
+      ],
+      [
+        "Teaching",
+        "Compare a brief sprint, repeated shuttle and steady walk using relative energy demand. Have students measure effort at safe individualized intensities, recover and describe differences. Do not infer fitness from a single heart-rate value."
+      ]
+    ],
+    "questions": [
+      [
+        "Which heart chamber pumps blood to systemic circulation?",
+        [
+          "Left ventricle",
+          "Right atrium",
+          "Right ventricle",
+          "Left atrium"
+        ],
+        "The left ventricle pumps into the aorta."
+      ],
+      [
+        "Which formula expresses cardiac output?",
+        [
+          "Heart rate multiplied by stroke volume",
+          "Heart rate divided by body mass",
+          "Stroke volume minus breathing rate",
+          "Distance multiplied by time"
+        ],
+        "Cardiac output is blood pumped per minute."
+      ],
+      [
+        "Which system contributes heavily during brief explosive effort?",
+        [
+          "Phosphagen system",
+          "Only oxidative metabolism",
+          "Only digestion",
+          "Only thermoregulation"
+        ],
+        "Stored ATP and phosphocreatine support rapid ATP supply."
+      ],
+      [
+        "What tends to increase acutely during moderate aerobic exercise?",
+        [
+          "Ventilation and heart rate",
+          "Bone length",
+          "Number of joints",
+          "Resting body height"
+        ],
+        "Oxygen demand and carbon dioxide removal increase."
+      ],
+      [
+        "Which strategy helps students monitor manageable aerobic effort?",
+        [
+          "Talk test and perceived exertion",
+          "One mandatory maximum effort for everyone",
+          "Compare body mass openly",
+          "Ignore individual responses"
+        ],
+        "These measures help learners interpret effort."
+      ]
+    ],
+    "references": [],
+    "focus": "Explain oxygen delivery, energy production, acute exercise responses and training adaptations."
+  },
+  {
+    "code": "0004",
+    "id": "muscular-strength-endurance-flexibility",
+    "title": "Muscular strength, endurance, and flexibility",
+    "sections": [
+      [
+        "Strength and endurance",
+        "Strength concerns force production, whereas muscular endurance concerns repeated or sustained force. A resistance task can develop either depending on load, repetitions and rest. Begin with controlled technique and manageable resistance."
+      ],
+      [
+        "Flexibility and mobility",
+        "Flexibility concerns available range of motion; mobility also involves active control through that range. Use dynamic preparation before movement and appropriate controlled stretching. Avoid forcing joints beyond comfortable range."
+      ],
+      [
+        "Programming",
+        "Overload requires a manageable increase in demand, specificity connects training with desired change, progression gradually increases challenge and recovery supports adaptation. Use frequency, intensity, time and type to plan."
+      ],
+      [
+        "Teaching example",
+        "Students compare a controlled body-weight squat, repeated wall push-ups and a comfortable range-of-motion activity. Provide choices that maintain the intended component and monitor form rather than requiring identical loads."
+      ]
+    ],
+    "questions": [
+      [
+        "Which task most directly demonstrates muscular endurance?",
+        [
+          "Repeated controlled push-ups at a manageable level",
+          "One maximum-force effort",
+          "A single sprint start",
+          "A passive reading task"
+        ],
+        "Endurance concerns repeated or sustained muscular work."
+      ],
+      [
+        "What principle is applied by gradually increasing resistance after technique is consistent?",
+        [
+          "Progressive overload",
+          "Reversibility only",
+          "Random selection",
+          "Elimination"
+        ],
+        "Gradual challenge supports adaptation."
+      ],
+      [
+        "Which warm-up is suitable before an active movement lesson?",
+        [
+          "Controlled dynamic movements matching the task",
+          "Forceful partner stretches",
+          "Maximum lifts immediately",
+          "Sitting motionless until the game begins"
+        ],
+        "Dynamic preparation uses relevant active range."
+      ],
+      [
+        "What should a teacher prioritize before increasing load?",
+        [
+          "Controlled technique and readiness",
+          "Comparison with the strongest student",
+          "Maximum speed on every lift",
+          "An identical load for all"
+        ],
+        "Readiness and technique guide safe progression."
+      ],
+      [
+        "Which training variable specifies how hard the exercise is?",
+        [
+          "Intensity",
+          "Frequency",
+          "Type",
+          "Time"
+        ],
+        "Intensity expresses the degree of effort."
+      ]
+    ],
+    "references": [],
+    "focus": "Choose appropriate exercises and distinguish fitness components and training variables."
+  },
+  {
+    "code": "0007",
+    "id": "idea-iep-and-lre",
+    "title": "IDEA, IEP processes, and least restrictive environment",
+    "sections": [
+      [
+        "Individual planning",
+        "IDEA provides a framework for special education and related services; physical education can include specially designed instruction. Eligibility and service decisions require evaluation and team consideration. A disability label alone does not determine the kind or amount of PE service."
+      ],
+      [
+        "IEP components",
+        "Present levels describe current performance and needs. Measurable goals identify the target and criterion, with progress measurement and reporting. Services and supports should be tied to educational needs. PE teachers contribute observations, goals and evidence in collaboration with the team."
+      ],
+      [
+        "Least restrictive environment",
+        "Consider education with nondisabled peers to the maximum extent appropriate, with supports and individualized placement decisions. Meaningful access includes actual practice and learning opportunities. A student completing an unrelated scorekeeping duty does not automatically receive the intended movement instruction."
+      ],
+      [
+        "Goal and data example",
+        "Given a specified audible ball and a predictable partner roll, receive six of ten trials with no more than one cue across two classes. Record equipment, cue level, trial result and context, then compare with baseline and share through approved channels."
+      ]
+    ],
+    "questions": [
+      [
+        "What information most directly informs an individualized PE goal?",
+        [
+          "Observed present performance and educational need",
+          "A disability category alone",
+          "A classmate's score",
+          "A teacher's favorite activity"
+        ],
+        "The goal should follow current evidence and need."
+      ],
+      [
+        "Which goal has a clear criterion?",
+        [
+          "Receive six of ten specified partner rolls",
+          "Have more fun",
+          "Become good at sports",
+          "Try harder throughout the year"
+        ],
+        "The condition and number of successful attempts are measurable."
+      ],
+      [
+        "What does LRE require the team to consider?",
+        [
+          "Participation with nondisabled peers to the maximum extent appropriate",
+          "Automatic separate placement for every disability",
+          "A single program for every student",
+          "Competition results only"
+        ],
+        "Placement is individualized and considers participation with supports."
+      ],
+      [
+        "Why record prompts during performance trials?",
+        [
+          "Determine whether success is becoming more independent",
+          "Replace the movement criterion",
+          "Diagnose the disability",
+          "Calculate class rank"
+        ],
+        "Prompt information helps interpret progress."
+      ],
+      [
+        "Who contributes PE-specific evidence to the IEP team?",
+        [
+          "The relevant PE or adapted PE teacher",
+          "A random spectator",
+          "A vendor alone",
+          "Only a student peer"
+        ],
+        "The teacher contributes direct educational observations."
+      ]
+    ],
+    "references": [],
+    "focus": "Understand individualized educational planning, PE services and evidence-based progress monitoring."
+  },
+  {
+    "code": "0007",
+    "id": "disability-categories-and-individual-supports",
+    "title": "Disability categories and individualized PE supports",
+    "sections": [
+      [
+        "Functional observation",
+        "Students sharing an eligibility category may have very different abilities. Observe mobility, object control, balance, communication, sensory access, stamina and self-management under actual lesson conditions. Use student and family input and relevant team recommendations."
+      ],
+      [
+        "Sensory access",
+        "Consider high contrast, audible equipment, visual stop signals and predictable instruction according to the student's preferences and trial evidence. An audible ball may be useful in a quiet setting but masked by noise. Verify the support in the actual activity."
+      ],
+      [
+        "Physical and motor access",
+        "Adapt equipment size, weight, grip and distance. Maintain accessible routes and appropriate space for mobility devices. Use individualized medical and safety plans when applicable, and collaborate with relevant staff rather than assuming limitations from a label."
+      ],
+      [
+        "Instructional access",
+        "Provide short cues, modeling, multiple ways to respond, additional processing time and an achievable progression. Collect evidence of the target skill with documented supports. An accommodation should address the observed barrier."
+      ]
+    ],
+    "questions": [
+      [
+        "A learner misses a whistle when turned away from the teacher. What should guide a new signal?",
+        [
+          "Evidence that the signal is accessible during movement",
+          "Increasing whistle volume automatically",
+          "Removing all active participation",
+          "Requiring the learner to face one direction constantly"
+        ],
+        "Access depends on the actual conditions."
+      ],
+      [
+        "A student with limited grip struggles with a narrow handle. What adjustment addresses that barrier?",
+        [
+          "Trial a suitable enlarged or adapted grip",
+          "Use a heavier narrower handle",
+          "Remove movement goals",
+          "Assign permanent scorekeeping"
+        ],
+        "Grip adaptation can enable the intended action."
+      ],
+      [
+        "Why should a teacher observe students individually despite a shared diagnosis?",
+        [
+          "Functional strengths and barriers differ",
+          "All students have identical support needs",
+          "Labels determine every skill level",
+          "Observation is unnecessary"
+        ],
+        "Individual evidence informs instruction."
+      ],
+      [
+        "What is a useful support for following a multi-step routine?",
+        [
+          "Visual sequence and short consistent cues",
+          "Long rapid verbal instructions only",
+          "Unpredictable task changes",
+          "Public comparison"
+        ],
+        "A clear sequence supports processing and independence."
+      ],
+      [
+        "An audible ball is masked by noise but a bright ball was tracked reliably. What should be used?",
+        [
+          "The high-contrast ball supported by trial evidence",
+          "The audible ball regardless of conditions",
+          "No ball",
+          "An unrelated written test"
+        ],
+        "Actual sensory access guides equipment selection."
+      ]
+    ],
+    "references": [],
+    "focus": "Connect functional needs to access supports across disability categories."
+  },
+  {
+    "code": "0007",
+    "id": "autism-sensory-communication",
+    "title": "Autism, sensory access, and communication in PE",
+    "sections": [
+      [
+        "Individual variation",
+        "Autism can involve differences in social communication, sensory processing, routines and restricted or repetitive patterns. A medical diagnosis and educational eligibility are distinct processes. Observe strengths and barriers without assuming that every autistic learner needs the same support."
+      ],
+      [
+        "Sensory environment",
+        "A student may be sensitive to loud whistles, touch or crowded spaces, or may seek particular movement experiences. Offer a predictable layout, warning before transitions and an agreed way to request a break. Collaborate with the team for individualized sensory support."
+      ],
+      [
+        "Communication",
+        "Use demonstration, picture sequence, short consistent cues and the learner's established communication system, including augmentative or alternative communication where appropriate. Allow processing time. Eye contact is not a necessary measure of listening or learning."
+      ],
+      [
+        "Practice and evidence",
+        "Introduce a new station with a visible sequence, model one repetition and offer an accessible choice of entry task. Observe independent movement, communication and participation; fade prompts when data support it."
+      ]
+    ],
+    "questions": [
+      [
+        "Which strategy supports a learner distressed by unexpected transitions?",
+        [
+          "Preview the change and use a predictable transition cue",
+          "Change stations without notice",
+          "Require eye contact before every movement",
+          "Remove the learner from all stations"
+        ],
+        "Predictability can reduce uncertainty and support participation."
+      ],
+      [
+        "A learner uses a communication device to request a break. What should the teacher do?",
+        [
+          "Honor the established communication procedure",
+          "Require speech instead",
+          "Take away the device during PE",
+          "Prevent any break request"
+        ],
+        "Access to communication supports self-management."
+      ],
+      [
+        "Which observation directly informs sensory access?",
+        [
+          "Participation changes when the gym becomes noisy",
+          "The student's diagnosis alone",
+          "The teacher's favorite equipment",
+          "Uniform color"
+        ],
+        "Contextual observation identifies a possible barrier."
+      ],
+      [
+        "Which practice supports processing time?",
+        [
+          "Provide a brief cue and wait for a response",
+          "Repeat several new instructions rapidly",
+          "Require immediate eye contact",
+          "Change the cue on every trial"
+        ],
+        "Consistent cues and time improve access."
+      ],
+      [
+        "Which outcome best demonstrates effective support?",
+        [
+          "Meaningful participation with increasing independence",
+          "Silence regardless of learning",
+          "Matching every peer's behavior",
+          "No movement whatsoever"
+        ],
+        "Support should promote access and learning."
+      ]
+    ],
+    "references": [],
+    "focus": "Plan predictable, responsive instruction for diverse sensory and communication needs."
+  },
+  {
+    "code": "0007",
+    "id": "behavior-anxiety-and-participation",
+    "title": "Behavior support, anxiety, and participation in PE",
+    "sections": [
+      [
+        "Observe behavior",
+        "Record what occurs before a behavior, the observable action and what follows. Patterns may suggest access to attention or activities, escape from a demand or sensory consequences. A classroom observation is evidence for team problem solving, not a diagnosis or a completed formal functional behavioral assessment."
+      ],
+      [
+        "Teach a replacement",
+        "If a difficult task consistently precedes refusal, investigate the demand and teach an appropriate way to request assistance, choice or a break. Reinforce the replacement skill, adjust the learning entry point and record participation and progress."
+      ],
+      [
+        "Anxiety",
+        "Students may withdraw, repeatedly ask for clarification or avoid public performance. Provide predictable routines, private feedback, reachable challenges and supported gradual participation. Physical complaints and safety concerns should follow school procedures. Consult the appropriate team."
+      ],
+      [
+        "Escalation and reentry",
+        "Use calm short communication and protect safety according to school policy. Reduce unnecessary audience and demands during escalation. Debrief when the learner is calm and ready, practice an alternative response and plan supported reentry. Evaluate whether participation and learning improve."
+      ]
+    ],
+    "questions": [
+      [
+        "What should an ABC observation record?",
+        [
+          "Antecedent, observable behavior and consequence",
+          "A guessed diagnosis only",
+          "The student's reputation",
+          "Class rank"
+        ],
+        "ABC data describe the context and action."
+      ],
+      [
+        "A difficult catching task reliably precedes refusal. What is a reasonable first adjustment?",
+        [
+          "Check task difficulty and teach a way to request help",
+          "Increase task difficulty without discussion",
+          "Assume the learner is deliberately disrespectful",
+          "Remove all skill instruction permanently"
+        ],
+        "Investigate the barrier and teach a replacement response."
+      ],
+      [
+        "Which response supports a learner anxious about public performance?",
+        [
+          "Private feedback and graduated practice",
+          "Require a public demonstration first",
+          "Compare scores publicly",
+          "Threaten exclusion"
+        ],
+        "An accessible progression reduces unnecessary pressure."
+      ],
+      [
+        "When should a detailed debrief after escalation occur?",
+        [
+          "When the learner is calm and ready",
+          "At peak distress",
+          "During a dangerous incident",
+          "Before ensuring safety"
+        ],
+        "Readiness supports constructive problem solving."
+      ],
+      [
+        "Which evidence indicates behavior support is helping?",
+        [
+          "More meaningful participation and effective replacement communication",
+          "Silence alone",
+          "Higher punishment frequency",
+          "Less instructional time"
+        ],
+        "Track access, learning and replacement skills."
+      ]
+    ],
+    "references": [],
+    "focus": "Use observation, prevention, replacement skills and supportive participation routines."
+  },
+  {
+    "code": "0007",
+    "id": "teaching-styles-and-practice-organization",
+    "title": "Teaching styles and practice organization",
+    "sections": [
+      [
+        "Direct instruction",
+        "Teacher demonstration and explicit cues are useful where safety or a new movement pattern requires clear expectations. Command style coordinates simultaneous action; practice style allows independent repetition with teacher feedback. Use brief instruction and adequate active practice."
+      ],
+      [
+        "Reciprocal and self-check",
+        "Partners can use a clear criterion card to observe and provide feedback, then switch roles. Self-check promotes independence when learners can apply criteria. Model useful feedback and verify that peer observations are accurate."
+      ],
+      [
+        "Guided discovery",
+        "Use a sequence of questions to help learners identify a movement solution. A tactical task might ask how spacing changes passing options. Divergent discovery allows multiple appropriate solutions within a defined problem."
+      ],
+      [
+        "Choose deliberately",
+        "Match the style to the objective, safety and readiness. Use direct teaching for a new safety routine, practice for skill control and guided questions for decisions. Adapt task complexity while preserving learning evidence."
+      ]
+    ],
+    "questions": [
+      [
+        "Which approach suits a new safety stop signal?",
+        [
+          "Explicit demonstration and rehearsal",
+          "Unstructured discovery with no signal",
+          "Peer guessing only",
+          "Competition without rules"
+        ],
+        "Safety routines need clear shared expectations."
+      ],
+      [
+        "In reciprocal teaching, what do partners use?",
+        [
+          "Observable criteria for feedback",
+          "Personal preference alone",
+          "Overall team scores",
+          "An unrelated fitness test"
+        ],
+        "Criteria guide useful peer feedback."
+      ],
+      [
+        "Which style fits finding several ways to travel around obstacles?",
+        [
+          "Divergent discovery",
+          "Command only with one prescribed movement",
+          "No instruction or limits",
+          "Written recall only"
+        ],
+        "Multiple valid movement solutions suit divergent discovery."
+      ],
+      [
+        "What should guide the selection of a teaching style?",
+        [
+          "Objective, readiness and safety",
+          "Using the same approach in every lesson",
+          "The teacher's favorite sport only",
+          "Number of trophies"
+        ],
+        "Instructional decisions depend on learning needs."
+      ],
+      [
+        "Which cue helps make self-check meaningful?",
+        [
+          "Compare your landing against the stated criteria",
+          "Compare your score with the best athlete",
+          "Ignore how you moved",
+          "Only report whether you enjoyed class"
+        ],
+        "Self-assessment needs observable criteria."
+      ]
+    ],
+    "references": [],
+    "focus": "Choose teaching styles according to the objective, learner readiness and task risk."
+  },
+  {
+    "code": "0007",
+    "id": "lesson-unit-planning-and-objectives",
+    "title": "Lesson and unit planning, objectives, and progression",
+    "sections": [
+      [
+        "Backward planning",
+        "Identify the applicable standard and grade-band expectation, define a measurable learning outcome, choose evidence and design tasks. A standard is broad; an objective specifies the learning behavior and conditions for the lesson."
+      ],
+      [
+        "Objective",
+        "Given a soft ball from a partner two meters away, receive six of ten tosses using ready hands and controlled absorption. Include behavior, condition and criterion. A goal of participating for the full class does not establish a catching skill."
+      ],
+      [
+        "Unit sequence",
+        "Start with readiness evidence, teach foundational movement, introduce manageable variations, integrate combinations and check transfer. Plan opportunities for individual feedback and active repetitions. Adjust future tasks using formative evidence."
+      ],
+      [
+        "Lesson organization",
+        "Establish boundaries, warm-up and safe routines, demonstrate short cues, provide practice with differentiation and collect evidence from each learner. End with reflection or a brief demonstration tied to the objective."
+      ]
+    ],
+    "questions": [
+      [
+        "Which objective is most measurable?",
+        [
+          "Given a partner feed, catch six of ten tosses",
+          "Understand catching",
+          "Play well",
+          "Have a good lesson"
+        ],
+        "The condition, behavior and criterion are explicit."
+      ],
+      [
+        "In backward design, what follows identification of the learning outcome?",
+        [
+          "Determine acceptable evidence",
+          "Choose equipment randomly",
+          "Schedule an unrelated tournament",
+          "Assign final grades first"
+        ],
+        "Evidence guides selection of learning tasks."
+      ],
+      [
+        "Which activity aligns with an objective about passing accuracy?",
+        [
+          "Partner passes to a marked target",
+          "An unrelated sprint race",
+          "A worksheet about school mascots",
+          "Free play without observation"
+        ],
+        "The task directly practices the desired outcome."
+      ],
+      [
+        "Why gather readiness evidence before a unit?",
+        [
+          "Choose a suitable entry point and progression",
+          "Rank students permanently",
+          "Avoid adapting instruction",
+          "Replace all student practice"
+        ],
+        "Readiness data help plan challenging achievable tasks."
+      ],
+      [
+        "Which lesson ending best supports alignment?",
+        [
+          "Check the stated skill target and use results to plan",
+          "Review an unrelated rule",
+          "Award points for uniform alone",
+          "End before checking learning"
+        ],
+        "Assessment informs the next lesson."
+      ]
+    ],
+    "references": [],
+    "focus": "Align standards, clear objectives, learning tasks, assessment and unit progression."
+  },
+  {
+    "code": "0007",
+    "id": "assessment-types-and-feedback",
+    "title": "Assessment types, feedback, and instructional decisions",
+    "sections": [
+      [
+        "Assessment purpose",
+        "Diagnostic assessment identifies prior learning and needs. Formative assessment informs current instruction, while summative assessment evaluates learning at the end of a period. The same observation may serve different purposes depending on how the evidence is used."
+      ],
+      [
+        "Instruments",
+        "A checklist records presence of observable elements. A rubric describes levels of performance. A rating scale scores quality or frequency. Peer and self-assessment can support reflection when criteria are clear and learners are coached in their use."
+      ],
+      [
+        "Feedback",
+        "Knowledge of performance describes execution; knowledge of results describes outcome. Concurrent feedback occurs during performance and terminal feedback follows it. Specific, actionable cues and a retry support learning; fade prompts when independence improves."
+      ],
+      [
+        "Data use",
+        "If a class struggles with one receiving criterion, reteach that element and reassess. If difficulty varies, provide targeted practice. Collect comparable evidence and protect privacy. Grade learning evidence according to the stated objectives."
+      ]
+    ],
+    "questions": [
+      [
+        "A teacher adjusts tomorrow's lesson based on today's observation. What assessment use is illustrated?",
+        [
+          "Formative",
+          "Summative exclusively",
+          "Normative ranking only",
+          "Attendance"
+        ],
+        "Formative evidence guides instruction."
+      ],
+      [
+        "Which instrument describes quality levels with specific descriptors?",
+        [
+          "Rubric",
+          "Attendance register",
+          "Simple equipment list",
+          "Schedule"
+        ],
+        "Rubrics provide criteria-based levels."
+      ],
+      [
+        "A teacher tells a student that the ball landed two feet short. What feedback is this?",
+        [
+          "Knowledge of results",
+          "Knowledge of performance only",
+          "Intrinsic sensation only",
+          "No feedback"
+        ],
+        "It describes the outcome."
+      ],
+      [
+        "A cue delivered during a movement is classified as what?",
+        [
+          "Concurrent feedback",
+          "Terminal feedback",
+          "Delayed feedback exclusively",
+          "Summative assessment"
+        ],
+        "Concurrent feedback occurs during performance."
+      ],
+      [
+        "Which next step best follows a widespread difficulty with one criterion?",
+        [
+          "Reteach the criterion and reassess",
+          "Ignore the observation",
+          "Rank by unrelated skills",
+          "Increase the grading threshold immediately"
+        ],
+        "Instruction should respond to evidence."
+      ]
+    ],
+    "references": [],
+    "focus": "Distinguish assessment purpose and feedback types and apply evidence to subsequent instruction."
   }
 ];

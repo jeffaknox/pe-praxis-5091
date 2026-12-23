@@ -1328,6 +1328,426 @@ const nesSharedStudy = {
         "technology-for-feedback-access-and-records:2",
         "technology-for-feedback-access-and-records:3"
       ]
+    },
+    "basketball-skills-and-tactics": {
+      "topics": [
+        "invasion-games-rules-and-cues",
+        "teaching-games-for-understanding-and-small-sided-games",
+        "concept-3-a-10"
+      ],
+      "videos": [
+        "onenote-L6Fejn7Nusg",
+        "onenote-IBVuZqGhDs0"
+      ],
+      "questions": [
+        "nes-topic:36",
+        "nes-topic:37",
+        "nes-topic:38",
+        "nes-topic:39",
+        "nes-topic:40",
+        "nes-topic:41",
+        "nes-topic:42",
+        "nes-topic:43",
+        "invasion-games-rules-and-cues:3",
+        "teaching-games-for-understanding-and-small-sided-games:4"
+      ]
+    },
+    "soccer-skills-and-tactics": {
+      "topics": [
+        "soccer-spacing-restarts-and-decisions",
+        "invasion-games-rules-and-cues",
+        "middle-school-lesson-case-invasion-game-tactics"
+      ],
+      "videos": [
+        "soccer",
+        "onenote-L6Fejn7Nusg"
+      ],
+      "questions": [
+        "soccer-spacing-restarts-and-decisions:1",
+        "invasion-games-rules-and-cues:1",
+        "invasion-games-rules-and-cues:3",
+        "soccer-spacing-restarts-and-decisions:3",
+        "soccer-spacing-restarts-and-decisions:4",
+        "soccer-spacing-restarts-and-decisions:5",
+        "soccer-spacing-restarts-and-decisions:8",
+        "soccer-spacing-restarts-and-decisions:6",
+        "invasion-games-rules-and-cues:2",
+        "concept-3-a-2:1"
+      ]
+    },
+    "volleyball-skills-and-rotation": {
+      "topics": [
+        "volleyball-controlled-contacts-rotation-and-team-play",
+        "net-and-wall-games-rules-and-cues",
+        "concept-3-a-10"
+      ],
+      "videos": [
+        "forearm",
+        "onenote-t5K0fAEyREY"
+      ],
+      "questions": [
+        "volleyball-controlled-contacts-rotation-and-team-play:1",
+        "volleyball-controlled-contacts-rotation-and-team-play:5",
+        "volleyball-controlled-contacts-rotation-and-team-play:6",
+        "volleyball-controlled-contacts-rotation-and-team-play:8",
+        "volleyball-controlled-contacts-rotation-and-team-play:2",
+        "net-and-wall-games-rules-and-cues:3",
+        "concept-2-b-1:1",
+        "concept-3-a-10:3",
+        "volleyball-controlled-contacts-rotation-and-team-play:4",
+        "concept-3-a-10:4"
+      ]
+    },
+    "tennis-and-pickleball": {
+      "topics": [
+        "tennis-serving-boundaries-and-opening-space",
+        "net-and-wall-games-rules-and-cues",
+        "tactical-understanding-in-physical-education"
+      ],
+      "videos": [
+        "forehand",
+        "onenote-syb13Rec56Y"
+      ],
+      "questions": [
+        "tennis-serving-boundaries-and-opening-space:14",
+        "tennis-serving-boundaries-and-opening-space:16",
+        "net-and-wall-games-rules-and-cues:2",
+        "tennis-serving-boundaries-and-opening-space:4",
+        "tennis-serving-boundaries-and-opening-space:5",
+        "tennis-serving-boundaries-and-opening-space:8",
+        "tennis-serving-boundaries-and-opening-space:10",
+        "tennis-serving-boundaries-and-opening-space:15",
+        "net-and-wall-games-rules-and-cues:1",
+        "net-and-wall-games-rules-and-cues:4"
+      ]
+    },
+    "softball-and-baseball": {
+      "topics": [
+        "softball-force-plays-tactics-and-skill-cues",
+        "striking-and-fielding-games-rules-and-cues"
+      ],
+      "videos": [
+        "softball",
+        "onenote-t5K0fAEyREY"
+      ],
+      "questions": [
+        "striking-and-fielding-games-rules-and-cues:4",
+        "softball-force-plays-tactics-and-skill-cues:4",
+        "striking-and-fielding-games-rules-and-cues:1",
+        "striking-and-fielding-games-rules-and-cues:3",
+        "softball-force-plays-tactics-and-skill-cues:8",
+        "striking-fielding-and-invasion-games:1",
+        "softball-force-plays-tactics-and-skill-cues:6",
+        "softball-force-plays-tactics-and-skill-cues:2",
+        "softball-force-plays-tactics-and-skill-cues:5",
+        "softball-force-plays-tactics-and-skill-cues:1"
+      ]
+    },
+    "golf-and-target-games": {
+      "topics": [
+        "golf-rules-scoring-and-technique",
+        "target-games-and-outdoor-events-rules-and-cues"
+      ],
+      "videos": [
+        "onenote-t5K0fAEyREY",
+        "onenote-syb13Rec56Y"
+      ],
+      "questions": [
+        "target-games-and-outdoor-events-rules-and-cues:1",
+        "golf-rules-scoring-and-technique:8",
+        "golf-rules-scoring-and-technique:3",
+        "golf-rules-scoring-and-technique:1",
+        "golf-rules-scoring-and-technique:6",
+        "golf-rules-scoring-and-technique:9",
+        "golf-rules-scoring-and-technique:5",
+        "golf-rules-scoring-and-technique:7",
+        "golf-rules-scoring-and-technique:2",
+        "golf-rules-scoring-and-technique:4"
+      ]
+    },
+    "swimming-strokes-and-water-safety": {
+      "topics": [
+        "swimming-stroke-identification-and-sequencing",
+        "net-games-swimming-and-track-and-field"
+      ],
+      "videos": [
+        "swimming",
+        "nes-life-jacket"
+      ],
+      "questions": [
+        "nes-topic:65",
+        "swimming-stroke-identification-and-sequencing:8",
+        "swimming-stroke-identification-and-sequencing:6",
+        "swimming-stroke-identification-and-sequencing:1",
+        "swimming-stroke-identification-and-sequencing:2",
+        "swimming-stroke-identification-and-sequencing:5",
+        "swimming-stroke-identification-and-sequencing:4",
+        "swimming-stroke-identification-and-sequencing:7",
+        "swimming-stroke-identification-and-sequencing:3",
+        "target-games-and-outdoor-events-rules-and-cues:1"
+      ]
+    },
+    "track-field-and-relay-skills": {
+      "topics": [
+        "track-and-field-pacing-relays-and-safe-progressions",
+        "net-games-swimming-and-track-and-field",
+        "concept-1-a-2"
+      ],
+      "videos": [
+        "relay",
+        "impulse"
+      ],
+      "questions": [
+        "track-and-field-pacing-relays-and-safe-progressions:1",
+        "track-and-field-pacing-relays-and-safe-progressions:3",
+        "track-and-field-pacing-relays-and-safe-progressions:4",
+        "concept-1-a-2:7",
+        "concept-1-a-2:14",
+        "track-and-field-pacing-relays-and-safe-progressions:6",
+        "net-games-swimming-and-track-and-field:5",
+        "net-games-swimming-and-track-and-field:2",
+        "concept-3-a-8:1",
+        "track-and-field-pacing-relays-and-safe-progressions:2"
+      ]
+    },
+    "skeletal-muscular-anatomy": {
+      "topics": [
+        "concept-1-a-5",
+        "anatomy-and-body-systems",
+        "concept-1-a-2"
+      ],
+      "videos": [
+        "skeleton",
+        "muscles",
+        "systems"
+      ],
+      "questions": [
+        "anatomy-and-body-systems:3",
+        "concept-1-a-5:1",
+        "concept-1-a-5:3",
+        "concept-1-a-5:11",
+        "concept-1-a-5:6",
+        "concept-1-a-5:9",
+        "anatomy-and-body-systems:4",
+        "concept-1-a-5:4",
+        "concept-1-a-5:5",
+        "concept-1-a-5:7"
+      ]
+    },
+    "cardiorespiratory-and-energy-systems": {
+      "topics": [
+        "concept-1-a-4",
+        "exercise-physiology-and-fitness",
+        "concept-1-a-5"
+      ],
+      "videos": [
+        "heart",
+        "breathing",
+        "nes-intensity"
+      ],
+      "questions": [
+        "nes-topic:44",
+        "nes-topic:45",
+        "nes-topic:46",
+        "nes-topic:47",
+        "nes-topic:48",
+        "nes-topic:49",
+        "concept-1-a-4:5",
+        "concept-1-a-4:3",
+        "concept-1-a-5:2",
+        "concept-1-a-4:6"
+      ]
+    },
+    "muscular-strength-endurance-flexibility": {
+      "topics": [
+        "exercise-physiology-and-fitness",
+        "concept-3-a-4",
+        "concept-1-a-4"
+      ],
+      "videos": [
+        "fitt",
+        "nes-intensity"
+      ],
+      "questions": [
+        "nes-topic:50",
+        "nes-topic:51",
+        "nes-topic:52",
+        "nes-topic:53",
+        "exercise-physiology-and-fitness:3",
+        "exercise-physiology-and-fitness:1",
+        "exercise-physiology-and-fitness:2",
+        "exercise-physiology-and-fitness:4",
+        "exercise-physiology-and-fitness:5",
+        "physical-education-and-physical-activity:1"
+      ]
+    },
+    "idea-iep-and-lre": {
+      "topics": [
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "adapted-physical-education",
+        "special-education-abbreviations",
+        "inclusive-assessment-idea-and-section-504"
+      ],
+      "videos": [
+        "onenote-CeroKHbVae4",
+        "unified"
+      ],
+      "questions": [
+        "nes-topic:54",
+        "nes-topic:55",
+        "adapted-physical-education:3",
+        "special-education-abbreviations:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:4",
+        "special-education-abbreviations:2",
+        "adapted-physical-education:4",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:3",
+        "concept-1-b-2:1",
+        "adapted-physical-education:1"
+      ]
+    },
+    "disability-categories-and-individual-supports": {
+      "topics": [
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion",
+        "concept-1-b-6"
+      ],
+      "videos": [
+        "onenote-CeroKHbVae4",
+        "adaptPE"
+      ],
+      "questions": [
+        "concept-1-b-6:4",
+        "concept-1-b-6:5",
+        "disability-categories-and-pe-supports:3",
+        "disability-categories-and-pe-supports:4",
+        "concept-1-b-6:3",
+        "disability-categories-and-pe-supports:1",
+        "concept-1-b-6:1",
+        "concept-2-a-4:1",
+        "concept-2-b-4:1",
+        "disability-categories-and-pe-supports:2"
+      ]
+    },
+    "autism-sensory-communication": {
+      "topics": [
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion",
+        "specific-feedback-and-accessible-communication"
+      ],
+      "videos": [
+        "onenote-CeroKHbVae4",
+        "onenote-sz30rjZ0f9k"
+      ],
+      "questions": [
+        "nes-topic:56",
+        "nes-topic:57",
+        "nes-topic:58",
+        "nes-topic:59",
+        "concept-3-a-10:1",
+        "disability-categories-and-pe-supports:2",
+        "disability-categories-and-pe-supports:1",
+        "specific-feedback-and-accessible-communication:1",
+        "specific-feedback-and-accessible-communication:2",
+        "specific-feedback-and-accessible-communication:4"
+      ]
+    },
+    "behavior-anxiety-and-participation": {
+      "topics": [
+        "motivation-belonging-and-individual-behavior-support",
+        "adapted-pe-instruction-safety-and-inclusion",
+        "concept-2-a-6"
+      ],
+      "videos": [
+        "precorrection",
+        "onenote-dbInItVPjk8",
+        "praise"
+      ],
+      "questions": [
+        "nes-topic:60",
+        "nes-topic:61",
+        "motivation-belonging-and-individual-behavior-support:3",
+        "concept-2-a-6:5",
+        "concept-2-b-1:1",
+        "teach-and-reteach-gym-routines:2",
+        "concept-2-a-6:2",
+        "adapted-pe-instruction-safety-and-inclusion:1",
+        "adapted-pe-instruction-safety-and-inclusion:4",
+        "concept-2-a-6:4"
+      ]
+    },
+    "teaching-styles-and-practice-organization": {
+      "topics": [
+        "concept-3-a-8",
+        "concept-3-a-2",
+        "teaching-strategies-cues-and-task-progressions"
+      ],
+      "videos": [
+        "spectrumstyles",
+        "reciprocal",
+        "onenote-8kT-dHuqAO8"
+      ],
+      "questions": [
+        "nes-topic:62",
+        "nes-topic:63",
+        "nes-topic:64",
+        "concept-3-a-2:4",
+        "concept-3-a-8:4",
+        "concept-3-a-8:3",
+        "concept-3-a-8:6",
+        "teaching-strategies-cues-and-task-progressions:4",
+        "concept-3-a-1:1",
+        "concept-1-a-1:1"
+      ]
+    },
+    "lesson-unit-planning-and-objectives": {
+      "topics": [
+        "standards-objectives-and-lesson-design",
+        "concept-3-a-6",
+        "concept-3-a-7",
+        "pe-curriculum-models-and-grade-band-priorities"
+      ],
+      "videos": [
+        "onenote-ixLh2-22ZQ0",
+        "onenote-S22Cll-hpKI",
+        "onenote-AfozZ3fgnhY"
+      ],
+      "questions": [
+        "concept-3-a-6:1",
+        "standards-objectives-and-lesson-design:4",
+        "concept-3-a-7:3",
+        "standards-objectives-and-lesson-design:1",
+        "standards-objectives-and-lesson-design:2",
+        "pe-curriculum-models-and-grade-band-priorities:4",
+        "concept-3-a-7:1",
+        "concept-3-a-6:2",
+        "concept-3-a-6:3",
+        "standards-objectives-and-lesson-design:3"
+      ]
+    },
+    "assessment-types-and-feedback": {
+      "topics": [
+        "assessment-in-physical-education",
+        "concept-3-b-4",
+        "concept-3-b-6",
+        "feedback-in-physical-education"
+      ],
+      "videos": [
+        "onenote-JmuRgOv5jzQ",
+        "onenote-ycEWQEK6w6Q",
+        "pefeedback"
+      ],
+      "questions": [
+        "concept-3-b-4:4",
+        "assessment-in-physical-education:1",
+        "assessment-in-physical-education:3",
+        "concept-2-b-2:1",
+        "concept-3-a-3:1",
+        "concept-4-c-1:1",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:1",
+        "physical-education-acronyms-and-terms:1",
+        "concept-3-b-4:5",
+        "feedback-in-physical-education:1"
+      ]
     }
   },
   "videos": {
@@ -1709,6 +2129,306 @@ const nesSharedStudy = {
         "Assume every application of the result is equivalent"
       ],
       "explanation": "Checking the original evidence allows the student to evaluate the accuracy and applicability of the claim."
+    },
+    "nes-topic:36": {
+      "prompt": "A defender stands directly between two basketball teammates. Which pass may travel beneath the defender's hands?",
+      "choices": [
+        "Bounce pass",
+        "Overhead shot",
+        "Jump ball",
+        "Dribble restart"
+      ],
+      "explanation": "A bounce pass may open a low passing route."
+    },
+    "nes-topic:37": {
+      "prompt": "Which cue is most appropriate for a close-range basketball shot?",
+      "choices": [
+        "Balance, aim, and follow through",
+        "Look at the floor during release",
+        "Throw with both elbows flared",
+        "Jump sideways away from the target"
+      ],
+      "explanation": "Stable alignment and follow-through support accuracy."
+    },
+    "nes-topic:38": {
+      "prompt": "What is the purpose of maintaining width on offense?",
+      "choices": [
+        "Create space and passing lanes",
+        "Crowd the ball carrier",
+        "Eliminate passing decisions",
+        "Prevent all movement"
+      ],
+      "explanation": "Width spreads defenders and opens opportunities."
+    },
+    "nes-topic:39": {
+      "prompt": "A receiver catches a basketball with both feet on the floor and chooses a pivot foot. What is a key constraint?",
+      "choices": [
+        "Keep the pivot foot legally established during the pivot",
+        "Take unlimited steps without dribbling",
+        "Switch pivot feet repeatedly",
+        "Resume a completed dribble"
+      ],
+      "explanation": "Pivoting permits rotation within traveling constraints."
+    },
+    "nes-topic:40": {
+      "prompt": "Which practice arrangement reduces waiting while teaching shooting?",
+      "choices": [
+        "Multiple safe stations with small groups",
+        "One long line at one basket",
+        "One student shoots for the full class",
+        "Eliminate students after a miss"
+      ],
+      "explanation": "Multiple stations increase practice opportunities."
+    },
+    "nes-topic:41": {
+      "prompt": "What should a defender do when guarding an attacker approaching the basket?",
+      "choices": [
+        "Maintain a balanced position between attacker and basket",
+        "Reach across the attacker on every step",
+        "Turn away from the ball",
+        "Stand directly beneath the basket regardless of play"
+      ],
+      "explanation": "Position and balance help contain the attacker."
+    },
+    "nes-topic:42": {
+      "prompt": "A player dribbles into a crowded lane despite an open teammate. What feedback is most relevant?",
+      "choices": [
+        "Scan for open teammates before advancing",
+        "Dribble faster without looking",
+        "Shoot harder from any location",
+        "Practice only free throws"
+      ],
+      "explanation": "The problem is decision making under pressure."
+    },
+    "nes-topic:43": {
+      "prompt": "Which evidence best measures basketball passing control?",
+      "choices": [
+        "Accurate passes to a partner across repeated comparable trials",
+        "Class attendance",
+        "Total baskets made by the team",
+        "Student height"
+      ],
+      "explanation": "Repeated direct evidence measures the specified skill."
+    },
+    "nes-topic:44": {
+      "prompt": "Which blood vessels carry blood from the heart to the lungs?",
+      "choices": [
+        "Pulmonary arteries",
+        "Pulmonary veins",
+        "Coronary veins",
+        "Venae cavae"
+      ],
+      "explanation": "Pulmonary arteries carry blood from the right ventricle to the lungs."
+    },
+    "nes-topic:45": {
+      "prompt": "What is stroke volume?",
+      "choices": [
+        "Blood pumped by a ventricle per beat",
+        "Breaths taken per minute",
+        "Distance traveled each stride",
+        "Maximum number of repetitions"
+      ],
+      "explanation": "Stroke volume is the amount ejected per ventricular contraction."
+    },
+    "nes-topic:46": {
+      "prompt": "Which energy pathway contributes most to sustained moderate exercise?",
+      "choices": [
+        "Oxidative metabolism",
+        "Phosphagen metabolism alone",
+        "Glycolysis alone without oxidation",
+        "No ATP production"
+      ],
+      "explanation": "Oxidative metabolism supports longer-duration activity."
+    },
+    "nes-topic:47": {
+      "prompt": "A learner can speak in short sentences during brisk walking. What is the teacher using?",
+      "choices": [
+        "Talk test",
+        "A direct measurement of maximal oxygen uptake",
+        "A muscle strength test",
+        "A flexibility assessment"
+      ],
+      "explanation": "The talk test provides a practical estimate of effort."
+    },
+    "nes-topic:48": {
+      "prompt": "Why do muscles require greater blood flow during sustained activity?",
+      "choices": [
+        "To support oxygen delivery and metabolic demands",
+        "To increase bone length immediately",
+        "To stop ventilation",
+        "To prevent any ATP use"
+      ],
+      "explanation": "Blood flow supports the demands of active tissue."
+    },
+    "nes-topic:49": {
+      "prompt": "How many beats per minute does a count of 18 beats in 10 seconds estimate?",
+      "choices": [
+        "108",
+        "18",
+        "180",
+        "60"
+      ],
+      "explanation": "Multiply the 10-second count by six."
+    },
+    "nes-topic:50": {
+      "prompt": "A learner holds a stable plank for increasing durations with sound technique. Which component is most directly challenged?",
+      "choices": [
+        "Muscular endurance",
+        "Agility",
+        "Reaction time",
+        "Speed"
+      ],
+      "explanation": "The task sustains muscular force over time."
+    },
+    "nes-topic:51": {
+      "prompt": "Which activity most directly assesses flexibility?",
+      "choices": [
+        "A controlled range-of-motion measure",
+        "A timed 40-meter sprint",
+        "A reaction-time drill",
+        "A target score"
+      ],
+      "explanation": "Flexibility refers to available joint range."
+    },
+    "nes-topic:52": {
+      "prompt": "What is an appropriate recovery decision after strenuous resistance practice?",
+      "choices": [
+        "Allow suited recovery and adjust demand to readiness",
+        "Repeat maximal attempts without rest",
+        "Ignore deterioration of technique",
+        "Increase load immediately despite fatigue"
+      ],
+      "explanation": "Recovery supports adaptation and safe execution."
+    },
+    "nes-topic:53": {
+      "prompt": "Which principle explains why running practice improves running more directly than unrelated stretching?",
+      "choices": [
+        "Specificity",
+        "Reversibility exclusively",
+        "Randomization",
+        "Competition"
+      ],
+      "explanation": "Training adaptation is specific to the demands practiced."
+    },
+    "nes-topic:54": {
+      "prompt": "Why document the conditions under which a learner meets an IEP skill criterion?",
+      "choices": [
+        "Determine whether progress reflects the intended skill and supports",
+        "Replace the goal with attendance",
+        "Infer a medical diagnosis",
+        "Require every learner to use identical supports"
+      ],
+      "explanation": "Context helps interpret evidence accurately."
+    },
+    "nes-topic:55": {
+      "prompt": "Which decision belongs to the appropriate educational team?",
+      "choices": [
+        "Determining individualized services and supports based on evaluation",
+        "Assigning placement solely from a disability label",
+        "Selecting a team captain for every class",
+        "Ranking students' athletic ability"
+      ],
+      "explanation": "Services and supports follow individual evaluation and team decisions."
+    },
+    "nes-topic:56": {
+      "prompt": "A learner repeatedly asks when a preferred station will occur. Which response supports predictable participation?",
+      "choices": [
+        "Show the visual schedule and point to the transition",
+        "Remove the schedule",
+        "Give contradictory instructions",
+        "Require the learner to guess"
+      ],
+      "explanation": "A clear schedule reduces uncertainty."
+    },
+    "nes-topic:57": {
+      "prompt": "What is the most appropriate basis for choosing a sensory support?",
+      "choices": [
+        "Individual preference, observation and team input",
+        "The diagnosis alone",
+        "The teacher's preferred sensory activity",
+        "An identical program for every autistic student"
+      ],
+      "explanation": "Individual evidence guides effective support."
+    },
+    "nes-topic:58": {
+      "prompt": "A learner communicates understanding by demonstrating a movement without looking at the teacher. What should the teacher record?",
+      "choices": [
+        "The demonstrated movement criterion",
+        "Failure to make eye contact",
+        "An inferred lack of attention",
+        "A diagnosis"
+      ],
+      "explanation": "Evidence of the objective should determine performance."
+    },
+    "nes-topic:59": {
+      "prompt": "A visual station card contains five unfamiliar actions. What revision supports access?",
+      "choices": [
+        "Show a short sequence with clear images and model each step",
+        "Add more text and remove the demonstration",
+        "Require reading the entire card aloud",
+        "Change the sequence during every trial"
+      ],
+      "explanation": "Clear visual information and modeling support understanding."
+    },
+    "nes-topic:60": {
+      "prompt": "A student requests a break before a challenging task instead of leaving abruptly. What should the teacher do?",
+      "choices": [
+        "Acknowledge the appropriate request and plan a supported return",
+        "Punish the request",
+        "Ignore the replacement skill",
+        "Cancel all future movement practice"
+      ],
+      "explanation": "Reinforcing effective communication supports participation and reentry."
+    },
+    "nes-topic:61": {
+      "prompt": "Which prevention strategy is most relevant before a known stressful transition?",
+      "choices": [
+        "Preview the change and offer a clear reachable next task",
+        "Surprise the student with a more complex task",
+        "Discuss the student's distress publicly",
+        "Remove all instructional cues"
+      ],
+      "explanation": "Predictability and achievable entry support participation."
+    },
+    "nes-topic:62": {
+      "prompt": "A teacher demonstrates one safe throw and then students practice independently at targets. Which arrangement is most evident?",
+      "choices": [
+        "Practice style",
+        "Reciprocal style",
+        "Divergent discovery",
+        "Self-teaching without task criteria"
+      ],
+      "explanation": "Learners practice independently within teacher-designed tasks."
+    },
+    "nes-topic:63": {
+      "prompt": "A teacher asks which passing arrangement creates a triangle and gives successive prompts toward a solution. Which style is evident?",
+      "choices": [
+        "Guided discovery",
+        "Command exclusively",
+        "Free play without purpose",
+        "Summative assessment"
+      ],
+      "explanation": "Guided discovery uses sequenced questions toward a solution."
+    },
+    "nes-topic:64": {
+      "prompt": "A teacher assigns partners to observe a stated criterion and switch roles. Which style is evident?",
+      "choices": [
+        "Reciprocal",
+        "Command",
+        "Individual self-check only",
+        "Lecture"
+      ],
+      "explanation": "Reciprocal practice involves peer observation and feedback."
+    },
+    "nes-topic:65": {
+      "prompt": "Which group of actions identifies front crawl?",
+      "choices": [
+        "Alternating arm recovery and flutter kick",
+        "Simultaneous arms and whip kick",
+        "Simultaneous arms and dolphin kick",
+        "Walking and throwing"
+      ],
+      "explanation": "Front crawl uses alternating arm strokes and flutter kick."
     }
   },
   "cases": {

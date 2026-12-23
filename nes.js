@@ -8,6 +8,47 @@ const nesInstructionLessons = [
   "instructional-feedback-in-pe", "classroom-management-in-pe",
 ].map(id => nesLessonById.get(id));
 
+const nesFocusedGroups = {
+  "territorial-games-and-tactics": [
+    "basketball-skills-and-tactics",
+    "soccer-skills-and-tactics"
+  ],
+  "net-wall-striking-and-target": [
+    "volleyball-skills-and-rotation",
+    "tennis-and-pickleball",
+    "golf-and-target-games"
+  ],
+  "sport-tactics-and-officiating-cases": [
+    "softball-and-baseball"
+  ],
+  "outdoor-aquatic-and-recreation": [
+    "swimming-strokes-and-water-safety",
+    "track-field-and-relay-skills"
+  ],
+  "body-systems-and-energy": [
+    "skeletal-muscular-anatomy",
+    "cardiorespiratory-and-energy-systems"
+  ],
+  "fitness-components-and-training": [
+    "muscular-strength-endurance-flexibility"
+  ],
+  "adapted-pe-ieps-and-disability-supports": [
+    "idea-iep-and-lre",
+    "disability-categories-and-individual-supports",
+    "autism-sensory-communication",
+    "behavior-anxiety-and-participation"
+  ],
+  "differentiation-in-physical-education": [
+    "teaching-styles-and-practice-organization"
+  ],
+  "standards-units-and-wscc": [
+    "lesson-unit-planning-and-objectives"
+  ],
+  "assessment-tools-and-evidence": [
+    "assessment-types-and-feedback"
+  ]
+};
+
 const nesCompanionLessons = {
   "physical-literacy": ["physical-literacy-in-practice", "movement-concepts-and-mechanics", "fundamental-skills-and-development"],
   "motor-learning": ["motor-practice-and-feedback", "movement-concepts-and-mechanics"],
@@ -137,7 +178,9 @@ function nesCompetencyPage([code, domainId, title]) {
   const expanded = nesCompetencyLessons.filter(lesson => lesson.code === code);
   const related = nesLessons.filter(lesson => lesson.code === code);
   const focusLessons = code === "0007" ? nesInstructionLessons : [];
-  const generalLessons = expanded.filter(lesson => !focusLessons.includes(lesson));
+  const groupedIds = new Set(Object.values(nesFocusedGroups).flat());
+  const generalLessons = expanded.filter(lesson => !focusLessons.includes(lesson) && !groupedIds.has(lesson.id));
+  const focusedGroups = Object.entries(nesFocusedGroups).filter(([parent]) => nesLessonById.get(parent).code === code);
   const questions = expanded.reduce((sum, lesson) => sum + lesson.questions.length, 0);
   const cards = lessons => lessons.map(lesson => {
     const lessonQuestions = nesLessonQuestions(lesson);
@@ -152,7 +195,7 @@ function nesCompetencyPage([code, domainId, title]) {
       cards(focusLessons) + '</div></section>' : '') +
     '<section><div class="heading"><h2>' + (focusLessons.length ? 'Planning and assessment' : 'Study the competency') +
     '</h2></div><div class="grid">' + cards(generalLessons) +
-    '</div></section><section class="subsection panel"><h2>Competency review</h2>' +
+    '</div></section>' + focusedGroups.map(([parent, ids]) => '<section><div class="heading"><h2>' + html(nesLessonById.get(parent).title) + '</h2></div><div class="grid">' + cards(ids.map(id => nesLessonById.get(id))) + '</div></section>').join("") + '<section class="subsection panel"><h2>Competency review</h2>' +
     '<p>Work through all ' + questions + ' core questions in one place. Answer the additional questions on each lesson page to complete its 15-question quiz.</p>' +
     '<div class="actions">' + button("Review competency " + code, "nes/competency-review/" + code, true) +
     '</div></section><section><div class="heading"><h2>Additional lessons and examples</h2></div><div class="grid">' +
@@ -210,7 +253,7 @@ function nesLessonPage(lesson) {
   const videoIds = [...new Map([...support.videos, ...(lesson.videos ?? [])]
     .map(key => [videoCatalog[key][2], key])).values()];
   const answers = saved.nes.lessons[lesson.id] ?? {};
-  const companions = (nesCompanionLessons[lesson.id] ?? []).map(id => nesLessonById.get(id));
+  const companions = [...new Set([...(nesCompanionLessons[lesson.id] ?? []), ...(nesFocusedGroups[lesson.id] ?? [])])].map(id => nesLessonById.get(id));
   return '<div class="narrow"><nav class="nes-crumbs" aria-label="NES study path"><a href="#nes">NES Physical Education</a>' +
     '<span aria-hidden="true">›</span><a href="#nes/domain/' + domain.id + '">' + html(domain.title) +
     '</a><span aria-hidden="true">›</span><a href="#nes/competency/' + lesson.code +
