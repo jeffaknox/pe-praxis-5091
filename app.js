@@ -992,7 +992,7 @@ function render() {
     practice: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
     session: "nes-practice", review: "nes-practice",
     progress: "nes-progress" };
-  const navPage = directoryPage ? "licensure" : nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
+  const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");

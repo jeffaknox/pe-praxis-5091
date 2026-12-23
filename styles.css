@@ -190,6 +190,8 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .nes-crumbs { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; margin-bottom: .75rem; }
 [data-praxis-nav][hidden], [data-nes-nav][hidden] { display: none; }
 [data-pe-nav][hidden] {display:none}
+.site-home {border:1px solid #9dbfb7;color:var(--green)}
+.site-home:hover,.site-home[aria-current=page] {border-color:var(--green)}
 
 .licensure-hero {
   display:grid;
@@ -264,6 +266,14 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
   background:white;
 }
 .licensure-placeholder .licensure-status,.licensure-placeholder p {margin-top:1rem}
+.elementary-requirement {margin-top:1.65rem}
+.elementary-option {display:grid;align-content:start;justify-items:start;gap:.7rem}
+.elementary-option table {width:100%;border-collapse:collapse}
+.elementary-option caption {text-align:left;font-weight:700;margin-bottom:.4rem}
+.elementary-option th,.elementary-option td {text-align:left;padding:.5rem .45rem;border-bottom:1px solid var(--rule)}
+.elementary-option tbody th {font-weight:550}
+.elementary-score {padding:.35rem .65rem;background:var(--pale);border-radius:.35rem}
+.elementary-source {margin-top:1.25rem;font-size:.93rem}
 @media (max-width:880px) {
   .licensure-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
 }

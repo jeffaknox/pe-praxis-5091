@@ -15,7 +15,7 @@ const licensureStates = [
         slug: "elementary-education",
         title: "Elementary Education",
         grades: "K–5",
-        next: true,
+        framework: elementaryEducationFramework,
         summary: "Literacy and elementary content knowledge"
       },
       {
@@ -48,7 +48,7 @@ const licensureStates = [
 
 function endorsementStatus(endorsement) {
   if (endorsement.study) return '<span class="licensure-status available">Study guide available</span>';
-  if (endorsement.next) return '<span class="licensure-status next">Next in development</span>';
+  if (endorsement.framework) return '<span class="licensure-status next">Exam paths available</span>';
   return '<span class="licensure-status">Planned</span>';
 }
 
@@ -83,6 +83,7 @@ function licensureHome(state = licensureStates[0]) {
 function endorsementPage(state, endorsement) {
   if (!endorsement) return notFound();
   if (endorsement.study) return endorsement.study();
+  if (endorsement.framework) return endorsement.framework(state);
   return '<a class="breadcrumb" href="#' + state.slug + '">' + html(state.title) + ' endorsements</a>' +
     '<section class="licensure-placeholder" aria-labelledby="endorsement-title">' +
     '<span class="kicker">' + html(state.title) + ' · Grades ' + html(endorsement.grades) + '</span>' +
@@ -90,4 +91,81 @@ function endorsementPage(state, endorsement) {
     endorsementStatus(endorsement) +
     '<p>This guide will cover ' + html(endorsement.summary.toLowerCase()) +
     ' for this endorsement.</p></section>';
+}
+
+function elementaryEducationFramework(state) {
+  return `
+    <a class="breadcrumb" href="#${state.slug}">Tennessee endorsements</a>
+    <header class="licensure-placeholder" aria-labelledby="elementary-title">
+      <span class="kicker">Tennessee · Endorsement 120</span>
+      <h1 id="elementary-title">Elementary Education K–5</h1>
+      <p>For the exam pathway, choose one literacy assessment and one complete content knowledge route. Each requirement has a Praxis and an NES option.</p>
+    </header>
+    <section class="elementary-requirement" aria-labelledby="elementary-literacy">
+      <div class="heading">
+        <h2 id="elementary-literacy">1. Choose a literacy assessment</h2>
+        <p>Both options assess how to teach and assess reading. Choose either one for this requirement.</p>
+      </div>
+      <div class="grid">
+        <article class="card elementary-option">
+          <h3>Praxis 5205</h3>
+          <p>Teaching Reading: Elementary</p>
+          <p class="elementary-score">Tennessee qualifying score <strong>159</strong></p>
+          <a href="https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf">ETS study companion</a>
+        </article>
+        <article class="card elementary-option">
+          <h3>NES 890</h3>
+          <p>Foundations of Reading</p>
+          <p class="elementary-score">Tennessee qualifying score <strong>240</strong></p>
+          <a href="https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_obj_890.htm">Pearson test framework</a>
+        </article>
+      </div>
+    </section>
+    <section class="elementary-requirement" aria-labelledby="elementary-content">
+      <div class="heading">
+        <h2 id="elementary-content">2. Choose a content knowledge route</h2>
+        <p>Pass all subtests in the route you choose. The NES subtest with Literacy is part of the content route, and you still need a separate literacy assessment from Step 1.</p>
+      </div>
+      <div class="grid">
+        <article class="card elementary-option">
+          <h3>Praxis Multiple Subjects</h3>
+          <p>Register for all four together with <strong>5001</strong>, or schedule the subtests individually.</p>
+          <table>
+            <caption>Tennessee qualifying scores</caption>
+            <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5002 · Reading and Language Arts</th><td>157</td></tr>
+              <tr><th scope="row">5003 · Mathematics</th><td>157</td></tr>
+              <tr><th scope="row">5004 · Social Studies</th><td>155</td></tr>
+              <tr><th scope="row">5005 · Science</th><td>159</td></tr>
+            </tbody>
+          </table>
+          <a href="https://praxis.ets.org/test/elementary-education-multiple-subjects-subtests-5001.html">ETS test details and study companion</a>
+        </article>
+        <article class="card elementary-option">
+          <h3>NES Elementary Education</h3>
+          <p>Complete both subtests.</p>
+          <table>
+            <caption>Tennessee qualifying scores</caption>
+            <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">113 · Subtest I with Literacy</th><td>220</td></tr>
+              <tr><th scope="row">114 · Subtest II with Numeracy</th><td>220</td></tr>
+            </tbody>
+          </table>
+          <a href="https://www.nestest.com/tests">Find subtests 113 and 114 in the Pearson NES test list</a>
+        </article>
+      </div>
+    </section>
+    <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
+      <h2 id="elementary-prep">Study Guides in Development</h2>
+      <ul class="refs">
+        <li><strong>Literacy</strong> · Shared lessons on reading development, instruction, and assessment, with separate practice for Praxis 5205 and NES 890.</li>
+        <li><strong>Content knowledge</strong> · Lessons in reading and language arts, mathematics, social studies, and science, with a topic map for each provider’s subtests.</li>
+        <li><strong>Practice and review</strong> · Topic checks, subtest practice, and study recommendations based on missed questions.</li>
+      </ul>
+    </section>
+    <p class="elementary-source muted">Requirements reflect the Carson-Newman advising sheet for October 6, 2026 through August 31, 2027. Confirm your selections with your advisor before registering.
+      <a href="https://comptroller.extglb.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/may-19%2C-2026-sbe-meeting/05-19-26%20VI%20A%20Professional%20Assessments%20for%20TN%20Educators%20Policy%205.105%20Clean.pdf#page=8">Tennessee assessment policy, Table 3</a>
+    </p>`;
 }
