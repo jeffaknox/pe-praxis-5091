@@ -212,6 +212,7 @@ function nesReadingLesson(section) {
           <h2>${html(title)}</h2>
           ${paragraphs.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
         </section>`).join("")}
+      ${elementaryReadingDepth("nes-890", section.id)}
       ${section.case ? `
         <section class="lesson subsection">
           <h2>Apply It to a Classroom Case</h2>

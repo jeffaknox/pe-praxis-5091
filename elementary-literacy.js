@@ -175,6 +175,7 @@ function elementaryLiteracyPage(state) {
         </details>
       </section>
 
+      ${elementaryReadingDepth("shared", "phonics")}
       ${literacyKnowledgeCheck("elementary-literacy-check")}
 
       <section class="lesson subsection" aria-labelledby="praxis-literacy-response">

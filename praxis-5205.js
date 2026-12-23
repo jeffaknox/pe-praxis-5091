@@ -181,6 +181,7 @@ function praxisReadingSection(section) {
           <h2>${html(title)}</h2>
           <p>${html(description)}</p>
         </section>`).join("")}
+      ${elementaryReadingDepth("praxis-5205", section.id)}
       <section class="lesson subsection">
         <h2>Apply It to a Classroom Case</h2>
         <p>${html(section.scenario)}</p>

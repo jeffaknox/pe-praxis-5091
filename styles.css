@@ -317,3 +317,10 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .reading-score-label select {margin-inline-start:.45rem}
 .reading-response-copy {white-space:pre-wrap;overflow-wrap:anywhere}
 #reading-exam-draft {display:block;width:100%;margin-top:.35rem;padding:.65rem;font:inherit;color:var(--ink);border:1px solid #a9bfbd;border-radius:.5rem}
+.reading-depth > section + section {margin-top:1.25rem;padding-top:1.15rem;border-top:1px solid var(--rule)}
+.reading-depth h3,.reading-case-title {margin-bottom:.55rem}
+.reading-depth .literacy-table-wrap {margin-top:.5rem}
+.reading-depth .literacy-table {min-width:550px}
+.reading-depth .literacy-table th,.reading-depth .literacy-table td {vertical-align:top}
+.reading-depth .literacy-table th:first-child {width:26%}
+.reading-depth .literacy-reveal + .reading-case-title {margin-top:1rem}
