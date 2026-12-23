@@ -1748,6 +1748,344 @@ const nesSharedStudy = {
         "concept-3-b-4:5",
         "feedback-in-physical-education:1"
       ]
+    },
+    "flag-football-and-ultimate": {
+      "topics": [
+        "invasion-games-rules-and-cues",
+        "teaching-games-for-understanding-and-small-sided-games",
+        "tactical-understanding-in-physical-education"
+      ],
+      "videos": [
+        "onenote-L6Fejn7Nusg",
+        "onenote-8yiZlXZ9rd4"
+      ],
+      "questions": [
+        "nes-topic:66",
+        "nes-topic:67",
+        "nes-topic:68",
+        "nes-topic:69",
+        "invasion-games-rules-and-cues:2",
+        "invasion-games-rules-and-cues:4",
+        "invasion-games-rules-and-cues:3",
+        "teaching-games-for-understanding-and-small-sided-games:4",
+        "tactical-understanding-in-physical-education:2",
+        "tactical-understanding-in-physical-education:3"
+      ]
+    },
+    "field-hockey-lacrosse-handball": {
+      "topics": [
+        "invasion-games-rules-and-cues",
+        "concept-3-a-10",
+        "tactical-understanding-in-physical-education"
+      ],
+      "videos": [
+        "onenote-L6Fejn7Nusg",
+        "onenote-t5K0fAEyREY"
+      ],
+      "questions": [
+        "nes-topic:70",
+        "nes-topic:71",
+        "nes-topic:72",
+        "nes-topic:73",
+        "nes-topic:74",
+        "nes-topic:75",
+        "invasion-games-rules-and-cues:3",
+        "concept-3-a-10:4",
+        "tactical-understanding-in-physical-education:2",
+        "tactical-understanding-in-physical-education:3"
+      ]
+    },
+    "badminton-table-tennis": {
+      "topics": [
+        "net-and-wall-games-rules-and-cues",
+        "tactical-understanding-in-physical-education",
+        "concept-3-a-10"
+      ],
+      "videos": [
+        "forehand",
+        "onenote-syb13Rec56Y"
+      ],
+      "questions": [
+        "nes-topic:76",
+        "nes-topic:77",
+        "nes-topic:78",
+        "nes-topic:79",
+        "nes-topic:80",
+        "nes-topic:81",
+        "net-and-wall-games-rules-and-cues:1",
+        "concept-2-b-1:1",
+        "tactical-understanding-in-physical-education:4",
+        "net-and-wall-games-rules-and-cues:2"
+      ]
+    },
+    "cricket-archery-cycling": {
+      "topics": [
+        "striking-and-fielding-games-rules-and-cues",
+        "target-games-and-outdoor-events-rules-and-cues",
+        "concept-1-a-8"
+      ],
+      "videos": [
+        "softball",
+        "onenote-GgNDtasvDyI"
+      ],
+      "questions": [
+        "nes-topic:82",
+        "nes-topic:83",
+        "nes-topic:84",
+        "nes-topic:85",
+        "nes-topic:86",
+        "striking-and-fielding-games-rules-and-cues:3",
+        "striking-and-fielding-games-rules-and-cues:2",
+        "striking-and-fielding-games-rules-and-cues:4",
+        "concept-2-a-3:1",
+        "concept-3-a-11:1"
+      ]
+    },
+    "dance-rhythm-composition": {
+      "topics": [
+        "educational-gymnastics-and-rhythmic-movement",
+        "dance-fitness-and-tumbling-cues",
+        "concept-1-a-3"
+      ],
+      "videos": [
+        "rhythmfit",
+        "onenote-fBFPp78BHK4",
+        "onenote-xGM9YSF7uys"
+      ],
+      "questions": [
+        "educational-gymnastics-and-rhythmic-movement:15",
+        "educational-gymnastics-and-rhythmic-movement:2",
+        "educational-gymnastics-and-rhythmic-movement:10",
+        "educational-gymnastics-and-rhythmic-movement:7",
+        "educational-gymnastics-and-rhythmic-movement:9",
+        "dance-fitness-and-tumbling-cues:2",
+        "educational-gymnastics-and-rhythmic-movement:3",
+        "educational-gymnastics-and-rhythmic-movement:6",
+        "educational-gymnastics-and-rhythmic-movement:11",
+        "concept-1-a-3:5"
+      ]
+    },
+    "educational-gymnastics-and-tumbling": {
+      "topics": [
+        "educational-gymnastics-and-rhythmic-movement",
+        "dance-fitness-and-tumbling-cues",
+        "elementary-lesson-case-controlled-landing"
+      ],
+      "videos": [
+        "onenote-xGM9YSF7uys",
+        "onenote-t5K0fAEyREY"
+      ],
+      "questions": [
+        "educational-gymnastics-and-rhythmic-movement:1",
+        "educational-gymnastics-and-rhythmic-movement:8",
+        "educational-gymnastics-and-rhythmic-movement:5",
+        "elementary-lesson-case-controlled-landing:3",
+        "concept-3-b-6:1",
+        "educational-gymnastics-and-rhythmic-movement:12",
+        "dance-fitness-and-tumbling-cues:3",
+        "educational-gymnastics-and-rhythmic-movement:4",
+        "dance-fitness-and-tumbling-cues:4",
+        "concept-3-a-10:1"
+      ]
+    },
+    "outdoor-orienteering-and-adventure": {
+      "topics": [
+        "target-games-and-outdoor-events-rules-and-cues",
+        "adapted-recreation-and-community-participation",
+        "concept-1-a-8"
+      ],
+      "videos": [
+        "nes-life-jacket",
+        "nes-cooperation",
+        "onenote-GgNDtasvDyI"
+      ],
+      "questions": [
+        "nes-topic:87",
+        "nes-topic:88",
+        "nes-topic:89",
+        "nes-topic:90",
+        "nes-topic:91",
+        "target-games-and-outdoor-events-rules-and-cues:3",
+        "target-games-and-outdoor-events-rules-and-cues:2",
+        "target-games-and-outdoor-events-rules-and-cues:4",
+        "adapted-recreation-and-community-participation:2",
+        "adapted-recreation-and-community-participation:3"
+      ]
+    },
+    "development-perception-and-motor-control": {
+      "topics": [
+        "concept-1-b-1",
+        "concept-1-b-3",
+        "concept-1-b-4",
+        "development-readiness-and-the-three-domains"
+      ],
+      "videos": [
+        "motorstages",
+        "nervous",
+        "onenote-o75sUh7JDb0"
+      ],
+      "questions": [
+        "concept-1-b-1:3",
+        "concept-1-b-3:4",
+        "concept-1-b-4:3",
+        "concept-1-b-4:4",
+        "development-readiness-and-the-three-domains:4",
+        "development-readiness-and-the-three-domains:5",
+        "concept-1-b-1:4",
+        "concept-1-b-1:5",
+        "concept-1-b-3:2",
+        "concept-1-b-1:2"
+      ]
+    },
+    "biomechanics-force-motion": {
+      "topics": [
+        "concept-1-a-2",
+        "biomechanics-and-kinesiology",
+        "concept-1-a-5"
+      ],
+      "videos": [
+        "torque",
+        "impulse",
+        "movement"
+      ],
+      "questions": [
+        "concept-1-a-2:8",
+        "concept-1-a-2:13",
+        "concept-1-a-2:4",
+        "concept-1-a-2:7",
+        "concept-1-a-2:3",
+        "concept-1-a-2:5",
+        "biomechanics-and-kinesiology:2",
+        "biomechanics-and-kinesiology:4",
+        "biomechanics-and-kinesiology:5",
+        "concept-1-a-2:2"
+      ]
+    },
+    "skill-related-fitness-and-stress": {
+      "topics": [
+        "concept-1-a-4",
+        "exercise-physiology-and-fitness",
+        "motivation-cooperation-and-behavior-support"
+      ],
+      "videos": [
+        "fitt",
+        "nes-intensity",
+        "motivation"
+      ],
+      "questions": [
+        "nes-topic:99",
+        "nes-topic:100",
+        "nes-topic:101",
+        "concept-1-a-4:2",
+        "concept-3-a-4:1",
+        "concept-3-b-6:1",
+        "exercise-physiology-and-fitness:4",
+        "exercise-physiology-and-fitness:1",
+        "concept-1-a-4:1",
+        "concept-1-a-4:3"
+      ]
+    },
+    "nutrition-hydration-media-labels": {
+      "topics": [
+        "concept-1-a-4",
+        "concept-4-b-2",
+        "physical-education-and-physical-activity"
+      ],
+      "videos": [
+        "nes-serving-size",
+        "nes-nutrition-label",
+        "afterschool"
+      ],
+      "questions": [
+        "nes-topic:92",
+        "nes-topic:93",
+        "nes-topic:94",
+        "nes-topic:95",
+        "nes-topic:96",
+        "nes-topic:97",
+        "nes-topic:98",
+        "concept-1-a-4:5",
+        "exercise-physiology-and-fitness:1",
+        "concept-4-b-2:2"
+      ]
+    },
+    "curriculum-models-and-student-responsibility": {
+      "topics": [
+        "pe-curriculum-models-and-grade-band-priorities",
+        "teaching-games-for-understanding-and-small-sided-games",
+        "concept-3-a-7",
+        "concept-2-a-5"
+      ],
+      "videos": [
+        "onenote-OCSmZa1IYTc",
+        "onenote-puagJ2H0ntE",
+        "onenote-XVY55JeInhk",
+        "onenote-8yiZlXZ9rd4"
+      ],
+      "questions": [
+        "teaching-games-for-understanding-and-small-sided-games:2",
+        "pe-curriculum-models-and-grade-band-priorities:2",
+        "pe-curriculum-models-and-grade-band-priorities:3",
+        "pe-curriculum-models-and-grade-band-priorities:4",
+        "teaching-games-for-understanding-and-small-sided-games:3",
+        "concept-1-a-7:1",
+        "teaching-games-for-understanding-and-small-sided-games:1",
+        "concept-2-a-5:1",
+        "concept-2-a-5:2",
+        "concept-1-a-6:1"
+      ]
+    },
+    "assessment-validity-reliability-data": {
+      "topics": [
+        "concept-3-b-1",
+        "concept-3-b-4",
+        "concept-3-b-5",
+        "rubrics-rater-calibration-and-bias",
+        "assessment-in-physical-education"
+      ],
+      "videos": [
+        "rubric",
+        "formative",
+        "onenote-ycEWQEK6w6Q"
+      ],
+      "questions": [
+        "concept-3-b-5:2",
+        "rubrics-rater-calibration-and-bias:1",
+        "rubrics-rater-calibration-and-bias:2",
+        "rubrics-rater-calibration-and-bias:3",
+        "concept-3-b-1:1",
+        "concept-3-b-1:4",
+        "concept-3-b-1:5",
+        "concept-3-b-1:3",
+        "physical-education-acronyms-and-terms:1",
+        "concept-3-b-5:1"
+      ]
+    },
+    "advocacy-career-community-resources": {
+      "topics": [
+        "professional-development-for-pe-teachers",
+        "partner-with-families-and-school-specialists",
+        "collaboration-across-classrooms-and-communities",
+        "concept-4-b-2"
+      ],
+      "videos": [
+        "family",
+        "plc",
+        "cspap",
+        "afterschool"
+      ],
+      "questions": [
+        "professional-development-for-pe-teachers:1",
+        "professional-development-for-pe-teachers:3",
+        "professional-development-for-pe-teachers:2",
+        "collaboration-across-classrooms-and-communities:4",
+        "concept-4-b-2:1",
+        "partner-with-families-and-school-specialists:2",
+        "concept-4-b-2:3",
+        "concept-4-a-3:1",
+        "concept-2-b-4:1",
+        "partner-with-families-and-school-specialists:3"
+      ]
     }
   },
   "videos": {
@@ -2429,6 +2767,366 @@ const nesSharedStudy = {
         "Walking and throwing"
       ],
       "explanation": "Front crawl uses alternating arm strokes and flutter kick."
+    },
+    "nes-topic:66": {
+      "prompt": "A flag football receiver runs along the sideline and then cuts toward the middle. What is the tactical purpose?",
+      "choices": [
+        "Create separation and a new passing angle",
+        "Avoid receiving the ball",
+        "Force a tackling opportunity",
+        "End the play automatically"
+      ],
+      "explanation": "A change of route can create space."
+    },
+    "nes-topic:67": {
+      "prompt": "Which action is appropriate after catching a disc in Ultimate?",
+      "choices": [
+        "Establish a legal pivot and look for a pass",
+        "Run the entire field holding the disc",
+        "Dribble it on the ground",
+        "Throw it to oneself continuously"
+      ],
+      "explanation": "The pivot permits passing without traveling."
+    },
+    "nes-topic:68": {
+      "prompt": "Which action scores in conventional Ultimate?",
+      "choices": [
+        "Catch a legal pass in the attacking end zone",
+        "Kick the disc through uprights",
+        "Run with the disc across a line",
+        "Drop the disc near the goal"
+      ],
+      "explanation": "An end-zone catch completes the score."
+    },
+    "nes-topic:69": {
+      "prompt": "What is a useful cue for an introductory football pass?",
+      "choices": [
+        "Step toward the receiver and follow through",
+        "Always throw off balance",
+        "Release while looking backward",
+        "Keep both feet rigid"
+      ],
+      "explanation": "Weight transfer and follow-through support control."
+    },
+    "nes-topic:70": {
+      "prompt": "In field hockey, which surface normally plays the ball?",
+      "choices": [
+        "Flat side of the stick",
+        "Back of the stick",
+        "Any raised handle surface",
+        "The player's foot intentionally"
+      ],
+      "explanation": "The flat playing side is the legal striking surface."
+    },
+    "nes-topic:71": {
+      "prompt": "Which cue improves catching with a lacrosse stick?",
+      "choices": [
+        "Track the ball and cushion the pocket toward the body",
+        "Swing the stick hard against the ball",
+        "Keep the pocket turned away",
+        "Close the eyes before contact"
+      ],
+      "explanation": "Cushioning absorbs momentum and improves control."
+    },
+    "nes-topic:72": {
+      "prompt": "Why introduce a field hockey trap before a pressured pass?",
+      "choices": [
+        "Reliable reception supports later tactical decisions",
+        "Trapping eliminates the need for teamwork",
+        "The stick must always be swung overhead",
+        "Defense becomes unnecessary"
+      ],
+      "explanation": "Technique supports decision-making under pressure."
+    },
+    "nes-topic:73": {
+      "prompt": "What should a beginner team handball receiver do after a pass?",
+      "choices": [
+        "Secure the ball, scan and choose a legal next action",
+        "Hold indefinitely regardless of rules",
+        "Enter the restricted goalkeeper area at will",
+        "Ignore nearby teammates"
+      ],
+      "explanation": "Control and quick scanning support possession."
+    },
+    "nes-topic:74": {
+      "prompt": "Which equipment choice supports introductory lacrosse practice?",
+      "choices": [
+        "Soft balls and age-appropriate sticks",
+        "Hard balls in a crowded shared space",
+        "Unapproved broken sticks",
+        "Sharp projecting handles"
+      ],
+      "explanation": "Appropriate equipment reduces foreseeable hazards."
+    },
+    "nes-topic:75": {
+      "prompt": "Which tactical task transfers across hockey and team handball?",
+      "choices": [
+        "Three attackers find open lanes against two defenders",
+        "A single line without defenders or choices",
+        "A spelling test",
+        "A batting game with bases"
+      ],
+      "explanation": "Overload tasks create meaningful invasion decisions."
+    },
+    "nes-topic:76": {
+      "prompt": "Which badminton shot travels relatively flat and fast across the net?",
+      "choices": [
+        "Drive",
+        "High clear",
+        "Drop",
+        "Underhand toss without racket"
+      ],
+      "explanation": "A drive uses a flatter trajectory."
+    },
+    "nes-topic:77": {
+      "prompt": "Why return to a central ready position in a badminton rally?",
+      "choices": [
+        "Prepare to move toward the opponent's next shot",
+        "Guarantee every point",
+        "Prevent the opponent from serving",
+        "Eliminate footwork"
+      ],
+      "explanation": "Recovery improves coverage."
+    },
+    "nes-topic:78": {
+      "prompt": "A table tennis beginner uses a large uncontrolled swing. Which cue is appropriate?",
+      "choices": [
+        "Short controlled stroke toward target",
+        "Swing farther and harder",
+        "Move away from every bounce",
+        "Close eyes at contact"
+      ],
+      "explanation": "Compact controlled strokes support consistency."
+    },
+    "nes-topic:79": {
+      "prompt": "Which adjustment promotes more badminton rallies for beginners?",
+      "choices": [
+        "Lower challenge with predictable feeds and a reachable space",
+        "Use the fastest possible shuttle feeds",
+        "Require full-length competitive games only",
+        "Remove instruction and practice"
+      ],
+      "explanation": "Predictability and reachable targets support learning."
+    },
+    "nes-topic:80": {
+      "prompt": "What evidence shows a student is selecting effective badminton placement?",
+      "choices": [
+        "Alternates depth and short placement based on opponent position",
+        "Hits every shot to one fixed location",
+        "Counts only racket swings",
+        "Memorizes unrelated rules"
+      ],
+      "explanation": "Tactical placement responds to the opponent."
+    },
+    "nes-topic:81": {
+      "prompt": "What is a useful initial table tennis partner task?",
+      "choices": [
+        "Maintain a controlled rally of several returns",
+        "Attempt only hard winners",
+        "Serve directly into another group's space",
+        "Wait in a long line for one shot"
+      ],
+      "explanation": "Cooperative rally builds control and repeated contact."
+    },
+    "nes-topic:82": {
+      "prompt": "Which archery cue promotes repeatable accuracy?",
+      "choices": [
+        "Use a consistent anchor point",
+        "Change the anchor each shot",
+        "Release while turning away",
+        "Move in front of another archer"
+      ],
+      "explanation": "Consistency supports alignment and aim."
+    },
+    "nes-topic:83": {
+      "prompt": "What usually happens when a cricket batter's legal hit is caught before bouncing?",
+      "choices": [
+        "The batter is dismissed",
+        "The batter automatically scores six",
+        "The fielders change to soccer rules",
+        "The ball is always a no-ball"
+      ],
+      "explanation": "A caught legal hit is a common mode of dismissal."
+    },
+    "nes-topic:84": {
+      "prompt": "Which cue supports safe cycling turns?",
+      "choices": [
+        "Look toward the path and reduce speed before the turn as needed",
+        "Brake suddenly while leaning sharply",
+        "Close the eyes",
+        "Turn without checking the surroundings"
+      ],
+      "explanation": "Scanning and controlled speed support stability."
+    },
+    "nes-topic:85": {
+      "prompt": "What is the purpose of a consistent shooting line in archery?",
+      "choices": [
+        "Keep participants behind an agreed boundary until range commands",
+        "Allow retrieval during active shooting",
+        "Maximize movement toward targets",
+        "Remove supervision"
+      ],
+      "explanation": "The line creates a controlled range."
+    },
+    "nes-topic:86": {
+      "prompt": "A cricket fielder collects the ball while two batters run. What is the relevant decision?",
+      "choices": [
+        "Choose a useful wicket or return target to limit runs",
+        "Always throw at the batter",
+        "Leave the ball untouched",
+        "Ignore runner positions"
+      ],
+      "explanation": "Fielding decisions depend on runner and wicket locations."
+    },
+    "nes-topic:87": {
+      "prompt": "Which map feature helps relate map distance to ground distance?",
+      "choices": [
+        "Scale",
+        "Title font",
+        "Paper color",
+        "Decorative border"
+      ],
+      "explanation": "Scale represents distance relationships."
+    },
+    "nes-topic:88": {
+      "prompt": "A group encounters a blocked route. Which response develops navigation judgment?",
+      "choices": [
+        "Use map and landmarks to choose a safe alternative within boundaries",
+        "Ignore all boundaries",
+        "Separate without communication",
+        "Follow the fastest student into unknown terrain"
+      ],
+      "explanation": "Navigation requires evaluating feasible alternatives."
+    },
+    "nes-topic:89": {
+      "prompt": "Which arrangement supports inclusion during a cooperative challenge?",
+      "choices": [
+        "Flexible meaningful roles and an accessible task variation",
+        "Eliminate the slowest student",
+        "Assign one student all decisions",
+        "Require every student to use the same unsafe technique"
+      ],
+      "explanation": "Meaningful roles support group participation."
+    },
+    "nes-topic:90": {
+      "prompt": "Which record best demonstrates outdoor planning competence?",
+      "choices": [
+        "A safe route plan with boundaries, checkpoints and communication",
+        "The number of expensive items purchased",
+        "Only the fastest completion time",
+        "An unrelated sport score"
+      ],
+      "explanation": "Planning evidence includes safety and navigation choices."
+    },
+    "nes-topic:91": {
+      "prompt": "A group finishes a challenge but one teammate never participates. What should the teacher ask?",
+      "choices": [
+        "How can roles and the task be redesigned for all members?",
+        "Who won despite exclusion?",
+        "How can the teammate be removed?",
+        "How can the challenge be made more competitive?"
+      ],
+      "explanation": "Debriefing should support meaningful participation."
+    },
+    "nes-topic:92": {
+      "prompt": "Which nutrient provides a readily available energy source for physical activity?",
+      "choices": [
+        "Carbohydrate",
+        "Water",
+        "Calcium",
+        "Iron"
+      ],
+      "explanation": "Carbohydrate is a major energy substrate."
+    },
+    "nes-topic:93": {
+      "prompt": "Which nutrient supports fluid balance and temperature regulation?",
+      "choices": [
+        "Water",
+        "Fiber exclusively",
+        "Protein exclusively",
+        "Starch exclusively"
+      ],
+      "explanation": "Water is central to hydration and temperature regulation."
+    },
+    "nes-topic:94": {
+      "prompt": "A beverage advertisement promises instant fitness improvement with no supporting evidence. What should students do?",
+      "choices": [
+        "Evaluate the evidence and sponsorship behind the claim",
+        "Accept the promise because it is advertised",
+        "Use the product before assessing credibility",
+        "Assume every testimonial is controlled research"
+      ],
+      "explanation": "Claims require evidence and context."
+    },
+    "nes-topic:95": {
+      "prompt": "Which statement about energy needs is most appropriate in school PE?",
+      "choices": [
+        "They vary with growth, activity and individual circumstances",
+        "They are identical for all students",
+        "One calorie target fits everyone",
+        "Appearance determines exact energy needs"
+      ],
+      "explanation": "Needs depend on multiple individual factors."
+    },
+    "nes-topic:96": {
+      "prompt": "Why is body appearance an inadequate measure of health-related fitness?",
+      "choices": [
+        "It cannot establish individual fitness, habits or health status",
+        "It measures every component directly",
+        "It replaces all performance evidence",
+        "It reveals exact cardiovascular function"
+      ],
+      "explanation": "Appearance does not establish the relevant evidence."
+    },
+    "nes-topic:97": {
+      "prompt": "What is a suitable student nutrition learning goal?",
+      "choices": [
+        "Compare food labels and explain a feasible choice",
+        "Prescribe the same weight loss for everyone",
+        "Rank classmates by appearance",
+        "Skip meals to improve a grade"
+      ],
+      "explanation": "Nutrition literacy supports informed choices."
+    },
+    "nes-topic:98": {
+      "prompt": "Which approach helps students evaluate nutrition information?",
+      "choices": [
+        "Compare claims with credible nutrition resources and check context",
+        "Use one influencer as the only authority",
+        "Choose the most dramatic headline",
+        "Accept claims whenever a product is expensive"
+      ],
+      "explanation": "Evidence and source quality guide evaluation."
+    },
+    "nes-topic:99": {
+      "prompt": "Which task primarily challenges coordination?",
+      "choices": [
+        "Combine stepping and catching in a controlled sequence",
+        "Measure resting height",
+        "Read a scorecard without movement",
+        "Only hold a passive stretch"
+      ],
+      "explanation": "Coordination integrates movement actions."
+    },
+    "nes-topic:100": {
+      "prompt": "Which classroom strategy supports a student's positive activity experience during everyday stress?",
+      "choices": [
+        "Offer a predictable manageable activity choice and private reflection",
+        "Require public discussion of private concerns",
+        "Force competition regardless of readiness",
+        "Treat activity as punishment"
+      ],
+      "explanation": "Choice, access and reflection support well-being."
+    },
+    "nes-topic:101": {
+      "prompt": "Which observation indicates static balance?",
+      "choices": [
+        "Maintains a stable body position during a hold",
+        "Completes a maximum sprint",
+        "Reacts to a starting signal",
+        "Throws with maximum velocity"
+      ],
+      "explanation": "Static balance concerns maintaining a stationary position."
     }
   },
   "cases": {

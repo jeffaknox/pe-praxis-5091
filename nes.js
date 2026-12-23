@@ -11,26 +11,33 @@ const nesInstructionLessons = [
 const nesFocusedGroups = {
   "territorial-games-and-tactics": [
     "basketball-skills-and-tactics",
-    "soccer-skills-and-tactics"
+    "soccer-skills-and-tactics",
+    "flag-football-and-ultimate",
+    "field-hockey-lacrosse-handball"
   ],
   "net-wall-striking-and-target": [
     "volleyball-skills-and-rotation",
     "tennis-and-pickleball",
-    "golf-and-target-games"
+    "golf-and-target-games",
+    "badminton-table-tennis"
   ],
   "sport-tactics-and-officiating-cases": [
-    "softball-and-baseball"
+    "softball-and-baseball",
+    "cricket-archery-cycling"
   ],
   "outdoor-aquatic-and-recreation": [
     "swimming-strokes-and-water-safety",
-    "track-field-and-relay-skills"
+    "track-field-and-relay-skills",
+    "outdoor-orienteering-and-adventure"
   ],
   "body-systems-and-energy": [
     "skeletal-muscular-anatomy",
-    "cardiorespiratory-and-energy-systems"
+    "cardiorespiratory-and-energy-systems",
+    "biomechanics-force-motion"
   ],
   "fitness-components-and-training": [
-    "muscular-strength-endurance-flexibility"
+    "muscular-strength-endurance-flexibility",
+    "skill-related-fitness-and-stress"
   ],
   "adapted-pe-ieps-and-disability-supports": [
     "idea-iep-and-lre",
@@ -42,10 +49,25 @@ const nesFocusedGroups = {
     "teaching-styles-and-practice-organization"
   ],
   "standards-units-and-wscc": [
-    "lesson-unit-planning-and-objectives"
+    "lesson-unit-planning-and-objectives",
+    "curriculum-models-and-student-responsibility"
   ],
   "assessment-tools-and-evidence": [
-    "assessment-types-and-feedback"
+    "assessment-types-and-feedback",
+    "assessment-validity-reliability-data"
+  ],
+  "dance-rhythm-and-composition": [
+    "dance-rhythm-composition",
+    "educational-gymnastics-and-tumbling"
+  ],
+  "physical-literacy-in-practice": [
+    "development-perception-and-motor-control"
+  ],
+  "nutrition-media-and-active-living": [
+    "nutrition-hydration-media-labels"
+  ],
+  "advocacy-partnerships-and-media-literacy": [
+    "advocacy-career-community-resources"
   ]
 };
 

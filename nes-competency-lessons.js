@@ -4470,5 +4470,1083 @@ const nesCompetencyLessons = [
     ],
     "references": [],
     "focus": "Distinguish assessment purpose and feedback types and apply evidence to subsequent instruction."
+  },
+  {
+    "code": "0002",
+    "id": "flag-football-and-ultimate",
+    "title": "Flag football and Ultimate: passing, routes, and possession",
+    "sections": [
+      [
+        "Football",
+        "A forward pass connects a passer and receiver. Encourage a balanced stance, opposite-foot step, rotation and follow-through. Receivers run routes with clear changes of direction, track the ball and present hands. In flag football defenders pull a flag under agreed rules instead of tackling; enforce contact restrictions and clear boundaries."
+      ],
+      [
+        "Ultimate",
+        "A player receiving a disc establishes a pivot and passes to a teammate. A dropped, intercepted or out-of-bounds pass generally changes possession. Players advance through completed passes and score by catching in the end zone. Practice backhand throws with a stable grip, step toward the target, and flat release."
+      ],
+      [
+        "Tactics",
+        "Support the passer with width, depth and timing. Defenders protect space and passing lanes while maintaining safe distance. Teach man-to-man and zone concepts using small-sided tasks. A give-and-go combines a pass with immediate movement into open space."
+      ],
+      [
+        "Teaching progression",
+        "Start with partner passes, add moving receivers, then a two-on-one or three-on-two. Change one variable at a time. Ask learners to justify a route choice, record open-receiver decisions and check technique under manageable pressure."
+      ]
+    ],
+    "questions": [
+      [
+        "Which strategy creates an open passing lane?",
+        [
+          "Cut into space away from a defender",
+          "Stand behind the defender",
+          "Crowd the passer",
+          "Remain still at all times"
+        ],
+        "Off-ball movement creates a playable option."
+      ],
+      [
+        "Which action is central to flag football defense?",
+        [
+          "Safely remove the flag according to rules",
+          "Tackle the ball carrier",
+          "Push the receiver",
+          "Hold the opponent's clothing"
+        ],
+        "Flag removal substitutes for tackling."
+      ],
+      [
+        "What generally happens after an incomplete pass in Ultimate?",
+        [
+          "Possession changes",
+          "The same team automatically scores",
+          "The receiver runs with the disc",
+          "All players leave the field"
+        ],
+        "An incomplete pass typically results in a turnover."
+      ],
+      [
+        "Which cue helps an introductory backhand disc throw?",
+        [
+          "Flat release toward the target",
+          "Throw vertically on every pass",
+          "Grip loosely with no wrist control",
+          "Look away from the target"
+        ],
+        "A controlled release supports predictable flight."
+      ],
+      [
+        "Which task develops route selection?",
+        [
+          "Two receivers against one defender",
+          "A long line of stationary students",
+          "Only throwing at a wall",
+          "Writing player names"
+        ],
+        "A numerical advantage provides a manageable decision."
+      ]
+    ],
+    "references": [],
+    "focus": "Analyze possession, off-ball movement, safe noncontact defense and sport-specific rules."
+  },
+  {
+    "code": "0002",
+    "id": "field-hockey-lacrosse-handball",
+    "title": "Field hockey, lacrosse, and team handball",
+    "sections": [
+      [
+        "Field hockey",
+        "Use the flat playing side of the stick and a low controlled push for beginners. Keep the stick within the agreed safe range, scan the space and practice trapping a rolling ball. Introduce restricted or modified contact rules and clear shooting zones."
+      ],
+      [
+        "Lacrosse",
+        "Cradling helps secure the ball in the pocket while moving. Catch by observing flight and cushioning the stick head; pass toward a target with controlled motion. School activities can use soft balls and noncontact rules. Teach equipment handling and safe personal space before game play."
+      ],
+      [
+        "Team handball",
+        "Use controlled passing, catching and shooting to move toward a goal. Conventional rules limit steps and possession time without dribbling; goalkeeper area restrictions apply. In class clarify modified rules and distinguish team handball from wall handball."
+      ],
+      [
+        "Practice",
+        "Create passing triangles, defend a lane and rotate roles. Begin with predictable exchanges and safe equipment, then add movement and a passive defender. Observe both technique and the learner's choice of target."
+      ]
+    ],
+    "questions": [
+      [
+        "Which field hockey technique is suitable for introductory passing?",
+        [
+          "Controlled low push",
+          "High uncontrolled swing",
+          "Intentional stick contact with peers",
+          "Striking with the back of the stick"
+        ],
+        "A low push supports control and safe practice."
+      ],
+      [
+        "What is the purpose of cradling in lacrosse?",
+        [
+          "Keep the ball in the stick pocket while moving",
+          "Prevent all passing",
+          "Score without a goal",
+          "Replace the catch"
+        ],
+        "Cradling maintains control."
+      ],
+      [
+        "Which common principle connects these three games?",
+        [
+          "Create and protect passing lanes",
+          "Return every shot over a net",
+          "Advance runners around bases",
+          "Minimize strokes to a hole"
+        ],
+        "They are invasion games."
+      ],
+      [
+        "What should precede a live lacrosse game in beginner PE?",
+        [
+          "Safe stick handling and controlled passing in separated spaces",
+          "Body checking",
+          "Full-speed contact immediately",
+          "Crossed shooting lanes"
+        ],
+        "Equipment familiarity and spacing support safety."
+      ],
+      [
+        "A handball player repeatedly passes to a covered teammate. Which cue is best?",
+        [
+          "Scan for another open lane",
+          "Throw harder at that teammate",
+          "Ignore defender position",
+          "Stop moving permanently"
+        ],
+        "The issue is tactical selection."
+      ]
+    ],
+    "references": [],
+    "focus": "Recognize safe equipment use, skill cues and tactical decisions across invasion games."
+  },
+  {
+    "code": "0002",
+    "id": "badminton-table-tennis",
+    "title": "Badminton and table tennis: racket skills and tactics",
+    "sections": [
+      [
+        "Badminton",
+        "The shuttle slows rapidly in flight. Teach a relaxed grip, ready stance, early preparation and controlled contact. A clear travels high and deep, a drop lands near the net and a drive travels flat. A low controlled serve is useful for establishing a rally. Conventional serving positions depend on the score."
+      ],
+      [
+        "Table tennis",
+        "Begin with a gentle forehand and backhand rally, stable ready position and small controlled strokes. In conventional service the ball begins on an open palm, is tossed and struck so it bounces on each half of the table. A return is played after the ball bounces on the player's side. Use modified equipment for access."
+      ],
+      [
+        "Tactics",
+        "Deep and short placements move opponents; alternating locations creates open space. Recover after each stroke. Balance control and speed. Students can first rally cooperatively, then choose targets based on the opponent's position."
+      ],
+      [
+        "Assessment",
+        "Tally controlled consecutive returns, then record placement choices and recovery. Use a feeder, marked targets or slower implements to develop a reliable contact before introducing reactive pressure."
+      ]
+    ],
+    "questions": [
+      [
+        "Which badminton stroke sends a shuttle high toward the rear court?",
+        [
+          "Clear",
+          "Drop",
+          "Short serve",
+          "Net kill"
+        ],
+        "A clear creates depth."
+      ],
+      [
+        "What is the purpose of a drop shot in badminton?",
+        [
+          "Bring the opponent toward the net",
+          "Always send the shuttle out",
+          "Force the opponent behind the baseline",
+          "Avoid all tactical decisions"
+        ],
+        "A drop targets short court space."
+      ],
+      [
+        "In standard table tennis singles service, where does the served ball bounce?",
+        [
+          "On the server's half and then the receiver's half",
+          "Only on the receiver's half",
+          "Only on the server's half twice",
+          "On the floor first"
+        ],
+        "The initial serve contacts both halves."
+      ],
+      [
+        "What is a useful first racket activity for beginners?",
+        [
+          "Cooperative controlled exchanges",
+          "Fast competitive rallies immediately",
+          "Maximum-force strokes",
+          "A full tournament with elimination"
+        ],
+        "Predictable exchanges build contact control."
+      ],
+      [
+        "Which behavior demonstrates tactical improvement?",
+        [
+          "Place a shot into space and recover to ready position",
+          "Always strike as hard as possible",
+          "Remain where the previous shot was hit",
+          "Watch only the score"
+        ],
+        "Placement and recovery reflect tactical intent."
+      ]
+    ],
+    "references": [],
+    "focus": "Use net-game concepts, distinguish equipment and teach controlled placement."
+  },
+  {
+    "code": "0002",
+    "id": "cricket-archery-cycling",
+    "title": "Cricket, archery, and cycling: rules and safe participation",
+    "sections": [
+      [
+        "Cricket",
+        "A batter protects the wicket and scores by running between wickets or reaching a boundary. Bowlers deliver toward the wicket and fielders retrieve and return to prevent runs. A caught legal hit can dismiss a batter; a run-out involves breaking the wicket before a runner reaches safety under the applicable rules. Use soft balls, marked bat zones and inclusive station roles."
+      ],
+      [
+        "Archery",
+        "Teach range commands before handling equipment. A consistent stance, anchor, aim and controlled release support accuracy. Maintain a single shooting line and never retrieve arrows until the range is declared safe. Use age-appropriate equipment and qualified supervision."
+      ],
+      [
+        "Cycling",
+        "Select a suitable bicycle and correctly fitted helmet. Check brakes, tires and steering before activity. Practice starting, stopping, controlled turns, signaling and scanning in a protected area before introducing complex conditions. Use school-approved routes and traffic procedures."
+      ],
+      [
+        "Teaching",
+        "Individual pursuits allow learners to set personal performance goals. Progress challenge based on observed control. Assess aiming accuracy, safe cycling decisions or cricket fielding choices separately from competitive outcome."
+      ]
+    ],
+    "questions": [
+      [
+        "What does a cricket batter protect?",
+        [
+          "Wicket",
+          "Basket",
+          "Net post",
+          "Golf cup"
+        ],
+        "The wicket is a central target of bowling and fielding."
+      ],
+      [
+        "When may archery students retrieve arrows?",
+        [
+          "After the designated range command when shooting has stopped",
+          "Immediately after their individual shot",
+          "While others are aiming",
+          "Whenever a target appears empty"
+        ],
+        "A common retrieval command keeps the range clear."
+      ],
+      [
+        "Which pre-ride check is directly related to cycling control?",
+        [
+          "Brake function and steering",
+          "Team uniform color",
+          "Number of trophies",
+          "Batting stance"
+        ],
+        "Reliable braking and steering support safe control."
+      ],
+      [
+        "Which beginner cricket task is most appropriate?",
+        [
+          "Controlled strike of a soft ball in a marked safe lane",
+          "Full-speed hard-ball play in crowded space",
+          "Unsupervised batting beside peers",
+          "Throw bats to partners"
+        ],
+        "Modified equipment and separation promote safe practice."
+      ],
+      [
+        "Which measure assesses target-sport learning?",
+        [
+          "Accuracy over comparable attempts and a reasoned adjustment",
+          "Class rank alone",
+          "Uniform appearance",
+          "Attendance only"
+        ],
+        "Repeated evidence reveals control and improvement."
+      ]
+    ],
+    "references": [],
+    "focus": "Connect striking and target strategies with safe individual-pursuit instruction."
+  },
+  {
+    "code": "0003",
+    "id": "dance-rhythm-composition",
+    "title": "Dance, rhythmic movement, and composition",
+    "sections": [
+      [
+        "Rhythm",
+        "Beat is the steady pulse, tempo its speed, accent a stressed beat, meter the organization of beats and phrase a recognizable group of movements or musical units. Use clapping, stepping and changes of direction to link sound with movement. Teach counting with clear visual or tactile alternatives when appropriate."
+      ],
+      [
+        "Movement vocabulary",
+        "Body awareness concerns shapes and body parts; space includes pathways, levels, directions and relationships; effort includes force, time and flow. A locomotor phrase travels while a nonlocomotor phrase uses movements such as bending or twisting in place."
+      ],
+      [
+        "Composition",
+        "A canon has performers begin the same phrase at staggered times; unison has performers move together; contrast changes movement qualities; repetition establishes a motif. Teach folk, social, creative and expressive dance with context and respectful participation."
+      ],
+      [
+        "Assessment",
+        "Build a short phrase with eight counts, level change and two pathways. Practice slowly, then perform with music or an accessible pulse. Observe timing, transitions and intentional movement choices. Allow different movement solutions within the same criteria."
+      ]
+    ],
+    "questions": [
+      [
+        "Which rhythm term means speed of the pulse?",
+        [
+          "Tempo",
+          "Accent",
+          "Pathway",
+          "Level"
+        ],
+        "Tempo describes beat speed."
+      ],
+      [
+        "A group performs the same sequence with staggered starts. What pattern is used?",
+        [
+          "Canon",
+          "Unison",
+          "Static balance",
+          "Random serving"
+        ],
+        "Canon offsets the beginning of the same phrase."
+      ],
+      [
+        "Which task demonstrates movement contrast?",
+        [
+          "Alternate strong quick movements with light slow movements",
+          "Repeat one identical motion only",
+          "Count attendance",
+          "Stand motionless without intention"
+        ],
+        "Contrast varies movement quality."
+      ],
+      [
+        "How should a teacher assess a dance phrase?",
+        [
+          "Observe timing, transitions and stated movement criteria",
+          "Grade costume expense",
+          "Rank body appearance",
+          "Require identical emotional expression"
+        ],
+        "The criteria capture intended learning."
+      ],
+      [
+        "Which support enables participation when a learner cannot hear the music clearly?",
+        [
+          "Visible pulse or agreed visual rhythm cue",
+          "Louder music alone in all cases",
+          "Remove dance instruction",
+          "Require copying without access"
+        ],
+        "Alternative rhythm cues preserve the target."
+      ]
+    ],
+    "references": [],
+    "focus": "Recognize rhythm elements, dance forms, movement vocabulary and compositional choices."
+  },
+  {
+    "code": "0003",
+    "id": "educational-gymnastics-and-tumbling",
+    "title": "Educational gymnastics, balance, and tumbling",
+    "sections": [
+      [
+        "Stability",
+        "A broad base of support and a lower center of mass generally promote stability. Static balance means maintaining a position; dynamic balance maintains control during movement. Teach balances using safe contact points, individual space and manageable duration."
+      ],
+      [
+        "Weight transfer",
+        "Progress from shifting weight between feet to shapes using hands and feet on appropriate mats. Rolling and controlled landing require instruction suited to readiness, proper setup and appropriate supervision. Avoid unsupported advanced inversions or aerial tasks."
+      ],
+      [
+        "Sequence",
+        "Link a travel, balance, shape or safe roll and controlled finish. Change level, direction and pathway without sacrificing control. Begin with floor-level exploration before using raised equipment. Teach safe entry, exit and waiting zones."
+      ],
+      [
+        "Assessment",
+        "Record alignment, control, transitions and stable finishes. Allow alternative balances and pathways when they demonstrate the same concept. Demonstrate safe technique, use clear cues and assess each learner rather than judging difficulty alone."
+      ]
+    ],
+    "questions": [
+      [
+        "Which change generally increases static stability?",
+        [
+          "Widen the base of support",
+          "Raise the center of mass while narrowing support",
+          "Close the eyes during a new task",
+          "Move unpredictably on a raised surface"
+        ],
+        "A wider base can improve stability."
+      ],
+      [
+        "What distinguishes dynamic balance?",
+        [
+          "Maintaining control while moving",
+          "Holding a single motionless shape only",
+          "Repeating verbal directions",
+          "Counting steps without control"
+        ],
+        "Dynamic balance occurs during movement."
+      ],
+      [
+        "Which progression is appropriate for beginning gymnastics?",
+        [
+          "Floor-level body control before more complex equipment work",
+          "Start with high aerial skills",
+          "Remove landing mats",
+          "Use unfamiliar advanced inversions immediately"
+        ],
+        "Readiness and safe setup guide progression."
+      ],
+      [
+        "Which criterion assesses a movement sequence?",
+        [
+          "Controlled transitions and stable finish",
+          "The most dangerous variation completed",
+          "Classmate applause",
+          "Uniform color"
+        ],
+        "Control and transitions reveal learning."
+      ],
+      [
+        "A learner lands with rigid knees. Which cue best fits?",
+        [
+          "Bend hips and knees and stabilize",
+          "Lock the knees harder",
+          "Land with eyes closed",
+          "Twist on impact"
+        ],
+        "Controlled flexion and balance support landing."
+      ]
+    ],
+    "references": [],
+    "focus": "Teach body control, balance, weight transfer and safe developmental movement sequences."
+  },
+  {
+    "code": "0003",
+    "id": "outdoor-orienteering-and-adventure",
+    "title": "Orienteering, outdoor recreation, and group challenges",
+    "sections": [
+      [
+        "Navigation",
+        "Orienteering uses a map or map and compass to locate controls. Orient the map to the surroundings, identify landmarks and select a route using distance and terrain information. Begin with a small bounded familiar area, paired learners and easily visible checkpoints."
+      ],
+      [
+        "Adventure tasks",
+        "Cooperative challenges involve shared problem solving, communication and reflection. Offer meaningful roles, appropriate choice and low-risk entry tasks. Use ground-level challenges and teacher-approved equipment; do not introduce technical climbing or ropes activities without qualified personnel and procedures."
+      ],
+      [
+        "Outdoor and water planning",
+        "Check weather, terrain, boundaries, equipment, accessibility, communication and supervision before departure. For paddling use the required properly fitted personal flotation device appropriate to the activity, qualified supervision and the site's emergency plan. Adapt or cancel when conditions exceed the planned safety limits."
+      ],
+      [
+        "Debrief",
+        "Ask what decision led to success, how the group included everyone and what it would change. Assess route reasoning, communication and cooperation as well as completion. Avoid speed-based elimination that pressures learners to bypass safety."
+      ]
+    ],
+    "questions": [
+      [
+        "What does orienting a map mean?",
+        [
+          "Align map features with the surroundings",
+          "Fold it so symbols are hidden",
+          "Pick the longest route always",
+          "Ignore visible landmarks"
+        ],
+        "Map alignment helps connect representation and terrain."
+      ],
+      [
+        "What is the most appropriate initial orienteering task?",
+        [
+          "Find visible controls within a bounded familiar area",
+          "Send beginners alone into unfamiliar woods",
+          "Require night navigation immediately",
+          "Avoid a check-in system"
+        ],
+        "A controlled setting builds navigation safely."
+      ],
+      [
+        "Which equipment is essential for supervised recreational paddling under typical boating safety rules?",
+        [
+          "Properly fitted approved flotation device",
+          "Decorative flag alone",
+          "A heavy backpack",
+          "Loose clothing tied to the boat"
+        ],
+        "A suitable flotation device reduces water-related risk."
+      ],
+      [
+        "Which debrief question promotes critical thinking?",
+        [
+          "What route or teamwork decision worked and what would you revise?",
+          "Who finished first regardless of safety?",
+          "Who can be eliminated next time?",
+          "Which group wore matching clothes?"
+        ],
+        "Reflection evaluates decisions and generates improvements."
+      ],
+      [
+        "What should happen if weather or terrain exceeds the planned safety limits?",
+        [
+          "Modify or cancel the activity under the safety plan",
+          "Continue unchanged to meet a schedule",
+          "Send students ahead without supervision",
+          "Ignore communication needs"
+        ],
+        "Activity decisions should respond to conditions."
+      ]
+    ],
+    "references": [],
+    "focus": "Teach navigation, planning and teamwork with safe outdoor procedures."
+  },
+  {
+    "code": "0001",
+    "id": "development-perception-and-motor-control",
+    "title": "Developmental sequences, perception, and motor control",
+    "sections": [
+      [
+        "Development",
+        "Infants typically develop head and trunk control before independent mobility; children refine gross movements such as running, jumping and throwing while fine control develops with experience. Adolescents may experience changes in body size and coordination. Sequences vary and age alone does not establish mastery or disability."
+      ],
+      [
+        "Perception",
+        "Vision helps track objects and judge distance. Vestibular information supports orientation and balance. Proprioception provides information about body position and movement. Integrating these inputs supports action; choose an accessible cue rather than assuming a learner perceives the same information as peers."
+      ],
+      [
+        "Motor learning",
+        "Practice performance can improve temporarily without lasting learning. Retention is performance after a delay; transfer is applying learning in changed conditions. Beginners often need predictable practice and short cues; variability and decision-making can be introduced as control improves."
+      ],
+      [
+        "Application",
+        "A learner catches a stationary self-toss but misses moving partner tosses. Begin with a predictable slow feed, observe tracking and positioning, then vary direction and distance. Make the challenge achievable and collect evidence again later."
+      ]
+    ],
+    "questions": [
+      [
+        "Which sensory system supplies information about joint position?",
+        [
+          "Proprioception",
+          "Taste",
+          "Olfaction",
+          "Hearing alone"
+        ],
+        "Proprioception provides body-position information."
+      ],
+      [
+        "Which evidence indicates retention?",
+        [
+          "Performing a skill after a delay without the original immediate prompts",
+          "Improvement only during continuous teacher prompting",
+          "A written preference survey",
+          "Naming an unrelated rule"
+        ],
+        "Retention concerns lasting learning."
+      ],
+      [
+        "Which evidence indicates transfer?",
+        [
+          "Applying a practiced skill under changed conditions",
+          "Repeating exactly the same drill immediately",
+          "Recalling a date",
+          "Reporting attendance"
+        ],
+        "Transfer concerns application in another setting."
+      ],
+      [
+        "Why is age alone insufficient for selecting skill difficulty?",
+        [
+          "Development and prior movement experience vary",
+          "All same-age students perform identically",
+          "Practice never affects skill",
+          "Sequence is entirely irrelevant"
+        ],
+        "Actual readiness guides progression."
+      ],
+      [
+        "A learner tracks a stationary ball but misses fast moving feeds. What is a useful progression?",
+        [
+          "Use a predictable slower moving feed then increase demand",
+          "Start with rapid unpredictable feeds",
+          "Skip catching practice",
+          "Require a full competitive game"
+        ],
+        "Gradual variation addresses the observed barrier."
+      ]
+    ],
+    "references": [],
+    "focus": "Recognize developmental diversity and use perceptual and motor evidence to select appropriate tasks."
+  },
+  {
+    "code": "0004",
+    "id": "biomechanics-force-motion",
+    "title": "Applied biomechanics: force, motion, stability and levers",
+    "sections": [
+      [
+        "Force and acceleration",
+        "A net force changes motion; greater net force on the same mass produces greater acceleration. Inertia describes resistance to changes in motion. Action and reaction forces act on different objects, as when a runner pushes backward against the ground and the ground exerts a forward force."
+      ],
+      [
+        "Impulse and momentum",
+        "Momentum equals mass times velocity. Impulse is force integrated over time and changes momentum. Extending the time over which a landing or catch slows the same momentum can reduce average force. Teach controlled flexion and giving with an object."
+      ],
+      [
+        "Torque and levers",
+        "Torque depends on force and perpendicular moment arm. A longer moment arm can increase torque for the same force. Bones and joints function as levers; first-class arrangements have the fulcrum between effort and load, second-class have load between, and third-class have effort between."
+      ],
+      [
+        "Stability and fluid forces",
+        "Balance depends on center of mass relative to base of support. Friction can provide traction or resist motion. Drag opposes movement through fluid; buoyancy acts upward. Use movement observations to select a cue linked to the mechanical problem."
+      ]
+    ],
+    "questions": [
+      [
+        "Which change reduces average force for the same change in momentum?",
+        [
+          "Increase deceleration time",
+          "Reduce deceleration time",
+          "Lock all joints immediately",
+          "Increase speed without changing technique"
+        ],
+        "Impulse relates force and time."
+      ],
+      [
+        "Which relationship describes torque magnitude for perpendicular force?",
+        [
+          "Force times moment arm",
+          "Mass divided by time",
+          "Velocity plus mass",
+          "Distance divided by time"
+        ],
+        "Torque depends on force and moment arm."
+      ],
+      [
+        "Why does widening the base often improve balance?",
+        [
+          "It gives a larger support area for center-of-mass control",
+          "It eliminates gravity",
+          "It removes friction",
+          "It guarantees movement speed"
+        ],
+        "A larger base allows more room for control."
+      ],
+      [
+        "What force opposes a swimmer's motion through water?",
+        [
+          "Drag",
+          "Buoyancy exclusively",
+          "Inertia as an external force",
+          "Magnetism"
+        ],
+        "Fluid resistance opposes motion."
+      ],
+      [
+        "Which movement best demonstrates an action-reaction force pair?",
+        [
+          "Push backward on the ground and receive forward ground reaction",
+          "Stand still and eliminate gravity",
+          "Change body mass by thinking",
+          "Move without interacting with any surface"
+        ],
+        "Forces act in opposite directions on different objects."
+      ]
+    ],
+    "references": [],
+    "focus": "Analyze mechanical principles in movement and select cues that improve control."
+  },
+  {
+    "code": "0004",
+    "id": "skill-related-fitness-and-stress",
+    "title": "Skill-related fitness, stress management, and activity benefits",
+    "sections": [
+      [
+        "Components",
+        "Balance is control of body position; coordination combines movements efficiently; agility changes direction in response to a demand; speed concerns movement rate; power combines force and movement velocity; reaction time is the interval from stimulus to response initiation. Select a task matching the intended component."
+      ],
+      [
+        "Practice",
+        "A planned change-of-direction course measures a different demand from responding to a partner signal. A jump for distance can provide evidence of power, while a stable single-leg task addresses balance. Adapt challenge and measure with consistent conditions."
+      ],
+      [
+        "Well-being",
+        "Regular activity supports fitness and can help manage everyday stress and improve mood, sleep and social connection. Stress may involve muscle tension, elevated arousal, difficulty concentrating or worry. Activity is one available support; refer persistent concerns through school procedures."
+      ],
+      [
+        "Teaching",
+        "Offer enjoyable movement options, achievable challenge and reflection on perceived effort and mood. Encourage self-monitoring and personal goals without public comparisons. Use recovery, gradual progression and safe routines."
+      ]
+    ],
+    "questions": [
+      [
+        "Which task most directly challenges reaction time?",
+        [
+          "Start moving when an unpredictable signal appears",
+          "Hold a still balance for one minute",
+          "Measure height",
+          "Perform a memorized stretch"
+        ],
+        "Reaction time concerns initiating a response to a stimulus."
+      ],
+      [
+        "Which component is challenged by responding to a defender with a rapid change of direction?",
+        [
+          "Agility",
+          "Static flexibility",
+          "Body composition",
+          "Resting heart rate"
+        ],
+        "Agility combines direction change and response to demand."
+      ],
+      [
+        "Which example illustrates muscular power?",
+        [
+          "A controlled explosive jump",
+          "A long static stretch",
+          "A resting pulse reading",
+          "A written quiz"
+        ],
+        "Power combines force with movement velocity."
+      ],
+      [
+        "Which strategy supports everyday stress management in PE?",
+        [
+          "Offer enjoyable activity at manageable challenge and opportunities for reflection",
+          "Require public comparisons of body size",
+          "Use exercise as punishment",
+          "Mandate maximal effort every class"
+        ],
+        "Positive accessible participation can support well-being."
+      ],
+      [
+        "What distinguishes speed from reaction time?",
+        [
+          "Movement rate versus time to initiate a response",
+          "They both measure body mass",
+          "They are identical in every task",
+          "Reaction time measures flexibility"
+        ],
+        "They describe different components of performance."
+      ]
+    ],
+    "references": [],
+    "focus": "Identify skill-related components and connect regular participation to well-being."
+  },
+  {
+    "code": "0005",
+    "id": "nutrition-hydration-media-labels",
+    "title": "Nutrition, hydration, energy balance, and media claims",
+    "sections": [
+      [
+        "Nutrients",
+        "Carbohydrates and fats provide energy; protein supports tissue maintenance and growth and can contribute energy. Vitamins and minerals support normal body functions; water supports fluid balance. Fiber contributes to digestive health. Food needs vary with growth, activity and individual circumstances."
+      ],
+      [
+        "Labels",
+        "First identify serving size and servings per container. Multiply amounts when consuming multiple servings, compare equivalent quantities and consider the broader dietary pattern. The percent Daily Value is a reference for interpreting nutrient contribution; it does not establish individual requirements."
+      ],
+      [
+        "Activity and hydration",
+        "Energy intake and expenditure relate to growth, metabolism and activity over time. Avoid prescribing weight-loss targets in school PE or equating appearance with health. Provide accessible water opportunities, consider environmental conditions and follow school safety plans."
+      ],
+      [
+        "Media literacy",
+        "Ask who created the claim, whether the claim specifies a measurable effect, what evidence supports it and whether sponsorship or selective testimonials influence the message. Teach learners to compare reliable resources and choose habits, not products promising shortcuts."
+      ]
+    ],
+    "questions": [
+      [
+        "A label lists 150 calories per serving and two servings per package. What is the package total?",
+        [
+          "300 calories",
+          "150 calories",
+          "75 calories",
+          "450 calories"
+        ],
+        "Multiply the per-serving total by two."
+      ],
+      [
+        "Which nutrient supports tissue growth and repair?",
+        [
+          "Protein",
+          "Water exclusively",
+          "Sodium alone",
+          "Fiber exclusively"
+        ],
+        "Protein supplies amino acids needed for tissue maintenance."
+      ],
+      [
+        "Which comparison most fairly evaluates two food labels?",
+        [
+          "Compare equivalent serving quantities",
+          "Compare package colors",
+          "Compare advertised slogans only",
+          "Ignore serving size"
+        ],
+        "Standardized quantities enable comparison."
+      ],
+      [
+        "Which practice supports hydration during PE?",
+        [
+          "Accessible water breaks matched to conditions and school procedures",
+          "Withhold water until activity ends",
+          "Require identical intake regardless of needs",
+          "Use thirst as punishment"
+        ],
+        "Access and conditions guide hydration opportunities."
+      ],
+      [
+        "Which is strongest evidence for a fitness product claim?",
+        [
+          "Relevant independent evidence with transparent methods",
+          "A celebrity testimonial alone",
+          "A dramatic before-and-after picture alone",
+          "A discount code"
+        ],
+        "Evidence quality matters more than promotion."
+      ]
+    ],
+    "references": [],
+    "focus": "Apply basic nutrition literacy, evaluate claims and teach sustainable health habits."
+  },
+  {
+    "code": "0007",
+    "id": "curriculum-models-and-student-responsibility",
+    "title": "Curriculum models: Sport Education, TGfU, TPSR and lifetime fitness",
+    "sections": [
+      [
+        "Sport Education",
+        "Organize a meaningful season with stable teams, varied roles, practice, competition, recording and culminating experiences. Roles such as coach, official or statistician promote responsibility when everyone also has meaningful movement practice. Modify competition so participation and learning remain central."
+      ],
+      [
+        "Teaching Games for Understanding",
+        "Begin with a modified game that highlights a tactical problem. Ask learners what worked and why, practice the needed skill, then return to the game. Transfer principles between game families while distinguishing their rules."
+      ],
+      [
+        "Teaching Personal and Social Responsibility",
+        "Develop respect, participation and effort, self-direction, caring and leadership, and transfer beyond PE. Use awareness talks, responsibility goals, opportunities for choice, reflection and respectful behavior evidence."
+      ],
+      [
+        "Other curriculum approaches",
+        "Movement education emphasizes body, space, effort and relationships. Fitness education develops understanding and personal activity planning; lifetime activity units promote access to activities beyond school. Choose the approach that aligns with learning outcomes, readiness and available resources."
+      ]
+    ],
+    "questions": [
+      [
+        "Which feature is characteristic of Sport Education?",
+        [
+          "A meaningful season with stable teams and rotating roles",
+          "One isolated skill drill for the year",
+          "No peer responsibilities",
+          "Elimination after every mistake"
+        ],
+        "Season structure and authentic roles support learning."
+      ],
+      [
+        "Which first step best fits TGfU?",
+        [
+          "Use a modified game highlighting a tactical problem",
+          "Memorize every rule before movement",
+          "Teach unrelated fitness calculations only",
+          "Rank students before instruction"
+        ],
+        "The game problem establishes the need for skill and decisions."
+      ],
+      [
+        "Which outcome most directly aligns with TPSR?",
+        [
+          "Students set responsibility goals and apply respectful behavior beyond class",
+          "Team score alone",
+          "Maximum speed in every task",
+          "Memorization of stadium names"
+        ],
+        "TPSR emphasizes personal and social responsibility and transfer."
+      ],
+      [
+        "Which curriculum emphasis best fits body, space, effort and relationships?",
+        [
+          "Movement education",
+          "Sport history only",
+          "Fitness testing only",
+          "Tournament administration"
+        ],
+        "Movement concepts organize exploration and skill development."
+      ],
+      [
+        "How should a teacher choose a curriculum model?",
+        [
+          "Match the intended student learning outcome and conditions",
+          "Choose a model solely by popularity",
+          "Use the most competitive format regardless of goals",
+          "Select randomly each class"
+        ],
+        "Model choice follows learning purpose and context."
+      ]
+    ],
+    "references": [],
+    "focus": "Compare curriculum models and select one aligned with student learning goals."
+  },
+  {
+    "code": "0007",
+    "id": "assessment-validity-reliability-data",
+    "title": "Assessment quality: validity, reliability, criteria and data interpretation",
+    "sections": [
+      [
+        "Validity",
+        "Evidence supports the intended interpretation and use. A running speed test does not by itself establish cooperative behavior. Match instrument, task and criterion to the objective. Authentic performance evidence may be more direct than a written test for a motor skill."
+      ],
+      [
+        "Reliability",
+        "Consistency matters across occasions and raters. Define observable descriptors, calibrate with sample performances, use comparable conditions and collect multiple trials. Reliability alone does not ensure the intended construct is measured."
+      ],
+      [
+        "Data",
+        "Mean is sum divided by number; median is the middle ordered value; range is highest minus lowest. Compare personal baseline and follow-up under equivalent conditions. Separate unobserved performances from recorded unsuccessful attempts. Consider how changes in equipment, prompts or task affect interpretation."
+      ],
+      [
+        "Communication",
+        "Use criterion-based feedback, explain the target and next step, and protect individual records. Avoid ranking or grading based solely on fitness outcomes unrelated to the learning objective. Use aggregated patterns to guide reteaching and collect fresh evidence."
+      ]
+    ],
+    "questions": [
+      [
+        "Which evidence best supports validity for a catching skill objective?",
+        [
+          "Observed catches against defined movement criteria",
+          "A written question about team history",
+          "Uniform appearance",
+          "Attendance alone"
+        ],
+        "Direct evidence matches the intended skill."
+      ],
+      [
+        "Which procedure improves inter-rater reliability?",
+        [
+          "Calibrate raters with shared examples and descriptors",
+          "Allow each rater to invent criteria",
+          "Hide all criteria from raters",
+          "Use unrelated tasks for each rater"
+        ],
+        "Calibration promotes consistent interpretation."
+      ],
+      [
+        "A student records 4, 6 and 8 successful contacts. What is the mean?",
+        [
+          "6",
+          "4",
+          "8",
+          "18"
+        ],
+        "Divide the sum of 18 by three."
+      ],
+      [
+        "What is the median of 2, 3, 8, 9 and 15?",
+        [
+          "8",
+          "3",
+          "9",
+          "7"
+        ],
+        "The third ordered value is the middle."
+      ],
+      [
+        "Why document a larger target during follow-up?",
+        [
+          "Because changing conditions affects interpretation of improvement",
+          "Because every larger target lowers success",
+          "Because it removes the need for criteria",
+          "Because it establishes an individual diagnosis"
+        ],
+        "Comparison requires attention to task demands."
+      ]
+    ],
+    "references": [],
+    "focus": "Choose sound measures, improve scoring consistency and interpret individual and class evidence."
+  },
+  {
+    "code": "0008",
+    "id": "advocacy-career-community-resources",
+    "title": "PE advocacy, professional learning, and community and career resources",
+    "sections": [
+      [
+        "Advocacy",
+        "Explain the learning goals of PE using standards, student work and aggregate participation evidence. Invite families and colleagues to support accessible movement opportunities. Connect to schoolwide wellness efforts and coordinate roles rather than making unsupported promises about outcomes."
+      ],
+      [
+        "Professional development",
+        "Identify a learning need from student evidence, seek credible training or mentoring, apply a specific practice and evaluate its effects. Professional learning communities can review common criteria and support improvements across classes."
+      ],
+      [
+        "Resource and career evaluation",
+        "Identify qualifications, responsibilities and training for careers related to physical education, recreation, coaching and health. Evaluate local resources for cost, distance, transport, accessibility, equipment and program quality. Use official organizations and institutions when verifying requirements."
+      ],
+      [
+        "Application",
+        "A student wants an affordable activity outside school. Compare several feasible community options with the learner, including accommodations and transport. Teach how to check provider information and contact appropriate adults. Protect personal student information when communicating with organizations."
+      ]
+    ],
+    "questions": [
+      [
+        "Which evidence best supports an advocacy conversation about PE learning?",
+        [
+          "Aggregate standards-aligned learning evidence and access needs",
+          "Unverified claims about every student",
+          "Publication of private student scores",
+          "Only the teacher's athletic record"
+        ],
+        "Evidence connects advocacy with instructional purpose."
+      ],
+      [
+        "What is a strong professional learning cycle?",
+        [
+          "Identify a need, study a practice, implement and evaluate",
+          "Attend training without application",
+          "Adopt every social media trend",
+          "Avoid student evidence"
+        ],
+        "Professional growth is tied to measurable improvement."
+      ],
+      [
+        "Which factor is most relevant when selecting an outside activity for a learner with limited transport?",
+        [
+          "Accessibility and feasible transportation",
+          "Popularity alone",
+          "Price of professional uniforms",
+          "Distance ignored entirely"
+        ],
+        "Participation depends on practical access."
+      ],
+      [
+        "What should a student verify when researching a career?",
+        [
+          "Required qualifications and typical responsibilities using authoritative sources",
+          "Only a viral job video",
+          "A single testimonial",
+          "Advertising slogans"
+        ],
+        "Credible sources clarify career requirements."
+      ],
+      [
+        "How should a teacher communicate student progress to families?",
+        [
+          "Use approved private channels and specific learning evidence",
+          "Post individual identifiable scores publicly",
+          "Share every classmate's results",
+          "Send unverified personal claims"
+        ],
+        "Appropriate privacy and actionable evidence support communication."
+      ]
+    ],
+    "references": [],
+    "focus": "Select credible resources and build partnerships that support access, lifelong activity and professional growth."
   }
 ];
