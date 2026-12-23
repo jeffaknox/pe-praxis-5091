@@ -254,6 +254,15 @@ const rankings = [
   },
 ];
 
+function rankingExercises() {
+  return rankings.map((item, index) => '<section class="subsection concept-check"><h2>' + html(item.title) + '</h2><p>' +
+      html(item.scenario) + '</p><form data-ranking="' + index + '">' +
+      shuffled([0, 1, 2]).map(choice => '<label class="choice ranking-option"><span>' + html(item.choices[choice][0]) +
+        '</span><select name="rank-' + choice + '" required aria-label="Rank: ' + html(item.choices[choice][0]) +
+        '"><option value="">Choose rank</option><option value="0">1 — Least effective</option><option value="1">2 — Partly effective</option><option value="2">3 — Most effective</option></select></label>').join("") +
+      '<button class="button primary" type="submit">Check my ranking</button><div data-ranking-feedback aria-live="polite"></div></form></section>').join("");
+}
+
 function rankingPage() {
   return '<div class="narrow"><a class="breadcrumb" href="#study/4">Collaboration &amp; technology</a>' +
     '<article class="lesson"><span class="kicker">ETS IV.C · Assistive technology</span><h1>Rank the supports</h1>' +
@@ -268,12 +277,7 @@ function rankingPage() {
     ]) + '<p>' + link("https://aphconnectcenter.org/familyconnect/education/ecc/recreation-and-leisure/physical-education-and-sports/", "APH ConnectCenter adapted PE examples") +
     '</p></section><section class="subsection"><h2>Watch and apply</h2>' + videoEntry("adaptPE") +
     '</section><section class="subsection"><h2>Check your understanding</h2><p>Rank the options from least to most effective for the stated goal. Use the trial evidence in each scenario.</p></section>' +
-    rankings.map((item, index) => '<section class="subsection concept-check"><h2>' + html(item.title) + '</h2><p>' +
-      html(item.scenario) + '</p><form data-ranking="' + index + '">' +
-      shuffled([0, 1, 2]).map(choice => '<label class="choice ranking-option"><span>' + html(item.choices[choice][0]) +
-        '</span><select name="rank-' + choice + '" required aria-label="Rank: ' + html(item.choices[choice][0]) +
-        '"><option value="">Choose rank</option><option value="0">1 — Least effective</option><option value="1">2 — Partly effective</option><option value="2">3 — Most effective</option></select></label>').join("") +
-      '<button class="button primary" type="submit">Check my ranking</button><div data-ranking-feedback aria-live="polite"></div></form></section>').join("") +
+    rankingExercises() +
     '<div class="actions">' + button("Read the technology lesson", "concept/concept-4-c-1") +
     button("Read about inclusive assessment", "concept/concept-3-b-8") + '</div></article></div>';
 }

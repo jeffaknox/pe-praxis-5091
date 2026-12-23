@@ -9,9 +9,9 @@ const nesInstructionLessons = [
 ].map(id => nesLessonById.get(id));
 
 const nesCompanionLessons = {
-  "physical-literacy": ["physical-literacy-in-practice", "movement-concepts-and-mechanics"],
+  "physical-literacy": ["physical-literacy-in-practice", "movement-concepts-and-mechanics", "fundamental-skills-and-development"],
   "motor-learning": ["motor-practice-and-feedback", "movement-concepts-and-mechanics"],
-  "game-families": ["territorial-games-and-tactics", "net-wall-striking-and-target"],
+  "game-families": ["territorial-games-and-tactics", "net-wall-striking-and-target", "sport-tactics-and-officiating-cases"],
   "sport-technique": ["sport-cues-and-progression", "net-wall-striking-and-target"],
   "dance-and-cooperation": ["dance-rhythm-and-composition", "cooperative-challenges-and-debrief"],
   "outdoor-and-aquatic": ["outdoor-aquatic-and-recreation"],
@@ -23,9 +23,14 @@ const nesCompanionLessons = {
   "program-design": ["standards-units-and-wscc", "assessment-tools-and-evidence"],
   "inclusive-teaching": nesInstructionLessons.map(lesson => lesson.id),
   "differentiation-and-teaching-decisions": nesInstructionLessons.map(lesson => lesson.id),
-  "assessment-decisions": ["assessment-tools-and-evidence", "instructional-feedback-in-pe"],
+  "assessment-decisions": ["assessment-tools-and-evidence", "instructional-feedback-in-pe", "observing-and-recording-learning"],
   "risk-and-responsibility": ["risk-management-and-emergency-action", "student-rights-and-professional-judgment"],
-  "advocacy-and-sources": ["advocacy-partnerships-and-media-literacy", "student-rights-and-professional-judgment"],
+  "advocacy-and-sources": ["advocacy-partnerships-and-media-literacy", "student-rights-and-professional-judgment", "instructional-technology-and-interdisciplinary-pe"],
+  "accommodations-and-access-in-pe": ["adapted-pe-ieps-and-disability-supports"],
+  "assessment-tools-and-evidence": ["observing-and-recording-learning"],
+  "movement-concepts-and-mechanics": ["fundamental-skills-and-development"],
+  "net-wall-striking-and-target": ["sport-tactics-and-officiating-cases"],
+  "advocacy-partnerships-and-media-literacy": ["instructional-technology-and-interdisciplinary-pe"],
 };
 
 function nesLessonQuestions(lesson) {
@@ -219,11 +224,18 @@ function nesLessonPage(lesson) {
       companions.map(item => '<li><a href="#nes/lesson/' + item.id + '">' + html(item.title) +
         '</a></li>').join("") + '</ul></section>' : '') +
     nesReading(lesson.sections) +
+    (["accommodations-and-access-in-pe", "adapted-pe-ieps-and-disability-supports"].includes(lesson.id) ?
+      '<section class="subsection"><h2>Adapted PE course resources</h2><p>Carson-Newman Canvas materials require course access.</p><ul class="refs"><li>' +
+      link("https://cn.instructure.com/courses/19435/modules/items/1277770", "Canvas adapted PE resource 1") +
+      '</li><li>' + link("https://cn.instructure.com/courses/19435/modules/items/1251774", "Canvas adapted PE resource 2") +
+      '</li></ul></section>' : '') +
+    (lesson.id === "adapted-pe-ieps-and-disability-supports" ?
+      '<section class="subsection"><h2>Practice selecting assistive technology</h2><p>Rank each support using the specific learning goal and trial evidence.</p>' +
+      rankingExercises() + '</section>' : '') +
     (nesSharedStudy.cases[lesson.id] ? nesWorkedStudyCase(nesSharedStudy.cases[lesson.id]) :
       lesson.application ? '<aside><h2>Apply it in PE</h2><p>' + html(lesson.application) + '</p></aside>' : '') +
     '<section class="subsection"><h2>Read and work through examples</h2>' +
-    readings.map((topic, index) => nesSharedReading(topic, index === 0 && Boolean(lesson.application),
-      index === 0 || Boolean(topic.workedReferences?.length && lesson.id === "body-systems-and-energy"))).join("") + '</section>' +
+    readings.map((topic, index) => nesSharedReading(topic, index === 0 && Boolean(lesson.application), true)).join("") + '</section>' +
     '<section class="subsection"><h2 id="nes-watch" tabindex="-1">Watch and apply</h2>' +
     '<p>Use the focus prompt to connect each video to the lesson, then try the quiz below.</p>' +
     videoIds.map(videoEntry).join("") + '</section>' +

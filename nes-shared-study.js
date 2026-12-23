@@ -5,12 +5,15 @@ const nesSharedStudy = {
       "topics": [
         "development-readiness-and-the-three-domains",
         "three-domains-choose-evidence-that-matches-learning",
-        "concept-2-a-4"
+        "concept-2-a-4",
+        "psychomotor-learning-in-physical-education"
       ],
       "videos": [
         "onenote-bJK26tIBn5w",
         "onenote-z5QHZxRuydo",
-        "onenote-zMkV4iUUAKw"
+        "onenote-zMkV4iUUAKw",
+        "locomotor",
+        "nonlocomotor"
       ],
       "questions": [
         "development-readiness-and-the-three-domains:2",
@@ -64,7 +67,8 @@ const nesSharedStudy = {
       "videos": [
         "onenote-V5-YtzjO444",
         "onenote-syb13Rec56Y",
-        "onenote-L6Fejn7Nusg"
+        "onenote-L6Fejn7Nusg",
+        "onenote-8yiZlXZ9rd4"
       ],
       "questions": [
         "concept-1-a-7:5",
@@ -222,7 +226,8 @@ const nesSharedStudy = {
       "topics": [
         "fitness-assessment-and-responsible-interpretation",
         "high-school-lesson-case-personal-fitness-planning",
-        "concept-3-b-6"
+        "concept-3-b-6",
+        "physical-education-acronyms-and-terms"
       ],
       "videos": [
         "fitt",
@@ -303,13 +308,15 @@ const nesSharedStudy = {
       "topics": [
         "standards-objectives-and-lesson-design",
         "pe-curriculum-models-and-grade-band-priorities",
-        "concept-3-a-6"
+        "concept-3-a-6",
+        "concept-1-a-6"
       ],
       "videos": [
         "onenote-ixLh2-22ZQ0",
         "onenote-mxbBF3_iS2c",
         "onenote-OCSmZa1IYTc",
-        "cspap"
+        "cspap",
+        "standards"
       ],
       "questions": [
         "concept-1-a-6:1",
@@ -439,12 +446,17 @@ const nesSharedStudy = {
       "topics": [
         "concept-1-b-1",
         "concept-1-b-2",
-        "the-three-learning-domains-in-physical-education"
+        "the-three-learning-domains-in-physical-education",
+        "psychomotor-learning-in-physical-education",
+        "concept-1-b-5",
+        "elementary-lesson-case-controlled-landing"
       ],
       "videos": [
         "onenote-o75sUh7JDb0",
         "onenote-bJK26tIBn5w",
-        "onenote-zMkV4iUUAKw"
+        "onenote-zMkV4iUUAKw",
+        "locomotor",
+        "nonlocomotor"
       ],
       "questions": [
         "concept-1-b-2:2",
@@ -487,13 +499,17 @@ const nesSharedStudy = {
       "topics": [
         "movement-concepts-and-fundamental-skills",
         "biomechanics-and-kinesiology",
-        "concept-1-a-3"
+        "concept-1-a-3",
+        "concept-1-a-2",
+        "concept-3-a-1"
       ],
       "videos": [
         "onenote-KYcDAYFqCt0",
         "movement",
         "impulse",
-        "torque"
+        "torque",
+        "locomotor",
+        "nonlocomotor"
       ],
       "questions": [
         "movement-concepts-and-fundamental-skills:6",
@@ -512,13 +528,16 @@ const nesSharedStudy = {
       "topics": [
         "middle-school-lesson-case-invasion-game-tactics",
         "soccer-spacing-restarts-and-decisions",
-        "invasion-games-rules-and-cues"
+        "invasion-games-rules-and-cues",
+        "striking-fielding-and-invasion-games"
       ],
       "videos": [
         "onenote-L6Fejn7Nusg",
         "onenote-V5-YtzjO444",
         "onenote-pAYH2Uy2t0I",
-        "soccer"
+        "soccer",
+        "onenote-8yiZlXZ9rd4",
+        "onenote-IBVuZqGhDs0"
       ],
       "questions": [
         "invasion-games-rules-and-cues:3",
@@ -538,7 +557,8 @@ const nesSharedStudy = {
         "net-and-wall-games-rules-and-cues",
         "striking-and-fielding-games-rules-and-cues",
         "golf-rules-scoring-and-technique",
-        "volleyball-controlled-contacts-rotation-and-team-play"
+        "volleyball-controlled-contacts-rotation-and-team-play",
+        "softball-force-plays-tactics-and-skill-cues"
       ],
       "videos": [
         "forehand",
@@ -669,7 +689,8 @@ const nesSharedStudy = {
         "skeleton",
         "muscles",
         "heart",
-        "breathing"
+        "breathing",
+        "nervous"
       ],
       "questions": [
         "concept-1-a-5:2",
@@ -860,12 +881,15 @@ const nesSharedStudy = {
         "concept-4-b-1",
         "cognitive-learning-in-physical-education",
         "tactical-understanding-in-physical-education",
-        "reflection-and-professional-growth"
+        "reflection-and-professional-growth",
+        "concept-3-b-2",
+        "concept-4-a-2"
       ],
       "videos": [
         "teacherreflection",
         "selfassessment",
-        "onenote-Xw7YruXyRAY"
+        "onenote-Xw7YruXyRAY",
+        "onenote-N8qIXDfTWOc"
       ],
       "questions": [
         "cognitive-learning-in-physical-education:1",
@@ -885,14 +909,19 @@ const nesSharedStudy = {
         "concept-3-a-7",
         "shape-america-national-and-state-pe-standards",
         "evaluate-a-schoolwide-activity-initiative",
-        "concept-4-a-1"
+        "concept-4-a-1",
+        "concept-3-a-5",
+        "concept-3-a-9",
+        "physical-education-acronyms-and-terms"
       ],
       "videos": [
         "onenote-S22Cll-hpKI",
         "onenote-OCSmZa1IYTc",
         "onenote-XVY55JeInhk",
         "onenote-5pXY_1CrSZI",
-        "cspap"
+        "cspap",
+        "standards",
+        "onenote-AfozZ3fgnhY"
       ],
       "questions": [
         "concept-3-a-7:1",
@@ -936,12 +965,15 @@ const nesSharedStudy = {
         "rubrics-rater-calibration-and-bias",
         "concept-3-b-5",
         "assessment-in-physical-education",
-        "concept-3-b-4"
+        "concept-3-b-4",
+        "concept-3-b-1",
+        "concept-3-b-2"
       ],
       "videos": [
         "onenote-ycEWQEK6w6Q",
         "onenote-JmuRgOv5jzQ",
-        "onenote-Yk_ryY_zC0k"
+        "onenote-Yk_ryY_zC0k",
+        "onenote-AfozZ3fgnhY"
       ],
       "questions": [
         "concept-3-b-4:3",
@@ -986,7 +1018,9 @@ const nesSharedStudy = {
         "concept-3-b-9",
         "inclusive-assessment-idea-and-section-504",
         "technology-for-feedback-access-and-records",
-        "adapted-pe-evaluation-ieps-and-progress-monitoring"
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "concept-3-a-5",
+        "concept-4-c-2"
       ],
       "videos": [
         "privacy",
@@ -1011,13 +1045,19 @@ const nesSharedStudy = {
         "partner-with-families-and-school-specialists",
         "professional-development-for-pe-teachers",
         "concept-4-b-2",
-        "collaboration-across-classrooms-and-communities"
+        "collaboration-across-classrooms-and-communities",
+        "concept-4-a-2",
+        "concept-4-c-2",
+        "concept-1-b-5",
+        "concept-1-b-6"
       ],
       "videos": [
         "family",
         "plc",
         "onenote-z5QHZxRuydo",
-        "teacherreflection"
+        "teacherreflection",
+        "mathmovement",
+        "onenote-N8qIXDfTWOc"
       ],
       "questions": [
         "nes-topic:33",
@@ -1037,13 +1077,16 @@ const nesSharedStudy = {
         "concept-3-a-8",
         "concept-3-a-2",
         "development-readiness-and-the-three-domains",
-        "concept-1-b-3"
+        "concept-1-b-3",
+        "concept-3-a-1"
       ],
       "videos": [
         "onenote-sz30rjZ0f9k",
         "onenote-8kT-dHuqAO8",
         "onenote-JNNBv8g-SVk",
-        "onenote-qIS9TRs3Mgg"
+        "onenote-qIS9TRs3Mgg",
+        "spectrumstyles",
+        "onenote-IBVuZqGhDs0"
       ],
       "questions": [
         "development-readiness-and-the-three-domains:5",
@@ -1063,13 +1106,19 @@ const nesSharedStudy = {
         "concept-3-b-8",
         "adapted-pe-instruction-safety-and-inclusion",
         "concept-2-b-3",
-        "concept-4-c-1"
+        "concept-4-c-1",
+        "disability-categories-and-pe-supports",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "special-education-abbreviations",
+        "concept-1-b-6",
+        "adapted-recreation-and-community-participation"
       ],
       "videos": [
         "onenote-CeroKHbVae4",
         "adaptPE",
         "unified",
-        "onenote-sz30rjZ0f9k"
+        "onenote-sz30rjZ0f9k",
+        "nes-adapted-course-video"
       ],
       "questions": [
         "disability-categories-and-pe-supports:1",
@@ -1089,7 +1138,9 @@ const nesSharedStudy = {
         "feedback-in-physical-education",
         "concept-2-b-2",
         "concept-3-a-3",
-        "video-feedback-and-reflective-improvement"
+        "video-feedback-and-reflective-improvement",
+        "communication-and-instructional-feedback",
+        "concept-2-b-1"
       ],
       "videos": [
         "pefeedback",
@@ -1115,14 +1166,17 @@ const nesSharedStudy = {
         "concept-2-a-1",
         "concept-2-a-3",
         "concept-2-a-6",
-        "active-supervision-and-equitable-practice-time"
+        "active-supervision-and-equitable-practice-time",
+        "routines-active-supervision-and-equitable-practice",
+        "teach-and-reteach-gym-routines"
       ],
       "videos": [
         "onenote-dbInItVPjk8",
         "routines",
         "stopping",
         "supervision",
-        "precorrection"
+        "precorrection",
+        "praise"
       ],
       "questions": [
         "teach-and-reteach-gym-routines:2",
@@ -1136,9 +1190,154 @@ const nesSharedStudy = {
         "concept-2-a-1:1",
         "routines-active-supervision-and-equitable-practice:1"
       ]
+    },
+    "fundamental-skills-and-development": {
+      "topics": [
+        "movement-concepts-and-fundamental-skills",
+        "psychomotor-learning-in-physical-education",
+        "elementary-lesson-case-controlled-landing",
+        "concept-1-b-2"
+      ],
+      "videos": [
+        "locomotor",
+        "nonlocomotor",
+        "onenote-KYcDAYFqCt0",
+        "onenote-o75sUh7JDb0"
+      ],
+      "questions": [
+        "movement-concepts-and-fundamental-skills:3",
+        "concept-1-b-1:1",
+        "psychomotor-learning-in-physical-education:3",
+        "psychomotor-learning-in-physical-education:4",
+        "movement-concepts-and-fundamental-skills:6",
+        "concept-3-b-6:1",
+        "movement-concepts-and-fundamental-skills:4",
+        "movement-concepts-and-fundamental-skills:7",
+        "elementary-lesson-case-controlled-landing:1",
+        "elementary-lesson-case-controlled-landing:2"
+      ]
+    },
+    "sport-tactics-and-officiating-cases": {
+      "topics": [
+        "softball-force-plays-tactics-and-skill-cues",
+        "soccer-spacing-restarts-and-decisions",
+        "volleyball-controlled-contacts-rotation-and-team-play",
+        "tennis-serving-boundaries-and-opening-space",
+        "golf-rules-scoring-and-technique"
+      ],
+      "videos": [
+        "soccer",
+        "softball",
+        "forearm",
+        "forehand",
+        "onenote-8yiZlXZ9rd4"
+      ],
+      "questions": [
+        "volleyball-controlled-contacts-rotation-and-team-play:6",
+        "net-games-swimming-and-track-and-field:1",
+        "softball-force-plays-tactics-and-skill-cues:2",
+        "softball-force-plays-tactics-and-skill-cues:5",
+        "tennis-serving-boundaries-and-opening-space:3",
+        "tennis-serving-boundaries-and-opening-space:4",
+        "volleyball-controlled-contacts-rotation-and-team-play:8",
+        "tennis-serving-boundaries-and-opening-space:5",
+        "tennis-serving-boundaries-and-opening-space:8",
+        "tennis-serving-boundaries-and-opening-space:10"
+      ]
+    },
+    "adapted-pe-ieps-and-disability-supports": {
+      "topics": [
+        "adapted-physical-education",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring",
+        "disability-categories-and-pe-supports",
+        "adapted-pe-instruction-safety-and-inclusion",
+        "special-education-abbreviations",
+        "adapted-recreation-and-community-participation",
+        "concept-4-c-1"
+      ],
+      "videos": [
+        "onenote-CeroKHbVae4",
+        "adaptPE",
+        "unified",
+        "onenote-sz30rjZ0f9k",
+        "nes-adapted-course-video"
+      ],
+      "questions": [
+        "adapted-physical-education:3",
+        "disability-categories-and-pe-supports:1",
+        "adapted-physical-education:4",
+        "adapted-physical-education:1",
+        "adapted-pe-instruction-safety-and-inclusion:3",
+        "adapted-recreation-and-community-participation:1",
+        "adapted-physical-education:2",
+        "special-education-abbreviations:1",
+        "disability-categories-and-pe-supports:4",
+        "adapted-pe-evaluation-ieps-and-progress-monitoring:2"
+      ]
+    },
+    "observing-and-recording-learning": {
+      "topics": [
+        "concept-3-b-1",
+        "concept-3-b-2",
+        "assessment-in-physical-education",
+        "rubrics-rater-calibration-and-bias",
+        "three-domains-choose-evidence-that-matches-learning"
+      ],
+      "videos": [
+        "onenote-Xw7YruXyRAY",
+        "onenote-ycEWQEK6w6Q",
+        "onenote-JmuRgOv5jzQ",
+        "onenote-AfozZ3fgnhY"
+      ],
+      "questions": [
+        "concept-3-b-2:3",
+        "concept-3-b-2:2",
+        "concept-3-b-1:2",
+        "three-domains-choose-evidence-that-matches-learning:1",
+        "the-three-learning-domains-in-physical-education:1",
+        "development-readiness-and-the-three-domains:1",
+        "assessment-in-physical-education:4",
+        "concept-3-b-2:5",
+        "concept-3-b-1:3",
+        "rubrics-rater-calibration-and-bias:2"
+      ]
+    },
+    "instructional-technology-and-interdisciplinary-pe": {
+      "topics": [
+        "concept-4-a-2",
+        "concept-4-c-2",
+        "concept-3-a-9",
+        "technology-for-feedback-access-and-records",
+        "video-feedback-and-reflective-improvement"
+      ],
+      "videos": [
+        "mathmovement",
+        "onenote-N8qIXDfTWOc",
+        "teacherreflection",
+        "privacy"
+      ],
+      "questions": [
+        "concept-4-a-2:5",
+        "concept-4-c-2:1",
+        "concept-4-c-2:2",
+        "concept-4-c-2:4",
+        "concept-4-c-2:6",
+        "concept-4-c-2:7",
+        "concept-3-a-9:1",
+        "concept-3-a-9:2",
+        "technology-for-feedback-access-and-records:2",
+        "technology-for-feedback-access-and-records:3"
+      ]
     }
   },
   "videos": {
+    "nes-adapted-course-video": [
+      "Adapted PE course video",
+      "",
+      "-oA0bRSR300",
+      "Identify an instructional support and explain how you would assess whether it improves access.",
+      77
+    ],
     "nes-serving-size": [
       "Know your serving sizes on the Nutrition Facts label",
       "U.S. Food and Drug Administration",

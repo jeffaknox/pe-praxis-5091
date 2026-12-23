@@ -2699,5 +2699,390 @@ const nesCompetencyLessons = [
       ]
     ],
     "focus": "Build predictable routines, safe supervision, and equitable opportunities for meaningful movement and learning."
+  },
+  {
+    "code": "0001",
+    "id": "fundamental-skills-and-development",
+    "title": "Fundamental movement skills: progression and observation",
+    "sections": [
+      [
+        "Locomotor, stability, and manipulative skills",
+        "Locomotor movements transport the body through space. Walking, running, hopping on one foot, jumping, leaping, galloping, sliding, and skipping have distinct coordination demands. Stability or nonlocomotor movements include bending, stretching, turning, twisting, balancing, and transferring weight. Manipulative skills involve controlling an object through throwing, catching, kicking, striking, rolling or dribbling. A task can combine all three categories: a student runs to intercept a pass, stabilizes the body and catches it."
+      ],
+      [
+        "Progress from simple to complex",
+        "Begin with a manageable object, space, and predictable direction. A student can roll a ball along a marked pathway, catch a slow self-toss, catch a predictable partner toss and then move to intercept. Add one demand at a time. A student who controls an object while stationary may need a new progression when moving or responding to defenders. Use short cues such as “hands ready,” “track ball,” and “give with it.”"
+      ],
+      [
+        "Observe actual learning",
+        "Distinguish a successful outcome from the movement process. A lucky catch does not establish consistent tracking. Record observable criteria over repetitions and vary the task later. Match assessment to the learning domain: demonstration for movement, explanation for knowledge, reflection for confidence and respect, and observation for cooperation."
+      ],
+      [
+        "Worked example",
+        "In a jumping lesson use floor markings for personal space. Students explore takeoff from two feet, controlled landing with flexed hips and knees, and a stable finish. Progress from a small floor jump to a directional jump only after observing control. The teacher checks each student against the same safety-related criteria, adjusting distance as needed."
+      ]
+    ],
+    "questions": [
+      [
+        "A learner leaves one foot and lands on the other while traveling over a line. Which movement is most closely represented?",
+        [
+          "Leap",
+          "Hop",
+          "Two-foot jump",
+          "Slide"
+        ],
+        "A leap transfers from one foot to the other across space."
+      ],
+      [
+        "Which progression most directly increases catching task complexity?",
+        [
+          "Self-toss, predictable partner toss, then moving to intercept",
+          "Long-distance partner toss followed by self-toss",
+          "Stationary balance followed by sprinting",
+          "Written rules followed by an elimination game"
+        ],
+        "Predictability and movement demands gradually increase."
+      ],
+      [
+        "What is the strongest evidence of improved landing mechanics?",
+        [
+          "Several controlled landings with flexion and stable balance",
+          "The longest jump in class",
+          "A correct definition of force",
+          "A student reports liking jumping"
+        ],
+        "Repeated movement criteria directly measure execution."
+      ],
+      [
+        "Which task combines locomotor and object-control skills?",
+        [
+          "Moving to receive a rolling ball",
+          "Holding a stationary balance",
+          "Naming three pathways",
+          "Stretching in personal space"
+        ],
+        "Receiving a moving object while traveling combines skill categories."
+      ],
+      [
+        "A student can dribble while still but loses the ball while walking. What is a useful next challenge?",
+        [
+          "Move slowly along a short straight pathway with a workable ball",
+          "Immediately add a defender and timed scoring",
+          "Remove all dribbling practice",
+          "Test advanced passing accuracy instead"
+        ],
+        "A shorter, predictable movement task builds the next level of coordination."
+      ]
+    ],
+    "references": [],
+    "focus": "Distinguish foundational skills, identify readiness and teach developmental progressions using movement evidence."
+  },
+  {
+    "code": "0002",
+    "id": "sport-tactics-and-officiating-cases",
+    "title": "Sport rules, tactical decisions, and game situations",
+    "sections": [
+      [
+        "Game families and decisions",
+        "Invasion games require maintaining possession, creating space and defending a target. Net and wall games require sending an object into difficult-to-return space while recovering to a useful position. Striking and fielding games create a time and space problem between a hit and a defensive return. Target games emphasize accuracy, force and trajectory. Transfer a principle between related sports while checking the specific rules."
+      ],
+      [
+        "Read the play before teaching",
+        "In soccer a player without the ball can create a passing lane by moving diagonally away from a defender. In volleyball players transition from reception to attack with controlled contacts and recover to cover space. In tennis a deep shot can create time to recover. In softball a force play depends on whether the runner is required to advance. Use a diagram or simplified game to demonstrate the decision."
+      ],
+      [
+        "Skill and tactical evidence",
+        "A teacher can isolate an underhand serve or forearm pass to build control, then use a small-sided game to observe decisions. Distinguish technical accuracy from tactical selection. A learner might perform a pass correctly while choosing a covered receiver. Assess the cue and the decision separately."
+      ],
+      [
+        "Developmentally appropriate organization",
+        "Reduce court size, use lighter balls, simplify rules and increase meaningful contacts. Introduce a rule when learners can see why it matters. Teach safe equipment handling, boundaries and role rotation. Rotate attackers and defenders so all students have opportunities to make decisions."
+      ]
+    ],
+    "questions": [
+      [
+        "In an invasion game, an off-ball player runs diagonally into an empty lane. Which tactical purpose is most direct?",
+        [
+          "Create a passing option",
+          "Increase striking force",
+          "Establish a force out",
+          "Practice a closed skill without decisions"
+        ],
+        "The off-ball action creates useful space."
+      ],
+      [
+        "Which question assesses tactical understanding in tennis?",
+        [
+          "Where would you place the next shot if the opponent is far to one side?",
+          "What is the name of the racket grip?",
+          "How many shoulder muscles can you identify?",
+          "What is your resting heart rate?"
+        ],
+        "Placement depends on the opponent's position."
+      ],
+      [
+        "In a simplified striking game, what should fielders learn first after gathering the ball?",
+        [
+          "Identify a safe, useful target for the return",
+          "Throw with maximum force every time",
+          "Wait for every runner to stop",
+          "Stand in one fixed position regardless of the hit"
+        ],
+        "A useful return connects fielding technique and game decisions."
+      ],
+      [
+        "A teacher wants more receiving and passing repetitions in basketball. Which design is most useful?",
+        [
+          "Several three-versus-three games with space for each group",
+          "One full-class elimination game",
+          "A single line where students wait for one pass",
+          "A written test of team names"
+        ],
+        "Small groups increase meaningful contacts and opportunities."
+      ],
+      [
+        "A learner executes a technically accurate pass to a closely guarded teammate. What should feedback address?",
+        [
+          "Recognizing open passing lanes and alternatives",
+          "Only wrist mechanics",
+          "Only the score",
+          "Only the student's fitness"
+        ],
+        "The technical performance is adequate; the decision needs practice."
+      ]
+    ],
+    "references": [],
+    "focus": "Use rules, placement, movement cues and tactical principles to solve realistic sport situations."
+  },
+  {
+    "code": "0007",
+    "id": "adapted-pe-ieps-and-disability-supports",
+    "title": "Adapted PE, IEPs, disability supports, and assistive technology",
+    "sections": [
+      [
+        "Start with individual educational needs",
+        "Adapted physical education involves specially designed physical education instruction when required. Students with the same disability category can have different movement, communication and sensory needs. Observe actual strengths and barriers in authentic tasks and consult the student's educational team. Use the individualized program and applicable school procedures to guide services."
+      ],
+      [
+        "Access and instructional design",
+        "Change the task, equipment, environment or communication to make the learning target accessible. A larger soft ball, shorter distance, visual demonstration, accessible pathways, sound cues or a predictable partner may support participation. Select an adaptation based on an observed barrier. Check whether the change enables meaningful movement and whether the student can use the skill with decreasing unnecessary prompts."
+      ],
+      [
+        "IEP goals and progress",
+        "Connect present performance to observable outcomes. A student who currently catches two of ten predictable tosses might work toward catching six of ten from a specified distance with an agreed ball and support. Specify the condition, observable behavior and criterion, then collect comparable data. Placement and service decisions involve the appropriate team and consider access alongside individual needs."
+      ],
+      [
+        "Communication and collaboration",
+        "Use the student's communication system consistently and allow response time. Collaborate with the adapted PE specialist, special educator, family and relevant related-service staff. Document what helps the student in PE, including equipment fit and effective cues. Discuss private individual information through approved channels. Use the glossary and disability-specific reading below to become familiar with terms in context."
+      ]
+    ],
+    "questions": [
+      [
+        "Two students share an eligibility category but demonstrate different movement abilities. What should guide their PE supports?",
+        [
+          "Individual assessment and educational needs",
+          "Identical activities assigned solely by category",
+          "The average score of their classmates",
+          "The teacher's preferred sport"
+        ],
+        "Individual performance and needs inform instructional decisions."
+      ],
+      [
+        "Which IEP-aligned goal is measurable?",
+        [
+          "Given a soft ball from two meters, catch six of ten tosses across two sessions",
+          "Become more athletic",
+          "Enjoy all team sports",
+          "Improve overall movement soon"
+        ],
+        "The condition, behavior, criterion and measurement period are explicit."
+      ],
+      [
+        "A student has difficulty seeing the approach of a rolling ball. Which adaptation could directly address the barrier?",
+        [
+          "A high-contrast or audible ball selected with the learner and team",
+          "A faster throw",
+          "A smaller low-contrast ball",
+          "An unrelated written assignment"
+        ],
+        "Equipment can make the relevant sensory information accessible."
+      ],
+      [
+        "Which is the best evidence that a support is effective?",
+        [
+          "The learner participates meaningfully and demonstrates the target under documented conditions",
+          "All classmates use the same equipment",
+          "The lesson ends early",
+          "The learner no longer needs any instruction"
+        ],
+        "Evidence links the support to access and learning."
+      ],
+      [
+        "Who should inform decisions about individualized PE supports?",
+        [
+          "The appropriate educational team, including relevant PE input",
+          "A classmate acting alone",
+          "A commercial equipment vendor",
+          "A coach without access to the student's plan"
+        ],
+        "Team collaboration helps align supports with educational needs."
+      ]
+    ],
+    "references": [],
+    "focus": "Plan access through individualized needs, team decisions, appropriate equipment and evidence of progress."
+  },
+  {
+    "code": "0007",
+    "id": "observing-and-recording-learning",
+    "title": "Observation, assessment records, and evidence across learning domains",
+    "sections": [
+      [
+        "Observe defined criteria",
+        "A checklist records whether a feature occurs. A rating scale describes degree or quality, while a rubric defines levels using observable criteria. For an overhand throw, record selected critical elements such as stepping with the opposite foot and following through rather than scoring an impression of athleticism. Decide whether the target is performance process, outcome, or both."
+      ],
+      [
+        "Sample learning fairly",
+        "Record multiple attempts under comparable conditions. Use a class roster, rotating observation groups, or a short individual station to obtain information for every student. Mark an absent or unobserved performance as missing according to school procedures. Do not infer mastery from team success or grade attendance as motor competence."
+      ],
+      [
+        "Gather knowledge and personal-social evidence",
+        "An exit response can assess knowledge of tactical decisions or fitness principles. A scenario can assess reasoning. A private reflection can capture confidence or goal setting; direct observation of turn-taking or constructive feedback can document social behavior. Avoid inferring a student's attitude from a single facial expression or preference."
+      ],
+      [
+        "Use results to plan",
+        "Analyze which criteria need reteaching and group students flexibly by current need. If many students use the wrong foot during a throw, adjust the practice and model that cue. If only a few struggle, provide targeted practice while peers continue. Collect new evidence to check whether the instructional response helped."
+      ]
+    ],
+    "questions": [
+      [
+        "A teacher records whether each learner steps with the opposite foot during five throws. Which instrument is most direct?",
+        [
+          "An observation checklist",
+          "A general attitude survey",
+          "A team ranking",
+          "A daily attendance log"
+        ],
+        "A checklist records observable criteria."
+      ],
+      [
+        "What is the best way to assess cognitive understanding of a passing lane?",
+        [
+          "Ask students to explain a choice in a pictured game situation",
+          "Count only goals scored",
+          "Measure resting pulse",
+          "Grade uniform appearance"
+        ],
+        "A scenario explanation captures tactical reasoning."
+      ],
+      [
+        "A learner is absent during a performance check. What is the appropriate record?",
+        [
+          "Mark the evidence as missing and arrange a later check",
+          "Assume no skill and enter a zero observation",
+          "Copy a partner's performance",
+          "Infer mastery from attendance last week"
+        ],
+        "Missing evidence should be distinguished from observed performance."
+      ],
+      [
+        "Which evidence best captures cooperation?",
+        [
+          "Observation of role rotation and specific supportive feedback",
+          "A sprint time",
+          "A written definition of aerobic exercise",
+          "A count of goals alone"
+        ],
+        "These observable behaviors reflect social learning."
+      ],
+      [
+        "Most learners fail one specific rubric criterion. What should the teacher do next?",
+        [
+          "Reteach that criterion and reassess",
+          "Raise the scoring threshold immediately",
+          "Discard all assessment results",
+          "Move to an unrelated unit"
+        ],
+        "Assessment evidence should guide targeted instruction."
+      ]
+    ],
+    "references": [],
+    "focus": "Use the Praxis observation tools and examples to select valid, feasible NES assessment methods."
+  },
+  {
+    "code": "0008",
+    "id": "instructional-technology-and-interdisciplinary-pe",
+    "title": "Instructional technology, interdisciplinary PE, and resource evaluation",
+    "sections": [
+      [
+        "Technology as evidence",
+        "Choose a tool that fits the objective. Slow-motion video can reveal a movement sequence, a pedometer can estimate steps, a timer can record intervals and a rubric can document skill criteria. A tracker cannot by itself establish correct movement mechanics. When video adds useful information, follow school procedures for recording and storage and provide an accessible alternative if needed."
+      ],
+      [
+        "Interdisciplinary learning",
+        "A PE lesson can integrate mathematics through pacing graphs or measuring distance, science through force and balance, and literacy through explaining tactical choices. Preserve the movement objective and meaningful practice. A lesson on force can compare controlled landings from safe heights and ask students to explain why joint flexion changes deceleration."
+      ],
+      [
+        "Evaluate teaching resources",
+        "Check whether a curriculum, video or activity supports the relevant standard, is accurate and age-appropriate, provides meaningful participation, offers accessible alternatives and can be implemented safely within available space and equipment. A visually impressive video may require substantial adaptation for a beginner class."
+      ],
+      [
+        "Communication and professional reflection",
+        "Communicate unit goals and activity ideas through approved school channels. Keep individual records private. Use aggregate data to reflect on whether a lesson reached its goals. Discuss resources with colleagues and evaluate changes using learning evidence and student feedback."
+      ]
+    ],
+    "questions": [
+      [
+        "Which technology is most useful for reviewing the sequence of a throwing action?",
+        [
+          "Brief slow-motion video with an observation cue",
+          "A count of daily steps alone",
+          "An automated attendance total",
+          "A class message board alone"
+        ],
+        "Video allows comparison of execution with observable criteria."
+      ],
+      [
+        "Which interdisciplinary activity preserves a movement objective?",
+        [
+          "Students practice pacing intervals, record times and interpret their own graphs",
+          "Students spend the entire PE lesson copying a math textbook",
+          "Students memorize vocabulary without movement",
+          "Students rank classmates' body measurements"
+        ],
+        "Pacing practice and data interpretation support both subjects."
+      ],
+      [
+        "What provides the strongest basis for selecting an instructional video?",
+        [
+          "Alignment with the objective, accuracy, accessibility and safety",
+          "Number of online views alone",
+          "The lengthiest presentation",
+          "The most advanced demonstration regardless of readiness"
+        ],
+        "Instructional value depends on fit and quality."
+      ],
+      [
+        "A student lacks a personal tracker. What should the teacher do?",
+        [
+          "Offer a comparable way to measure the intended activity",
+          "Require the student to purchase a tracker",
+          "Record missing device data as failure",
+          "Exclude the learner from the unit"
+        ],
+        "Access to equipment should not determine achievement."
+      ],
+      [
+        "How should a teacher share individual skill scores electronically?",
+        [
+          "Use the approved private channel and appropriate access controls",
+          "Post identifiable scores on a public leaderboard",
+          "Send every student's score to all families",
+          "Copy personal data into an unrestricted document"
+        ],
+        "Individual evidence should be handled using appropriate privacy procedures."
+      ]
+    ],
+    "references": [],
+    "focus": "Choose tools, resources and cross-curricular learning experiences based on instructional purpose, access and privacy."
   }
 ];
