@@ -16,7 +16,7 @@ const licensureStates = [
         title: "Elementary Education",
         grades: "K–5",
         framework: elementaryEducationFramework,
-        summary: "Exam paths and a literacy study unit for Praxis 5205 and NES 890"
+        summary: "Exam paths and study guides for Praxis 5205 and NES 890"
       },
       {
         slug: "integrated-early-childhood",
@@ -48,7 +48,7 @@ const licensureStates = [
 
 function endorsementStatus(endorsement) {
   if (endorsement.study) return '<span class="licensure-status available">Study guide available</span>';
-  if (endorsement.framework) return '<span class="licensure-status available">Literacy pilot available</span>';
+  if (endorsement.framework) return '<span class="licensure-status available">Literacy guides available</span>';
   return '<span class="licensure-status">Planned</span>';
 }
 
@@ -118,6 +118,7 @@ function elementaryEducationFramework(state) {
           <h3>NES 890</h3>
           <p>Foundations of Reading</p>
           <p class="elementary-score">Tennessee qualifying score <strong>240</strong></p>
+          ${button("Open NES 890 study guide", nesReadingRoute, true)}
           <a href="https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_obj_890.htm">Pearson test framework</a>
         </article>
       </div>
@@ -164,7 +165,7 @@ function elementaryEducationFramework(state) {
     <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
       <h2 id="elementary-prep">Study Guides in Development</h2>
       <ul class="refs">
-        <li><strong>Literacy</strong> · Lessons on fluency, vocabulary, comprehension, and assessment are planned.</li>
+        <li><strong>Literacy practice</strong> · More NES 890 quizzes and practice assessments are in development.</li>
         <li><strong>Content knowledge</strong> · Lessons in reading and language arts, mathematics, social studies, and science, with a topic map for each provider’s subtests.</li>
         <li><strong>Practice and review</strong> · Topic checks, subtest practice, and study recommendations based on missed questions.</li>
       </ul>
