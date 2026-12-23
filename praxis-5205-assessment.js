@@ -1,24 +1,86 @@
 "use strict";
 
-const praxisReadingAssessments = {
-  diagnostic: { title: "Praxis 5205 Diagnostic", items: 30, written: [praxisReadingExamWriting.diagnostic] },
-  "full-exam": { title: "Praxis 5205 Full-Length Practice Exam", items: 90, minutes: 150, written: praxisReadingExamWriting.full }
+const praxisReadingGuide = {
+  route: praxisReadingRoute,
+  title: "Praxis 5205 study guide",
+  sections: praxisReadingSections.slice(0, 5),
+  storagePrefix: "praxis-5205-assessment-v1-",
+  writingRoute: "assessment-instruction",
+  writingLink: "Practice instructional decision making",
+  writingGuide: praxisReadingCompanion + "#page=23",
+  writingGuideLabel: "ETS constructed-response scoring guidance",
+  timedExamRoute: "full-exam",
+  scoreOptions: [0, 1, 2, 3],
+  topScore: 3,
+  rubric: "Score each response on a 0–3 practice scale. Use 3 for a complete, well-supported response, 2 for generally sound work with limited detail, 1 for partial understanding, and 0 for a blank or off-topic response or one that shows no relevant understanding."
 };
-const praxisReadingStoragePrefix = "praxis-5205-assessment-v1-";
-const praxisReadingMemory = {};
 
-function readPraxisReadingState(kind) {
+const nesReadingGuide = {
+  route: nesReadingRoute,
+  title: "NES 890 study guide",
+  sections: nesReadingSections.slice(0, 3),
+  storagePrefix: "nes-890-assessment-v1-",
+  writingRoute: "open-response",
+  writingLink: "Practice NES 890 open responses",
+  writingGuide: nesReadingOpenResponseGuide,
+  writingGuideLabel: "Pearson open-response scoring guidance",
+  responseDirections: "Write approximately 150–300 words.",
+  scoreOptions: [1, 2, 3, 4, "U"],
+  topScore: 4,
+  rubric: "Use Pearson’s 1–4 scale for scorable responses. Check the task’s purpose, reading knowledge, evidence, and rationale. A 4 is thorough and well supported, a 3 is adequate, a 2 is limited, and a 1 shows weak understanding. Use U for a response that is unscorable. Skipped responses appear as unanswered."
+};
+
+const readingAssessments = {
+  diagnostic: {
+    guide: praxisReadingGuide,
+    route: "diagnostic",
+    title: "Praxis 5205 Diagnostic",
+    description: "Complete 30 untimed selected-response questions across Categories I–V and one written case for Category VI. Submit before reviewing answers and getting a study plan.",
+    items: praxisReadingAssessmentBanks.diagnostic,
+    written: [praxisReadingExamWriting.diagnostic]
+  },
+  "full-exam": {
+    guide: praxisReadingGuide,
+    route: "full-exam",
+    title: "Praxis 5205 Full-Length Practice Exam",
+    description: "Allow 150 minutes for 90 selected-response questions and three written responses. The timer starts when you begin and keeps running if you leave or refresh.",
+    minutes: 150,
+    items: praxisReadingAssessmentBanks["full-exam"],
+    written: praxisReadingExamWriting.full
+  },
+  "nes-890-diagnostic": {
+    guide: nesReadingGuide,
+    route: "diagnostic",
+    title: "NES 890 Diagnostic",
+    description: "Complete 30 untimed multiple-choice questions across Subareas I–III and two open responses for Subarea IV. After submitting, use your results to build a study plan.",
+    items: nesReadingDiagnosticItems,
+    written: nesReadingDiagnosticWriting
+  }
+};
+const readingAssessmentMemory = {};
+
+function readingAssessmentPath(kind) {
+  const config = readingAssessments[kind];
+  return config.guide.route + "/" + config.route;
+}
+
+function readingStateKey(kind) {
+  const config = readingAssessments[kind];
+  return config.guide.storagePrefix + config.route;
+}
+
+function readReadingAssessmentState(kind) {
   try {
-    return JSON.parse(localStorage.getItem(praxisReadingStoragePrefix + kind)) || praxisReadingMemory[kind] || {};
+    return JSON.parse(localStorage.getItem(readingStateKey(kind))) || readingAssessmentMemory[kind] || {};
   } catch {
-    return praxisReadingMemory[kind] || {};
+    return readingAssessmentMemory[kind] || {};
   }
 }
 
-function savePraxisReadingState(kind, state) {
-  praxisReadingMemory[kind] = state;
+function saveReadingAssessmentState(kind, state) {
+  readingAssessmentMemory[kind] = state;
   try {
-    localStorage.setItem(praxisReadingStoragePrefix + kind, JSON.stringify(state));
+    localStorage.setItem(readingStateKey(kind), JSON.stringify(state));
   } catch {
     // Keep this session usable if browser storage is unavailable.
   }
@@ -27,58 +89,61 @@ function savePraxisReadingState(kind, state) {
 function praxisReadingPageContent(topic, activity, section) {
   if (!topic) return praxisReadingHome();
   if (section && !activity) return praxisReadingSection(section);
-  if (!Object.hasOwn(praxisReadingAssessments, topic)) return notFound();
-  const state = readPraxisReadingState(topic);
-  if (praxisReadingTimeExpired(state.run)) finishPraxisReading(topic, state);
-  const latest = readPraxisReadingState(topic);
-  if (activity === "results") return praxisReadingAssessmentResults(topic, latest.report);
-  if (activity === "session" && latest.run) return praxisReadingAssessmentSession(topic, latest.run);
-  if (activity === "session" && latest.report) return praxisReadingAssessmentResults(topic, latest.report);
-  if (!activity || activity === "session") return praxisReadingAssessmentIntro(topic, latest);
+  return Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ?
+    readingAssessmentPage(topic, activity) : notFound();
+}
+
+function readingAssessmentPage(kind, activity) {
+  if (!Object.hasOwn(readingAssessments, kind)) return notFound();
+  const state = readReadingAssessmentState(kind);
+  if (readingAssessmentTimeExpired(state.run)) finishReadingAssessment(kind, state);
+  const latest = readReadingAssessmentState(kind);
+  if (activity === "results") return readingAssessmentResults(kind, latest.report);
+  if (activity === "session" && latest.run) return readingAssessmentSession(kind, latest.run);
+  if (activity === "session" && latest.report) return readingAssessmentResults(kind, latest.report);
+  if (!activity || activity === "session") return readingAssessmentIntro(kind, latest);
   return notFound();
 }
 
-function praxisReadingItems(kind) {
-  return praxisReadingAssessmentBanks[kind];
+function readingAssessmentItems(kind) {
+  return readingAssessments[kind].items;
 }
 
-function praxisReadingTimeExpired(run) {
+function readingAssessmentTimeExpired(run) {
   return Boolean(run?.deadline && Date.now() >= run.deadline);
 }
 
-function newPraxisReadingRun(kind) {
-  const config = praxisReadingAssessments[kind];
+function newReadingAssessmentRun(kind) {
+  const config = readingAssessments[kind];
   return {
     id: globalThis.crypto?.randomUUID?.() || Date.now() + "-" + Math.random(),
     index: 0,
     answers: {},
     responses: {},
     flags: {},
-    order: praxisReadingItems(kind).map(item => shuffled(item.options.map((_, index) => index))),
+    order: readingAssessmentItems(kind).map(item => shuffled(item.options.map((_, index) => index))),
     deadline: config.minutes ? Date.now() + config.minutes * 60_000 : null
   };
 }
 
-function finishPraxisReading(kind, state) {
+function finishReadingAssessment(kind, state) {
   if (!state.run) return;
   const { answers, responses, order } = state.run;
-  savePraxisReadingState(kind, {
-    report: { answers, responses, order, selfScores: {}, timedOut: praxisReadingTimeExpired(state.run) }
+  saveReadingAssessmentState(kind, {
+    report: { answers, responses, order, selfScores: {}, timedOut: readingAssessmentTimeExpired(state.run) }
   });
 }
 
-function praxisReadingAssessmentIntro(kind, state) {
-  const config = praxisReadingAssessments[kind];
-  const diagnostic = kind === "diagnostic";
-  const planningPath = praxisReadingRoute + "/" + kind;
+function readingAssessmentIntro(kind, state) {
+  const config = readingAssessments[kind];
+  const diagnostic = config.route === "diagnostic";
+  const planningPath = readingAssessmentPath(kind);
   return `
     <div class="narrow">
-      <a class="breadcrumb" href="#${praxisReadingRoute}">Praxis 5205 study guide</a>
-      ${intro(config.title, diagnostic
-        ? "Complete 30 untimed selected-response questions across Categories I–V and one written case for Category VI. Submit before reviewing answers and getting a study plan."
-        : "Allow 150 minutes for 90 selected-response questions and three written responses. The timer starts when you begin and keeps running if you leave or refresh.")}
+      <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
+      ${intro(config.title, config.description)}
       <section class="panel">
-        <p>${diagnostic ? "If you skip the written case, the plan will recommend written practice. Review your response against the model to record a self-score after submission." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
+        <p>${diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
         <p class="muted">Attempts and results are saved in this browser when local storage is available.</p>
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
@@ -89,20 +154,20 @@ function praxisReadingAssessmentIntro(kind, state) {
     </div>`;
 }
 
-function praxisReadingPosition(run, questionCount) {
+function readingAssessmentPosition(run, questionCount) {
   const answered = Array.from({length: questionCount}, (_, index) => Object.hasOwn(run.answers, index)).filter(Boolean).length;
   const written = Object.values(run.responses).filter(response => response.trim()).length;
   return { answered, written };
 }
 
-function praxisReadingProgressLabel(run, kind) {
-  const items = praxisReadingItems(kind).length;
-  const count = praxisReadingPosition(run, items);
+function readingAssessmentProgressLabel(run, kind) {
+  const items = readingAssessmentItems(kind).length;
+  const count = readingAssessmentPosition(run, items);
   return count.answered + " of " + items + " selected responses · " +
-    count.written + " of " + praxisReadingAssessments[kind].written.length + " written responses";
+    count.written + " of " + readingAssessments[kind].written.length + " written responses";
 }
 
-function praxisReadingJumpState(run, index, itemCount) {
+function readingAssessmentJumpState(run, index, itemCount) {
   const written = index >= itemCount;
   const answered = written ? Boolean(run.responses[index - itemCount]?.trim()) : Object.hasOwn(run.answers, index);
   const title = written ? "Written response " + (index - itemCount + 1) : "Question " + (index + 1);
@@ -110,22 +175,22 @@ function praxisReadingJumpState(run, index, itemCount) {
   return { answered, label };
 }
 
-function updatePraxisReadingProgress(active) {
+function updateReadingAssessmentProgress(active) {
   const { holder, kind, state } = active;
   const index = state.run.index;
-  holder.querySelector("[data-reading-progress]").textContent = praxisReadingProgressLabel(state.run, kind);
+  holder.querySelector("[data-reading-progress]").textContent = readingAssessmentProgressLabel(state.run, kind);
   const jump = holder.querySelector('.reading-jump[data-reading-index="' + index + '"]');
   if (!jump) return;
-  const { answered, label } = praxisReadingJumpState(state.run, index, praxisReadingItems(kind).length);
+  const { answered, label } = readingAssessmentJumpState(state.run, index, readingAssessmentItems(kind).length);
   jump.classList.toggle("reading-answered", answered);
   jump.setAttribute("aria-label", label);
 }
 
-function praxisReadingAssessmentSession(kind, run) {
-  const config = praxisReadingAssessments[kind];
-  const items = praxisReadingItems(kind);
+function readingAssessmentSession(kind, run) {
+  const config = readingAssessments[kind];
+  const items = readingAssessmentItems(kind);
   const total = items.length + config.written.length;
-  const count = praxisReadingPosition(run, items.length);
+  const count = readingAssessmentPosition(run, items.length);
   const question = items[run.index];
   const atReview = run.index === total;
   const writtenIndex = run.index - items.length;
@@ -134,15 +199,15 @@ function praxisReadingAssessmentSession(kind, run) {
   const itemLinks = (first, last) => Array.from({length: last - first}, (_, offset) => {
     const index = first + offset;
     const isWritten = index >= items.length;
-    const { answered, label } = praxisReadingJumpState(run, index, items.length);
+    const { answered, label } = readingAssessmentJumpState(run, index, items.length);
     return `<li><button type="button" class="button reading-jump${answered ? " reading-answered" : ""}" data-reading-index="${index}" aria-label="${label}"${run.index === index ? ' aria-current="step"' : ""}>${isWritten ? "W" + (index - items.length + 1) : index + 1}${run.flags[index] ? " ⚑" : ""}</button></li>`;
   }).join("");
   return `
     <div class="narrow" data-reading-run="${kind}" data-reading-run-id="${html(run.id)}" data-reading-run-index="${run.index}">
-      <a class="breadcrumb" href="#${praxisReadingRoute}/${kind}">Assessment overview</a>
+      <a class="breadcrumb" href="#${readingAssessmentPath(kind)}">Assessment overview</a>
       <div class="page-intro"><h1>${config.title}</h1></div>
       <div class="quizbar">
-        <span data-reading-progress>${praxisReadingProgressLabel(run, kind)}</span>
+        <span data-reading-progress>${readingAssessmentProgressLabel(run, kind)}</span>
         ${run.deadline ? '<span id="praxis-reading-clock" aria-label="Time remaining"></span>' : ""}
       </div>
       <section class="lesson" aria-labelledby="reading-exam-item">
@@ -158,6 +223,7 @@ function praxisReadingAssessmentSession(kind, run) {
           <p><strong>${html(written.title)}</strong></p>
           <p>${html(written.scenario)}</p>
           <ol class="refs">${written.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
+          ${config.guide.responseDirections ? `<p class="literacy-note">${html(config.guide.responseDirections)}</p>` : ""}
           <label class="reading-draft-label" for="reading-exam-draft">Your response</label>
           <textarea id="reading-exam-draft" data-reading-draft="${writtenIndex}" rows="12" maxlength="16000">${html(run.responses[writtenIndex] || "")}</textarea>` : `
           <h2 id="reading-exam-item" tabindex="-1">Review and Submit</h2>
@@ -184,10 +250,10 @@ function praxisReadingAssessmentSession(kind, run) {
 
 function tickPraxisReadingExam() {
   const timer = document.querySelector("#praxis-reading-clock");
-  const state = readPraxisReadingState("full-exam");
+  const state = readReadingAssessmentState("full-exam");
   if (!timer || !state.run || !state.run.deadline) return false;
-  if (praxisReadingTimeExpired(state.run)) {
-    finishPraxisReading("full-exam", state);
+  if (readingAssessmentTimeExpired(state.run)) {
+    finishReadingAssessment("full-exam", state);
     location.hash = praxisReadingRoute + "/full-exam/results";
     return false;
   }
@@ -197,8 +263,8 @@ function tickPraxisReadingExam() {
   return true;
 }
 
-function praxisReadingResults(kind, report) {
-  return praxisReadingItems(kind).map((item, index) => ({
+function readingAssessmentItemResults(kind, report) {
+  return readingAssessmentItems(kind).map((item, index) => ({
     ...item,
     number: index + 1,
     selected: report.answers[index],
@@ -206,15 +272,15 @@ function praxisReadingResults(kind, report) {
   }));
 }
 
-function praxisReadingStudyPlan(results, report) {
-  const priorities = praxisReadingSections.slice(0, 5).map(section => {
+function readingAssessmentStudyPlan(kind, results, report) {
+  const config = readingAssessments[kind];
+  const guide = config.guide;
+  const priorities = guide.sections.map(section => {
     const items = results.filter(result => result.section === section.id);
     const missed = items.filter(item => !item.right);
     return { section, count: items.length, missed };
   }).sort((left, right) => right.missed.length / right.count - left.missed.length / left.count ||
     right.section.weight - left.section.weight);
-  const writingScore = report.selfScores[0];
-  const wroteResponse = Boolean(report.responses[0]?.trim());
   return `
     <section class="panel subsection" aria-labelledby="reading-plan-title">
       <h2 id="reading-plan-title">Your Study Plan</h2>
@@ -222,50 +288,58 @@ function praxisReadingStudyPlan(results, report) {
         <p>Start with the areas where you missed the most. Review the topics listed, then take that section’s quiz.</p>
         <ol class="refs">
           ${priorities.filter(entry => entry.missed.length).map(({section, count, missed}) => `
-            <li><a href="#${praxisReadingRoute}/${section.id}">${html(section.title)}</a>
+            <li><a href="#${config.guide.route}/${section.id}">${html(section.title)}</a>
               <strong> · ${count - missed.length} of ${count} correct</strong>
               <div>Review ${html([...new Set(missed.map(item => item.skill))].join(", "))}.</div>
             </li>`).join("")}
-        </ol>` : '<p>You answered every selected-response question correctly. Review writing next, then use the timed exam to practice pacing.</p>'}
-      <p class="literacy-note"><strong>Written response.</strong>
-        ${!wroteResponse ? "Complete a written case before attempting the timed exam." : writingScore == null ?
-          "Compare your response with the model below and enter a self-score to finish this part of your plan." :
-          writingScore < 3 ? "Revise your answer using the criteria you missed, then practice another case." :
-          "Try a different case without notes to see if you can repeat your performance."}
-        <a href="#${praxisReadingRoute}/assessment-instruction">Practice instructional decision making</a>.
-      </p>
-      <div class="actions">${button("Open full-length exam", praxisReadingRoute + "/full-exam", true)}</div>
+        </ol>` : '<p>You answered every selected-response question correctly. Review your written work next.</p>'}
+      <h3 class="literacy-note">Written Response Practice</h3>
+      <ul class="refs">
+        ${config.written.map((item, index) => {
+          const writingScore = report.selfScores[index];
+          const wroteResponse = Boolean(report.responses[index]?.trim());
+          const next = !wroteResponse ? "Write a response to this case, then compare it with the model." :
+            writingScore == null ? "Compare your response with the model below and enter a self-score." :
+            writingScore !== guide.topScore ? "Revise your response using the criteria you missed, then practice another case." :
+            "Try a different case without notes to see if you can repeat your performance.";
+          return `<li><strong>${html(item.title)}.</strong> ${next}</li>`;
+        }).join("")}
+      </ul>
+      <div class="actions">
+        ${button(guide.writingLink, guide.route + "/" + guide.writingRoute)}
+        ${guide.timedExamRoute ? button("Open full-length exam", guide.route + "/" + guide.timedExamRoute, true) : ""}
+      </div>
     </section>`;
 }
 
-function praxisReadingAssessmentResults(kind, report) {
-  const diagnostic = kind === "diagnostic";
-  const config = praxisReadingAssessments[kind];
+function readingAssessmentResults(kind, report) {
+  const config = readingAssessments[kind];
+  const diagnostic = config.route === "diagnostic";
   const title = diagnostic ? "Diagnostic Results and Study Plan" : "Full-Length Practice Exam Results";
-  const overview = praxisReadingRoute + "/" + kind;
+  const overview = readingAssessmentPath(kind);
   if (!report) return `<div class="narrow">${intro(title, "Complete the assessment to see your results.")}${button("Open assessment", overview, true)}</div>`;
-  const results = praxisReadingResults(kind, report);
+  const results = readingAssessmentItemResults(kind, report);
   const right = results.filter(item => item.right).length;
   const answered = results.filter(item => item.selected != null).length;
   return `
     <div class="narrow" data-reading-report="${kind}">
-      <a class="breadcrumb" href="#${praxisReadingRoute}">Praxis 5205 study guide</a>
+      <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
       ${intro(title, (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + " selected-response questions correct. " +
         (results.length - answered) + " unanswered.")}
-      ${diagnostic ? praxisReadingStudyPlan(results, report) : `
+      ${diagnostic ? readingAssessmentStudyPlan(kind, results, report) : `
         <section class="panel">
           <h2>Selected Responses by Category</h2>
           <ul class="refs">
-            ${praxisReadingSections.slice(0, 5).map(section => {
+            ${config.guide.sections.map(section => {
               const category = results.filter(item => item.section === section.id);
-              return `<li><a href="#${praxisReadingRoute}/${section.id}">${html(section.title)}</a> · ${category.filter(item => item.right).length} of ${category.length} correct</li>`;
+              return `<li><a href="#${config.guide.route}/${section.id}">${html(section.title)}</a> · ${category.filter(item => item.right).length} of ${category.length} correct</li>`;
             }).join("")}
           </ul>
           <p class="literacy-note">These are practice scores. ETS reports an official scaled score using its own scoring process.</p>
         </section>`}
       <section class="lesson subsection praxis-reading-written">
         <h2>Review Your Written Responses</h2>
-        <p>Score each response on a 0–3 practice scale. Use 3 for a complete, well-supported response, 2 for generally sound work with limited detail, 1 for partial understanding, and 0 for a blank or off-topic response or one that shows no relevant understanding. Review the model and scoring points before choosing.</p>
+        <p>${config.guide.rubric} Review the model and scoring points before choosing.</p>
         ${config.written.map((item, index) => {
           const response = report.responses[index]?.trim();
           return `<h3>${html(item.title)}</h3>
@@ -281,13 +355,13 @@ function praxisReadingAssessmentResults(kind, report) {
               ${response ? `<label class="reading-score-label">Your self-score
                 <select data-reading-score="${index}">
                   <option value="">Choose a score</option>
-                  ${[0, 1, 2, 3].map(score => `<option value="${score}" ${report.selfScores[index] === score ? "selected" : ""}>${score} of 3</option>`).join("")}
+                  ${config.guide.scoreOptions.map(score => `<option value="${score}" ${report.selfScores[index] === score ? "selected" : ""}>${score === "U" ? "U · Unscorable" : score + " of " + config.guide.topScore}</option>`).join("")}
                 </select>
               </label>
               ${diagnostic ? '<p data-reading-score-status role="status"></p>' : ""}` : ""}
             </details>`;
         }).join("")}
-        <p class="literacy-note"><a href="${praxisReadingCompanion}#page=23">ETS constructed-response scoring guidance</a></p>
+        <p class="literacy-note"><a href="${config.guide.writingGuide}">${config.guide.writingGuideLabel}</a></p>
       </section>
       <details class="panel subsection reading-review">
         <summary>Review all ${results.length} selected-response answers</summary>
@@ -303,24 +377,24 @@ function praxisReadingAssessmentResults(kind, report) {
     </div>`;
 }
 
-function redrawPraxisReadingItem() {
+function redrawReadingAssessmentItem() {
   render();
   document.querySelector("#reading-exam-item")?.focus({ preventScroll: true });
   window.scrollTo(0, 0);
 }
 
-function activePraxisReadingRun(element) {
+function activeReadingAssessmentRun(element) {
   const holder = element.closest("[data-reading-run]");
   if (!holder) return null;
   const kind = holder.dataset.readingRun;
-  const state = readPraxisReadingState(kind);
+  const state = readReadingAssessmentState(kind);
   if (state.run?.id !== holder.dataset.readingRunId || state.run.index !== Number(holder.dataset.readingRunIndex)) {
     render();
     return null;
   }
-  if (praxisReadingTimeExpired(state.run)) {
-    finishPraxisReading(kind, state);
-    location.hash = praxisReadingRoute + "/" + kind + "/results";
+  if (readingAssessmentTimeExpired(state.run)) {
+    finishReadingAssessment(kind, state);
+    location.hash = readingAssessmentPath(kind) + "/results";
     return null;
   }
   return { kind, state, holder };
@@ -331,26 +405,26 @@ document.addEventListener("click", event => {
   if (!control) return;
   if (control.dataset.readingStart) {
     const kind = control.dataset.readingStart;
-    const state = readPraxisReadingState(kind);
-    if (!state.run) savePraxisReadingState(kind, { ...state, run: newPraxisReadingRun(kind) });
-    location.hash = praxisReadingRoute + "/" + kind + "/session";
+    const state = readReadingAssessmentState(kind);
+    if (!state.run) saveReadingAssessmentState(kind, { ...state, run: newReadingAssessmentRun(kind) });
+    location.hash = readingAssessmentPath(kind) + "/session";
     return;
   }
-  const active = activePraxisReadingRun(control);
+  const active = activeReadingAssessmentRun(control);
   if (!active) return;
   const { kind, state } = active;
   const run = state.run;
   if (control.hasAttribute("data-reading-submit")) {
-    finishPraxisReading(kind, state);
-    location.hash = praxisReadingRoute + "/" + kind + "/results";
+    finishReadingAssessment(kind, state);
+    location.hash = readingAssessmentPath(kind) + "/results";
     return;
   }
   if (control.hasAttribute("data-reading-index")) run.index = Number(control.dataset.readingIndex);
   if (control.hasAttribute("data-reading-flag")) run.flags[run.index] = !run.flags[run.index];
   if (control.hasAttribute("data-reading-clear")) delete run.answers[run.index];
-  savePraxisReadingState(kind, state);
+  saveReadingAssessmentState(kind, state);
   if (control.hasAttribute("data-reading-index")) {
-    redrawPraxisReadingItem();
+    redrawReadingAssessmentItem();
   } else {
     const navigation = active.holder.querySelector(".reading-exam-navigation");
     const open = navigation?.open;
@@ -364,36 +438,36 @@ document.addEventListener("click", event => {
 document.addEventListener("input", event => {
   const field = event.target;
   if (!field.hasAttribute("data-reading-draft")) return;
-  const active = activePraxisReadingRun(field);
+  const active = activeReadingAssessmentRun(field);
   if (!active) return;
   const { kind, state } = active;
   state.run.responses[field.dataset.readingDraft] = field.value;
-  savePraxisReadingState(kind, state);
-  updatePraxisReadingProgress(active);
+  saveReadingAssessmentState(kind, state);
+  updateReadingAssessmentProgress(active);
 });
 
 document.addEventListener("change", event => {
   const field = event.target;
   if (field.hasAttribute("data-reading-answer")) {
-    const active = activePraxisReadingRun(field);
+    const active = activeReadingAssessmentRun(field);
     if (!active) return;
     const { kind, state } = active;
     state.run.answers[state.run.index] = Number(field.value);
-    savePraxisReadingState(kind, state);
-    updatePraxisReadingProgress(active);
+    saveReadingAssessmentState(kind, state);
+    updateReadingAssessmentProgress(active);
   }
   if (field.hasAttribute("data-reading-score")) {
     const holder = field.closest("[data-reading-report]");
     const kind = holder.dataset.readingReport;
-    const state = readPraxisReadingState(kind);
+    const state = readReadingAssessmentState(kind);
     if (!state.report) return;
     const index = Number(field.dataset.readingScore);
     if (field.value === "") delete state.report.selfScores[index];
-    else state.report.selfScores[index] = Number(field.value);
-    savePraxisReadingState(kind, state);
-    if (kind === "diagnostic") {
-      holder.querySelector("#reading-plan-title").parentElement.outerHTML = praxisReadingStudyPlan(praxisReadingResults(kind, state.report), state.report);
-      holder.querySelector("[data-reading-score-status]").textContent = "Study plan updated.";
+    else state.report.selfScores[index] = readingAssessments[kind].guide.scoreOptions.find(score => String(score) === field.value);
+    saveReadingAssessmentState(kind, state);
+    if (readingAssessments[kind].route === "diagnostic") {
+      holder.querySelector("#reading-plan-title").parentElement.outerHTML = readingAssessmentStudyPlan(kind, readingAssessmentItemResults(kind, state.report), state.report);
+      field.closest("details").querySelector("[data-reading-score-status]").textContent = "Study plan updated.";
     }
   }
 });

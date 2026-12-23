@@ -165,6 +165,14 @@ function nesReadingHome() {
         <li><strong>2</strong> open-response assignments</li>
       </ul>
     </header>
+    <section class="panel subsection" aria-labelledby="nes-reading-diagnostic">
+      <h2 id="nes-reading-diagnostic">Diagnostic and Study Plan</h2>
+      <p>Answer 30 untimed questions and try both written assignments. Your results identify skills to review and link to the related lessons and quizzes.</p>
+      <div class="actions">
+        ${button("Open NES 890 diagnostic", nesReadingRoute + "/diagnostic", true)}
+        ${button("My NES 890 study plan", nesReadingRoute + "/diagnostic/results")}
+      </div>
+    </section>
     <section class="subsection" aria-labelledby="nes-reading-sections">
       <div class="heading">
         <h2 id="nes-reading-sections">Study by Pearson Subarea</h2>
