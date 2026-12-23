@@ -285,3 +285,35 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 @media (max-width: 760px) {
   .nes-domain-grid { grid-template-columns: 1fr; }
 }
+
+.elementary-literacy h3 {margin-top:1.25rem}
+.literacy-table-wrap {margin-top:1rem;overflow-x:auto}
+.literacy-table {width:100%;border-collapse:collapse;font-size:.93rem}
+.literacy-table th,.literacy-table td {padding:.6rem .55rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
+.literacy-table thead {background:var(--pale)}
+.literacy-table th[scope=row] {font-weight:700}
+.literacy-table:not(.literacy-case) {min-width:520px}
+.literacy-case,.literacy-note {margin-top:1rem}
+.literacy-reveal {margin-top:1rem;padding:.85rem 1rem;border-radius:.55rem;background:var(--pale)}
+.literacy-reveal summary {color:var(--green);font-weight:750;cursor:pointer}
+.literacy-reveal summary + p {margin-top:.8rem}
+.literacy-question {min-width:0;margin:1.25rem 0 0;padding:.25rem 0 0;border:0}
+.literacy-question legend {font-weight:750;padding:0}
+.literacy-question .choice {cursor:pointer}
+.literacy-result:not(:empty) {font-weight:750;margin-top:.75rem}
+.praxis-reading-format {display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;list-style:none;margin:1.15rem 0 0;padding:0;color:var(--sub)}
+.praxis-reading-format strong {color:var(--ink)}
+.praxis-reading-card {min-height:0}
+.praxis-reading-card .meta {font-size:.92rem}
+.praxis-reading-written h3 {margin-top:1.4rem}
+
+.reading-exam-navigation summary,.reading-review summary {cursor:pointer;color:var(--green);font-weight:750}
+.reading-jump-list {display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:.8rem 0;padding:0}
+.reading-jump {min-width:44px;padding:.45rem}
+.reading-answered {background:var(--pale)}
+.reading-jump[aria-current="step"] {border:2px solid var(--green)}
+.reading-exam-choices {margin-top:.6rem}
+.reading-draft-label,.reading-score-label {display:block;font-weight:700;margin-top:.85rem}
+.reading-score-label select {margin-inline-start:.45rem}
+.reading-response-copy {white-space:pre-wrap;overflow-wrap:anywhere}
+#reading-exam-draft {display:block;width:100%;margin-top:.35rem;padding:.65rem;font:inherit;color:var(--ink);border:1px solid #a9bfbd;border-radius:.5rem}

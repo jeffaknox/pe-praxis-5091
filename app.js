@@ -966,14 +966,20 @@ function tick() {
 function render() {
   clearInterval(clock);
   const route = location.hash.slice(1) || "licensure";
-  const [page, id, detail] = route.split("/");
+  const [page, id, detail, topic, activity] = route.split("/");
   const state = licensureStates.find(state => state.slug === page);
   const endorsement = state?.endorsements.find(endorsement => endorsement.slug === id);
+  const literacyPage = endorsement?.slug === "elementary-education" && detail === "literacy";
+  const praxisReadingPage = endorsement?.slug === "elementary-education" && detail === "praxis-5205";
+  const readingSection = praxisReadingPage ? praxisReadingSections.find(section => section.id === topic) : null;
   const directoryPage = page === "licensure" || Boolean(state);
   const peEndorsementPage = Boolean(endorsement?.study);
   const sharedPage = peEndorsementPage || ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
-  document.title = endorsement ? endorsement.title + " | Teacher Licensure Exams" :
+  document.title = praxisReadingPage ? (readingSection?.title ||
+    (Object.hasOwn(praxisReadingAssessments, topic) ? praxisReadingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
+    literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
+    endorsement ? endorsement.title + " | Teacher Licensure Exams" :
     directoryPage ? "Teacher Licensure Exams" : "PE Teacher Licensure Study Guide";
   document.querySelectorAll("[data-pe-nav]").forEach(item => {
     item.hidden = directoryPage && !peEndorsementPage;
@@ -999,7 +1005,8 @@ function render() {
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
   const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
-  main.innerHTML = state ? (id ? endorsementPage(state, endorsement) : licensureHome(state)) :
+  main.innerHTML = praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection) :
+    state ? (literacyPage ? elementaryLiteracyPage(state) : id ? endorsementPage(state, endorsement) : licensureHome(state)) :
     nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
@@ -1013,6 +1020,9 @@ function render() {
   if (page === "quiz" && quiz?.deadline) {
     tick();
     if (quiz) clock = setInterval(tick, 1000);
+  }
+  if (praxisReadingPage && topic === "full-exam" && activity === "session" && tickPraxisReadingExam()) {
+    clock = setInterval(tickPraxisReadingExam, 1000);
   }
 }
 function updatePlan(id, field, value) {

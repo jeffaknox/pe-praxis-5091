@@ -16,7 +16,7 @@ const licensureStates = [
         title: "Elementary Education",
         grades: "K–5",
         framework: elementaryEducationFramework,
-        summary: "Literacy and elementary content knowledge"
+        summary: "Exam paths and a literacy study unit for Praxis 5205 and NES 890"
       },
       {
         slug: "integrated-early-childhood",
@@ -48,7 +48,7 @@ const licensureStates = [
 
 function endorsementStatus(endorsement) {
   if (endorsement.study) return '<span class="licensure-status available">Study guide available</span>';
-  if (endorsement.framework) return '<span class="licensure-status next">Exam paths available</span>';
+  if (endorsement.framework) return '<span class="licensure-status available">Literacy pilot available</span>';
   return '<span class="licensure-status">Planned</span>';
 }
 
@@ -111,6 +111,7 @@ function elementaryEducationFramework(state) {
           <h3>Praxis 5205</h3>
           <p>Teaching Reading: Elementary</p>
           <p class="elementary-score">Tennessee qualifying score <strong>159</strong></p>
+          ${button("Open Praxis 5205 study guide", praxisReadingRoute, true)}
           <a href="https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf">ETS study companion</a>
         </article>
         <article class="card elementary-option">
@@ -119,6 +120,9 @@ function elementaryEducationFramework(state) {
           <p class="elementary-score">Tennessee qualifying score <strong>240</strong></p>
           <a href="https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_obj_890.htm">Pearson test framework</a>
         </article>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="#${state.slug}/elementary-education/literacy">Study phonemic awareness and phonics</a>
       </div>
     </section>
     <section class="elementary-requirement" aria-labelledby="elementary-content">
@@ -160,7 +164,7 @@ function elementaryEducationFramework(state) {
     <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
       <h2 id="elementary-prep">Study Guides in Development</h2>
       <ul class="refs">
-        <li><strong>Literacy</strong> · Shared lessons on reading development, instruction, and assessment, with separate practice for Praxis 5205 and NES 890.</li>
+        <li><strong>Literacy</strong> · Lessons on fluency, vocabulary, comprehension, and assessment are planned.</li>
         <li><strong>Content knowledge</strong> · Lessons in reading and language arts, mathematics, social studies, and science, with a topic map for each provider’s subtests.</li>
         <li><strong>Practice and review</strong> · Topic checks, subtest practice, and study recommendations based on missed questions.</li>
       </ul>
