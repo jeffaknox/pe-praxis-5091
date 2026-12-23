@@ -965,30 +965,42 @@ function tick() {
 }
 function render() {
   clearInterval(clock);
-  const route = location.hash.slice(1) || "exams";
+  const route = location.hash.slice(1) || "licensure";
   const [page, id, detail] = route.split("/");
-  const sharedPage = ["exams", "register", "account", "main"].includes(page);
+  const state = licensureStates.find(state => state.slug === page);
+  const endorsement = state?.endorsements.find(endorsement => endorsement.slug === id);
+  const directoryPage = page === "licensure" || Boolean(state);
+  const peEndorsementPage = Boolean(endorsement?.study);
+  const sharedPage = peEndorsementPage || ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
+  document.title = endorsement ? endorsement.title + " | Teacher Licensure Exams" :
+    directoryPage ? "Teacher Licensure Exams" : "PE Teacher Licensure Study Guide";
+  document.querySelectorAll("[data-pe-nav]").forEach(item => {
+    item.hidden = directoryPage && !peEndorsementPage;
+  });
   document.querySelectorAll("[data-praxis-nav]").forEach(item => {
-    item.hidden = nesPage || sharedPage;
+    item.hidden = nesPage || directoryPage || sharedPage;
   });
   document.querySelectorAll("[data-nes-nav]").forEach(item => {
     item.hidden = !nesPage;
   });
-  document.querySelector("#exam-sources").href = nesPage ? "#nes/about" : "#sources";
+  const sourcesLink = document.querySelector("#exam-sources");
+  sourcesLink.hidden = directoryPage && !endorsement?.study;
+  sourcesLink.href = nesPage ? "#nes/about" : "#sources";
   const nesNav = { study: "nes-study", domain: "nes-study", lesson: "nes-study",
     competency: "nes-study", "competency-review": "nes-study",
     practice: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
     session: "nes-practice", review: "nes-practice",
     progress: "nes-progress" };
-  const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
+  const navPage = directoryPage ? "licensure" : nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { exams: licensureHome, home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
-  main.innerHTML = nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
+  const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
+  main.innerHTML = state ? (id ? endorsementPage(state, endorsement) : licensureHome(state)) :
+    nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
   if (["practice", "exam-practice", "plan"].includes(page) && quiz) {

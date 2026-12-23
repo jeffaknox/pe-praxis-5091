@@ -135,8 +135,9 @@ function nesSharedReading(topic, showOpen = false, includeCase = false) {
       topic.scenario ? '<aside><h3>Apply it in PE</h3><p>' + html(topic.scenario) + '</p></aside>' : '') + '</details>';
 }
 
-function licensureHome() {
-  return '<section class="hero"><div class="hero-copy"><h1>PE Teacher Licensure Study Guide</h1>' +
+function peExamHome() {
+  return '<a class="breadcrumb" href="#licensure">Tennessee endorsements</a>' +
+    '<section class="hero"><div class="hero-copy"><h1>PE Teacher Licensure Study Guide</h1>' +
     '<p>Choose your exam to study its topics and practice applying them in K–12 physical education.</p></div>' +
     '<div class="hero-image" role="img" aria-label="Physical education class in a school gym"></div></section>' +
     '<section aria-labelledby="exam-choice"><div class="heading"><h2 id="exam-choice">Choose your exam</h2></div><div class="grid">' +

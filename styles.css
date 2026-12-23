@@ -189,6 +189,88 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .nes-domain-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .nes-crumbs { display: flex; align-items: baseline; gap: .5rem; flex-wrap: wrap; margin-bottom: .75rem; }
 [data-praxis-nav][hidden], [data-nes-nav][hidden] { display: none; }
+[data-pe-nav][hidden] {display:none}
+
+.licensure-hero {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(14rem,.4fr);
+  align-items:center;
+  gap:clamp(1.5rem,5vw,4rem);
+  padding:clamp(1.5rem,5vw,4rem);
+  border-radius:1.35rem;
+  background:linear-gradient(115deg,#102e35,#164b46);
+  color:white;
+}
+.licensure-hero h1 {
+  max-width:14ch;
+  font-family:Georgia,serif;
+  font-size:clamp(2.5rem,6.5vw,5.25rem);
+  font-weight:500;
+  line-height:1.02;
+}
+.licensure-hero p {margin-top:1rem;color:#e3f0ec}
+.licensure-launch {
+  border-left:1px solid #729791;
+  padding-left:clamp(1.25rem,4vw,2.5rem);
+}
+.licensure-launch span {color:var(--orange);font-weight:750;font-size:.9rem}
+.licensure-launch strong {display:block;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;margin-top:.35rem}
+.licensure-launch p {margin-top:.65rem}
+.licensure-states {margin-top:1rem}
+.licensure-directory {margin-top:clamp(1.8rem,4vw,3rem)}
+.licensure-directory > p {color:var(--sub);margin-top:.45rem}
+.licensure-grid {
+  list-style:none;
+  margin:1.25rem 0 0;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:1rem;
+}
+.licensure-card {
+  display:grid;
+  align-content:start;
+  gap:.7rem;
+  min-height:100%;
+  padding:1.15rem;
+  border:1px solid var(--rule);
+  border-radius:.85rem;
+  text-decoration:none;
+  color:var(--ink);
+  background:white;
+}
+.licensure-card.available {background:#f0faf5;border-color:#86b7a8}
+.licensure-card:hover {border-color:var(--green);background:#f4fbf8}
+.licensure-card:hover h3 {color:var(--green);text-decoration:underline}
+.licensure-card h3 {font-size:1.35rem}
+.licensure-card p,.licensure-placeholder p {color:var(--sub)}
+.licensure-card-meta {display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .75rem}
+.licensure-grades {font-weight:750;font-size:.9rem}
+.licensure-status {
+  display:inline-block;
+  padding:.2rem .55rem;
+  border-radius:.4rem;
+  color:#45595d;
+  background:#edf1f0;
+  font-size:.875rem;
+  font-weight:700;
+}
+.licensure-status.available {color:#075848;background:#d7f0e3}
+.licensure-status.next {color:#754311;background:#fff0d9}
+.licensure-placeholder {
+  border:1px solid var(--rule);
+  border-radius:1rem;
+  padding:clamp(1.25rem,4vw,3rem);
+  background:white;
+}
+.licensure-placeholder .licensure-status,.licensure-placeholder p {margin-top:1rem}
+@media (max-width:880px) {
+  .licensure-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:590px) {
+  .licensure-hero,.licensure-grid {grid-template-columns:1fr}
+  .licensure-launch {border-left:0;border-top:1px solid #729791;padding:1rem 0 0}
+}
 
 @media (max-width: 760px) {
   .nes-domain-grid { grid-template-columns: 1fr; }
