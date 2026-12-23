@@ -165,7 +165,7 @@ function elementaryEducationFramework(state) {
     <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
       <h2 id="elementary-prep">Study Guides in Development</h2>
       <ul class="refs">
-        <li><strong>Literacy practice</strong> · More NES 890 quizzes and practice assessments are in development.</li>
+        <li><strong>Literacy practice</strong> · NES 890 diagnostic and full-length practice assessments are in development.</li>
         <li><strong>Content knowledge</strong> · Lessons in reading and language arts, mathematics, social studies, and science, with a topic map for each provider’s subtests.</li>
         <li><strong>Practice and review</strong> · Topic checks, subtest practice, and study recommendations based on missed questions.</li>
       </ul>
