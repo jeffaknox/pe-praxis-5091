@@ -611,22 +611,40 @@ function assessmentProgress() {
     '<div class="actions">' + (revised ? startButton("Start timed practice", "timed", true) : button("Continue to the full-length exam", "exam-practice", true)) +
     '</div></section>';
 }
+const studyAccountAreas = [
+  {
+    id: "physical-education",
+    name: "Physical Education",
+    route: "tennessee/physical-education",
+    exams: [
+      { id: "praxis-5091", name: "Praxis 5091", route: "home", progress: "plan", label: "Praxis 5091 Study Plan" },
+      { id: "nes-516", name: "NES 516", route: "nes", progress: "nes/progress", label: "NES 516 Progress" }
+    ]
+  },
+  {
+    id: "elementary",
+    name: "Elementary Education K–5",
+    route: "tennessee/elementary-education",
+    exams: [
+      { id: "praxis-5205", name: "Praxis 5205", route: praxisReadingRoute, progress: praxisReadingRoute + "/progress", label: "Praxis 5205 Study Plan" },
+      { id: "nes-890", name: "NES 890", route: nesReadingRoute, progress: nesReadingRoute + "/progress", label: "NES 890 Study Plan" }
+    ]
+  }
+];
+
 function accountPage(context) {
   const state = account?.state() || {};
-  const elementaryGuides = {
-    elementary: ["Elementary Education K–5", "tennessee/elementary-education"],
-    "praxis-5205": ["Praxis 5205", praxisReadingRoute],
-    "nes-890": ["NES 890", nesReadingRoute]
-  };
-  const returnGuide = Object.hasOwn(elementaryGuides, context) ? elementaryGuides[context] : null;
-  const benefits = '<p>One username and password work across all TeacherLicensureExams.com study guides. You can also study as a guest.</p>' +
-    (returnGuide
-      ? '<p>Signing in syncs Elementary Education topic progress and missed-question review across devices. Full exam attempts and written drafts are saved in this browser.</p>'
-      : '<p>Separate study progress is saved for each exam. In Elementary Education, signing in syncs topic progress and missed-question review. Full literacy exam attempts and written drafts are saved in this browser.</p>');
+  const returnGuide = studyAccountAreas.flatMap(area => [area, ...area.exams]).find(guide => guide.id === context);
+  const returnLink = returnGuide
+    ? '<p><a class="breadcrumb" href="#' + returnGuide.route + '">Return to ' + html(returnGuide.name) + '</a></p>'
+    : '';
+  const progress = '<section class="subsection" aria-labelledby="account-progress"><h2 id="account-progress">Study Progress by Exam</h2>' +
+    '<div class="grid subsection">' + studyAccountAreas.map(area => '<section class="panel"><h3>' + html(area.name) + '</h3>' +
+      '<ul class="refs">' + area.exams.map(exam => '<li><a href="#' + exam.progress + '">' + html(exam.label) + '</a></li>').join("") +
+      '</ul></section>').join("") + '</div></section>';
+  const benefits = '<p>Sign in with one account to sync progress across devices. Each exam keeps its own study record. You can also study and view progress as a guest.</p>' +
+    '<p class="meta">Elementary Education diagnostic and full-length exam attempts and written drafts are saved in this browser.</p>';
   const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
-  const guest = '<div class="actions">' + (returnGuide
-    ? button("Return to " + returnGuide[0], returnGuide[1])
-    : button("Praxis study plan", "plan") + button("NES progress", "nes/progress")) + '</div>';
   let controls;
   if (!state.configured) {
     controls = '<p>Account sign-in is awaiting setup. You can keep studying as a guest, with progress saved in this browser.</p>';
@@ -653,15 +671,15 @@ function accountPage(context) {
         '<div class="actions"><button class="button">Create account</button></div></form></section>' :
         '<p>Account creation is temporarily closed. You can continue as a guest.</p>');
   }
-  return '<div class="narrow">' + intro("Teacher Licensure Exams Account", "Sign in or continue as a guest.") +
-    '<section class="panel reading-block">' + benefits + controls + guest + '</section></div>';
+  return '<div class="narrow">' + returnLink + '<header class="page-intro"><h1>Teacher Licensure Exams Account</h1></header>' +
+    '<section class="panel reading-block">' + benefits + controls + '</section>' + progress + '</div>';
 }
 function plan() {
   return intro("My Study Plan", "Take the pre-test, work through your priorities, and take the full-length exam to get a revised plan.") +
     '<div class="panel plan-summary"><strong>' + completedCount() + ' of ' + concepts.length + ' concepts complete.</strong>' +
     '<p class="meta">' + (account?.state().user ? html(account.state().status) :
       storageEnabled ? 'Guest progress and results are saved in this browser.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p>' +
-    '<div class="actions">' + button(account?.state().user ? "Manage account" : "Optional sign-in for cross-device progress", "account") + '</div></div>' +
+    '<div class="actions">' + button(account?.state().user ? "Manage account" : "Optional sign-in for cross-device progress", "account/praxis-5091") + '</div></div>' +
     assessmentProgress() +
     categories.map(category => '<section class="panel group"><h2>' + html(category.short) + '</h2>' +
       concepts.filter(lesson => lesson.category === category.id).map(lesson => {
@@ -1011,10 +1029,11 @@ function render() {
     nesReadingPage ? (nesReadingAssessment?.title || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
     elementaryChoicePage ? "Which Exam Should I Take? | Elementary Education K–5" :
     literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
+    page === "account" ? "Account | Teacher Licensure Exams" :
     endorsement ? endorsement.title + " | Teacher Licensure Exams" :
     directoryPage ? "Teacher Licensure Exams" : "PE Teacher Licensure Study Guide";
   document.querySelectorAll("[data-pe-nav]").forEach(item => {
-    item.hidden = directoryPage && !peEndorsementPage;
+    item.hidden = page === "account" || directoryPage && !peEndorsementPage;
   });
   document.querySelectorAll("[data-praxis-nav]").forEach(item => {
     item.hidden = nesPage || directoryPage || sharedPage;
@@ -1032,7 +1051,7 @@ function render() {
     else item.removeAttribute("aria-current");
   });
   const sourcesLink = document.querySelector("#exam-sources");
-  sourcesLink.hidden = directoryPage && !endorsement?.study;
+  sourcesLink.hidden = page === "account" || directoryPage && !endorsement?.study;
   sourcesLink.href = nesPage ? "#nes/about" : "#sources";
   const nesNav = { study: "nes-study", domain: "nes-study", lesson: "nes-study",
     competency: "nes-study", "competency-review": "nes-study",
@@ -1043,10 +1062,11 @@ function render() {
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
-    if (a.dataset.nav === "account" && endorsement?.slug === "elementary-education") {
-      a.href = "#account/" + (praxisReadingPage ? "praxis-5205" : nesReadingPage ? "nes-890" : "elementary");
-    } else if (a.dataset.nav === "account") {
-      a.href = page === "account" ? "#" + route : "#account";
+    if (a.dataset.nav === "account") {
+      const context = literacyExam || (endorsement?.slug === "elementary-education" ? "elementary" :
+        peEndorsementPage || page === "exams" || page === "register" ? "physical-education" :
+        nesPage ? "nes-516" : !directoryPage ? "praxis-5091" : "");
+      a.href = page === "account" ? "#" + route : "#account" + (context ? "/" + context : "");
     }
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;

@@ -451,7 +451,7 @@ function nesProgressPage() {
           ' · ' + answered.filter(answer => answer === 0).length + ' of ' + answered.length + ' correct' :
           ' · ' + answered.length + ' of ' + questions.length + ' answered') + '</li>';
     }).join("") + '</ul><p class="meta">' + html(status) + '</p><div class="actions">' +
-    button("Account", "account") + '</div></section></div>';
+    button("Account", "account/nes-516") + '</div></section></div>';
 }
 
 function nesMixedCount() {
