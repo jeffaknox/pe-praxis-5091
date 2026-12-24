@@ -1,0 +1,312 @@
+"use strict";
+
+const literacyPracticeBanks = new Map();
+const literacyPracticeMemory = new Map();
+
+function literacyPracticePool(exam) {
+  if (literacyPracticeBanks.has(exam)) return literacyPracticeBanks.get(exam);
+  const { diagnostic, full } = literacyStudyRoutes[exam];
+  const guide = readingAssessments[full].guide;
+  const bank = new Map();
+  const add = (key, item) => bank.set(key, { key, ...item });
+  const sections = exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  for (const section of sections) {
+    (literacyChecks.get(exam + "-" + section.id + "-check") || []).forEach((item, index) =>
+      add("section:" + section.id + ":" + index, { ...item, section: section.id, path: guide.route + "/" + section.id }));
+  }
+  for (const topic of literacyTopicByExam[exam].values()) {
+    literacyQuizItems(exam, topic.id).forEach((item, index) => add("topic:" + topic.id + ":" + index, {
+      ...item, answer: 0, section: topic.section.id, path: topic.path
+    }));
+  }
+  for (const kind of [diagnostic, full]) {
+    readingAssessmentItems(kind).forEach((item, index) => add("exam:" + kind + ":" + index, {
+      ...item, answer: 0, assessment: true, path: guide.route + "/" + item.section
+    }));
+  }
+  literacyPracticeBanks.set(exam, bank);
+  return bank;
+}
+
+function literacyQuizItems(exam, id) {
+  if (exam === "praxis-5205") return praxis5205TopicQuizItems(id);
+  const cases = nes890TopicQuizCases[id] || [];
+  return nes890TopicQuizPrompts.flatMap((_, type) => cases.map((studyCase, index) => ({
+    ...nes890QuizItem(id, index, type), family: id + ":" + index
+  })));
+}
+
+function literacyReviewKeys(exam) {
+  return elementaryDashboardProgress(exam).missed || {};
+}
+
+function updateLiteracyReview(exam, responses) {
+  const current = literacyReviewKeys(exam);
+  const missed = { ...current };
+  for (const [key, right] of responses) {
+    if (right) delete missed[key];
+    else missed[key] = true;
+  }
+  const keys = Object.keys(missed);
+  if (keys.length !== Object.keys(current).length || keys.some(key => !current[key])) {
+    updateElementaryDashboardProgress(exam, { missed });
+  }
+}
+
+function literacyQueueAssessment(kind, report) {
+  const exam = readingAssessments[kind].guide === praxisReadingGuide ? "praxis-5205" : "nes-890";
+  updateLiteracyReview(exam, readingAssessmentItemResults(kind, report).map((item, index) => [
+    "exam:" + kind + ":" + index, item.right
+  ]));
+}
+
+function literacyPracticeKey(exam) {
+  return profileKey + ":literacy-practice-v1:" + exam;
+}
+
+function readLiteracyPractice(exam) {
+  const key = literacyPracticeKey(exam);
+  return stored(key) || literacyPracticeMemory.get(key) || {};
+}
+
+function saveLiteracyPractice(exam, state) {
+  const key = literacyPracticeKey(exam);
+  literacyPracticeMemory.set(key, state);
+  try { localStorage.setItem(key, JSON.stringify(state)); }
+  catch { storageEnabled = false; }
+}
+
+function literacyPracticeCards(exam, selectedSection) {
+  const { route, name, diagnostic, full } = literacyStudyRoutes[exam];
+  const state = readLiteracyPractice(exam);
+  const bank = literacyPracticePool(exam);
+  const queueCount = Object.keys(literacyReviewKeys(exam)).filter(key => bank.has(key)).length;
+  const sections = exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const selected = sections.find(section => section.id === selectedSection);
+  const start = (mode, label, section = "") => `<button type="button" class="button" data-literacy-practice-start="${mode}" data-literacy-practice-section="${section}" ${state.run ? "disabled" : ""}>${html(label)}</button>`;
+  const actions = state.run
+    ? `<div class="panel subsection"><p>A ${html(state.run.title.toLowerCase())} set is in progress.</p><div class="actions">
+        ${button("Resume practice set", route + "/practice/session", true)}
+        <button type="button" class="button" data-literacy-practice-discard>Discard unfinished set</button>
+      </div></div>` : "";
+  return `
+    <article class="narrow" data-literacy-practice="${exam}">
+      <a class="breadcrumb" href="#${route}">${name} study guide</a>
+      ${intro(name + " Practice", "Use short sets between the diagnostic and full-length exam.")}
+      ${actions}
+      ${state.report ? `<div class="actions">${button("Latest short-set results", route + "/practice/results")}</div>` : ""}
+      <div class="grid subsection">
+        <section class="card"><h2>Mixed Review</h2><p>15 questions across study areas with explanations after each answer.</p>
+          ${start("mixed", "Start mixed review")}</section>
+        <section class="card"><h2>Short Timed Practice</h2><p>20 questions in 25 minutes. Review explanations after submission.</p>
+          ${start("timed", "Start timed practice")}</section>
+        <section class="card"><h2>Missed-Question Review</h2><p>${queueCount} ${queueCount === 1 ? "question" : "questions"} ready to retry. A correct retry clears the question from the queue.</p>
+          ${queueCount ? start("missed", "Retry missed questions") : "<p>Questions appear here after an incorrect answer in a topic quiz or a practice set, or after an assessment is submitted.</p>"}</section>
+      </div>
+      <section class="panel subsection"><h2>Practice by ${exam === "praxis-5205" ? "Content Category" : "Subarea"}</h2>
+        ${selected ? `<p>Recommended review · <strong>${html(selected.title)}</strong></p>` : ""}
+        <p>Answer 15 questions from one area with feedback as you go.</p>
+        <div class="actions">${sections.map(section => start("section", section.title, section.id)).join("")}</div>
+      </section>
+      <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))}
+        ${button("Open full-length exam", readingAssessmentPath(full))}
+        ${button("Open my study plan", route + "/progress")}</div>
+    </article>`;
+}
+
+function newLiteracyPractice(exam, mode, section) {
+  const bank = literacyPracticePool(exam);
+  const sections = exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const selected = sections.find(item => item.id === section);
+  const titles = { mixed: "Mixed Review", timed: "Short Timed Practice", missed: "Missed-Question Review", section: selected?.title };
+  if (!Object.hasOwn(titles, mode) || !titles[mode]) return null;
+  const candidates = mode === "missed"
+    ? Object.keys(literacyReviewKeys(exam)).map(key => bank.get(key)).filter(Boolean)
+    : [...bank.values()].filter(item => !item.assessment && (mode !== "section" || item.section === section) &&
+      (mode !== "timed" || sections.find(group => group.id === item.section)?.number !== "VI") &&
+      (mode !== "timed" || item.section !== "open-response"));
+  const bySection = new Map();
+  const families = new Set();
+  for (const item of shuffled(candidates)) {
+    const family = item.family || item.prompt;
+    if (mode !== "missed" && families.has(family)) continue;
+    families.add(family);
+    if (!bySection.has(item.section)) bySection.set(item.section, []);
+    bySection.get(item.section).push(item);
+  }
+  const ordered = [];
+  const groups = shuffled([...bySection.values()]);
+  const count = mode === "timed" ? 20 : 15;
+  while (ordered.length < count && groups.some(group => group.length)) {
+    for (const group of groups) {
+      if (ordered.length < count && group.length) ordered.push(group.shift());
+    }
+  }
+  if (!ordered.length) return null;
+  return {
+    id: globalThis.crypto?.randomUUID?.() || Date.now() + "-" + Math.random(), title: titles[mode], index: 0,
+    questions: ordered.map(item => item.key), options: ordered.map(item => shuffled(item.options.map((_, index) => index))),
+    answers: {}, deadline: mode === "timed" ? Date.now() + 25 * 60_000 : null
+  };
+}
+
+function finishLiteracyPractice(exam, state) {
+  const run = state.run;
+  if (!run) return;
+  const bank = literacyPracticePool(exam);
+  const timedOut = Boolean(run.deadline && run.deadline <= Date.now());
+  saveLiteracyPractice(exam, { report: { ...run, timedOut } });
+  updateLiteracyReview(exam, run.questions.map((key, index) => [key, run.answers[index] === bank.get(key)?.answer]));
+}
+
+function literacyPracticeView(exam, activity) {
+  const { route } = literacyStudyRoutes[exam];
+  const state = readLiteracyPractice(exam);
+  if (state.run?.deadline && state.run.deadline <= Date.now()) {
+    finishLiteracyPractice(exam, state);
+    if (activity === "session") return literacyPracticeResults(exam, readLiteracyPractice(exam).report);
+  }
+  if (activity === "results") return literacyPracticeResults(exam, state.report);
+  if (activity !== "session" || !state.run) {
+    return activity === "session" && state.report ? literacyPracticeResults(exam, state.report) : literacyPracticeCards(exam, activity);
+  }
+  const run = state.run;
+  const item = literacyPracticePool(exam).get(run.questions[run.index]);
+  if (!item) return literacyPracticeCards(exam);
+  const selected = run.answers[run.index];
+  const reveal = !run.deadline && selected !== undefined;
+  return `
+    <article class="narrow" data-literacy-practice="${exam}" data-literacy-practice-run="${html(run.id)}" data-literacy-practice-index="${run.index}">
+      <a class="breadcrumb" href="#${route}/practice">Practice sets</a>
+      ${intro(run.title, "Question " + (run.index + 1) + " of " + run.questions.length + " · " + Object.keys(run.answers).length + " answered")}
+      ${run.deadline ? '<p id="literacy-short-clock" role="timer"></p>' : ""}
+      <section class="panel concept-check">
+        <fieldset><legend id="literacy-practice-question" tabindex="-1">${html(item.prompt)}</legend>
+          ${run.options[run.index].map(index => `<button type="button"
+            class="choice concept-answer${reveal && index === item.answer ? " correct" : selected === index && reveal ? " missed" : ""}"
+            data-literacy-practice-answer="${index}" ${reveal ? "disabled" : ""} ${run.deadline ? `aria-pressed="${selected === index}"` : ""}>${html(item.options[index])}</button>`).join("")}
+        </fieldset>
+        <div id="literacy-practice-feedback" data-literacy-practice-feedback aria-live="polite">${reveal ? literacyAnswerFeedback(item, selected) : ""}</div>
+        <p class="meta" data-literacy-set-count>${Object.keys(run.answers).length} of ${run.questions.length} answered.</p>
+        <div class="actions">
+          ${run.index ? '<button class="button" type="button" data-literacy-practice-step="-1">Previous</button>' : ""}
+          ${run.index < run.questions.length - 1 ? '<button class="button primary" type="button" data-literacy-practice-step="1">Next question</button>' : ""}
+          <button class="button" type="button" data-literacy-practice-finish>Finish practice set</button>
+        </div>
+      </section>
+    </article>`;
+}
+
+function literacyAnswerFeedback(item, selected) {
+  const correct = selected === item.answer;
+  const explanation = item.explanations?.[selected] || item.explanation || "";
+  const right = correct ? "" : `<br><strong>Correct answer</strong> · ${html(item.options[item.answer])}`;
+  const lesson = !correct && item.path ? ` <a href="#${item.path}">Review the lesson</a>` : "";
+  return `<p class="feedback"><strong>${correct ? "Correct." : selected === undefined ? "Unanswered." : "Incorrect."}</strong> ${html(explanation || item.explanations?.[item.answer])}${right}${lesson}</p>`;
+}
+
+function literacyPracticeResults(exam, report) {
+  const route = literacyStudyRoutes[exam].route;
+  if (!report) return literacyPracticeCards(exam);
+  const bank = literacyPracticePool(exam);
+  const questions = report.questions.map(key => bank.get(key));
+  const correct = questions.filter((item, index) => item && report.answers[index] === item.answer).length;
+  return `
+    <article class="narrow">
+      <a class="breadcrumb" href="#${route}/practice">Practice sets</a>
+      ${intro(report.title + " Results", (report.timedOut ? "Time expired. " : "") + correct + " of " + questions.length + " correct.")}
+      <div class="actions">${button("Open missed-question review", route + "/practice", true)} ${button("Open my study plan", route + "/progress")}</div>
+      <section class="lesson subsection"><h2>Review Your Answers</h2>
+        <ol class="quiz-results">${questions.map((item, index) => item ? `<li><strong>${html(item.prompt)}</strong>
+          <p>Your answer · ${html(item.options[report.answers[index]] ?? "Unanswered")}</p>${literacyAnswerFeedback(item, report.answers[index])}</li>` : "").join("")}</ol>
+      </section>
+    </article>`;
+}
+
+function tickLiteracyPractice(exam) {
+  const timer = document.querySelector("#literacy-short-clock");
+  const state = readLiteracyPractice(exam);
+  if (!timer || !state.run?.deadline) return false;
+  const left = Math.ceil((state.run.deadline - Date.now()) / 1000);
+  if (left <= 0) {
+    finishLiteracyPractice(exam, state);
+    location.hash = literacyStudyRoutes[exam].route + "/practice/results";
+    return false;
+  }
+  timer.textContent = Math.floor(left / 60) + ":" + String(left % 60).padStart(2, "0") + " remaining";
+  return true;
+}
+
+document.addEventListener("click", event => {
+  const control = event.target.closest("[data-literacy-practice-start], [data-literacy-practice-discard], [data-literacy-practice-answer], [data-literacy-practice-step], [data-literacy-practice-finish], [data-literacy-review-assessment]");
+  if (!control) return;
+  const assessment = control.dataset.literacyReviewAssessment;
+  if (assessment) {
+    const config = readingAssessments[assessment];
+    const report = config && readReadingAssessmentState(assessment).report;
+    if (!report) return;
+    literacyQueueAssessment(assessment, report);
+    location.hash = config.guide.route + "/practice";
+    return;
+  }
+  const holder = control.closest("[data-literacy-practice]");
+  const exam = holder.dataset.literacyPractice;
+  const route = literacyStudyRoutes[exam].route;
+  const state = readLiteracyPractice(exam);
+  if (control.hasAttribute("data-literacy-practice-discard")) {
+    if (state.run && window.confirm("Discard this unfinished practice set?")) {
+      saveLiteracyPractice(exam, { report: state.report });
+      render();
+    }
+    return;
+  }
+  if (control.dataset.literacyPracticeStart) {
+    if (!state.run) {
+      const run = newLiteracyPractice(exam, control.dataset.literacyPracticeStart, control.dataset.literacyPracticeSection);
+      if (!run) return;
+      saveLiteracyPractice(exam, { ...state, run });
+    }
+    location.hash = route + "/practice/session";
+    return;
+  }
+  const run = state.run;
+  if (!run || holder.dataset.literacyPracticeRun !== run.id || Number(holder.dataset.literacyPracticeIndex) !== run.index) {
+    render();
+    return;
+  }
+  const expired = Boolean(run.deadline && run.deadline <= Date.now());
+  if (expired || control.hasAttribute("data-literacy-practice-finish")) {
+    const remaining = run.questions.length - Object.keys(run.answers).length;
+    if (expired || !remaining || window.confirm("Finish with " + remaining + " unanswered questions?")) {
+      finishLiteracyPractice(exam, state);
+      location.hash = route + "/practice/results";
+    }
+    return;
+  }
+  if (control.dataset.literacyPracticeAnswer !== undefined) {
+    if (!run.deadline && Object.hasOwn(run.answers, run.index)) return;
+    const item = literacyPracticePool(exam).get(run.questions[run.index]);
+    const value = Number(control.dataset.literacyPracticeAnswer);
+    run.answers[run.index] = value;
+    saveLiteracyPractice(exam, state);
+    if (!run.deadline) {
+      updateLiteracyReview(exam, [[item.key, value === item.answer]]);
+      for (const option of holder.querySelectorAll("[data-literacy-practice-answer]")) {
+        const key = Number(option.dataset.literacyPracticeAnswer);
+        option.disabled = option !== control;
+        option.setAttribute("aria-disabled", "true");
+        option.classList.toggle("correct", key === item.answer);
+        option.classList.toggle("missed", key === value && value !== item.answer);
+      }
+      control.setAttribute("aria-describedby", "literacy-practice-feedback");
+      holder.querySelector("[data-literacy-practice-feedback]").innerHTML = literacyAnswerFeedback(item, value);
+      holder.querySelector("[data-literacy-set-count]").textContent = Object.keys(run.answers).length + " of " + run.questions.length + " answered.";
+      return;
+    }
+  } else {
+    run.index = Math.min(run.questions.length - 1, Math.max(0, run.index + Number(control.dataset.literacyPracticeStep)));
+    saveLiteracyPractice(exam, state);
+  }
+  render();
+  document.querySelector("#literacy-practice-question")?.focus();
+});

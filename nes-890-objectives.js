@@ -125,6 +125,8 @@ function nes890ObjectiveIndex() {
     <article class="narrow">
       <a class="breadcrumb" href="#${nesReadingRoute}">NES 890 study guide</a>
       ${intro("NES 890 Objectives and Study Topics", "Use the objective pages to study all 98 topics from the study and course alignment sheets.")}
+      ${literacySearchControls("nes-890")}
+      <div data-literacy-topic-outline>
       ${nesReadingSections.map(section => `
         <section class="panel subsection">
           <h2><a href="#${nesReadingRoute}/${section.id}">${section.number}. ${html(section.title)}</a></h2>
@@ -135,6 +137,7 @@ function nes890ObjectiveIndex() {
                 <span class="meta"> · ${objective.topics.length} study topics</span></li>`).join("")}
           </ul>
         </section>`).join("")}
+      </div>
     </article>`;
 }
 
@@ -166,6 +169,8 @@ function nes890ObjectivePage(objective, topic) {
             <p>${html(check)}</p>
           </details>
         </section>
+        ${literacyVideoStudy("nes-890", id)}
+        ${literacyTopicControls("nes-890", id)}
         ${nes890TopicQuiz(id)}
         <nav class="actions subsection" aria-label="Study topic navigation">
           ${previous ? button("Previous topic", path + "/" + previous[0]) : button("Objective overview", path)}

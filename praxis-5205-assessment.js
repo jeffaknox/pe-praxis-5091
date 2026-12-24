@@ -144,9 +144,9 @@ function newReadingAssessmentRun(kind) {
 function finishReadingAssessment(kind, state) {
   if (!state.run) return;
   const { answers, responses, order } = state.run;
-  saveReadingAssessmentState(kind, {
-    report: { answers, responses, order, selfScores: {}, timedOut: readingAssessmentTimeExpired(state.run) }
-  });
+  const report = { answers, responses, order, selfScores: {}, timedOut: readingAssessmentTimeExpired(state.run) };
+  saveReadingAssessmentState(kind, { report });
+  literacyQueueAssessment(kind, report);
 }
 
 function readingAssessmentIntro(kind, state) {
@@ -312,6 +312,8 @@ function readingAssessmentStudyPlan(kind, results, report) {
             <li><a href="#${config.guide.route}/${section.id}">${html(section.title)}</a>
               <strong> · ${count - missed.length} of ${count} correct</strong>
               <div>Review ${html([...new Set(missed.map(item => item.skill))].join(", "))}.</div>
+              ${literacyDiagnosticLinks(kind, missed)}
+              <a href="#${guide.route}/practice/${section.id}">Practice this area</a>
             </li>`).join("")}
         </ol>` : '<p>You answered every selected-response question correctly. Review your written work next.</p>'}
       <h3 class="literacy-note">Written Response Practice</h3>
@@ -371,6 +373,11 @@ function readingAssessmentResults(kind, report) {
           </ul>
           <p class="literacy-note">These results show the number of practice questions answered correctly. Official score reports use a scaled score.</p>
         </section>`}
+      ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(kind === "full-exam" ? "diagnostic" : "nes-890-diagnostic").report, kind, report) : ""}
+      <div class="actions">
+        <button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>
+        ${button("Open my study plan", config.guide.route + "/progress")}
+      </div>
       <section class="lesson subsection praxis-reading-written">
         <h2>Review Your Written Responses</h2>
         <p>${config.guide.rubric} Review the model and scoring points before choosing.</p>

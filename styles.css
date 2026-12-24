@@ -345,3 +345,11 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
   font: inherit;
   resize: vertical;
 }
+
+.choice[data-literacy-practice-answer][aria-pressed="true"] {
+  border-color:var(--green);
+  box-shadow:inset 3px 0 0 var(--green);
+  background:#f1f6f6;
+}
+[data-literacy-topic-controls] { min-width:0; }
+[data-literacy-topic-controls] .filters label.reading-lesson-completion { display:flex; align-items:center; margin:0; }

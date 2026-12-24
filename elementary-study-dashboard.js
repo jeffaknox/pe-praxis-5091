@@ -31,10 +31,11 @@ function elementaryStudyDashboard(exam, sections, route) {
   const timedKey = praxis ? "full-exam" : "nes-890-full-exam";
   const diagnostic = elementaryStudyStatus(diagnosticKey);
   const timed = elementaryStudyStatus(timedKey);
-  const { lastSection, completed = {} } = elementaryDashboardProgress(exam);
+  const { lastSection, lastTopic, completed = {} } = elementaryDashboardProgress(exam);
   const completedCount = sections.filter(section => completed[section.id]).length;
   const previous = sections.find(section => section.id === lastSection);
-  const browse = route + "/" + (previous || sections[0]).id;
+  const recent = literacyTopicByExam[exam].get(lastTopic);
+  const browse = recent?.path || route + "/" + (previous || sections[0]).id;
   const diagnosticPath = readingAssessmentPath(diagnosticKey);
   const timedPath = readingAssessmentPath(timedKey);
   let nextLabel = "Start diagnostic";
@@ -48,18 +49,18 @@ function elementaryStudyDashboard(exam, sections, route) {
     nextLabel = "Resume diagnostic";
     nextPath = diagnosticPath + "/session";
     nextMessage = "Continue where you left off in the untimed diagnostic.";
-  } else if (timed.report?.timedOut) {
-    nextLabel = "Review timed exam results";
-    nextPath = timedPath + "/results";
-    nextMessage = "Your time expired. Review your score, answer explanations, and written responses.";
+  } else if (timed.report) {
+    nextLabel = "Open my updated study plan";
+    nextPath = route + "/progress";
+    nextMessage = "Compare your results by study area and choose what to practice next.";
   } else if (diagnostic.report) {
     nextLabel = "Open my study plan";
-    nextPath = diagnosticPath + "/results";
+    nextPath = route + "/progress";
     nextMessage = "Review the skills your diagnostic identified before taking the timed exam.";
-  } else if (previous) {
+  } else if (previous || recent) {
     nextLabel = "Resume studying";
     nextPath = browse;
-    nextMessage = "Return to " + previous.title + ", or start the diagnostic to identify priorities.";
+    nextMessage = "Return to " + (recent?.title || previous.title) + ", or start the diagnostic to identify priorities.";
   }
   return `
     <section class="subsection panel" aria-labelledby="elementary-next-step">
@@ -72,6 +73,11 @@ function elementaryStudyDashboard(exam, sections, route) {
       <label class="subsection reading-progress-label" for="elementary-lesson-progress">Lessons marked complete · ${completedCount} of ${sections.length}</label>
       <progress id="elementary-lesson-progress" value="${completedCount}" max="${sections.length}"></progress>
       ${elementaryAccountAccess(exam)}
+      <div class="actions">
+        ${button("Open practice sets", route + "/practice")}
+        ${button("Open my study plan", route + "/progress")}
+        ${button("Registration and study", route + "/registration")}
+      </div>
     </section>
     <section class="subsection" aria-labelledby="elementary-dashboard-practice">
       <h2 class="heading" id="elementary-dashboard-practice">Practice Exams</h2>
@@ -110,8 +116,8 @@ function elementaryStudyDashboard(exam, sections, route) {
 function elementaryAccountAccess(context) {
   const state = account?.state() || {};
   const message = state.user
-    ? `Signed in as <strong>${html(state.username)}</strong>. Lesson completion syncs through your account.`
-    : "Sign in with the same account you use for the PE study guides to sync Elementary Education lesson completion.";
+    ? `Signed in as <strong>${html(state.username)}</strong>. Topic progress and missed-question review sync through your account.`
+    : "Sign in with the same account you use for the PE study guides to sync Elementary Education topic progress and missed-question review.";
   return `<p class="muted">${message}</p>
     <div class="actions">${button(state.user ? "Manage account" : "Sign in or create an account", "account/" + context)}</div>`;
 }

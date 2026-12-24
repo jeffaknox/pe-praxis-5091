@@ -230,6 +230,8 @@ function praxis5205TopicIndex() {
     <article class="narrow">
       <a class="breadcrumb" href="#${praxisReadingRoute}">Praxis 5205 study guide</a>
       ${intro("Praxis 5205 Content Categories and Topics", "Explore all 52 content topics and 87 study outcomes from the study and course alignment sheets.")}
+      ${literacySearchControls("praxis-5205")}
+      <div data-literacy-topic-outline>
       ${[...praxisReadingSections, praxisAcrossCategories].map(section => `
         <section class="panel subsection">
           <h2><a href="#${praxisReadingRoute}/${section.id}">${section.number === "All" ? "" : section.number + ". "}${html(section.title)}</a></h2>
@@ -237,6 +239,7 @@ function praxis5205TopicIndex() {
           <ul class="refs">${praxis5205CategoryTopics(section).map(([code, title]) => `
             <li><a href="#${praxis5205TopicPath(section, code)}">${code}. ${html(title)}</a></li>`).join("")}</ul>
         </section>`).join("")}
+      </div>
       ${button("Open Response Preparation", praxisReadingRoute + "/assessment-instruction/workshop")}
     </article>`;
 }
@@ -280,6 +283,9 @@ function praxis5205TopicPage(section, topic) {
           </details>
           <p class="elementary-source"><a href="${praxisReadingCompanion}#page=${html(pages.match(/^\d+/)[0])}">ETS Study Companion · pp. ${html(pages)}</a></p>
         </section>`).join("")}
+      ${literacyVideoStudy("praxis-5205", code)}
+      ${literacyTopicControls("praxis-5205", code)}
+      ${readingTopicQuiz("praxis-5205", code)}
       <nav class="actions subsection" aria-label="Praxis 5205 topic navigation">
         ${button("Back to content category", parent)}
         ${previous ? button("Previous topic · " + previous[0], praxis5205TopicPath(section, previous[0])) : ""}

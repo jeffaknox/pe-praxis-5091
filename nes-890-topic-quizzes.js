@@ -836,7 +836,10 @@ function nes890QuizItem(id, index, type) {
     const [prompt, correct, first, second, ...explanations] = nes890ReviewedItems[id];
     return { prompt, options: [correct, first, second], explanations };
   }
-  const cases = nes890TopicQuizCases[id];
+  return literacyCaseQuizItem(nes890TopicQuizCases[id], index, type);
+}
+
+function literacyCaseQuizItem(cases, index, type) {
   const studyCase = cases[index];
   const comparisonCases = nes890ComparableChoices(cases, index, type).map(peer => cases[peer]);
   return {
@@ -854,26 +857,28 @@ function nes890QuizItem(id, index, type) {
 }
 
 function nes890TopicQuiz(id) {
-  const cases = nes890TopicQuizCases[id];
-  const total = cases.length * nes890TopicQuizPrompts.length;
+  return readingTopicQuiz("nes-890", id);
+}
+
+function readingTopicQuiz(exam, id) {
+  const questions = literacyQuizItems(exam, id);
+  const total = questions.length;
   const keyPositions = shuffled(Array.from({ length: total }, (_, index) => index % 3));
   return `
     <section class="subsection concept-check" aria-labelledby="nes-topic-quiz-title">
       <h2 id="nes-topic-quiz-title">Topic Practice Quiz</h2>
       <p>Answer ${total} questions. Choose one answer per question to see immediate feedback.</p>
-      <form data-nes-topic-quiz="${id}">
-        ${nes890TopicQuizPrompts.map((_, type) => cases.map((_, index) => {
-          const number = type * cases.length + index + 1;
-          const item = nes890QuizItem(id, index, type);
+      <form data-nes-topic-quiz="${id}" data-reading-quiz-exam="${exam}">
+        ${questions.map((item, index) => {
           const choices = shuffled([1, 2]);
-          choices.splice(keyPositions[number - 1], 0, 0);
+          choices.splice(keyPositions[index], 0, 0);
           return `
-            <fieldset data-nes-topic-item="${index}" data-nes-topic-type="${type}">
-              <legend>${number}. ${html(item.prompt)}</legend>
+            <fieldset data-nes-topic-item="${index}">
+              <legend>${index + 1}. ${html(item.prompt)}</legend>
               ${choices.map(choice => `<button type="button" class="choice concept-answer" data-nes-topic-answer="${choice}">${html(item.options[choice])}</button>`).join("")}
-              <div id="nes-topic-feedback-${number}" data-nes-topic-feedback aria-live="polite" aria-atomic="true"></div>
+              <div id="nes-topic-feedback-${index + 1}" data-nes-topic-feedback aria-live="polite" aria-atomic="true"></div>
             </fieldset>`;
-        }).join("")).join("")}
+        }).join("")}
         <p data-nes-topic-score role="status" aria-atomic="true">0 of ${total} answered.</p>
         <button class="button" type="reset">Reset topic quiz</button>
       </form>
@@ -888,11 +893,12 @@ document.addEventListener("click", event => {
   if (fieldset.dataset.answered) return;
 
   const id = form.dataset.nesTopicQuiz;
+  const exam = form.dataset.readingQuizExam || "nes-890";
   const index = Number(fieldset.dataset.nesTopicItem);
-  const type = Number(fieldset.dataset.nesTopicType);
   const choice = Number(button.dataset.nesTopicAnswer);
   const correct = choice === 0;
-  const item = nes890QuizItem(id, index, type);
+  const questions = literacyQuizItems(exam, id);
+  const item = questions[index];
   const feedback = fieldset.querySelector("[data-nes-topic-feedback]");
   fieldset.dataset.answered = correct ? "correct" : "incorrect";
   for (const option of fieldset.querySelectorAll("[data-nes-topic-answer]")) {
@@ -907,11 +913,13 @@ document.addEventListener("click", event => {
     : `<p class="feedback"><strong>Incorrect.</strong> ${html(item.explanations[choice])}
         <br><strong>Correct answer</strong> · ${html(item.options[0])}</p>`;
   const answered = form.querySelectorAll("[data-answered]").length;
-  const count = nes890TopicQuizCases[id].length * nes890TopicQuizPrompts.length;
+  const count = questions.length;
+  updateLiteracyReview(exam, [["topic:" + id + ":" + index, correct]]);
   const score = form.querySelector("[data-nes-topic-score]");
   if (answered === count) {
     const right = form.querySelectorAll('[data-answered="correct"]').length;
     score.textContent = right + " of " + count + " correct.";
+    saveLiteracyTopic(exam, id, { quiz: { right, total: count } });
   } else {
     score.textContent = answered + " of " + count + " answered.";
   }
