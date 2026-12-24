@@ -25,6 +25,10 @@ const reviewQuestions = topic => topic.reviewKeys.map(key => questionByKey.get(k
 const storageKey = "pe-praxis-5091-v1";
 let storageEnabled = true;
 let profileKey = storageKey;
+// Keep legacy browser-wide literacy data in the guest profile. There is no owner ID on those records.
+function elementaryLocalKey(legacyKey) {
+  return profileKey === storageKey ? legacyKey : profileKey + ":elementary:" + legacyKey;
+}
 const sessionKey = storageKey + "-session";
 const emptyProgress = () => ({ plan: {}, attempts: [], missed: [], seenPractice: [], nes: { lessons: {}, checkpointDraft: {} } });
 function stored(key) {
@@ -209,6 +213,7 @@ function topicRows() {
 }
 function study() {
   return intro("Study by Category", "Work through the 53 concepts in the study-topics workbook. Every page includes a reading, a video with a focus question, and a quiz.") +
+    '<div class="actions">' + button("Open the Workbook Crosswalk", "pe-workbook") + '</div>' +
     '<div class="filters"><label>Search study topics<input type="search" id="lesson-search" placeholder="Try 3.B.5, biomechanics, or FitnessGram" value="' + html(search) +
     '"></label><label>Category<select id="category-filter"><option value="0">All categories</option>' +
     categories.map(category => '<option value="' + category.id + '"' + (selectedCategory === category.id ? ' selected' : '') + '>' +
@@ -435,7 +440,7 @@ function conceptPage(concept) {
     (concept.codes === "1.A.5" ? '<div class="actions"><button type="button" class="button primary" data-anatomy-open>Try diagram identification</button></div>' : '') +
     concept.sections.map(([heading, body]) => '<section class="subsection reading-block"><h2>' + html(heading) +
       '</h2><p>' + html(body) + '</p></section>').join("") +
-    auditDepthPractice(concept.id) +
+    auditDepthPractice(concept.id) + peWorkbookDecisionCase(concept.id) +
     (concept.appliedCase ? appliedCase(concept.appliedCase, concept.codes) : '') +
     (concept.workedReferences ?? []).map(workedReference).join("") +
     (concept.codes === "1.A.5" ? anatomyExercise() : "") +
@@ -534,7 +539,7 @@ function lessonPage(lesson) {
     (lesson.id === "teaching-games-for-understanding-and-small-sided-games" ? peThinkingLesson(false) : "") +
     (lesson.id === "teaching-strategies-cues-and-task-progressions" ?
       '<p class="subsection"><a href="#lesson/teaching-games-for-understanding-and-small-sided-games">Study Critical Thinking and Problem Solving in PE</a></p>' : '') +
-    deepStudyLesson(lesson.id) + auditDepthPractice(lesson.id) +
+    deepStudyLesson(lesson.id) + auditDepthPractice(lesson.id) + peWorkbookDecisionCase(lesson.id) +
     (lesson.videos.length ? '<section class="subsection"><h2>Watch and apply</h2>' + lesson.videos.map(videoEntry).join("") + '</section>' : '') +
     '<section class="subsection"><h2>Read further</h2><ul class="refs">' +
     lesson.sources.map(key => '<li>' + link(sources[key][1], sources[key][0]) + '</li>').join("") + '</ul></section>' +
@@ -1064,11 +1069,11 @@ function render() {
   sourcesLink.hidden = page === "account" || directoryPage && !endorsement?.study;
   sourcesLink.href = nesPage ? "#nes/about" : "#sources";
   const nesNav = { study: "nes-study", domain: "nes-study", lesson: "nes-study",
-    competency: "nes-study", "competency-review": "nes-study",
+    competency: "nes-study", "competency-review": "nes-study", workbook: "nes-study",
     practice: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
-    session: "nes-practice", review: "nes-practice",
+    session: "nes-practice", review: "nes-practice", missed: "nes-practice",
     progress: "nes-progress" };
-  const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
+  const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept", "pe-workbook"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
@@ -1080,7 +1085,7 @@ function render() {
     }
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
+  const pages = { licensure: licensureHome, exams: peExamHome, home, study, "pe-workbook": () => peWorkbookCrosswalk(false), practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
   main.innerHTML = literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
@@ -1169,10 +1174,15 @@ main.addEventListener("change", event => {
 main.addEventListener("click", event => {
   const nesAnswer = event.target.closest("[data-nes-answer]");
   if (nesAnswer && !nesAnswer.hasAttribute("aria-disabled")) {
+    if (location.hash === "#nes/missed") {
+      answerNesMissed(nesAnswer);
+      return;
+    }
     const [branch, kind, id] = location.hash.slice(1).split("/");
     if (branch === "nes" && kind === "mixed" && id === "previous") {
       const answers = saved.nes.mixedAnswers ??= {};
       const index = Number(nesAnswer.dataset.nesQuestion);
+      recordNesReview(nesMissedQueue(), "earlier-mixed", index, Number(nesAnswer.dataset.nesAnswer));
       answers[index] = Number(nesAnswer.dataset.nesAnswer);
       answerNesQuestion(nesAnswer, nesMixedPractice[index].slice(1));
       persist();
@@ -1183,6 +1193,7 @@ main.addEventListener("click", event => {
       const questions = lesson ? (kind === "lesson" ? nesLessonQuestions(lesson) : lesson.questions) : [];
       if (questions[index]) {
         const answers = saved.nes.lessons[lesson.id] ??= {};
+        recordNesReview(nesMissedQueue(), lesson.id, index, Number(nesAnswer.dataset.nesAnswer));
         answers[index] = Number(nesAnswer.dataset.nesAnswer);
         answerNesQuestion(nesAnswer, questions[index]);
         persist();
@@ -1334,7 +1345,9 @@ main.addEventListener("submit", event => {
     const formData = new FormData(event.target);
     const responses = nesCheckpoint.map((_, index) => formData.get("nes-" + index));
     if (responses.every(response => response !== null)) {
+      const queue = nesMissedQueue();
       saved.nes.checkpointResult = responses.map(Number);
+      saved.nes.checkpointResult.forEach((answer, index) => recordNesReview(queue, "checkpoint", index, answer));
       saved.nes.checkpointDraft = {};
       persist();
       location.hash = "nes/results";

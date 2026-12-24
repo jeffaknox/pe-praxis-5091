@@ -53,6 +53,8 @@ function finishNesAssessment(mode) {
   const state = nesAssessmentState();
   const session = state.sessions[mode];
   if (!session) return;
+  const queue = nesMissedQueue();
+  session.order.forEach((key, index) => recordNesReview(queue, mode, key, session.answers[index]));
   state.results[mode] = { order: session.order, answers: session.answers };
   delete state.sessions[mode];
   persist();
@@ -77,7 +79,7 @@ function nesAssessmentMenu() {
     nesSetCard("exam", "Work through 100 different questions. The two-hour timer starts when you begin and continues if you leave the page. Review your results after submission.") +
     '<section class="card"><h2>Study checkpoint</h2><p>Use the shorter 16-question checkpoint for a quick review across all eight competencies.</p>' +
     '<div class="actions">' + button("Open checkpoint", "nes/checkpoint") + '</div></section></div>' +
-    '<div class="actions">' + button("My NES Progress", "nes/progress") + button("Find a lesson quiz", "nes/study") + '</div>';
+    '<div class="actions">' + button("My NES Progress", "nes/progress") + nesMissedLink() + button("Find a lesson quiz", "nes/study") + '</div>';
 }
 
 function nesAssessmentPage(mode) {
@@ -130,6 +132,7 @@ function saveNesAssessmentAnswer(mode, answer) {
     return;
   }
   session.answers[session.index] = answer;
+  if (mode === "mixed") recordNesReview(nesMissedQueue(), mode, session.order[session.index], answer);
   persist();
 }
 

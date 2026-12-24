@@ -598,11 +598,11 @@ function praxisReadingWrittenPractice() {
             <p>${html(practice.plan)}</p>
           </details>` : ""}
           ${readingPracticeDraft("praxis-5205", practice.id ? "workbook-" + practice.id : "category-six-" + index + "-" + caseIndex)}
-          <details class="literacy-reveal">
+          ${practice.id ? praxisWritingComparison(practice) : `<details class="literacy-reveal">
             <summary>Review the model response and scoring check</summary>
             ${practice.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
             <p>Scoring check. ${html(practice.scoring || practice.check)}</p>
-          </details>
+          </details>`}
           ${caseIndex === 0 ? `<details class="literacy-reveal">
             <summary>Compare a partial answer with a revision</summary>
             <p>Partial answer. ${html(praxisReadingRevisionExamples[index][0])}</p>

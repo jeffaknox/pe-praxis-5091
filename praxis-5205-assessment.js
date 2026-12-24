@@ -87,7 +87,7 @@ const readingAssessments = {
     written: nesReadingFullExamWriting
   }
 };
-const readingAssessmentMemory = {};
+const readingAssessmentMemory = new Map();
 
 function readingAssessmentPath(kind) {
   const config = readingAssessments[kind];
@@ -96,21 +96,19 @@ function readingAssessmentPath(kind) {
 
 function readingStateKey(kind) {
   const config = readingAssessments[kind];
-  return config.guide.storagePrefix + config.route;
+  return elementaryLocalKey(config.guide.storagePrefix + config.route);
 }
 
 function readReadingAssessmentState(kind) {
-  try {
-    return JSON.parse(localStorage.getItem(readingStateKey(kind))) || readingAssessmentMemory[kind] || {};
-  } catch {
-    return readingAssessmentMemory[kind] || {};
-  }
+  const key = readingStateKey(kind);
+  return stored(key) || readingAssessmentMemory.get(key) || {};
 }
 
 function saveReadingAssessmentState(kind, state) {
-  readingAssessmentMemory[kind] = state;
+  const key = readingStateKey(kind);
+  readingAssessmentMemory.set(key, state);
   try {
-    localStorage.setItem(readingStateKey(kind), JSON.stringify(state));
+    localStorage.setItem(key, JSON.stringify(state));
   } catch {
     // Keep this session usable if browser storage is unavailable.
   }
@@ -178,7 +176,7 @@ function readingAssessmentIntro(kind, state) {
       <section class="panel">
         <p>${!config.written.length ? "Flag questions and review your choices before submitting. Explanations are available after submission." : diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
         ${config.pacing ? `<p>${html(config.pacing)}</p>` : ""}
-        <p class="muted">Attempts and results are saved in this browser when local storage is available.</p>
+        <p class="muted">Attempts and results save in this browser for the active profile.</p>
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
             `<button type="button" class="button primary" data-reading-start="${kind}">${state.report ? "Start another attempt" : "Begin assessment"}</button>`}

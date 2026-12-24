@@ -142,6 +142,7 @@ function nesWritingCase(item, index, workedExample) {
       </details>` : ""}
       ${readingPracticeDraft("nes-890", practiceId)}
       ${auditWritingDepth(practiceId)}
+      ${nesWritingIndependentExhibit(practiceId)}
       ${scoredComparison || `<details class="literacy-reveal">
         <summary>Review the model and scoring notes</summary>
         ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
@@ -150,15 +151,18 @@ function nesWritingCase(item, index, workedExample) {
     </section>`;
 }
 
+const readingWritingMemory = new Map();
+
 function readingPracticeDraft(exam, id) {
-  const key = exam + "-writing:" + id;
-  const draft = stored(key);
+  const name = exam + "-writing:" + id;
+  const key = elementaryLocalKey(name);
+  const draft = stored(key) ?? readingWritingMemory.get(key);
   const value = typeof draft === "string" ? draft : "";
   const field = (exam === "nes-890" ? "nes" : "praxis") + "-writing-" + id;
   return `
     <label for="${field}">Practice draft</label>
-    <textarea id="${field}" class="nes-writing-draft" data-nes-writing-draft="${key}" aria-describedby="${field}-status" rows="8" maxlength="16000">${html(value)}</textarea>
-    <p class="meta" id="${field}-status">${nesWritingWordCount(value)} · Drafts save in this browser.</p>`;
+    <textarea id="${field}" class="nes-writing-draft" data-nes-writing-draft="${html(name)}" aria-describedby="${field}-status" rows="8" maxlength="16000">${html(value)}</textarea>
+    <p class="meta" id="${field}-status">${nesWritingWordCount(value)} · Drafts save in this browser for the active profile.</p>`;
 }
 
 function nesWritingWordCount(value) {
@@ -167,8 +171,10 @@ function nesWritingWordCount(value) {
 }
 
 document.addEventListener("input", ({target}) => {
-  const key = target.dataset?.nesWritingDraft;
-  if (!key) return;
+  const name = target.dataset?.nesWritingDraft;
+  if (!name) return;
+  const key = elementaryLocalKey(name);
+  readingWritingMemory.set(key, target.value);
   const note = document.getElementById(target.id + "-status");
   const words = nesWritingWordCount(target.value);
   try {

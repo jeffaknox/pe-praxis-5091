@@ -131,6 +131,7 @@ function praxis5002TopicPage(topic, activity) {
       </details>
     </section>
     ${amberLessonStudy(id)}
+    ${praxis5002SkillPractice(id)}
     ${literacyTopicControls(praxis5002Exam, id)}
     ${readingTopicQuiz(praxis5002Exam, id)}
     <div class="actions">${previous ? button("Previous Topic: " + previous.title, previous.path) : ""}

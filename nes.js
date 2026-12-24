@@ -290,7 +290,7 @@ function nesLessonPage(lesson) {
       companions.map(item => '<li><a href="#nes/lesson/' + item.id + '">' + html(item.title) +
         '</a></li>').join("") + '</ul></section>' : '') +
     nesReading(lesson.sections) + (lesson.id === "reflection-and-critical-thinking" ? peThinkingLesson(true) : "") +
-    auditDepthPractice(lesson.id) +
+    auditDepthPractice(lesson.id) + peWorkbookDecisionCase(lesson.id) +
     (["accommodations-and-access-in-pe", "adapted-pe-ieps-and-disability-supports"].includes(lesson.id) ?
       '<section class="subsection"><h2>Adapted PE course resources</h2><p>Carson-Newman Canvas materials require course access.</p><ul class="refs"><li>' +
       link("https://cn.instructure.com/courses/19435/modules/items/1277770", "Canvas adapted PE resource 1") +
@@ -312,7 +312,8 @@ function nesLessonPage(lesson) {
     ' correct</p>' + questions.map((question, index) => nesQuestion(question, index, answers[index])).join("") +
     (Object.keys(answers).length ?
       '<div class="actions"><button class="button" type="button" data-nes-retry="' + lesson.id +
-      '">Retry lesson quiz</button></div>' : '') + '</section>' +
+      '">Retry lesson quiz</button></div>' : '') +
+    '<div class="actions">' + button("Review Missed Questions", "nes/missed") + '</div></section>' +
     (referenceLinks.size ? '<details class="subsection extra-reading"><summary>References</summary><ul class="refs">' +
       [...referenceLinks].map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul></details>' : '') +
     '<p class="meta">Alignment: ' + link(nesFramework, "Pearson NES 516 framework") + '</p>' +
@@ -324,8 +325,11 @@ function nesLessonPage(lesson) {
 function nesRoute(kind, id) {
   if (!kind) return nesHome();
   if (kind === "about" && !id) return nesAbout();
-  if (kind === "study" && !id) return nesDomainCards("h1");
+  if (kind === "study" && !id) return '<div class="actions">' +
+    button("Open the Competency Crosswalk", "nes/workbook") + '</div>' + nesDomainCards("h1");
+  if (kind === "workbook" && !id) return peWorkbookCrosswalk(true);
   if (kind === "practice" && !id) return nesAssessmentMenu();
+  if (kind === "missed" && !id) return nesMissedPage();
   if (kind === "mixed" && !id) {
     return intro("NES 516 Mixed Practice", "Each set draws 19 questions across all three NES domains.") +
       nesSetCard("mixed", "Draw from 100 original questions with immediate explanations.");
@@ -422,7 +426,7 @@ function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your N
     outcomes.map(({ item: [, prompt, choices, explanation], choice }) =>
       '<li class="subsection">' + html(prompt) + '<p>Your answer: ' + (choice < 0 ? 'Unanswered.' : sentence(choices[choice])) +
       '</p><p>' + (choice === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
-      ' ' + html(explanation) + '</p></li>').join("") + '</ol></section></div>';
+      ' ' + html(explanation) + '</p></li>').join("") + '</ol><div class="actions">' + nesMissedLink() + '</div></section></div>';
 }
 
 function nesProgressPage() {
@@ -440,7 +444,7 @@ function nesProgressPage() {
     button(draftCount ? "Resume checkpoint" : "Take checkpoint", "nes/checkpoint", true) +
     (saved.nes.checkpointResult ? button("View latest results", "nes/results") : '') + '</div></section>' +
     '<section class="panel subsection"><h2>Practice and assessment results</h2><div class="actions">' +
-    button("Open NES Practice", "nes/practice") + Object.entries(nesModes).filter(([mode]) =>
+    button("Open NES Practice", "nes/practice") + nesMissedLink() + Object.entries(nesModes).filter(([mode]) =>
       saved.nes.assessments?.results[mode]).map(([mode, config]) => button(config.title + " Results", "nes/review/" + mode)).join("") +
     (Object.keys(saved.nes.mixedAnswers ?? {}).length ? button("Earlier mixed practice", "nes/mixed/previous") : '') +
     '</div></section>' +
