@@ -1,0 +1,175 @@
+"use strict";
+
+const nesWritingPracticeCases = [
+  {
+    id: "oral-segmentation",
+    objective: "0010",
+    title: "Camila · Hearing every phoneme",
+    scenario: "Exhibit 1 · In an oral task with no letters shown, Camila blends /m/ /ă/ /p/ into map and /s/ /ŭ/ /n/ into sun. She also segments fish into /f/ /ĭ/ /sh/.",
+    additional: "Exhibit 2 · Asked to move one counter per sound, Camila gives /s/ /ă/ /t/ for scat and /f/ /ŏ/ /g/ for frog. When the teacher models the four sounds of step and immediately asks her to repeat them, she repeats all four.",
+    model: [
+      "Camila demonstrates phonemic awareness with words that have three phonemes. She blends the sounds in map and sun and independently segments fish into three sounds, including the single final sound /sh/. Her priority is independently segmenting words with initial consonant clusters. She omits /k/ in scat and /r/ in frog, giving three sounds when four are present. She repeats the four sounds of step after a model, so the next lesson should build independent performance.",
+      "I would say a word such as slip, stretch the beginning sounds without adding extra vowels, and move a counter as I pronounce each phoneme. Camila would say and move counters with me for words such as plan and stop. If she skipped a sound, I would model it again and have her repeat the entire sequence before trying another word. Then she would segment fresh words such as slam and grin without a model. Moving one counter per phoneme makes each consonant in the cluster perceptible. The independent items show whether she can separate the sounds when the teacher supplies only the whole word."
+    ],
+    check: "Treat the counters as an oral phoneme task. The missing sounds and dependence on a model support a narrow need. A lesson about spelling clusters could follow, but these exhibits do not establish what Camila knows about their spelling."
+  },
+  {
+    id: "vowel-teams",
+    objective: "0010",
+    title: "Malik · Applying vowel patterns",
+    scenario: "Exhibit 1 · On an unfamiliar word list, Malik reads cap, tap, mad, cape, tape, and made accurately. He reads rain as ran, wait as wet, and trail as trill. He reads play and stay accurately.",
+    additional: "Exhibit 2 · On dictation, Malik spells name and game correctly. He writes tran for train and pan for pain. During a passage he first reads sail as sal and corrects it after the teacher asks him to look at both vowel letters.",
+    model: [
+      "Malik shows strength in applying the final-e pattern for long a. He distinguishes cap from cape, tap from tape, and mad from made, and he spells name and game conventionally. His priority is independently connecting ai with long a in the words sampled. He misreads rain, wait, and trail and omits i when spelling train and pain. His correction of sail after prompting shows that drawing attention to the complete vowel spelling can help him apply it.",
+      "I would model how ai represents one vowel sound in rain and use letter tiles to contrast ran and rain. Malik would mark ai as a unit, blend each complete word, and explain how the middle vowel changed. He would build and spell several ai words from dictation, then read an unfamiliar sentence containing a new word such as braid. If he substituted a short vowel, I would point to the team, prompt its sound, and have him reread the whole word. This routine connects both letters to one phoneme during decoding and spelling. The new sentence checks whether he applies the pattern beyond taught items and without a cue."
+    ],
+    check: "Use both reading and spelling evidence. Malik’s success with final e and the two ay words argues for teaching the specific ai pattern demonstrated by the errors."
+  },
+  {
+    id: "passage-phrasing",
+    objective: "0010",
+    title: "June · Reading in meaningful phrases",
+    scenario: "Exhibit 1 · June reads 29 of 30 isolated words correctly, including several multisyllabic words. On an unfamiliar narrative, she reads 112 of 115 words correctly.",
+    additional: "Exhibit 2 · The teacher marks many pauses inside phrases, including between “under” and “the old bridge.” June also runs through sentence endings. After listening to the same passage read with phrasing, she accurately explains which character hid under the bridge.",
+    model: [
+      "June demonstrates accurate word reading in both an isolated list and connected text. She reads 29 of 30 isolated words and 112 of 115 passage words correctly. Her most evident fluency need is prosody, especially grouping meaningful phrases and pausing at sentence boundaries. She separates “under” from “the old bridge” and reads across several sentence endings. Her accurate answer after hearing the passage suggests that modeled phrasing can help her make sense of the text, although that single answer does not establish a broader comprehension pattern.",
+      "I would model a brief section while pointing to meaningful phrase boundaries, then have June echo my reading and explain which words belong together. On the next sentence, June would mark phrase boundaries and practice reading aloud. I would provide specific feedback when she separates a preposition from the rest of its phrase or runs through an ending. Finally, she would read an unmarked, unfamiliar passage of similar difficulty while I note whether her pauses preserve meaningful units. Listening to and practicing meaningful phrasing helps June use the accuracy she already demonstrates to process groups of words and track where different ideas begin and end."
+    ],
+    check: "Name the component of fluency the teacher documented. The exhibits support phrasing, with no rate measure and limited comprehension evidence."
+  },
+  {
+    id: "character-inference",
+    objective: "0011",
+    title: "Inez · Explaining a character’s motive",
+    scenario: "Exhibit 1 · After returning a borrowed kite with a torn tail, Elian hears his friend ask about it. Elian starts to speak, folds the damaged part under his arm, and then offers to repair the kite that afternoon.",
+    additional: "Exhibit 2 · Inez correctly retells the sequence and reports that Elian offered to fix the kite. Asked why Elian folded the tail under his arm before he spoke, she answers, “Because the tail was torn.” Asked which detail reveals how he felt, she repeats that the kite was torn.",
+    model: [
+      "Inez demonstrates literal comprehension by retelling what happened in order, including Elian’s promise to fix the kite. Her priority is making and supporting an inference about a character’s motivation. She correctly names the torn tail, but she does not explain what Elian’s interrupted speech and attempt to conceal the damage suggest about his feelings or intentions. Her responses show that she can retrieve the relevant events while needing practice linking actions to an interpretation.",
+      "I would model an evidence-and-inference routine using a different short scene. I would point to what a character does, explain what it suggests, and check the interpretation against another action in the text. With the kite passage, Inez would underline that Elian begins to speak and then covers the torn tail. She would suggest a plausible feeling, such as embarrassment, and explain how these two details support it. Next I would ask her to infer a motive in a fresh passage using two clues. The routine builds on her accurate recall by making explicit the reasoning step between an observed action and a reasonable claim about the character."
+    ],
+    check: "Give credit to an inference the details support, including another plausible interpretation. Check that the student explains how particular actions support it."
+  },
+  {
+    id: "informational-central-idea",
+    objective: "0011",
+    title: "Theo · Connecting details to a central idea",
+    scenario: "Exhibit 1 · A short article describes community gardens. One paragraph explains how gardeners share extra produce. Another explains how experienced gardeners show new gardeners how to grow vegetables. A final paragraph describes neighbors meeting each other while tending nearby plots.",
+    additional: "Exhibit 2 · Theo correctly explains each of the three examples when prompted. Asked for the article’s central idea, he says, “It tells you how to grow vegetables,” and gives the demonstration paragraph as his only evidence.",
+    model: [
+      "Theo shows strength in retrieving and explaining explicit details. He recalls the sharing of produce, the demonstrations for beginners, and the conversations among neighbors. His priority is integrating the details to determine a central idea that accounts for the article as a whole. His answer about how to grow vegetables fits one paragraph, but it leaves out the produce exchange and the relationships formed while gardening.",
+      "I would model writing a brief gist statement for each paragraph, then group the gists by what they have in common. Theo would explain how sharing food, teaching beginners, and meeting neighbors each show people helping or connecting with one another. We would test a proposed central idea by asking whether each of the three paragraphs contributes to it. Theo would then write a one-sentence central idea for a different short article and justify it with details from separate paragraphs. This routine uses his ability to recall details and gives him a process for checking the scope of an idea. Comparing the proposed idea with several parts of the text helps him recognize when an answer represents only one example."
+    ],
+    check: "Distinguish retrieving details from tying them together. The routine should include a concrete way to test whether a proposed central idea covers the passage."
+  },
+  {
+    id: "academic-sentence",
+    objective: "0011",
+    title: "Luz · Interpreting a complex sentence",
+    scenario: "Exhibit 1 · A science passage reads, “Although the pond’s surface warmed by noon, the deeper water remained cold throughout the day.” A later sentence explains that sunlight warmed the shallow water first.",
+    additional: "Exhibit 2 · Luz accurately identifies sunlight as the heat source and defines surface as the top layer. Asked whether the deeper water warmed by noon, she says yes and points to “warmed by noon.” On a follow-up sentence beginning with although, she again applies the first clause’s description to the second subject.",
+    model: [
+      "Luz shows strength in recalling scientific information and explaining key vocabulary. She identifies sunlight as the source of heat and defines surface appropriately. Her priority is interpreting how an introductory although clause contrasts with the main clause in an academic sentence. She applies “warmed by noon” to deeper water even though it describes the surface. Her similar response on a second sentence supports teaching the clause relationship directly.",
+      "I would write the pond sentence on a strip and mark the boundary between the clauses. I would model asking who or what each part is about and what it says about that subject. Luz would underline surface with warmed and deeper water with remained cold, then restate the sentence as two statements connected by but. We would jointly do the same with a new example, then she would independently paraphrase an unfamiliar science sentence with an introductory although clause. Matching each subject with its verb helps her preserve which fact belongs to each layer of water. Restating the contrast checks that she understands the relationship between the facts when she reads the sentence as a whole."
+    ],
+    check: "The repeated pattern and the correctly defined word support a sentence-level need. Make sure the lesson identifies both subjects and preserves the contrast when paraphrasing."
+  }
+];
+
+function nesWritingCase(item, index, workedExample) {
+  const practiceId = item.id || "worked-" + item.objective;
+  const storageKey = "nes-890-writing:" + practiceId;
+  const draft = stored(storageKey) || "";
+  const draftId = "nes-writing-" + practiceId;
+  return `
+    <section class="lesson subsection">
+      <span class="kicker">Objective ${item.objective} · ${workedExample ? "Worked example" : "Practice case " + index}</span>
+      <h3>${html(item.title)}</h3>
+      <p>${html(item.scenario)}</p>
+      <p>${html(item.additional)}</p>
+      <p><strong>Your task.</strong> Identify one significant strength and one specific need with exhibit evidence for each. Teach the need with one concrete activity and explain how the activity addresses the pattern you identified. Aim for approximately 150–300 words.</p>
+      <label for="${draftId}">Practice draft</label>
+      <textarea id="${draftId}" class="nes-writing-draft" data-nes-writing-draft="${storageKey}" aria-describedby="${draftId}-status" rows="8" maxlength="16000">${html(draft)}</textarea>
+      <p class="meta" id="${draftId}-status">${nesWritingWordCount(draft)} · Drafts save in this browser.</p>
+      <details class="literacy-reveal">
+        <summary>Review the model and scoring notes</summary>
+        ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
+        <p><strong>Scoring notes.</strong> ${html(item.check)}</p>
+      </details>
+    </section>`;
+}
+
+function nesWritingWordCount(value) {
+  const count = value.trim().split(/\s+/).filter(Boolean).length;
+  return count + (count === 1 ? " word" : " words");
+}
+
+document.addEventListener("input", ({target}) => {
+  const key = target.dataset?.nesWritingDraft;
+  if (!key) return;
+  const note = document.getElementById(target.id + "-status");
+  const words = nesWritingWordCount(target.value);
+  try {
+    localStorage.setItem(key, JSON.stringify(target.value));
+    note.textContent = words + " · Draft saved in this browser.";
+  } catch {
+    note.textContent = words + " · Browser storage is unavailable.";
+  }
+});
+
+function nesReadingResponsePractice() {
+  return `
+    <section class="lesson subsection">
+      <h2>Open-Response Workshop</h2>
+      <p>These two assignments account for about 20% of the test score, with about 10% for each. Pearson’s sample directions call for approximately 150–300 words per assignment. Practice with one case from each objective before trying the full-length exam.</p>
+      <div class="literacy-table-wrap">
+        <table class="literacy-table">
+          <thead><tr><th scope="col">Assignment</th><th scope="col">Evidence to look for</th><th scope="col">Instruction to describe</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">0010 · Foundational reading skills</th><td>Contrast accurate and inaccurate oral reading, spelling, sound manipulation, or phrasing. Look for a repeated pattern and note which responses required a prompt.</td><td>Choose a routine for the specific pattern. Show what the teacher models, what the student does, and how the teacher responds to an error.</td></tr>
+            <tr><th scope="row">0011 · Reading comprehension</th><td>Compare the passage, the question, and the student’s answer. Identify what the student understood and where a connection, inference, or evaluation broke down.</td><td>Model the thinking the student needs. Give the student a chance to apply it to a passage and explain which details support their reasoning.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Plan, Write, and Check</h3>
+      <ol class="refs">
+        <li><strong>Choose one strength and one need.</strong> Jot two pieces of evidence for a pattern when available. Use the most specific claim the exhibits justify.</li>
+        <li><strong>Write the analysis.</strong> Pair each skill label with what the student actually did. For comprehension, use relevant words or events from the passage alongside the student’s response.</li>
+        <li><strong>Describe one activity.</strong> Name materials or give an example, then state what the teacher models, what the student practices, and what feedback the teacher gives.</li>
+        <li><strong>Explain why it fits.</strong> Connect the task to the misread word, missed relationship, or other evidence. If space permits, include one fresh item that would show the student can apply the skill independently.</li>
+      </ol>
+      <p>For a timed rehearsal, try 20 minutes per case as a starting point: 4 to read and plan, 12 to write, and 4 to review. Adjust your budget based on your full-length practice.</p>
+      <h3>Score and Revise Your Draft</h3>
+      <ul class="refs">
+        <li><strong>Purpose.</strong> Underline where you answer each of the four tasks. Add any missing part.</li>
+        <li><strong>Subject knowledge.</strong> Circle the skill labels. Check that your terminology and teaching routine match the evidence.</li>
+        <li><strong>Support.</strong> Box the specific words, answers, or behaviors that demonstrate the strength and need. Replace general claims with evidence.</li>
+        <li><strong>Rationale.</strong> Mark the sentence explaining how the routine will move this learner toward the target. Rewrite it if it could apply to any lesson.</li>
+      </ul>
+      <p>Use Pearson’s holistic 1–4 scale after the four checks. A 4 reflects a complete, accurate, well-supported response with clear reasoning. A 3 generally meets the task with adequate evidence and reasoning. A 2 is partial or uneven. A 1 shows limited understanding and support. Use one overall practice score per case.</p>
+      <details class="literacy-reveal">
+        <summary>See how to revise a vague recommendation</summary>
+        <p><strong>First draft.</strong> “Dev understands the article but has trouble with higher-order thinking. I would use a graphic organizer to improve comprehension.”</p>
+        <p><strong>Targeted revision.</strong> “Dev accurately recalls the 18% increase and identifies both the added hours and the robotics club. He treats one parent’s experience as proof that the new hours caused the overall increase. I would model sorting details by what they establish and what they leave open. Dev would use the parent’s account and the concurrent club to write a qualified conclusion. This gives him a way to test whether a detail supports the size and certainty of his claim.”</p>
+        <p>The revision supplies evidence for each claim, tells Dev what to do with the organizer, and explains the reasoning the routine develops. Expand it to a full response during practice.</p>
+      </details>
+      <ul class="refs subsection">
+        <li><a href="${nesReadingOpenResponseGuide}">Pearson’s sample directions, response, and scoring scale</a></li>
+        <li><a href="https://docs.nesinc.com/SA/NT890_FOR_PT.pdf#page=61">Pearson’s practice test with both written assignments and scored responses</a></li>
+      </ul>
+    </section>
+    ${nesReadingWriting.map((item, index) => `
+      <section class="subsection" aria-labelledby="nes-writing-objective-${item.objective}">
+        <h2 id="nes-writing-objective-${item.objective}">Assignment ${index + 1} · ${html(item.title)}</h2>
+        ${nesWritingCase(item, 0, true)}
+        ${nesWritingPracticeCases.filter(practice => practice.objective === item.objective)
+          .map((practice, practiceIndex) => nesWritingCase(practice, practiceIndex + 1, false)).join("")}
+      </section>`).join("")}
+    <section class="lesson subsection">
+      <h2>Rehearse Both Assignments</h2>
+      <p>Choose one case from each assignment. Draft both before opening the models, score each response, and revise the criterion you missed most often. Then use the diagnostic or full-length exam to repeat the process with new exhibits.</p>
+      <div class="actions">
+        ${button("Open diagnostic", nesReadingRoute + "/diagnostic")}
+        ${button("Open full-length exam", nesReadingRoute + "/full-exam")}
+      </div>
+    </section>`;
+}

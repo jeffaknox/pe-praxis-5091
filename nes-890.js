@@ -107,7 +107,7 @@ const nesReadingSections = [
     title: "Integration of Knowledge and Understanding",
     objectives: "0010–0011",
     weight: 20,
-    summary: "Practice the foundational skills and reading comprehension open-response assignments.",
+    summary: "Work through eight writing cases, model responses, and a scoring guide for both open-response assignments.",
     lessons: [
       [
         "0010",
@@ -131,7 +131,6 @@ const nesReadingWriting = [
     title: "Foundational Reading Skills",
     scenario: "Exhibit 1. Sofia correctly reads stand, trust, and lift and accurately reads the base words jump, help, and call. When reading a new passage, she says “jump” for jumped, “help” for helped, and “call” for called. She reads wanted correctly.",
     additional: "Exhibit 2. On a spelling probe, Sofia writes jump for “jumped” and helpt for “helped.” She explains in conversation that the events happened yesterday.",
-    prompt: "In approximately 150–300 words, identify one strength and one need, cite evidence from the exhibits, describe one teaching routine, and explain why it would help Sofia.",
     model: [
       "Sofia shows strength in basic word recognition. She accurately reads stand, trust, and lift, which include consonant blends, and reads the base words jump, help, and call. Her priority is recognizing and spelling the past-tense suffix -ed at the ends of words. She omits the ending in jumped, helped, and called while reading. In spelling, she omits it in jump and writes the spoken /t/ with t in helpt. Her explanation that the events happened yesterday shows that she understands past time in the story, even when she does not consistently connect it to the written suffix.",
       "I would have Sofia sort verbs with -ed by the suffix’s spoken form, beginning with helped and called and adding wanted. I would model identifying the base and underlining the suffix, then have her read each whole word, use it in a sentence about the past, and spell it from dictation. She would finish by reading fresh examples in a short passage. Comparing the different pronunciations against the stable spelling -ed would help Sofia attend to the full printed word and connect the suffix to its shared grammatical function."
@@ -143,7 +142,6 @@ const nesReadingWriting = [
     title: "Reading Comprehension",
     scenario: "Exhibit 1. A fourth-grade article reports that library attendance rose 18% after Saturday hours were added. During the same period the library started a free robotics club. The article quotes one parent who says the later hours helped her family visit.",
     additional: "Exhibit 2. Dev accurately lists both changes and the 18% figure. Asked whether later hours caused the increase, he answers, “Yes, because the parent said the longer hours helped and visits went up after the change.”",
-    prompt: "In approximately 150–300 words, identify one comprehension strength and one need, support each with evidence, describe a teaching routine, and explain why it fits Dev’s evidence.",
     model: [
       "Dev shows strength in literal comprehension. He recalls the 18% increase and identifies both new Saturday hours and the launch of the robotics club. He also locates a relevant quotation. His priority is evaluating whether the evidence is sufficient for a causal claim. He treats an increase after a change and one parent’s account as proof that the longer hours caused the overall increase, even though he has identified another change that might have attracted visitors.",
       "I would model a claim-and-evidence chart with one column for what each detail supports and another for what it leaves open. The parent’s statement supports the claim that the additional hours helped one family. The attendance increase shows what happened over time, while the concurrent club provides another plausible explanation. Dev would practice proposing a cautious conclusion that cites these limits. Then I would have him apply the routine to a different short article with more than one plausible cause. This approach builds on his ability to retrieve facts and shows him how to judge the strength and limits of those facts before accepting a conclusion."
@@ -223,22 +221,6 @@ function nesReadingLesson(section) {
         ${next ? button("Next subarea", nesReadingRoute + "/" + next.id, true) : ""}
       </nav>
     </article>`;
-}
-
-function nesReadingResponsePractice() {
-  return nesReadingWriting.map(item => `
-    <section class="lesson subsection">
-      <h2>Practice the ${html(item.title)} Response</h2>
-      <p>${html(item.scenario)}</p>
-      <p>${html(item.additional)}</p>
-      <p>${html(item.prompt)}</p>
-      <details class="literacy-reveal">
-        <summary>Review the model and scoring check</summary>
-        ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
-        <p><strong>Self-check.</strong> ${html(item.check)}</p>
-      </details>
-      <p class="literacy-note"><a href="${nesReadingOpenResponseGuide}">Pearson open-response directions and scoring</a></p>
-    </section>`).join("");
 }
 
 literacyChecks.set("nes-890-foundations-check", [

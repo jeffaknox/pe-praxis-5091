@@ -92,6 +92,12 @@ function elementaryStudyDashboard(exam, sections, route) {
             ${timed.report ? button("Latest exam results", timedPath + "/results") : ""}
           </div>
         </article>
+        ${praxis ? "" : `
+          <article class="card practice-card">
+            <h3>Open-Response Workshop</h3>
+            <p>Prepare for both written assignments with eight practice cases, model responses, and a scoring guide.</p>
+            <div class="actions">${button("Practice written assignments", route + "/open-response")}</div>
+          </article>`}
       </div>
     </section>`;
 }

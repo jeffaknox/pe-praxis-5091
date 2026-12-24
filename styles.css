@@ -333,3 +333,15 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .reading-lesson-completion {display:flex;align-items:center;gap:.5rem;margin-top:1.25rem;font-weight:700}
 .reading-lesson-completion input {accent-color:var(--green);width:1.2rem;min-height:1.2rem}
 [id^="elementary-topic-"] {scroll-margin-top:1rem}
+
+.nes-writing-draft {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: .35rem 0;
+  padding: .65rem;
+  border: 1px solid var(--rule);
+  border-radius: .45rem;
+  font: inherit;
+  resize: vertical;
+}
