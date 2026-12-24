@@ -55,7 +55,8 @@ function finishNesAssessment(mode) {
   if (!session) return;
   const queue = nesMissedQueue();
   session.order.forEach((key, index) => recordNesReview(queue, mode, key, session.answers[index]));
-  state.results[mode] = { order: session.order, answers: session.answers };
+  state.results[mode] = { order: session.order, answers: session.answers, completedAt: Date.now() };
+  if (mode === "diagnostic") keepDiagnosticSummary("nes-516", nesPeDiagnosticSummary(state.results[mode]));
   delete state.sessions[mode];
   persist();
   location.hash = "nes/review/" + mode;
@@ -66,8 +67,9 @@ function nesSetCard(mode, description) {
   const config = nesModes[mode];
   const active = state.sessions[mode];
   return '<section class="card"><h2>' + html(config.title) + '</h2><p>' + html(description) + '</p>' +
-    '<div class="actions"><button class="button primary" type="button" data-nes-start="' + mode + '">' +
-    (active ? 'Resume' : mode === 'exam' ? 'Start 2-hour timer' : 'Start') + '</button>' +
+    '<div class="actions">' + (mode === "diagnostic" ? button(active ? "Resume Diagnostic" : "Open Diagnostic", "nes/diagnostic", true) :
+      '<button class="button primary" type="button" data-nes-start="' + mode + '">' +
+      (active ? 'Resume' : mode === 'exam' ? 'Start 2-hour timer' : 'Start') + '</button>') +
     (state.results[mode] ? button("Latest results", "nes/review/" + mode) : '') + '</div></section>';
 }
 
@@ -75,7 +77,7 @@ function nesAssessmentMenu() {
   return intro("NES 516 Practice", "Study with original questions aligned to the eight NES competencies.") +
     '<div class="grid">' +
     nesSetCard("mixed", "Draw 19 questions from a 100-question bank. Get an explanation after each answer.") +
-    nesSetCard("diagnostic", "Answer 60 different questions. After submission, see your results and recommended NES lessons.") +
+    nesSetCard("diagnostic", "Answer 60 untimed questions, with seven or eight per competency. Sign in to build your study plan.") +
     nesSetCard("exam", "Work through 100 different questions. The two-hour timer starts when you begin and continues if you leave the page. Review your results after submission.") +
     '<section class="card"><h2>Study checkpoint</h2><p>Use the shorter 16-question checkpoint for a quick review across all eight competencies.</p>' +
     '<div class="actions">' + button("Open checkpoint", "nes/checkpoint") + '</div></section></div>' +
@@ -120,8 +122,10 @@ function nesAssessmentPage(mode) {
 function nesAssessmentReview(mode) {
   const result = nesAssessmentState().results[mode];
   if (!result || !nesModes[mode]) return nesAssessmentMenu();
+  const summary = mode === "diagnostic" ? nesPeDiagnosticSummary(result) : null;
   return nesCheckpointResults(result.order.map((_, index) => result.answers[index] ?? -1),
-    result.order.map(key => nesModes[mode].items[key]), nesModes[mode].title + " Results");
+    result.order.map(key => nesModes[mode].items[key]), nesModes[mode].title + " Results",
+    summary ? diagnosticResultsBySection(summary, "Results by Competency") + individualDiagnosticPlan("nes-516", summary) : "");
 }
 
 function saveNesAssessmentAnswer(mode, answer) {

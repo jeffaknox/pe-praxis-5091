@@ -329,6 +329,7 @@ function nesRoute(kind, id) {
     button("Open the Competency Crosswalk", "nes/workbook") + '</div>' + nesDomainCards("h1");
   if (kind === "workbook" && !id) return peWorkbookCrosswalk(true);
   if (kind === "practice" && !id) return nesAssessmentMenu();
+  if (kind === "diagnostic" && !id) return nesPeDiagnosticPage();
   if (kind === "missed" && !id) return nesMissedPage();
   if (kind === "mixed" && !id) {
     return intro("NES 516 Mixed Practice", "Each set draws 19 questions across all three NES domains.") +
@@ -401,7 +402,7 @@ function nesCheckpointPage() {
       '</fieldset>').join("") + '<button class="button primary" type="submit">Review my answers</button></form></div>';
 }
 
-function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your NES checkpoint results") {
+function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your NES checkpoint results", diagnostic = "") {
   const outcomes = bank.map((item, index) => ({ item, choice: Number(responses[index]) }));
   const correct = outcomes.filter(answer => answer.choice === 0).length;
   const review = nesCompetencies.map(([code, , title]) => {
@@ -418,11 +419,11 @@ function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your N
       return items.length ? '<li>' + html(domain.title) + ' · ' +
         items.filter(answer => answer.choice === 0).length + ' of ' + items.length + ' correct</li>' : '';
     }).join("") + '</ul></section>' +
-    '<section class="lesson subsection"><h2>What to study next</h2><ul class="refs">' +
+    (diagnostic || '<section class="lesson subsection"><h2>What to study next</h2><ul class="refs">' +
     review.map(({ code, title, missed, total }) => '<li>' + html(title) + ' · ' +
       (total - missed) + ' of ' + total + ' correct' +
       (missed ? ' · <a href="#nes/competency/' + code + '">Study competency ' + code + '</a>' : '') +
-      '</li>').join("") + '</ul></section><section class="lesson subsection"><h2>Review your answers</h2><ol class="refs">' +
+      '</li>').join("") + '</ul></section>') + '<section class="lesson subsection"><h2>Review your answers</h2><ol class="refs">' +
     outcomes.map(({ item: [, prompt, choices, explanation], choice }) =>
       '<li class="subsection">' + html(prompt) + '<p>Your answer: ' + (choice < 0 ? 'Unanswered.' : sentence(choices[choice])) +
       '</p><p>' + (choice === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
@@ -438,7 +439,7 @@ function nesProgressPage() {
     storageEnabled ? "Guest progress is saved in this browser." : "Browser storage is unavailable for this session.";
   return '<div class="narrow"><a class="breadcrumb" href="#nes">NES Physical Education</a>' +
     intro("My NES progress", completed + ' of ' + allNesLessons.length + ' lesson quizzes complete.') +
-    '<section class="panel"><h2>Study checkpoint</h2><p>' +
+    individualDiagnosticPlan("nes-516") + '<section class="panel"><h2>Study checkpoint</h2><p>' +
     (draftCount ? draftCount + ' of ' + nesCheckpoint.length + ' questions answered in your current attempt.' :
       'Use the checkpoint to identify which competencies to review.') + '</p><div class="actions">' +
     button(draftCount ? "Resume checkpoint" : "Take checkpoint", "nes/checkpoint", true) +

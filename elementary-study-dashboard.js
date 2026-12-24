@@ -30,6 +30,7 @@ function elementaryStudyDashboard(exam, sections, route) {
   const foundations = exam === praxis5002Exam;
   const { diagnostic: diagnosticKey, full: timedKey } = literacyStudyRoutes[exam];
   const diagnostic = elementaryStudyStatus(diagnosticKey);
+  const savedDiagnosticPlan = diagnosticSignedIn() && activeDiagnosticSummary(exam);
   const timed = elementaryStudyStatus(timedKey);
   const { lastSection, lastTopic, completed = {}, topics = {} } = elementaryDashboardProgress(exam);
   const curriculum = foundations ? [...literacyTopicByExam[exam].keys()] : sections.map(section => section.id);
@@ -41,7 +42,7 @@ function elementaryStudyDashboard(exam, sections, route) {
   const timedPath = readingAssessmentPath(timedKey);
   let nextLabel = "Start diagnostic";
   let nextPath = diagnosticPath;
-  let nextMessage = "Get a personal study plan based on your diagnostic results.";
+  let nextMessage = "Take the diagnostic as a guest or sign in to create an individual study plan.";
   if (timed.run) {
     nextLabel = "Resume timed exam";
     nextPath = timedPath + "/session";
@@ -54,10 +55,11 @@ function elementaryStudyDashboard(exam, sections, route) {
     nextLabel = "Open my updated study plan";
     nextPath = route + "/progress";
     nextMessage = "Compare your results by study area and choose what to practice next.";
-  } else if (diagnostic.report) {
-    nextLabel = "Open my study plan";
-    nextPath = foundations ? diagnosticPath + "/results" : route + "/progress";
-    nextMessage = "Review the skills your diagnostic identified before taking the timed exam.";
+  } else if (savedDiagnosticPlan || diagnostic.report) {
+    nextLabel = savedDiagnosticPlan ? "Open My Study Plan" : "Review Diagnostic Results";
+    nextPath = savedDiagnosticPlan ? route + "/progress" : diagnosticPath + "/results";
+    nextMessage = savedDiagnosticPlan ? "Review your priority skills before taking the timed exam." :
+      "Review your answers and sign in to create a study plan.";
   } else if (previous || recent) {
     nextLabel = "Resume studying";
     nextPath = browse;
@@ -85,10 +87,11 @@ function elementaryStudyDashboard(exam, sections, route) {
       <div class="grid">
         <article class="card practice-card">
           <h3>Diagnostic and Study Plan</h3>
-          <p>Use the untimed diagnostic to decide what to review.</p>
+          <p>Anyone can take the untimed diagnostic. Sign in to create an individual study plan.</p>
           <div class="actions">
             ${button(diagnostic.run ? "Resume diagnostic" : "Open diagnostic", diagnosticPath + (diagnostic.run ? "/session" : ""))}
-            ${diagnostic.report ? button("My study plan", diagnosticPath + "/results") : ""}
+            ${savedDiagnosticPlan ? button("My Study Plan", route + "/progress") :
+              diagnostic.report ? button("Diagnostic Results", diagnosticPath + "/results") : ""}
           </div>
         </article>
         <article class="card practice-card">

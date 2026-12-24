@@ -154,7 +154,8 @@ function literacyProgressPage(exam) {
         ${button("Open practice", route + "/practice")}
       </div>
       ${compare}
-      ${exam === praxis5002Exam ? praxis5002StudyPriorities(fullReport ? full : diagnostic, fullReport || diagnosticReport) : ""}
+      ${individualDiagnosticPlan(exam)}
+      ${exam === praxis5002Exam && fullReport && diagnosticSignedIn() ? praxis5002StudyPriorities(full, fullReport) : ""}
       <section class="panel subsection">
         <h2>Topic Progress</h2>
         <p>Open a topic to mark completion, set confidence, or choose a study date.</p>
@@ -259,14 +260,9 @@ const literacyDiagnosticTopics = {
   ]
 };
 
-function literacyDiagnosticLinks(kind, missed) {
-  const topics = literacyDiagnosticTopics[kind];
-  const entry = literacyExamForAssessment(kind);
-  const exam = Object.keys(literacyStudyRoutes).find(id => literacyStudyRoutes[id] === entry);
-  const ids = new Set(missed.map(item => item.topic || topics?.[item.number - 1]));
-  const suggestions = [...ids].map(id => literacyTopicByExam[exam].get(id)).filter(Boolean);
-  return suggestions.length ? `
-    <ul class="refs">${suggestions.map(topic => `<li><a href="#${topic.path}">${html(topic.title)}</a></li>`).join("")}</ul>` : "";
+function readingDiagnosticItemLink(exam, kind, item) {
+  const topic = literacyTopicByExam[exam].get(item.topic || literacyDiagnosticTopics[kind]?.[item.number - 1]);
+  return topic ? '<p>' + diagnosticStudyLink(topic.path, "Study " + topic.title) + '</p>' : "";
 }
 
 const literacyVideoResources = {

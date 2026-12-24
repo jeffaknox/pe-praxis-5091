@@ -109,7 +109,7 @@ function categoryCard(category) {
 function home() {
   return '<section class="hero"><div class="hero-copy"><span class="kicker">Physical Education · Praxis 5091</span>' +
     '<h1>PE Praxis<br>Study Guide</h1><p>Read the concepts in the 5091 outline, watch worked examples, and check what you learned at the end of each page.</p>' +
-    '<div class="actions">' + button("Browse concept pages", "study", true) + startButton("Take the diagnostic", "diagnostic") +
+    '<div class="actions">' + button("Browse concept pages", "study", true) + button("Take the Diagnostic", "diagnostic") +
     '</div></div><div class="hero-image" role="img" aria-label="Physical education teacher demonstrating a skill in a school gym"></div></section>' +
     '<nav class="strip" aria-label="Study shortcuts">' +
     '<a href="#study"><span class="strip-title">Browse ' + concepts.length + ' Concepts</span><span>Read a lesson and take its quiz.</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
@@ -562,7 +562,8 @@ function examPractice() {
 function practice() {
   return intro("Practice", "Use original selected-response questions to test both recall and classroom decisions. The full-length exam uses a separate question pool. Scores are raw practice results, not ETS scaled scores.") +
     '<div class="grid">' +
-    practiceCard("Diagnostic pre-test", "60 questions across 12 study sections. Get answers and your personalized plan after submitting.", "diagnostic") +
+    ('<section class="card practice-card"><h2>Diagnostic</h2><p>' + peDiagnosticCount +
+      ' untimed questions across 12 study areas.</p><div class="actions">' + button("Open Diagnostic", "diagnostic", true) + '</div></section>') +
     practiceCard("Full-length exam", "120 reserved questions in 120 minutes, matched to the four ETS category weights. Review answers at the end.", "full") +
     practiceCard("Timed practice", "40 questions in 40 minutes. Check answers and explanations at the end.", "timed") +
     practiceCard("Mixed review", "16 questions with feedback after each response.", "mixed") +
@@ -575,12 +576,9 @@ function practice() {
 }
 function assessmentProgress() {
   const { diagnostic, full } = saved.assessments || {};
-  const latest = !full || (diagnostic?.finishedAt ?? 0) > full.finishedAt ? diagnostic : full;
-  if (!latest) {
-    return '<section class="panel subsection"><h2>Start with the 60-question pre-test</h2>' +
-      '<p>Work without notes. You can flag questions, change answers, and review your choices before submitting. After submission, you’ll get a study plan based on your results across 12 sections.</p>' +
-      startButton("Start diagnostic pre-test", "diagnostic", true) + '</section>';
-  }
+  const planMarkup = individualDiagnosticPlan("praxis-5091");
+  if (!diagnosticSignedIn() || !full || (diagnostic?.finishedAt ?? 0) > full.finishedAt) return planMarkup;
+  const latest = full;
   const revised = latest === full;
   const ranked = [...latest.sections].filter(section => section.total).sort((a, b) =>
     a.right / a.total - b.right / b.total || b.total - b.right - (a.total - a.right));
@@ -588,7 +586,7 @@ function assessmentProgress() {
   const strengths = ranked.filter(section => section.right / section.total >= 0.8).reverse();
   const comparison = revised && diagnostic && diagnostic.finishedAt <= full.finishedAt ? diagnostic : null;
   const stage = revised ? "Your revised plan after the full-length exam" : "Your personalized plan from the pre-test";
-  return '<section class="panel subsection"><h2>' + stage + '</h2>' +
+  return planMarkup + '<section class="panel subsection"><h2>' + stage + '</h2>' +
     '<p>' + latest.right + ' of ' + latest.total + ' correct. ' +
     (latest.unanswered ? latest.unanswered + ' unanswered. Review skipped sections and practice pacing. ' : '') +
     'Section results are based on the questions sampled.</p>' +
@@ -654,7 +652,7 @@ function accountPage(context) {
       '<ul class="refs">' + area.exams.map(exam => '<li><a href="#' + exam.progress + '">' + html(exam.label) + '</a></li>').join("") +
       '</ul></section>').join("") + '</div></section>';
   const benefits = '<p>Sign in with one account to sync progress across devices. Each exam keeps its own study record. You can also study and view progress as a guest.</p>' +
-    '<p class="meta">Elementary Education diagnostic and full-length exam attempts and written drafts are saved in this browser.</p>';
+    '<p class="meta">Individual diagnostic study plans save to your account. Elementary Education attempts and written drafts save in this browser.</p>';
   const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
   let controls;
   if (!state.configured) {
@@ -683,14 +681,16 @@ function accountPage(context) {
         '<p>Account creation is temporarily closed. You can continue as a guest.</p>');
   }
   return '<div class="narrow">' + returnLink + '<header class="page-intro"><h1>Teacher Licensure Exams Account</h1></header>' +
-    '<section class="panel reading-block">' + benefits + controls + '</section>' + progress + '</div>';
+    '<section class="panel reading-block">' + benefits + controls +
+    (state.user && returnGuide?.progress ? diagnosticGuestAction(context) + '<div class="actions">' +
+      button("Open My Study Plan", returnGuide.progress) + '</div>' : '') + '</section>' + progress + '</div>';
 }
 function plan() {
   return intro("My Study Plan", "Take the pre-test, work through your priorities, and take the full-length exam to get a revised plan.") +
     '<div class="panel plan-summary">' + completedCount() + ' of ' + concepts.length + ' concepts complete.' +
     '<p class="meta">' + (account?.state().user ? html(account.state().status) :
       storageEnabled ? 'Guest progress and results are saved in this browser.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p>' +
-    '<div class="actions">' + button(account?.state().user ? "Manage account" : "Optional sign-in for cross-device progress", "account/praxis-5091") + '</div></div>' +
+    '<div class="actions">' + button(account?.state().user ? "Manage account" : "Sign In for an Individual Study Plan", "account/praxis-5091") + '</div></div>' +
     assessmentProgress() +
     categories.map(category => '<section class="panel group"><h2>' + html(category.short) + '</h2>' +
       concepts.filter(lesson => lesson.category === category.id).map(lesson => {
@@ -774,7 +774,7 @@ function registrationPage() {
     '<li>Practice PE decisions. Explain why your choice fits the grade band, learning target, and evidence. In ranking questions, identify the barrier and compare how well each choice addresses it.</li>' +
     '<li>Rehearse the real format. Set aside two hours for a 120-question simulation. Use the results to revisit errors by topic. Practice percentages are useful for setting priorities, while Tennessee’s qualifying scores are scaled official scores.</li></ol>' +
     '<p>For test anxiety, rehearse your testing routine, practice pacing, and prepare your ID and test environment in advance. If you get stuck during practice, flag the question, keep moving, and return when time allows.</p>' +
-    '<div class="actions">' + startButton("Take the diagnostic", "diagnostic", true) + button("Open My Study Plan", "plan") + button("Practice a timed exam", "practice") + '</div>' +
+    '<div class="actions">' + button("Take the Diagnostic", "diagnostic", true) + button("Open My Study Plan", "plan") + button("Practice a timed exam", "practice") + '</div>' +
     '<p>' + link(sources.ets[1],sources.ets[0]) + ' · ' + link(examResources.anxiety,"ETS guide to reducing test anxiety") + '</p></section>' +
     '<section class="subsection reading-block"><h2>240 Tutoring with the Carson-Newman discount</h2>' +
     '<p>Carson-Newman’s instructions advertise at least 50% off through the CNU link. Confirm the current checkout price, eligibility, and test coverage before paying. 240 Tutoring lists Praxis 5091. The Praxis subscription includes access to the available Praxis guides in that series, with no separate subscription for each included test.</p>' +
@@ -828,14 +828,9 @@ function begin(mode) {
     settings = { title: "Diagnostic pre-test", deferred: true, full: true };
     chosen = shuffled(assessmentSections.flatMap(section => {
       const pools = shuffled(section.topics).map(id => shuffled(bank.filter(question => question.lesson === id)));
-      const selected = [];
-      for (let round = 0; selected.length < section.count; round++) {
-        for (const pool of pools) {
-          if (pool[round]) selected.push({ ...pool[round], section: section.id });
-          if (selected.length === section.count) break;
-        }
-      }
-      return selected;
+      const rounds = Math.max(...pools.map(pool => pool.length));
+      return Array.from({ length: rounds }, (_, index) => pools.map(pool => pool[index]).filter(Boolean))
+        .flat().slice(0, peDiagnosticItemsPerSection).map(question => ({ ...question, section: section.id }));
     }));
   } else if (mode === "full") {
     settings = { title: "Full-length exam", minutes: 120, deferred: true, full: true };
@@ -950,12 +945,15 @@ function finish() {
   saved.missed = [...missed];
   results = {
     title: quiz.title,
+    mode: quiz.mode,
+    completedAt: Date.now(),
     items: scored,
     right: scored.filter(item => item.correct).length,
     total: scored.length,
     timedOut: quiz.deadline !== null && Date.now() >= quiz.deadline && quiz.answers.filter(value => typeof value === "string").length < scored.length,
   };
-  if ((quiz.mode === "diagnostic" && scored.length === 60) || quiz.mode === "full") {
+  if (quiz.mode === "diagnostic") keepDiagnosticSummary("praxis-5091", praxisPeDiagnosticSummary(results));
+  if (quiz.mode === "diagnostic" || quiz.mode === "full") {
     const sections = assessmentSections.map(section => {
       const items = scored.filter(item => item.section === section.id ||
         (!item.section && (section.topics.includes(item.lesson) || mock.find(question => question.key === item.key)?.section === section.id)));
@@ -992,6 +990,9 @@ function resultPage(report = results || saved.lastAssessmentResult) {
     " of " + report.total + " correct. Review the explanations and revisit any topics you missed.") +
     '<section class="panel"><h2>Results by category</h2><ul class="refs">' + sections +
     '</ul><div class="actions">' + button("Open my study plan", "plan", true) + button("More practice", "practice") + '</div></section>' +
+    (report.mode === "diagnostic" || report.title.toLowerCase().includes("diagnostic") ?
+      diagnosticResultsBySection(praxisPeDiagnosticSummary(report)) +
+      individualDiagnosticPlan("praxis-5091", praxisPeDiagnosticSummary(report)) : '') +
     '<section class="panel subsection"><h2>Question review</h2><ol class="quiz-results">' +
     report.items.map(item => '<li><p class="result-prompt">' + html(item.prompt) + '</p><p>' + (item.correct ? 'Correct' : 'Review needed') +
       ' · Your answer: ' + html(item.response || 'Unanswered') + '</p><p>Correct answer: ' +
@@ -1070,10 +1071,10 @@ function render() {
   sourcesLink.href = nesPage ? "#nes/about" : "#sources";
   const nesNav = { study: "nes-study", domain: "nes-study", lesson: "nes-study",
     competency: "nes-study", "competency-review": "nes-study", workbook: "nes-study",
-    practice: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
+    practice: "nes-practice", diagnostic: "nes-practice", checkpoint: "nes-practice", mixed: "nes-practice", results: "nes-practice",
     session: "nes-practice", review: "nes-practice", missed: "nes-practice",
     progress: "nes-progress" };
-  const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept", "pe-workbook"].includes(page) ? "study" : ["quiz", "results", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
+  const navPage = nesPage ? nesNav[id] ?? "nes" : ["lesson", "concept", "pe-workbook"].includes(page) ? "study" : ["quiz", "results", "diagnostic", "assistive-technology", "exam-practice"].includes(page) ? "practice" : page;
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
@@ -1085,7 +1086,7 @@ function render() {
     }
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { licensure: licensureHome, exams: peExamHome, home, study, "pe-workbook": () => peWorkbookCrosswalk(false), practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
+  const pages = { licensure: licensureHome, exams: peExamHome, home, study, diagnostic: praxisPeDiagnosticPage, "pe-workbook": () => peWorkbookCrosswalk(false), practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
   main.innerHTML = literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
