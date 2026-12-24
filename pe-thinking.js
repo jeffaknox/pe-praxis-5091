@@ -61,6 +61,7 @@ function peThinkingLesson(isNes) {
     <p>${introduction}</p>
     <h3>Recognize Reasoning During Movement</h3>
     <p>Charlotte Humphries uses <dfn>critical motor thinking</dfn> for the reasoning that goes into solving a movement problem. A receiver who changes direction when a defender closes a lane can show understanding in motion. Ask the receiver to point out the defender and trace the route they considered. A passer can spot an open lane and still mistime the pass. Record the decision separately from its execution.</p>
+    <p><dfn>Critical thinking</dfn> is the reasoning students use to weigh evidence and choose an approach. <dfn>Problem solving</dfn> puts that reasoning to work by testing or improving a solution. When a student tries a new passing angle and uses the outcome to decide what to change next, the test feeds the next decision. Teach unfamiliar safety procedures directly, then let students make choices within those limits.</p>
     <p>Naming a cue draws on recall. Explaining why it works shows understanding. Choosing it under changing conditions shows application. Identifying where a play broke down calls for analysis. Defending a revision with trial evidence calls for evaluation. Designing a new play or movement phrase calls for creation. New learners can compare two concrete options, then point to a marker or demonstrate their choice. Expand the options as they gain experience.</p>
     ${depthTable(["Four Types of Thinking", ["Type", "What Students Do in PE"], peThinkingTypes])}
     <h3>Turn One Activity Into a Sequence</h3>
@@ -86,6 +87,11 @@ function peThinkingLesson(isNes) {
       <li>Rotate the peer coach role. The coach names one specific success, offers one cue, and describes what changed after the replay. The performer says which cue they tried and what they noticed.</li>
     </ul>
     <p>Model a think-aloud using a visible criterion, set clear limits on the movement task, and give students time to explore. Wait after asking a question. Follow up with “Where was the defender when you decided?” or “What would make you change your mind?” Invite a spoken answer, a diagram, or a demonstration. During closure, collect a response from each student so one spokesperson’s answer does not stand in for the group.</p>
+    <details class="subsection extra-reading"><summary>Try Guided Discovery in a Balance Lesson</summary>
+      <p>Set the goal of holding a stable shape for three seconds. Demonstrate the floor-level options and how to step out safely. On a clear, nonslip surface, have learners predict which of two comfortable foot positions will help them hold the same shape. Keep the hold time and arm position consistent. A partner records whether the learner holds the position without shifting a foot. Use an accessible base-of-support choice, such as hand placement in a stable seated position, when that allows a learner to investigate the same idea.</p>
+      <p>After two trials in each position, ask what changed and what stayed the same. A wider base may help in the direction it extends, but learners may find that a stance becomes uncomfortable when widened too far. Have each student choose a stable start for a new floor-level movement and explain which observation informed the choice.</p>
+      <p><dfn>Metacognition</dfn> means noticing and adjusting how you think or learn. Ask, “What did you watch for when you made your prediction? Which observation made you keep or revise it?” How students answer helps you tell whether they used a criterion they can apply again.</p>
+    </details>
     <details class="subsection extra-reading"><summary>Problem-Solving Skills and PE Examples</summary>
       ${depthTable(["Problem-Solving Skills in Practice", ["Skill", "What to Look For"], peProblemSolvingSkills])}
     </details>
@@ -95,10 +101,20 @@ function peThinkingLesson(isNes) {
       <p>The student could walk briskly on an available route or try a short indoor stepping session if space is available. The walk takes little setup. Stepping is easier to repeat in poor weather. I would plan a gradual start and record the minutes spent walking at an effort where conversation is possible but singing is difficult. I would repeat the same measure next time and use time, access, and preference to decide whether to keep this option.</p>
     </details>
     <h3>Check What Each Student Learned</h3>
-    <p>Set a measurable target before teaching. For example, in at least three of four starts, each student identifies a usable support route, then cites one trial observation to justify a change. Record the route, the lane judgment, and the student’s reasoning. Keep a separate check for pass execution to decide who needs a passing or receiving cue. In a lesson plan, mark when students propose options, examine evidence, and revise. Specify what you’ll collect so an observer can see where the Thinking and Problem Solving components of Tennessee’s TEAM rubric occur in the lesson.</p>
+    <p>Choose the grade-level standard and set a measurable target. For example, when a teammate gains possession in a modified game, each student moves to an open position that offers a usable pass in at least three of four observed opportunities. At closure, ask each student to explain one choice using an observation from play. Track pass execution separately when deciding who needs a passing or receiving cue.</p>
+    ${depthTable(["Sample Individual Record", ["Learner", "Four Observed Opportunities", "Support-Position Result"], [
+      ["A", "Open, open, blocked, open", "3 of 4. Meets the movement criterion."],
+      ["B", "Blocked, open, blocked, open", "2 of 4. Recheck after practice."]
+    ]])}
+    <p>If the team’s passing improves but Learner B still stops behind the defender, ask B to show both support options on a court diagram. In the next round, begin with slower defender pressure and check whether B moves when a teammate gains possession. Score B’s explanation separately from the movement tally. In a lesson plan, mark when students propose options, examine evidence, and revise. Specify what you’ll collect so an observer can locate the Thinking and Problem Solving work discussed in the Tennessee TEAM course materials.</p>
+    <details class="subsection extra-reading"><summary>Plan a Lesson and Check Your Design</summary>
+      <p>Choose a PE activity you already teach. Write one measurable objective and a short movement task that gives students a real choice. Plan where you’ll explicitly teach two types of thinking, give students practice in three problem-solving processes, and collect evidence from each learner. Identify one way to make the task accessible while preserving the objective.</p>
+      <p>For a model, plan a three-on-three basketball lesson on supporting the passer. Have students sketch two safe ways to get open (creative thinking and generating ideas), predict which will work against the defense, and compare the same tally across short trials (analytical thinking and observing and experimenting). Reserve time to replay one revision. Let students trace a route, indicate it with a marker, or explain it aloud during the strategy break. During play, look for the same support decision with each student’s available movement options.</p>
+    </details>
     <details class="subsection extra-reading"><summary>Sources and Related Study</summary>
       <ul class="refs">
         <li>Jeff Knox, <cite>Thinking &amp; Problem Solving in PE</cite>, class presentation and presenter notes.</li>
+        <li><cite>Teaching Critical Thinking and Problem Solving in Physical Education</cite>, companion course reading.</li>
         <li>Charlotte Humphries (2014), <cite>Critical Thinking in Physical Education</cite>, <i>Strategies</i>, 27(5), 18–21. ${link("https://doi.org/10.1080/08924562.2014.938877", "Publisher Record")}</li>
         <li><a href="${companion[0]}">${companion[1]}</a></li>
       </ul>
