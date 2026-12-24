@@ -166,6 +166,7 @@ function nes890ObjectivePage(objective, topic) {
             <p>${html(check)}</p>
           </details>
         </section>
+        ${nes890TopicQuiz(id)}
         <nav class="actions subsection" aria-label="Study topic navigation">
           ${previous ? button("Previous topic", path + "/" + previous[0]) : button("Objective overview", path)}
           ${next ? button("Next topic · " + next[1], path + "/" + next[0], true) : button("Back to objective overview", path, true)}
