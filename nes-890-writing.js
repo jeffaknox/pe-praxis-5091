@@ -190,7 +190,7 @@ function nesReadingResponsePractice() {
     <section class="lesson subsection">
       <h2>Open Response Preparation</h2>
       <p>These two assignments account for about 20% of the test score, with about 10% for each. Pearson’s sample directions call for approximately 150–300 words per assignment. Write both responses in your own words. Read the directions and all exhibits before drafting, and use complete paragraphs. Practice with one case from each objective before trying the full-length exam.</p>
-      <div class="literacy-table-wrap">
+      <div class="literacy-table-wrap" tabindex="0" role="region" aria-label="Open response assignments">
         <table class="literacy-table">
           <thead><tr><th scope="col">Assignment</th><th scope="col">Evidence to look for</th><th scope="col">Instruction to describe</th></tr></thead>
           <tbody>

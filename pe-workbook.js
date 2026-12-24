@@ -76,7 +76,7 @@ function peWorkbookCrosswalk(isNes) {
   return `<article>
     <a class="breadcrumb" href="#${isNes ? "nes/study" : "study"}">Return to Study</a>
     ${intro(title, "Find a code, open its core lesson, and use the evidence check to test whether you can apply it.")}
-    <div class="literacy-table-wrap"><table class="literacy-table">
+    <div class="literacy-table-wrap" tabindex="0" role="region" aria-label="Workbook-to-lesson crosswalk"><table class="literacy-table">
       <caption>${html(title)}</caption>
       <thead><tr><th scope="col">Code and Core Lesson</th><th scope="col">Related Lessons</th><th scope="col">What to Demonstrate</th></tr></thead>
       <tbody>${rows.map(([code, ids, evidence]) => {

@@ -568,7 +568,7 @@ function praxisReadingWrittenPractice() {
   return `
     <section class="lesson subsection praxis-reading-written" aria-labelledby="praxis-reading-written-practice">
       <h1 id="praxis-reading-written-practice" tabindex="-1">Open Response Preparation</h1>
-      <p>Practice the three kinds of classroom decisions in the ETS framework: developing emergent literacy learners, supporting independent literacy learners, and responding to diverse learners. Together the three constructed responses account for about 25% of the score. Follow the task verbs and answer each part using the evidence supplied.</p>
+      <p>Practice planning for beginning readers, using classroom evidence to support more independent readers, and choosing instruction for learners with different needs. Together the three constructed responses account for about 25% of the score. Follow the task verbs and answer each part using the evidence supplied.</p>
       <ol class="refs">
         <li>Plan. List every required action and count how many responses it asks for. If asked for two strategies, plan two distinct strategies, how to carry out each, and the purpose or benefit of each. Beside each action, note the student evidence you will cite.</li>
         <li>Write. Name the skill precisely. Describe what the teacher and students will do and explain why those actions fit. If the prompt asks you to assess progress, give a new task and observable success criteria.</li>

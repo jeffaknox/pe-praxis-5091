@@ -6333,7 +6333,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.1",
       "cell": "A3",
-      "topic": "Terminology, principles, concepts, and applications of the basic sciences as related to motor skills and movement activities (e.g., anatomy and physiology, exercise physiology, biomechanics and kinesiology, motor development and motor learning)",
+      "topic": "Sort a movement question by the science that answers it. For a jump, distinguish the forces that change motion, the body systems that supply it, and the practice that improves it.",
       "group": "1.A",
       "videoIds": [
         "muscles",
@@ -6354,12 +6354,8 @@ window.PraxisCurriculum = {
         "motor-learning-practice-and-perception"
       ],
       "prompts": [
-        "What disciplines combine to create the foundation for physical education?",
-        "What is kinesiology?",
-        "What is the relationship between kinesiology and biomechanics?",
-        "How does an understanding of kinesiology help a person to teach physical education?",
-        "What are the important theories in fitness and physical education?",
-        "What are the different teaching methods physical education teachers can use?"
+        "A learner’s jumps get lower late in a circuit. Which observations would help you distinguish fatigue from a change in technique?",
+        "Pick one movement and explain how a body system, a force, and a practice condition each affect it."
       ],
       "sections": [
         [
@@ -6483,7 +6479,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.2",
       "cell": "A4",
-      "topic": "Principles of biomechanics and kinesiology as they relate to motor skills and movement patterns (e.g., summation of forces, center of gravity, force/speed relations,torque)",
+      "topic": "Explain how changing force direction, base of support, or leverage changes a movement. Use the rotation and stability examples before the quiz.",
       "group": "1.A",
       "videoIds": [
         "torque",
@@ -6495,7 +6491,10 @@ window.PraxisCurriculum = {
       "related": [
         "biomechanics-and-kinesiology"
       ],
-      "prompts": [],
+      "prompts": [
+        "A learner lands with both feet close together and steps to the side to recover. How might a different base change the landing?",
+        "Compare applying the same force near a door hinge and at the handle. Use the comparison to explain torque in a movement task."
+      ],
       "sections": [
         [
           "Forces and movement",
@@ -6728,7 +6727,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.3",
       "cell": "A5",
-      "topic": "Movement concepts (e.g., body awareness, spatial awareness, effort, relationship)",
+      "topic": "Name the body action, pathway, effort, and relationship in a short movement sequence, then vary one while preserving the others.",
       "group": "1.A",
       "videoIds": [
         "movement",
@@ -6749,7 +6748,8 @@ window.PraxisCurriculum = {
         "educational-gymnastics-and-rhythmic-movement"
       ],
       "prompts": [
-        "How do movement concepts impact students' ability to learn?"
+        "Design a short movement phrase that uses a curved pathway and changes level without changing tempo.",
+        "Observe a partner’s phrase and name one body action, one spatial choice, one effort choice, and one relationship between movers."
       ],
       "sections": [
         [
@@ -6905,7 +6905,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.4",
       "cell": "A6",
-      "topic": "Exercise physiology (e.g., components of health-related fitness;components of skill· related fitness; fitness guidelines such as frequency, intensity,time/duration, type/ mode;principles of exercise such as specificity,overload, progression; roles of body systems in exercise;short- and long-term effects of physical training; nutrition as related to exercise; fitness; metabolic response to exercise)",
+      "topic": "Separate fitness components, FITT variables, training principles, acute responses, and adaptations. Use those distinctions to revise a personal plan.",
       "group": "1.A",
       "videoIds": [
         "fitt",
@@ -6931,11 +6931,8 @@ window.PraxisCurriculum = {
         "high-school-lesson-case-personal-fitness-planning"
       ],
       "prompts": [
-        "What is the overall importance of exercise physiology in relation to physical education?",
-        "How does the body respond during an exercise session?",
-        "What are the componets of exercise physiology?",
-        "How can an understanding of exercise physiology contribute to lifelong fitness?",
-        "What are the different types of exercise a person can engage in?"
+        "A learner wants to walk farther without tiring. Choose one training variable to change first and explain how to check its effect.",
+        "Contrast what happens to breathing during a single activity bout with what you might observe after several weeks of repeated practice."
       ],
       "sections": [
         [
@@ -7158,7 +7155,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.5",
       "cell": "A7",
-      "topic": "Anatomy and physiology (e.g., skeletal, muscular, nervous, circulatory, and respiratory systems)",
+      "topic": "Trace how skeletal, muscular, nervous, circulatory, and respiratory systems contribute to a movement. Use the identification activity and apply one structure to a movement.",
       "group": "1.A",
       "videoIds": [
         "skeleton",
@@ -7173,8 +7170,8 @@ window.PraxisCurriculum = {
         "anatomy-and-body-systems"
       ],
       "prompts": [
-        "What are the body systems and how do they interact?",
-        "What roles do the body systems play in an understanding of physical education?"
+        "Trace how joints, muscles, and nerves contribute to catching a gently tossed ball.",
+        "Explain what the heart, lungs, and circulation contribute while a class alternates movement and recovery."
       ],
       "sections": [
         [
@@ -7501,10 +7498,6 @@ window.PraxisCurriculum = {
               "Skeletal muscle structure: whole muscle, fascicle, fiber, and myofibril",
               "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle"
             ]
-          ],
-          "download": [
-            "Muscular System Anatomy.pptx",
-            "./muscular-system-anatomy.pptx"
           ],
           "figure": [
             "./praxis-muscle-structure.svg?v=cutaway-1",
@@ -8010,7 +8003,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.6",
       "cell": "A8",
-      "topic": "Current and historical trends, issues, and developments in physical education (e.g., laws, teaching methods, theories, concepts, techniques)",
+      "topic": "Connect a historical or policy change to its effect on program goals, participation, or the instruction a learner receives.",
       "group": "1.A",
       "videoIds": [
         "standards",
@@ -8036,9 +8029,8 @@ window.PraxisCurriculum = {
         "standards-objectives-and-lesson-design"
       ],
       "prompts": [
-        "How does the law impact teaching physical education?",
-        "What historical developments have shaped how physical education is taught?",
-        "What are the current trends in teaching physical education?"
+        "Compare a unit scored mainly on team standings with a unit that measures individual movement decisions. Which aims does each assessment support?",
+        "Choose one change in policy or curriculum and explain how it affects a daily teaching decision."
       ],
       "sections": [
         [
@@ -8207,7 +8199,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.7",
       "cell": "A9",
-      "topic": "Apply rules, tactics, skills, and techniques across grade levels. ETS emphasizes softball, soccer, swimming, tennis, track and field, and volleyball. Other common PE activities may appear.",
+      "topic": "Use a game situation to choose a legal tactic, then pick a cue or a progression suited to the learner and activity.",
       "group": "1.A",
       "videoIds": [
         "softball",
@@ -8266,8 +8258,8 @@ window.PraxisCurriculum = {
         "teaching-games-for-understanding-and-small-sided-games"
       ],
       "prompts": [
-        "How are games and activities categorized? What is the basic idea of a given sport?",
-        "What are some basic rules or tactics of a given sport?"
+        "A student can serve consistently in a drill but loses control when asked to place the ball away from an opponent. Design a practice task with a real choice.",
+        "Compare how defenders create an out in a striking game with how they regain possession in a territorial game."
       ],
       "sections": [
         [
@@ -8402,7 +8394,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.8",
       "cell": "A10",
-      "topic": "Liability and legal considerations pertaining to the use of equipment, class organization, supervision, and program selection",
+      "topic": "Identify a foreseeable hazard before class, change the setup or supervision, and verify the correction with the proposed group and space.",
       "group": "1.A",
       "videoIds": [
         "eap",
@@ -8419,8 +8411,8 @@ window.PraxisCurriculum = {
         "safety-injury-prevention-and-emergency-planning"
       ],
       "prompts": [
-        "How do liability concerns impact lesson planning?",
-        "How do laws affect a teacher of physical education?"
+        "A storage cart blocks part of a teacher’s view of one station. Decide what needs to change before students enter.",
+        "A loose fastener appears on a piece of equipment during a lesson. Describe how to keep the group active while isolating and reporting the problem."
       ],
       "sections": [
         [
@@ -8544,7 +8536,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.A.9",
       "cell": "A11",
-      "topic": "Effects of substance abuse on student performance, health, and behavior",
+      "topic": "Distinguish an observed change in performance or behavior from an unsupported inference about its cause. Choose an education or reporting response appropriate to the school role.",
       "group": "1.A",
       "videoIds": [
         "substance"
@@ -8558,8 +8550,8 @@ window.PraxisCurriculum = {
         "legal-foundations-history-and-substance-effects"
       ],
       "prompts": [
-        "What are the effects of substance abuse on a person?",
-        "How can particular drugs affect a person?"
+        "A student shows an unexpected change in balance and attention. What can you document directly, and what would require information you do not have?",
+        "How would you teach the difference between a substance’s effect on reaction time and judging a peer from one performance?"
       ],
       "sections": [
         [
@@ -8771,7 +8763,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.B.1",
       "cell": "B3",
-      "topic": "Sequential and developmentally appropriate learning and practice opportunities based on growth and motor development stages, individual characteristics and individual needs of students, learning environment, and task",
+      "topic": "Use an observed prerequisite to choose the next movement demand and decide when the student is ready to progress.",
       "group": "1.B",
       "videoIds": [
         "motorstages",
@@ -8793,7 +8785,8 @@ window.PraxisCurriculum = {
         "development-readiness-and-the-three-domains"
       ],
       "prompts": [
-        "How do growth and motor development stages affect learning?"
+        "A child catches a self-toss reliably and turns away from a partner toss. Design a step between those demands and say when to progress.",
+        "How would you adjust a task for two learners who demonstrate different prerequisites despite being in the same grade?"
       ],
       "sections": [
         [
@@ -8950,7 +8943,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.B.2",
       "cell": "B4",
-      "topic": "Monitoring of individual performance and group performance in order to design safe instruction that meets students' developmental needs in the psychomotor, cognitive, and affective domains",
+      "topic": "Examine both individual and group evidence. Select separate measures for movement, understanding, and participation when those are different objectives.",
       "group": "1.B",
       "videoIds": [
         "standards",
@@ -8974,7 +8967,8 @@ window.PraxisCurriculum = {
         "three-domains-choose-evidence-that-matches-learning"
       ],
       "prompts": [
-        "What are Bloom's Taxonomy Learning Domains and how do they affect the design of instruction?"
+        "A team scores often but one member rarely touches the ball. Which individual observations would change your next lesson?",
+        "For a passing task, collect one observable measure each for skill, decision making, and cooperation."
       ],
       "sections": [
         [
@@ -9104,7 +9098,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.B.3",
       "cell": "B5",
-      "topic": "Developmental readiness to learn and refine motor skills and movement patterns (e.g., biological, psychological, sociological, experiential, environmental)",
+      "topic": "Compare students at the same age under different task conditions. Use observed readiness and experience to decide what to simplify or progress.",
       "group": "1.B",
       "videoIds": [
         "motorstages",
@@ -9122,8 +9116,8 @@ window.PraxisCurriculum = {
         "motor-learning-practice-and-perception"
       ],
       "prompts": [
-        "What developmental factors play a role in activity choices in physical education?",
-        "What specifically can prevent a student from being physically developed within their age group?"
+        "Two students miss the same catch. One loses the ball in glare and the other starts moving after it passes. What would you change for each?",
+        "Choose a readiness check that would tell you whether to add speed or keep the present conditions."
       ],
       "sections": [
         [
@@ -9280,7 +9274,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.B.4",
       "cell": "B6",
-      "topic": "Perception in motor development",
+      "topic": "Identify the information a student sees, hears, or feels while moving. Adjust a relevant cue or contrast, then check the response under comparable conditions.",
       "group": "1.B",
       "videoIds": [
         "nervous",
@@ -9296,7 +9290,8 @@ window.PraxisCurriculum = {
         "anatomy-and-body-systems"
       ],
       "prompts": [
-        "How does the body receive and process information to use in a physical education setting?"
+        "A receiver starts moving only after the ball has passed a marker. Change one source of information and describe what you would record.",
+        "Design a practice progression that lets students learn to anticipate a partner’s release without guessing which direction the ball will travel."
       ],
       "sections": [
         [
@@ -9420,7 +9415,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.B.5",
       "cell": "B7",
-      "topic": "Appropriate and effective instruction related to students'cultures and ethnicities, personal values, family structures, home environments, and community values",
+      "topic": "Design a choice or support after asking about family, culture, experience, or access. Preserve the same learning objective when the activity changes.",
       "group": "1.B",
       "videoIds": [
         "family",
@@ -9447,8 +9442,8 @@ window.PraxisCurriculum = {
         "collaboration-across-classrooms-and-communities"
       ],
       "prompts": [
-        "What influences the way students interpret instruction?",
-        "What can be possible barriers to effective instruction?"
+        "A student does not recognize the game example used in the lesson. How can you anchor the same target in an experience familiar to the student?",
+        "How would you learn why a proposed home practice task is impractical for a family and offer an equivalent choice?"
       ],
       "sections": [
         [
@@ -9576,7 +9571,7 @@ window.PraxisCurriculum = {
       "category": 1,
       "codes": "1.B.6",
       "cell": "B8",
-      "topic": "Use of appropriate professional support services and resources to meet students' needs",
+      "topic": "Use classroom evidence to decide which school or community support to involve and what question the team needs to answer.",
       "group": "1.B",
       "videoIds": [
         "unified",
@@ -9602,7 +9597,8 @@ window.PraxisCurriculum = {
         "inclusive-assessment-idea-and-section-504"
       ],
       "prompts": [
-        "What resources must be referenced and/or utilized in modifying activities for students with special needs?"
+        "An equipment change helps one student in a drill but fails in a game. What evidence should you bring to the team, and who can help decide the next trial?",
+        "Explain what the classroom teacher, adapted PE specialist, and family might each contribute to a participation decision."
       ],
       "sections": [
         [
@@ -9731,7 +9727,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.A.1",
       "cell": "E3",
-      "topic": "Apply classroom management practices that support effective learning in physical education.",
+      "topic": "Teach, practice, and observe a movement or equipment routine. Reteach the step that causes delay or risk and recheck it in the lesson.",
       "group": "2.A",
       "videoIds": [
         "stopping",
@@ -9747,8 +9743,8 @@ window.PraxisCurriculum = {
         "teach-and-reteach-gym-routines"
       ],
       "prompts": [
-        "What are skills that can be used to monitor and adjust instruction based on student need?",
-        "What are the benefits and consequences of implementing or not implementing these skills of classroom management?"
+        "A group retrieves balls while a neighboring group is still throwing. Teach a replacement routine and say how you would check that every student can use it.",
+        "Compare what you would do after one missed signal with what you would reteach after several groups miss the same signal."
       ],
       "sections": [
         [
@@ -9872,7 +9868,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.A.2",
       "cell": "E4",
-      "topic": "Psychological and social factors that affect individual learning and group learning, participation, cooperation, and performance in physical education settings",
+      "topic": "Compare how confidence, peer roles, and task demands affect participation. Choose a support based on a specific observation.",
       "group": "2.A",
       "videoIds": [
         "motivation",
@@ -9888,8 +9884,8 @@ window.PraxisCurriculum = {
         "motivation-belonging-and-individual-behavior-support"
       ],
       "prompts": [
-        "What are the psychological and social factors that affect student learning?",
-        "What can one do as an educator to influence these factors so that they have a positive effect on student learning?"
+        "A learner participates with a partner but rarely joins a larger group. What evidence would help you decide whether to change roles, task difficulty, or feedback?",
+        "Design a way to provide a new learner meaningful practice without publicly comparing the learner’s score with peers."
       ],
       "sections": [
         [
@@ -10013,7 +10009,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.A.3",
       "cell": "E5",
-      "topic": "Organization, allocation, and management of resources to provide active and equitable learning experiences (e.g., time, space, equipment,activities, teacher attention, students)",
+      "topic": "Compare opportunities by learner before and after a change in equipment, grouping, space, or teacher attention.",
       "group": "2.A",
       "videoIds": [
         "supervision",
@@ -10029,8 +10025,8 @@ window.PraxisCurriculum = {
         "active-supervision-and-equitable-practice-time"
       ],
       "prompts": [
-        "How does being a good teacher and resource manager affect student learning?",
-        "How does a teacher determine the appropriateness of using these resources to manage a class?"
+        "One station has a queue while another has unused equipment. Redesign the rotation and select a measure of each student’s practice time.",
+        "How would you position yourself to monitor two groups that need different levels of feedback?"
       ],
       "sections": [
         [
@@ -10154,7 +10150,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.A.4",
       "cell": "E6",
-      "topic": "Motivation of students to participate in physical activity both in school and outside of school",
+      "topic": "Use meaningful choices, attainable challenges, and skill feedback to support activity in class and outside school.",
       "group": "2.A",
       "videoIds": [
         "motivation",
@@ -10181,8 +10177,8 @@ window.PraxisCurriculum = {
         "evaluate-a-schoolwide-activity-initiative"
       ],
       "prompts": [
-        "In what ways does instruction affect student motivation?",
-        "How can a teacher use instructional strategies to promote student motivation?"
+        "A student who dislikes competitive running chooses a walking challenge. How could you build a personal progress goal that carries over outside school?",
+        "Compare praise for winning with feedback on a learner’s chosen strategy. Which response makes the next action clearer?"
       ],
       "sections": [
         [
@@ -10310,7 +10306,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.A.5",
       "cell": "E7",
-      "topic": "Promotion of positive relationships, encouragement of responsible personal and social behaviors among students, and establishment of a productive learning environment",
+      "topic": "Teach an observable behavior for cooperation and respectful conflict resolution. Collect evidence from each student across activities.",
       "group": "2.A",
       "videoIds": [
         "praise",
@@ -10329,8 +10325,8 @@ window.PraxisCurriculum = {
         "partner-with-families-and-school-specialists"
       ],
       "prompts": [
-        "What is the importance of demonstrating responsible personal and social behavior in the classroom?",
-        "How does the behavior of teachers affect the learning environment?"
+        "A team excludes its newest player from decisions. Teach one behavior that gives every member a voice and a way to observe it.",
+        "Two partners disagree about a call during a game. Design a brief resolution routine they can use themselves next time."
       ],
       "sections": [
         [
@@ -10454,7 +10450,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.A.6",
       "cell": "E8",
-      "topic": "Development and use of an effective behavior management plan",
+      "topic": "Plan a predictable routine, check what comes before a problem, and teach and monitor a specific replacement action.",
       "group": "2.A",
       "videoIds": [
         "precorrection",
@@ -10473,7 +10469,8 @@ window.PraxisCurriculum = {
         "motivation-belonging-and-individual-behavior-support"
       ],
       "prompts": [
-        "What is a behavior management plan? What are the characteristics of a good behavior management plan?"
+        "A student repeatedly leaves a line during long waits. What observations would help you design a replacement action and a better practice setup?",
+        "How would you distinguish a consequence that ends an incident from a routine that reduces future incidents?"
       ],
       "sections": [
         [
@@ -10612,7 +10609,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.B.1",
       "cell": "F3",
-      "topic": "Effective verbal and nonverbal communication skills in a variety of physical activity settings",
+      "topic": "Pair spoken and visual cues and ask a learner to show the action so you can check whether the directions worked.",
       "group": "2.B",
       "videoIds": [
         "stopping",
@@ -10628,9 +10625,8 @@ window.PraxisCurriculum = {
         "specific-feedback-and-accessible-communication"
       ],
       "prompts": [
-        "How many different types of communication can a teacher use in the classroom?",
-        "How can nonverbal communication be utilized in the classroom to promote a positive learning environment?",
-        "What are appropriate uses and examples of communication with students?"
+        "A spoken cue disappears in a noisy gym. Pair it with an action or marker and explain how learners will demonstrate that they understood.",
+        "A student faces away during the demonstration. Change the viewing arrangement before adding more words."
       ],
       "sections": [
         [
@@ -10754,7 +10750,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.B.2",
       "cell": "F4",
-      "topic": "Specific appropriate instructional feedback in skill acquisition, student learning, and motivation",
+      "topic": "Compare results feedback with movement feedback. Select one actionable cue, then use a later attempt to see whether the learner can use it.",
       "group": "2.B",
       "videoIds": [
         "pefeedback",
@@ -10774,9 +10770,8 @@ window.PraxisCurriculum = {
         "motor-learning-practice-and-perception"
       ],
       "prompts": [
-        "What is instructional feedback?",
-        "What are the means to provide feedback to students and offer suggestions and examples of when these types of feedback can be utilized in instruction?",
-        "Which types of feedback are appropriate during certain situations?"
+        "A pass travels high. Give one comment about its result and one about the movement, then choose which to give first for a learner who can already explain the target.",
+        "When would you wait for the learner to describe the attempt before offering another cue?"
       ],
       "sections": [
         [
@@ -10903,7 +10898,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.B.3",
       "cell": "F5",
-      "topic": "Communication of classroom management and instructional information in a variety of ways (e.g.,verbally and nonverbally and via bulletin boards, music, task cards, posters, technology)",
+      "topic": "Match task cards, demonstrations, or technology to a communication barrier and check understanding in the real setting.",
       "group": "2.B",
       "videoIds": [
         "stopping",
@@ -10921,9 +10916,8 @@ window.PraxisCurriculum = {
         "technology-for-feedback-access-and-records"
       ],
       "prompts": [
-        "What are effective communication strategies to present instructional material?",
-        "How does the choice of communication method affect student learning?",
-        "What are the benefits of using multiple forms of communication?"
+        "Create a station card that a learner can use without hearing the teacher. How would you check that the picture and words lead to the same action?",
+        "Compare a live demonstration with a posted diagram for a task that students must repeat at several stations."
       ],
       "sections": [
         [
@@ -11047,7 +11041,7 @@ window.PraxisCurriculum = {
       "category": 2,
       "codes": "2.B.4",
       "cell": "F6",
-      "topic": "Communication in ways that show respect and consideration for students,colleagues, and parents",
+      "topic": "Explain observed progress or a concern using specific, respectful language and invite relevant family or colleague input.",
       "group": "2.B",
       "videoIds": [
         "family",
@@ -11065,8 +11059,8 @@ window.PraxisCurriculum = {
         "partner-with-families-and-school-specialists"
       ],
       "prompts": [
-        "What are effective and appropriate means of communication?",
-        "When is it appropriate or inappropriate to use certain forms of communication?"
+        "Describe a changing performance pattern to a family using two observations and one question that invites their perspective.",
+        "A colleague asks about a learner in a public space. How would you redirect the conversation and preserve the useful detail for the appropriate setting?"
       ],
       "sections": [
         [
@@ -11190,7 +11184,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.1",
       "cell": "I3",
-      "topic": "Teaching of skillful movement, physical activity, and fitness via pedagogy, sociology, psychology, anatomy and physiology, exercise physiology, biomechanics and kinesiology, motor development and motor learning",
+      "topic": "Use a movement principle to design instruction, then collect evidence that students can apply the principle rather than recite it.",
       "group": "3.A",
       "videoIds": [
         "motorstages",
@@ -11209,11 +11203,8 @@ window.PraxisCurriculum = {
         "motor-learning-practice-and-perception"
       ],
       "prompts": [
-        "What are some various teaching styles and when might each of these styles be appropriate?",
-        "What are the basic concepts of motor development and motor learning?",
-        "How do individual differences, environment, culture, etc., affect motor development and learning?",
-        "What concepts and principals of biomechanics, kinesiology, and exercise physiology support learning of motor skills?",
-        "What are some motivational techniques that can be used to help students learn movement skills?"
+        "Choose a motor skill and use one movement-science principle to change how you teach it. What would show that the change helped?",
+        "Compare a task that teaches the mechanics of a pass with a game that teaches when to choose it."
       ],
       "sections": [
         [
@@ -11337,7 +11328,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.2",
       "cell": "I4",
-      "topic": "Sequencing of motor skill activities and use of movement concepts and effective strategies to improve learning in physical education activities and to improve skill development",
+      "topic": "Sequence from stable practice to a more demanding application. Progress after a defined performance signal.",
       "group": "3.A",
       "videoIds": [
         "movement",
@@ -11393,9 +11384,8 @@ window.PraxisCurriculum = {
         "educational-gymnastics-and-rhythmic-movement"
       ],
       "prompts": [
-        "What are the sequences of motor-skill development for different movements?",
-        "What are the basic movement concepts and skills that are the foundation for advanced movement?",
-        "What are some instructional strategies that will foster skill development of all students?"
+        "Build three throwing tasks from stationary practice to a moving target. Name the evidence that triggers each progression.",
+        "Learners can name the cue but lose control when speed increases. Which demand should you change first and what should stay the same?"
       ],
       "sections": [
         [
@@ -11604,7 +11594,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.3",
       "cell": "I5",
-      "topic": "Provision of feedback to enhance skill development",
+      "topic": "Use an observed error to choose a skill cue. Check the next attempt and whether improvement persists when the cue is removed.",
       "group": "3.A",
       "videoIds": [
         "pefeedback",
@@ -11623,8 +11613,8 @@ window.PraxisCurriculum = {
         "specific-feedback-and-accessible-communication"
       ],
       "prompts": [
-        "What are the guidelines to follow to enhance the benefits of feedback when commenting on motor skills?",
-        "What are the various types of feedback and their effects on student learning?"
+        "A student corrects a landing while you say the cue, then reverts when you stop. Plan the next two trials and decide when to check independently.",
+        "How would you give different feedback to a learner who chose the right pass but missed it and one who passed accurately to a covered teammate?"
       ],
       "sections": [
         [
@@ -11816,7 +11806,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.4",
       "cell": "I6",
-      "topic": "Activities designed to improve health-related and skill-related fitness",
+      "topic": "Choose exercises suited to the fitness component and learner, then justify a bounded progression using the plan and data.",
       "group": "3.A",
       "videoIds": [
         "fitt",
@@ -11833,10 +11823,8 @@ window.PraxisCurriculum = {
         "high-school-lesson-case-personal-fitness-planning"
       ],
       "prompts": [
-        "How can health-related fitness programs be structured so that they provide opportunities to learn basic concepts as well as increase fitness?",
-        "What role should fitness testing play in a program designed to improve health-related fitness?",
-        "What types of activities can be incorporated into the physical education curriculum that will enhance the components of skill-related fitness?",
-        "How can drills and modified games be used to improve skill-related fitness?"
+        "Design one activity that develops aerobic endurance and another that develops reaction time. Choose a separate measure for each.",
+        "A student’s choices are limited by space and equipment. Change the activity while preserving the intended fitness goal."
       ],
       "sections": [
         [
@@ -11964,7 +11952,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.5",
       "cell": "I7",
-      "topic": "Current issues,trends,and laws affecting the choice of appropriate physical education activities",
+      "topic": "Explain how the purpose, grade band, access needs, or policy affects the choice of activities in an instructional model.",
       "group": "3.A",
       "videoIds": [
         "standards",
@@ -11990,8 +11978,8 @@ window.PraxisCurriculum = {
         "pe-curriculum-models-and-grade-band-priorities"
       ],
       "prompts": [
-        "What are the national content standards for physical education?",
-        "How do federal laws affect physical education programs?"
+        "A proposed unit assumes every student can access equipment outside school. Adapt the practice requirement while preserving the standard.",
+        "Compare two activities that address the same outcome. Which safety and access features make one easier to teach in this setting?"
       ],
       "sections": [
         [
@@ -12127,7 +12115,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.6",
       "cell": "I8",
-      "topic": "Identification, development, and implementation of appropriate program and instructional goals and objectives",
+      "topic": "Convert a broad program aim into an observable lesson objective with a condition and criterion.",
       "group": "3.A",
       "videoIds": [
         "standards",
@@ -12153,8 +12141,8 @@ window.PraxisCurriculum = {
         "high-school-lesson-case-personal-fitness-planning"
       ],
       "prompts": [
-        "How do instructional objectives differ from instructional goals?",
-        "How can objectives be used to develop assessment instruments?"
+        "Write an observable objective for a lesson on defensive spacing. Include the playing condition and the evidence you would count.",
+        "One program aim is sustained physical activity. State a lesson-level action that supplies evidence toward that aim."
       ],
       "sections": [
         [
@@ -12282,7 +12270,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.7",
       "cell": "I9",
-      "topic": "Development of unit and lesson plans based on local, state, and national standards, program goals,instructional goals, and students'needs",
+      "topic": "Start with the applicable grade-level outcome, sequence lesson objectives, and line up the work and assessment.",
       "group": "3.A",
       "videoIds": [
         "standards",
@@ -12311,8 +12299,8 @@ window.PraxisCurriculum = {
         "pe-curriculum-models-and-grade-band-priorities"
       ],
       "prompts": [
-        "What are the guidelines for developing standards-based unit and lesson plans?",
-        "How are instructional and program goals influenced by student needs?"
+        "Plan three lessons ending in a new small-sided game. Explain what must be established in each lesson before the final task.",
+        "Mid-unit results show students know a rule but cannot apply it. Revise the next lesson and keep the final performance target in view."
       ],
       "sections": [
         [
@@ -12504,7 +12492,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.8",
       "cell": "I10",
-      "topic": "Appropriate instructional strategies to facilitate learning in the physical activity setting based on selected content students' needs, safety concerns, facilities and equipment, and instructional models",
+      "topic": "Choose an instructional approach that fits the goal, learner, facility, and equipment. Use a safe alternative when the planned practice no longer fits.",
       "group": "3.A",
       "videoIds": [
         "supervision",
@@ -12534,8 +12522,8 @@ window.PraxisCurriculum = {
         "teaching-games-for-understanding-and-small-sided-games"
       ],
       "prompts": [
-        "What are some situations that might occur in physical education that would demand modifications in a lesson plan?",
-        "How do students' needs, safety, types of facilities, and equipment influence the choice of instructional strategies?"
+        "Defender pressure makes a passing task inaccessible to half the class. Change one condition while preserving the tactical decision.",
+        "A planned station requires an adult sightline you cannot maintain. What can students practice safely while preserving the main goal?"
       ],
       "sections": [
         [
@@ -12730,7 +12718,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.9",
       "cell": "I11",
-      "topic": "Use of teaching resources and curriculum materials to design learning experiences",
+      "topic": "Judge a resource by alignment, accuracy, accessibility, and opportunities it gives students to perform the target skill.",
       "group": "3.A",
       "videoIds": [
         "standards",
@@ -12755,11 +12743,8 @@ window.PraxisCurriculum = {
         "technology-for-feedback-access-and-records"
       ],
       "prompts": [
-        "What types of instructional materials and management tools will engage all learners?",
-        "What are some examples of written assessment other than the traditional written test?",
-        "How might technology be used in the K-12 physical education curriculum and classroom?",
-        "How can membership in state and national professional organizations help a physical educator?",
-        "What are some ways that physical educators can satisfy district requirements for participation in professional development activities?"
+        "A video shows a useful cue from a poor viewing angle. Decide how to use or replace it and how students will demonstrate the skill.",
+        "Compare two instructional resources for the same objective. Select one after considering its accuracy, accessibility, and practice demands."
       ],
       "sections": [
         [
@@ -12886,7 +12871,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.10",
       "cell": "I12",
-      "topic": "Use explanations, demonstrations, cues, and prompts to connect concepts to activities and improve skill performance.",
+      "topic": "Model a short cue with a clear viewing angle, then use a student demonstration to check comprehension and judge what to repeat.",
       "group": "3.A",
       "videoIds": [
         "forearm",
@@ -12904,9 +12889,8 @@ window.PraxisCurriculum = {
         "teaching-strategies-cues-and-task-progressions"
       ],
       "prompts": [
-        "What are various ways that a physical educator can use cues and prompts in order to help students successfully learn a movement?",
-        "How will the proper explanation and demonstration of skills help a student link concepts to learning?",
-        "When explaining or demonstrating a skill, what are some guidelines to follow that will facilitate the performance of the motor skill?"
+        "Students imitate the wrong part of a demonstration. Change the viewing position and choose two cues that direct attention to the target.",
+        "A learner follows a pointing prompt but cannot repeat the action when it is removed. Plan how to fade the prompt and check transfer."
       ],
       "sections": [
         [
@@ -13086,7 +13070,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.A.11",
       "cell": "I13",
-      "topic": "General and specific safety and injury prevention guidelines for planning of movement and fitness activities (e.g., first aid, cardiopulmonary resuscitation)",
+      "topic": "Separate readiness and hazard prevention from the school's emergency response. Use the practice case to decide whether to modify, pause, or stop.",
       "group": "3.A",
       "videoIds": [
         "eap",
@@ -13103,13 +13087,8 @@ window.PraxisCurriculum = {
         "legal-foundations-history-and-substance-effects"
       ],
       "prompts": [
-        "What are liability issues that surround the maintenance and safety of equipment?",
-        "From a legal perspective, how can a well designed lesson plan protect a teacher?",
-        "What are the components of an appropriate warm-up and cool-down?",
-        "What are the components of an emergency action plan that should be followed when a student suffers an injury?",
-        "Why is it important to regularly inspect facilities and equipment?",
-        "How can training in CPR and AED and basic first aid help the physical educator?",
-        "What are some guidelines that should be followed when dealing with weather warnings and watches?"
+        "Walk through an activity layout and identify one corrected hazard and one condition that would still prevent it from starting.",
+        "Describe how the teacher and another adult would carry out the school’s assigned roles if a station must stop for an emergency."
       ],
       "sections": [
         [
@@ -13237,7 +13216,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.1",
       "cell": "J3",
-      "topic": "Assessment of student skill performance and fitness via a variety of tools (e.g., observations, data, charts, graphs, rating scales)",
+      "topic": "Choose between a tally, rubric, chart, and other tools based on what must be observed. Interpret a recorded result in context.",
       "group": "3.B",
       "videoIds": [
         "rubric",
@@ -13265,10 +13244,8 @@ window.PraxisCurriculum = {
         "elementary-lesson-case-controlled-landing"
       ],
       "prompts": [
-        "What are some ways that observations can be used for assessment in physical education?",
-        "What are some advantages to using performance-based assessment?",
-        "What are different situations in which teachers can use observation as assessment?",
-        "What types of assessment can be used to measure kinesthetic learning?"
+        "Choose a tally for the outcome of a skill and a rating scale for its quality. Explain what each would reveal for the same student.",
+        "Two students have the same average score but different patterns of misses. What representation would make the difference visible?"
       ],
       "sections": [
         [
@@ -13425,7 +13402,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.2",
       "cell": "J4",
-      "topic": "Gathering of data and assessment of student learning in the cognitive and affective domains by a variety of techniques (e.g., wsritten assessments, rating scales, observations)",
+      "topic": "Build distinct measures for reasoning and social behavior. A movement result can be recorded separately.",
       "group": "3.B",
       "videoIds": [
         "formative",
@@ -13449,7 +13426,8 @@ window.PraxisCurriculum = {
         "assessment-design-and-instructional-decisions"
       ],
       "prompts": [
-        "What types of assessment can be used to measure cognitive development?"
+        "A player follows the captain’s plan without explaining it. Design a separate check for the player’s understanding and a behavior check for cooperation.",
+        "Write an observation criterion that distinguishes offering a teammate a turn from simply being on the same team."
       ],
       "sections": [
         [
@@ -13608,7 +13586,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.3",
       "cell": "J5",
-      "topic": "Understand fitness assessments used in the Presidential Youth Fitness Program and FitnessGram.",
+      "topic": "Interpret practice fitness data using the proper protocol and reporting criteria. Distinguish performance evidence from a student’s character, effort, or grade.",
       "group": "3.B",
       "videoIds": [
         "pacer",
@@ -13624,8 +13602,8 @@ window.PraxisCurriculum = {
         "high-school-lesson-case-personal-fitness-planning"
       ],
       "prompts": [
-        "What are the components of FitnessGram and the Presidential Youth Fitness Program?",
-        "Why should fitness testing be included in the physical education curriculum?"
+        "A fitness measure changes after the testing conditions change. Explain what comparisons you can make and what evidence to collect again.",
+        "Choose one way to explain a private fitness result that gives a learner a useful next action."
       ],
       "sections": [
         [
@@ -13793,7 +13771,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.4",
       "cell": "J6",
-      "topic": "Types of assessments and assessment methods (e.g., formative, summative, authentic, portfolio, standardized,rubric, criterion referenced, norm referenced)",
+      "topic": "Determine the decision first. Compare formative and final evidence and criterion- and norm-referenced interpretations.",
       "group": "3.B",
       "videoIds": [
         "formative",
@@ -13818,8 +13796,8 @@ window.PraxisCurriculum = {
         "rubrics-rater-calibration-and-bias"
       ],
       "prompts": [
-        "What are guidelines to remember when writing a rubric for an activity in physical education?",
-        "What are some factors to consider when selecting an assessment technique?"
+        "Explain when the same observation becomes formative and when it becomes summative.",
+        "Design two comparison statements for one score, one using an established criterion and one using performance within a reference group."
       ],
       "sections": [
         [
@@ -14094,7 +14072,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.5",
       "cell": "J7",
-      "topic": "Validity, reliability, bias,and ways of interpreting assessment results",
+      "topic": "Use common samples to test scorer agreement. Investigate whether the tool measures the intended skill and whether irrelevant demands bias the result.",
       "group": "3.B",
       "videoIds": [
         "rubric",
@@ -14111,8 +14089,8 @@ window.PraxisCurriculum = {
         "rubrics-rater-calibration-and-bias"
       ],
       "prompts": [
-        "What are the definitions of validity and reliability?",
-        "How can a teacher select valid and reliable tests?"
+        "Two teachers score the same performance differently. Plan a calibration check before using the scores to judge improvement.",
+        "A written tactics check requires reading vocabulary unrelated to the target. How would you preserve the reasoning while improving access?"
       ],
       "sections": [
         [
@@ -14239,7 +14217,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.6",
       "cell": "J8",
-      "topic": "Appropriate assessment techniques to assess and improve students' understanding and performance, provide feedback, communicate students'progress,guide students' personal goal setting,and guide curricular and instructional decisions",
+      "topic": "Use a pattern of evidence to select the next instruction, give specific feedback, or revise a personal goal. Check again with a comparable task.",
       "group": "3.B",
       "videoIds": [
         "formative",
@@ -14267,8 +14245,8 @@ window.PraxisCurriculum = {
         "reflection-and-professional-growth"
       ],
       "prompts": [
-        "How can assessment be used to improve student understanding and performance?",
-        "How does assessment influence instructional decisions and curricular planning?"
+        "A class improves in passing drills but struggles to choose an open receiver. Use those results to select the next practice and assessment.",
+        "A student meets three of four trials today. What additional evidence would you collect before changing the learning goal?"
       ],
       "sections": [
         [
@@ -14404,7 +14382,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.7",
       "cell": "J9",
-      "topic": "Involvement of students in self-assessment and peer assessment",
+      "topic": "Teach students to observe one stated criterion and use a peer or self-rating to revise a later attempt.",
       "group": "3.B",
       "videoIds": [
         "reciprocal",
@@ -14423,8 +14401,8 @@ window.PraxisCurriculum = {
         "video-feedback-and-reflective-improvement"
       ],
       "prompts": [
-        "What are the benefits to self and peer assessment?",
-        "What learning must occur before students will be successful in self assessment or peer assessment?"
+        "Design a peer check in which partners observe one cue, give a useful suggestion, and compare the next attempt.",
+        "A self-rating rises even though the performance is unchanged. Show how to teach and use a shared criterion."
       ],
       "sections": [
         [
@@ -14563,7 +14541,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.8",
       "cell": "J10",
-      "topic": "Appropriate assessment of individuals with disabilities",
+      "topic": "Identify the assessed skill before selecting access supports. Record conditions and check that the support preserves the target.",
       "group": "3.B",
       "videoIds": [
         "unified",
@@ -14595,9 +14573,8 @@ window.PraxisCurriculum = {
         "partner-with-families-and-school-specialists"
       ],
       "prompts": [
-        "What are some adaptations, modifications, or accommodations that can be made when assessing individuals with disabilities?",
-        "What are some guidelines to consider when assessing children with disabilities in regards to proper placement in physical education classes?",
-        "How can curricular goals and objectives be written to ensure success for individuals with disabilities?"
+        "Two students need different equipment to complete the same receiving task. Decide what must remain constant for the scores to represent the same target.",
+        "When a support indicates the correct move, what evidence would let you judge an independent decision?"
       ],
       "sections": [
         [
@@ -14732,7 +14709,7 @@ window.PraxisCurriculum = {
       "category": 3,
       "codes": "3.B.9",
       "cell": "J11",
-      "topic": "Referral procedures under the Individuals with Disabilities Education Act and Section 504 of the Vocational Rehabilitation Act",
+      "topic": "Document functional performance and supports. Take the evidence through the school team’s referral or review procedure.",
       "group": "3.B",
       "videoIds": [
         "unified",
@@ -14760,9 +14737,8 @@ window.PraxisCurriculum = {
         "partner-with-families-and-school-specialists"
       ],
       "prompts": [
-        "What are the evaluation and placement procedures as outlined in IDEA?",
-        "What steps must be a state take in order to fulfill the responsibility of providing a free, appropriate publick education to children with disabilities?",
-        "What are the evaluation/placement procedures as outlined in IDEA and Section 504 of the Rehabilitation Act?"
+        "A learner needs frequent prompts to begin after the stop-and-start cues. Decide what data to collect across lessons before a team review.",
+        "How would you describe the difference between a classroom trial of access supports and a team’s formal evaluation decision?"
       ],
       "sections": [
         [
@@ -14892,7 +14868,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.A.1",
       "cell": "N3",
-      "topic": "Current educational issues that cross subject matter boundaries",
+      "topic": "Analyze a schoolwide issue affecting PE and another part of the school. Decide what evidence partners need before choosing a response.",
       "group": "4.A",
       "videoIds": [
         "cspap",
@@ -14914,7 +14890,8 @@ window.PraxisCurriculum = {
         "evaluate-a-schoolwide-activity-initiative"
       ],
       "prompts": [
-        "What types of educational issues are encountered by teachers in different disciplines?"
+        "Unequal access to after-school activities affects students across classes. What should PE and another department check together first?",
+        "Choose one shared school concern and identify the evidence needed from pupils, teachers, and administrators before choosing an action."
       ],
       "sections": [
         [
@@ -15041,7 +15018,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.A.2",
       "cell": "N4",
-      "topic": "Integration of knowledge and skills from multiple subject areas in physical education",
+      "topic": "Use a movement task that serves distinct PE and classroom goals. Collect evidence of both goals without losing movement time.",
       "group": "4.A",
       "videoIds": [
         "mathmovement",
@@ -15062,9 +15039,8 @@ window.PraxisCurriculum = {
         "standards-objectives-and-lesson-design"
       ],
       "prompts": [
-        "How can teachers infuse information from other subjects into physical education?",
-        "How can a PE teacher and a classroom teacher assess a shared learning goal?",
-        "How can teachers from different disciplines work together to present cross-curricular information to students?"
+        "Design a movement lesson that uses a number line. Identify evidence of the movement skill and the mathematics idea separately.",
+        "A classroom topic is mentioned in a game but never used. Revise the task so students apply it without losing meaningful movement time."
       ],
       "sections": [
         [
@@ -15192,7 +15168,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.A.3",
       "cell": "N5",
-      "topic": "Establishment of productive relationships to support student growth and well-being with school colleagues and administrators, parents and guardians, community members, and organizations",
+      "topic": "Assign roles in a school, family, or community partnership and decide how partners will review participation or learning evidence.",
       "group": "4.A",
       "videoIds": [
         "family",
@@ -15222,7 +15198,8 @@ window.PraxisCurriculum = {
         "collaboration-across-classrooms-and-communities"
       ],
       "prompts": [
-        "How can teachers generate and foster good relationships with co-workers, parents, and other stakeholders?"
+        "Set a common goal with a family and a community partner. Specify who will do each part and how the partners will judge whether it worked.",
+        "A teacher and specialist disagree about what is preventing participation. Choose an observation they can collect together first."
       ],
       "sections": [
         [
@@ -15359,7 +15336,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.A.4",
       "cell": "N6",
-      "topic": "Promotion of a variety of opportunities for physical activity in the school and the community",
+      "topic": "Compare the reach and accessibility of school and community activity options. Choose a follow-up measure beyond overall attendance.",
       "group": "4.A",
       "videoIds": [
         "cspap",
@@ -15387,7 +15364,8 @@ window.PraxisCurriculum = {
         "evaluate-a-schoolwide-activity-initiative"
       ],
       "prompts": [
-        "In what ways can a teacher promote physical activities which take place outside of the school environment for their students?"
+        "Compare an after-school activity that reaches many students with one serving a smaller group that lacks other options. What evidence should the school use to plan its next offering?",
+        "Identify a transportation or equipment barrier and design a way to see whether the new option addresses it."
       ],
       "sections": [
         [
@@ -15524,7 +15502,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.B.1",
       "cell": "O3",
-      "topic": "Use of the reflective cycle to facilitate change in teacher performance, student learning,and instructional goals and decisions (e.g., planning, teaching, assessment, reflection)",
+      "topic": "Pose a measurable question, collect a baseline, try one teaching change, and use comparable evidence to decide whether to keep it.",
       "group": "4.B",
       "videoIds": [
         "teacherreflection",
@@ -15545,7 +15523,8 @@ window.PraxisCurriculum = {
         "video-feedback-and-reflective-improvement"
       ],
       "prompts": [
-        "How can an educator use the reflective cycle of teaching to enhance lesson planning and improve teaching skills?"
+        "Test whether a shorter demonstration gives more students time to practice. Name your baseline, change, and comparable follow-up measure.",
+        "Your first revision improves class totals but one group still has few attempts. What would you consider changing next?"
       ],
       "sections": [
         [
@@ -15719,7 +15698,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.B.2",
       "cell": "O4",
-      "topic": "Use of available resources to develop and grow as a reflective professional (e.g., students colleagues, literature, professional organization memberships, professional development opportunities)",
+      "topic": "Choose a colleague, professional resource, or training opportunity that addresses an observed teaching need. Plan how to test and evaluate its use.",
       "group": "4.B",
       "videoIds": [
         "plc",
@@ -15744,8 +15723,8 @@ window.PraxisCurriculum = {
         "collaboration-across-classrooms-and-communities"
       ],
       "prompts": [
-        "In what ways can teachers grow as professionals?",
-        "What resources can teachers use to assist in personal and professional growth and development?"
+        "Find a professional learning resource for a specific feedback problem and plan a classroom trial to evaluate it.",
+        "Compare attending a broad workshop with observing a colleague teach the same skill. Decide what evidence would justify each choice."
       ],
       "sections": [
         [
@@ -15881,7 +15860,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.C.1",
       "cell": "P3",
-      "topic": "Design, development, and implementation of student learning activities that integrate information technology",
+      "topic": "Use technology to make student analysis or feedback possible. Decide what students will do with the evidence and how access will be maintained.",
       "group": "4.C",
       "videoIds": [
         "forearm",
@@ -15902,7 +15881,8 @@ window.PraxisCurriculum = {
         "video-feedback-and-reflective-improvement"
       ],
       "prompts": [
-        "In what ways can technology be used to develop, design, and implement activities in school?"
+        "Plan a video observation that helps students change one cue. Describe what students will look for and how you will check the next attempt.",
+        "Choose a way to provide the same evidence to a learner who cannot easily view the playback."
       ],
       "sections": [
         [
@@ -16041,7 +16021,7 @@ window.PraxisCurriculum = {
       "category": 4,
       "codes": "4.C.2",
       "cell": "P4",
-      "topic": "Use of technologies to communicate, instruct, assess, keep records, network, locate resources, present information, and enhance professional development.",
+      "topic": "Compare ways to communicate, document, and grow professionally. Choose based on purpose, access, accuracy, and responsible handling of records.",
       "group": "4.C",
       "videoIds": [
         "privacy",
@@ -16058,8 +16038,8 @@ window.PraxisCurriculum = {
         "video-feedback-and-reflective-improvement"
       ],
       "prompts": [
-        "What types of technology can a teacher use to organize, teach, and communicate?",
-        "What other types of activities can a teacher use technology for?"
+        "A teacher wants students to see their own progress and families to receive feedback. Choose tools and sharing permissions for each purpose.",
+        "Compare a digital record used for assessing performance with a resource used to plan instruction. What information should each contain?"
       ],
       "sections": [
         [

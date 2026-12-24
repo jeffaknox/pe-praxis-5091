@@ -222,7 +222,8 @@ function study() {
 function videoEntry(key) {
   const [title, creator, id, prompt, start] = videoCatalog[key];
   return '<div class="video"><h3>' + html(title) + '</h3>' + (creator ? '<p class="meta">' + html(creator) + '</p>' : '') + '<p>' + html(prompt) +
-    '</p><details data-video="' + html(key) + '"><summary>Play video</summary><div class="video-player"></div></details>' +
+    '</p>' + (creator === "Jeff Knox" ?
+      '<details data-video="' + html(key) + '"><summary>Play video</summary><div class="video-player"></div></details>' : '') +
     link("https://www.youtube.com/watch?v=" + id + (start ? "&t=" + start + "s" : ""), "Open on YouTube") + '</div>';
 }
 function completeButton(topic) {
@@ -302,8 +303,8 @@ function scoreRanking(form) {
       '<li>' + html(option) + ' ' + html(reason) + '</li>').join("") + '</ol></div>';
 }
 
-function referenceTable(headers, rows) {
-  return '<div class="study-table-wrap"><table class="study-table"><thead><tr>' +
+function referenceTable(headers, rows, caption) {
+  return '<div class="study-table-wrap" tabindex="0" role="region" aria-label="' + html(caption) + '"><table class="study-table"><thead><tr>' +
     headers.map(value => '<th scope="col">' + html(value) + '</th>').join("") + '</tr></thead><tbody>' +
     rows.map(([name, ...cells]) => '<tr><th scope="row">' + html(name) + '</th>' +
       cells.map(value => '<td>' + html(value) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div>';
@@ -326,15 +327,13 @@ function workedReference(resource) {
     resource.flow.map(stop => '<li>' + html(stop) + '</li>').join("") + '</ol>' : '';
   const references = resource.links ? '<ul class="refs">' +
     resource.links.map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul>' : '';
-  const download = resource.download ? '<p><a class="button" download href="' + html(resource.download[1]) + '">' +
-    html(resource.download[0]) + '</a></p>' : '';
   const figures = resource.figures ?? (resource.figure ? [resource.figure] : []);
   const illustrations = figures.map(([url, caption]) =>
     '<figure class="study-figure"><a href="' + html(url) + '" target="_blank" rel="noopener noreferrer">' +
     '<img loading="lazy" src="' + html(url) + '" alt="' + html(caption) + '">' +
     '<span>Open full-size illustration ↗</span></a><figcaption>' + html(caption) + '</figcaption></figure>').join("");
   return '<section class="subsection reading-block"><h2>' + html(resource.title) + '</h2>' +
-    illustrations + (resource.atlas ? anatomyAtlas(resource.atlas) : "") + referenceTable(resource.headers, resource.rows) + '<p>' + html(resource.after) + '</p>' + flow + download + references + '</section>';
+    illustrations + (resource.atlas ? anatomyAtlas(resource.atlas) : "") + referenceTable(resource.headers, resource.rows, resource.title) + '<p>' + html(resource.after) + '</p>' + flow + references + '</section>';
 }
 
 const passingUnit = [
@@ -413,7 +412,8 @@ function anatomyActivity() {
       (choices.indexOf(target) + 1) + '. ') + html(explanation) + '</p>' +
       '<button class="button primary" type="button" data-anatomy-next>' +
       (index + 1 === order.length ? 'See identification score' : 'Next identification') + '</button>') +
-    (plate.source ? '<p class="meta">Cropped study view. ' + link(plate.source, plate.credit) + ' · ' + link(plate.license, "License") + '</p>' : '');
+    (plate.source ? '<p class="meta">' + link(plate.source, plate.credit) + ' · ' + link(plate.license, "Diagram License") +
+      '. Cropped and marked for practice by Teacher Licensure Exams. The diagram retains the linked license.</p>' : '');
 }
 function refreshAnatomy(headingFocus) {
   const activity = main.querySelector("#anatomy-activity");
@@ -455,7 +455,7 @@ function conceptPage(concept) {
     (["3.B.8", "4.C.1", "4.C.2"].includes(concept.codes) ?
       '<aside><h2>Assistive technology practice</h2><p>Compare supports from least to most effective across three scenarios, including a change in gym conditions.</p><div class="actions">' +
       button("Try the ranking exercises", "assistive-technology", true) + '</div></aside>' : '') +
-    (concept.prompts.length ? '<section class="subsection"><h2>Workbook discussion prompts</h2><ul class="refs">' +
+    (concept.prompts.length ? '<section class="subsection"><h2>Discussion and Application</h2><ul class="refs">' +
       concept.prompts.map(prompt => '<li>' + html(prompt) + '</li>').join("") + '</ul></section>' : '') +
     '<details class="subsection extra-reading"><summary>Sources and related applied lessons</summary><ul class="refs">' +
       concept.sources.map(key => '<li>' + link(sources[key][1], sources[key][0]) + '</li>').join("") +
@@ -592,7 +592,7 @@ function assessmentProgress() {
     'Section results are based on the questions sampled.</p>' +
     (strengths.length ? '<p>Current strengths: ' + html(strengths.map(section => section.title).join(", ")) +
       '. Revisit them with short mixed practice.</p>' : '') +
-    '<div class="study-table-wrap"><table class="study-table"><caption>Scores by study section</caption><thead><tr><th scope="col">Section</th>' +
+    '<div class="study-table-wrap" tabindex="0" role="region" aria-label="Scores by study section"><table class="study-table"><caption>Scores by study section</caption><thead><tr><th scope="col">Section</th>' +
     (comparison ? '<th scope="col">Pre-test</th>' : '') + '<th scope="col">Latest</th><th scope="col">Study focus</th></tr></thead><tbody>' +
     ranked.map(section => {
       const baseline = comparison?.sections.find(item => item.id === section.id);
@@ -797,6 +797,20 @@ function sourcesPage() {
     '</li></ul></section><section class="panel subsection"><h2>Instruction and content references</h2><ul class="refs">' +
     Object.entries(sources).filter(([key]) => key !== "ets").map(([, entry]) => '<li>' + link(entry[1], entry[0]) + '</li>').join("") +
     '</ul></section></div>';
+}
+function contentCredits() {
+  return '<div class="narrow">' + intro("Content and Media Credits", "Study lessons, case exhibits, and practice questions were written for Teacher Licensure Exams.") +
+    '<section class="panel"><h2>Publisher Materials and Videos</h2>' +
+    '<p>Exam outlines, registration details, and publisher samples are available through the ETS and Pearson links in each guide. Third-party videos open on their source sites. Illustrated classroom and gym scenes were generated for the study guides.</p></section>' +
+    '<section class="panel subsection"><h2>Anatomy Diagram Credits</h2><ul class="refs"><li>' +
+    link("https://commons.wikimedia.org/wiki/File:701_Axial_Skeleton-01.jpg", "Axial Skeleton by OpenStax College") + ' · ' +
+    link("https://creativecommons.org/licenses/by/3.0/", "CC BY 3.0") + '</li><li>' +
+    link("https://commons.wikimedia.org/wiki/File:808_Hip_Bone.jpg", "Hip Bone by OpenStax College") + ' · ' +
+    link("https://creativecommons.org/licenses/by/3.0/", "CC BY 3.0") + '</li><li>' +
+    link("https://commons.wikimedia.org/wiki/File:Anterior_View_of_Muscles.jpg", "Anterior View of Muscles") + ' and ' +
+    link("https://commons.wikimedia.org/wiki/File:Posterior_View_of_Muscles.jpg", "Posterior View of Muscles") +
+    ', OpenStax illustrations cropped by CFCF · ' + link("https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 4.0") +
+    '</li></ul><p>The identification exercises display cropped views and practice markers. The diagram portions retain their listed licenses.</p></section></div>';
 }
 function notFound() {
   return intro("Page unavailable", "Choose a lesson from the study guide.") + button("Browse lessons", "study", true);
@@ -1086,7 +1100,7 @@ function render() {
     }
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { licensure: licensureHome, exams: peExamHome, home, study, diagnostic: praxisPeDiagnosticPage, "pe-workbook": () => peWorkbookCrosswalk(false), practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
+  const pages = { licensure: licensureHome, exams: peExamHome, home, study, diagnostic: praxisPeDiagnosticPage, "pe-workbook": () => peWorkbookCrosswalk(false), practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, credits: contentCredits, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
   main.innerHTML = literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :

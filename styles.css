@@ -34,7 +34,7 @@ p + p {margin-top:1rem}
 .hero {display:grid;grid-template-columns:1.12fr 1fr;background:var(--deep);color:white;border-radius:1.35rem;overflow:hidden}
 .hero-copy {min-inline-size:0;padding:clamp(1.55rem,4vw,3.5rem)}
 .hero p {max-width:35em;color:#e3efed;margin-top:1rem}
-.hero-image {min-height:310px;background:linear-gradient(135deg,#346d63,#133a3b);background-image:url('./gym.webp'),linear-gradient(135deg,#346d63,#133a3b);background-size:cover;background-position:center}
+.hero-image {min-height:310px;background:linear-gradient(135deg,#346d63,#133a3b);background-image:url('./depth-pe.jpg'),linear-gradient(135deg,#346d63,#133a3b);background-size:cover;background-position:center}
 .kicker {display:block;color:var(--green);font-size:.84rem;font-weight:550;letter-spacing:.075em;text-transform:uppercase;margin-bottom:.6rem}
 .hero .kicker {color:var(--orange)}
 .actions {display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.25rem}
@@ -157,11 +157,10 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .sa-intro p,.sa-feature p,.sa-topics h2 {margin-top:.55rem}
 .sa-topics .grid {margin-top:.85rem}
 .sa-feature {border-left:4px solid #ad6482}
-.study-table-wrap {overflow-x:auto;margin:.9rem 0}
+.study-table-wrap {margin:.9rem 0}
 .study-table {border-collapse:collapse;width:100%;font-size:.94rem}
 .study-table th,.study-table td {padding:.55rem .65rem;border:1px solid #d6e4e2;text-align:left;vertical-align:top}
 .study-table thead th {background:#eef6f5}
-.study-table tbody th {min-width:7rem}
 .circulation-flow {display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin:.75rem 0;padding-left:1.4rem}
 .exam-guide h3 {margin-top:1rem}
 
@@ -297,13 +296,15 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 }
 
 .elementary-literacy h3 {margin-top:1.25rem}
-.literacy-table-wrap {margin-top:1rem;overflow-x:auto}
+.literacy-table-wrap {margin-top:1rem}
+.study-table-wrap,.literacy-table-wrap {min-inline-size:0;max-inline-size:100%;overflow-x:auto}
+/* Native table layout lets short labels stay compact while longer cells share the available width. */
+main table {table-layout:auto;overflow-wrap:break-word;word-break:normal}
 .literacy-table {width:100%;border-collapse:collapse;font-size:.93rem}
 .literacy-table th,.literacy-table td {padding:.6rem .55rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}
 .literacy-table thead {background:var(--pale)}
 .literacy-table th[scope=row] {font-weight:700}
-.literacy-table:not(.literacy-case) {min-width:520px}
-.literacy-case,.literacy-note {margin-top:1rem}
+.literacy-note {margin-top:1rem}
 .literacy-reveal {margin-top:1rem;padding:.85rem 1rem;border-radius:.55rem;background:var(--pale)}
 .literacy-reveal summary {color:var(--green);font-weight:750;cursor:pointer}
 .literacy-reveal summary + p {margin-top:.8rem}
@@ -329,9 +330,6 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .reading-depth > section + section {margin-top:1.25rem;padding-top:1.15rem;border-top:1px solid var(--rule)}
 .reading-depth h3,.reading-case-title {margin-bottom:.55rem}
 .reading-depth .literacy-table-wrap {margin-top:.5rem}
-.reading-depth .literacy-table {min-width:550px}
-.reading-depth .literacy-table th,.reading-depth .literacy-table td {vertical-align:top}
-.reading-depth .literacy-table th:first-child {width:26%}
 .reading-depth .literacy-reveal + .reading-case-title {margin-top:1rem}
 .reading-progress-label {display:block;margin-bottom:.35rem;font-weight:550}
 .reading-lesson-completion {display:flex;align-items:center;gap:.5rem;margin-top:1.25rem;font-weight:550}
@@ -367,7 +365,6 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 .depth-flow .flow-label { color:var(--deep); font-weight:550; margin-top:0; }
 .depth-flow span { margin-top:.3rem; }
 .depth-table-wrap caption { text-align:left; font-weight:750; padding:0 0 .55rem; }
-.depth-table-wrap .literacy-table { min-width:0; table-layout:fixed; }
 .depth-decision { margin:1rem 0 0; border:1px solid var(--rule); border-radius:.55rem; padding:.75rem; }
 .depth-decision legend { padding:0 .35rem; font-weight:550; }
 [data-depth-feedback]:not(:empty) { margin-top:.7rem; padding:.75rem; background:var(--pale); border-radius:.45rem; }
@@ -392,9 +389,7 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
   .audit-reasoning { grid-template-columns:minmax(0,1fr); }
 }
 
-.amber-study .literacy-table {min-width:0}
 .amber-study .literacy-table caption {text-align:left;font-weight:700;padding:.5rem 0}
-.amber-study .literacy-table th,.amber-study .literacy-table td {overflow-wrap:anywhere;vertical-align:top}
 .amber-study .depth-flow li {overflow-wrap:anywhere}
 .amber-study .literacy-reveal,.amber-writing .literacy-reveal {overflow-wrap:anywhere}
 .amber-skill-links {display:flex;flex-wrap:wrap;gap:.45rem .75rem;padding:0;list-style:none}

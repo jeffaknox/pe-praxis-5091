@@ -25,7 +25,7 @@ function amberLessonStudy(id) {
   return `<section class="depth-lesson subsection amber-study" id="${label}" aria-labelledby="${label}-heading">
     <h2 id="${label}-heading">${html(heading)}</h2>
     <p>${html(concept)}</p>
-    <div class="literacy-table-wrap">
+    <div class="literacy-table-wrap" tabindex="0" role="region" aria-label="Worked case evidence">
       <table class="literacy-table">
         <caption>Worked Case Evidence</caption>
         <thead><tr>${rowHeadings.map(column => `<th scope="col">${html(column)}</th>`).join("")}</tr></thead>

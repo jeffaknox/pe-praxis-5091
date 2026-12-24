@@ -197,7 +197,7 @@ function literacyAssessmentComparison(diagnosticReport, fullKey, fullReport) {
   return `
     <section class="panel subsection">
       <h2>${fullReport ? "Study Priorities After the Full-Length Exam" : "Diagnostic Results"}</h2>
-      <div class="literacy-table-wrap">
+      <div class="literacy-table-wrap" tabindex="0" role="region" aria-label="Comparison of assessment results">
         <table class="literacy-table">
           <thead><tr><th scope="col">Study area</th><th scope="col">Diagnostic</th><th scope="col">Full-length</th>${fullReport ? '<th scope="col">Next step</th>' : ""}</tr></thead>
           <tbody>${rows.map(({section, missed}) => `<tr>

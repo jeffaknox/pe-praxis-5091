@@ -160,14 +160,16 @@ function elementaryLiteracyPage(state) {
       <section class="lesson subsection" aria-labelledby="literacy-case-title">
         <h2 id="literacy-case-title">Work Through a First-Grade Case</h2>
         <p>Mia has been taught short <em>a</em> and short <em>i</em>. Her teacher gathers three brief samples independently, without correcting during the check.</p>
-        <table class="literacy-table literacy-case">
+        <div class="literacy-table-wrap" tabindex="0" role="region" aria-label="First-grade reading case evidence">
+          <table class="literacy-table">
           <thead><tr><th scope="col">Task</th><th scope="col">Mia’s response</th></tr></thead>
           <tbody>
             <tr><th scope="row">Oral segmentation with no print</th><td>Correctly says all three phonemes in “sit,” “pin,” “map,” and “tap.”</td></tr>
             <tr><th scope="row">Read printed words</th><td>Reads <em>sat</em> and <em>map</em> accurately. Reads <em>sit</em> as “sat” and <em>pin</em> as “pan.”</td></tr>
             <tr><th scope="row">Spell dictated words</th><td>Spells “tap” and “pan” correctly. Writes <em>fat</em> for “fit” and <em>lap</em> for “lip.”</td></tr>
           </tbody>
-        </table>
+          </table>
+        </div>
         <details class="literacy-reveal">
           <summary>Review the instructional decision</summary>
           <p>Mia segments individual sounds in the words sampled. She also uses short <em>a</em> successfully in the sampled words. Her repeated short-<em>i</em> substitutions in reading and spelling point to a need to connect /ĭ/ with i and distinguish it from /ă/ with a.</p>
