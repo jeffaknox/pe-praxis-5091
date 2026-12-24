@@ -531,6 +531,9 @@ function lessonPage(lesson) {
       lesson.subpages.map(id => topicCard(topicById.get(id))).join("") + '</div></section>' : '') +
     '<section class="subsection"><h2>What to know</h2>' + lesson.reading.map(lessonParagraph).join("") +
     '</section><aside><h2>Apply it in PE</h2><p>' + html(lesson.scenario) + '</p></aside>' +
+    (lesson.id === "teaching-games-for-understanding-and-small-sided-games" ? peThinkingLesson(false) : "") +
+    (lesson.id === "teaching-strategies-cues-and-task-progressions" ?
+      '<p class="subsection"><a href="#lesson/teaching-games-for-understanding-and-small-sided-games">Study Critical Thinking and Problem Solving in PE</a></p>' : '') +
     deepStudyLesson(lesson.id) + auditDepthPractice(lesson.id) +
     (lesson.videos.length ? '<section class="subsection"><h2>Watch and apply</h2>' + lesson.videos.map(videoEntry).join("") + '</section>' : '') +
     '<section class="subsection"><h2>Read further</h2><ul class="refs">' +
