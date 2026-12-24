@@ -53,7 +53,7 @@ const account = window.createPraxisAccount?.({
     render();
   },
   refreshView: () => {
-    if (["#plan", "#tennessee/elementary-education", "#" + praxisReadingRoute, "#" + nesReadingRoute].includes(location.hash) ||
+    if (["#plan", "#tennessee/elementary-education", "#" + praxisReadingRoute, "#" + nesReadingRoute, "#" + praxis5002Route].includes(location.hash) ||
       location.hash === "#account" || location.hash.startsWith("#account/")) render();
   },
 });
@@ -628,6 +628,7 @@ const studyAccountAreas = [
     name: "Elementary Education K–5",
     route: "tennessee/elementary-education",
     exams: [
+      { id: praxis5002Exam, name: "Praxis 5002", route: praxis5002Route, progress: praxis5002Route + "/progress", label: "Praxis 5002 Study Plan" },
       { id: "praxis-5205", name: "Praxis 5205", route: praxisReadingRoute, progress: praxisReadingRoute + "/progress", label: "Praxis 5205 Study Plan" },
       { id: "nes-890", name: "NES 890", route: nesReadingRoute, progress: nesReadingRoute + "/progress", label: "NES 890 Study Plan" }
     ]
@@ -1012,7 +1013,9 @@ function render() {
   const nes890Objective = nesReadingPage && topic?.startsWith("objective-")
     ? nes890Objectives.find(objective => topic === "objective-" + objective.id) : null;
   const nes890Topic = nes890Objective?.topics.find(([id]) => id === activity);
-  const literacyExam = praxisReadingPage || nesReadingPage ? detail : null;
+  const praxis5002Page = endorsement?.slug === "elementary-education" && detail === praxis5002Exam;
+  const praxis5002Section = praxis5002Page && praxis5002Sections.find(section => section.id === topic);
+  const literacyExam = praxisReadingPage || nesReadingPage || praxis5002Page ? detail : null;
   const literacyTool = literacyExam && ["practice", "progress", "registration"].includes(topic) ? topic : null;
   const elementaryReadingSection = (readingSection === praxisAcrossCategories ? null : readingSection) || nesReadingSection || nes890Objective?.section;
   if (praxisContentTopic || nes890Topic) {
@@ -1028,6 +1031,8 @@ function render() {
   const nesPage = page === "nes";
   document.title = literacyTool ? literacyStudyRoutes[literacyExam].name + " " + ({practice: "Practice", progress: "Study Plan", registration: "Registration and Study"})[literacyTool] + " | Teacher Licensure Exams" : praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
+    praxis5002Page ? (readingAssessments[praxis5002Exam + "-" + topic]?.title || (praxis5002Section && praxis5002Lessons[activity]?.[0]) ||
+      praxis5002Section?.title || (topic === "topics" ? "Praxis 5002 Study Topics" : "Praxis 5002 Study Guide")) + " | Teacher Licensure Exams" :
     nesReadingPage ? (nesReadingAssessment?.title || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
     elementaryChoicePage ? "Which Exam Should I Take? | Elementary Education K–5" :
     literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
@@ -1047,7 +1052,7 @@ function render() {
     const target = item.dataset.literacyNav;
     item.hidden = !literacyExam;
     if (literacyExam) item.href = "#" + literacyStudyRoutes[literacyExam].route + "/" + target;
-    const active = target === "topics" ? topic === "topics" || Boolean(readingSection || nesReadingSection || nes890Objective) :
+    const active = target === "topics" ? topic === "topics" || Boolean(readingSection || nesReadingSection || nes890Objective || praxis5002Section) :
       topic === target || target === "practice" && ["diagnostic", "full-exam"].includes(topic);
     if (literacyExam && active) item.setAttribute("aria-current", "page");
     else item.removeAttribute("aria-current");
@@ -1076,6 +1081,7 @@ function render() {
   main.innerHTML = literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
+    praxis5002Page ? praxis5002TopicPage(topic, activity) :
     praxisReadingPage && topic === "topics" ? praxis5205TopicIndex() :
     nesReadingPage && topic === "topics" ? nes890ObjectiveIndex() :
     nes890Objective && (!activity || nes890Topic) ? nes890ObjectivePage(nes890Objective, nes890Topic) :
@@ -1104,6 +1110,7 @@ function render() {
     clock = setInterval(() => tickLiteracyPractice(literacyExam), 1000);
   }
   const timedReadingKey = praxisReadingPage && topic === "full-exam" ? "full-exam" :
+    praxis5002Page && topic === "full-exam" ? "praxis-5002-full-exam" :
     nesReadingAssessment?.minutes ? nesReadingAssessmentKey : null;
   if (timedReadingKey && activity === "session" && tickReadingAssessment(timedReadingKey)) {
     clock = setInterval(() => tickReadingAssessment(timedReadingKey), 1000);

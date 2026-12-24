@@ -8,8 +8,8 @@ function literacyPracticePool(exam) {
   const { diagnostic, full } = literacyStudyRoutes[exam];
   const guide = readingAssessments[full].guide;
   const bank = new Map();
-  const add = (key, item) => bank.set(key, { key, ...item });
-  const sections = exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const add = (key, item) => bank.set(key, { ...item, key });
+  const sections = exam === praxis5002Exam ? praxis5002Sections : exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
   for (const section of sections) {
     (literacyChecks.get(exam + "-" + section.id + "-check") || []).forEach((item, index) =>
       add("section:" + section.id + ":" + index, { ...item, section: section.id, path: guide.route + "/" + section.id }));
@@ -20,15 +20,26 @@ function literacyPracticePool(exam) {
     }));
   }
   for (const kind of [diagnostic, full]) {
-    readingAssessmentItems(kind).forEach((item, index) => add("exam:" + kind + ":" + index, {
-      ...item, answer: 0, assessment: true, path: guide.route + "/" + item.section
-    }));
+    readingAssessmentItems(kind).forEach((item, index) => {
+      const key = "exam:" + kind + ":" + index;
+      const wrong = item.correct && item.options.map((_, option) => option).filter(option => !item.correct.includes(option));
+      const options = wrong ? [
+        item.correct,
+        [item.correct[0], wrong[0]],
+        [item.correct[1], wrong[1]]
+      ].map(pair => readingAssessmentOptionText(item, pair)) : item.options;
+      add(key, {
+        ...item, options, explanations: item.correct ? undefined : item.explanations,
+        answer: 0, assessment: true, path: literacyTopicByExam[exam].get(item.topic)?.path || guide.route + "/" + item.section
+      });
+    });
   }
   literacyPracticeBanks.set(exam, bank);
   return bank;
 }
 
 function literacyQuizItems(exam, id) {
+  if (exam === praxis5002Exam) return praxis5002QuizBank[id] || [];
   if (exam === "praxis-5205") return praxis5205TopicQuizItems(id);
   const cases = nes890TopicQuizCases[id] || [];
   return nes890TopicQuizPrompts.flatMap((_, type) => cases.map((studyCase, index) => ({
@@ -54,7 +65,8 @@ function updateLiteracyReview(exam, responses) {
 }
 
 function literacyQueueAssessment(kind, report) {
-  const exam = readingAssessments[kind].guide === praxisReadingGuide ? "praxis-5205" : "nes-890";
+  const entry = literacyExamForAssessment(kind);
+  const exam = Object.keys(literacyStudyRoutes).find(id => literacyStudyRoutes[id] === entry);
   updateLiteracyReview(exam, readingAssessmentItemResults(kind, report).map((item, index) => [
     "exam:" + kind + ":" + index, item.right
   ]));
@@ -81,7 +93,7 @@ function literacyPracticeCards(exam, selectedSection) {
   const state = readLiteracyPractice(exam);
   const bank = literacyPracticePool(exam);
   const queueCount = Object.keys(literacyReviewKeys(exam)).filter(key => bank.has(key)).length;
-  const sections = exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const sections = exam === praxis5002Exam ? praxis5002Sections : exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
   const selected = sections.find(section => section.id === selectedSection);
   const start = (mode, label, section = "") => `<button type="button" class="button" data-literacy-practice-start="${mode}" data-literacy-practice-section="${section}" ${state.run ? "disabled" : ""}>${html(label)}</button>`;
   const actions = state.run
@@ -103,7 +115,7 @@ function literacyPracticeCards(exam, selectedSection) {
         <section class="card"><h2>Missed-Question Review</h2><p>${queueCount} ${queueCount === 1 ? "question" : "questions"} ready to retry. A correct retry clears the question from the queue.</p>
           ${queueCount ? start("missed", "Retry missed questions") : "<p>Questions appear here after an incorrect answer in a topic quiz or a practice set, or after an assessment is submitted.</p>"}</section>
       </div>
-      <section class="panel subsection"><h2>Practice by ${exam === "praxis-5205" ? "Content Category" : "Subarea"}</h2>
+      <section class="panel subsection"><h2>Practice by ${exam === "nes-890" ? "Subarea" : "Content Category"}</h2>
         ${selected ? `<p>Recommended review · <strong>${html(selected.title)}</strong></p>` : ""}
         <p>Answer 15 questions from one area with feedback as you go.</p>
         <div class="actions">${sections.map(section => start("section", section.title, section.id)).join("")}</div>
@@ -116,7 +128,7 @@ function literacyPracticeCards(exam, selectedSection) {
 
 function newLiteracyPractice(exam, mode, section) {
   const bank = literacyPracticePool(exam);
-  const sections = exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const sections = exam === praxis5002Exam ? praxis5002Sections : exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
   const selected = sections.find(item => item.id === section);
   const titles = { mixed: "Mixed Review", timed: "Short Timed Practice", missed: "Missed-Question Review", section: selected?.title };
   if (!Object.hasOwn(titles, mode) || !titles[mode]) return null;

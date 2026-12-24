@@ -1,6 +1,10 @@
 "use strict";
 
 const literacyStudyRoutes = {
+  [praxis5002Exam]: {
+    route: praxis5002Route, name: "Praxis 5002", diagnostic: "praxis-5002-diagnostic", full: "praxis-5002-full-exam",
+    provider: "ETS", testDetails: praxis5002Details, preparation: praxis5002Companion
+  },
   "praxis-5205": {
     route: praxisReadingRoute, name: "Praxis 5205", diagnostic: "diagnostic", full: "full-exam",
     provider: "ETS", testDetails: "https://praxis.ets.org/test/teaching-reading-elementary-5205.html",
@@ -13,6 +17,10 @@ const literacyStudyRoutes = {
   }
 };
 
+function literacyExamForAssessment(kind) {
+  return Object.values(literacyStudyRoutes).find(exam => exam.diagnostic === kind || exam.full === kind);
+}
+
 function literacyProviderLink(exam, resource) {
   const { provider, testDetails, preparation } = literacyStudyRoutes[exam];
   return resource === "preparation" ? link(preparation, provider + " Preparation Materials") :
@@ -20,6 +28,7 @@ function literacyProviderLink(exam, resource) {
 }
 
 function literacyStudyCatalog(exam) {
+  if (exam === praxis5002Exam) return praxis5002Catalog();
   if (exam === "praxis-5205") {
     const sections = [...praxisReadingSections, praxisAcrossCategories];
     return sections.flatMap(section => praxis5205CategoryTopics(section).map(([id, title, outcomes]) => ({
@@ -77,7 +86,7 @@ function literacySearchControls(exam) {
       <h2 id="literacy-find-heading">Find a study topic</h2>
       <div class="filters">
         <label>Search by topic, skill, or code <input type="search" data-literacy-query placeholder="Try fluency, vowel teams, or an objective code"></label>
-        <label>${exam === "praxis-5205" ? "Content category" : "Subarea"}
+        <label>${exam === "nes-890" ? "Subarea" : "Content category"}
           <select data-literacy-filter><option value="">All areas</option>
             ${groups.map(group => `<option value="${group.id}">${html(group.title)}</option>`).join("")}
           </select>
@@ -133,7 +142,9 @@ function literacyProgressPage(exam) {
   const completed = catalog.filter(topic => topics[topic.id]?.done).length;
   const resume = literacyTopicByExam[exam].get(lastTopic);
   const sections = [...new Map(catalog.map(topic => [topic.section.id, topic.section])).values()];
-  const compare = literacyAssessmentComparison(readReadingAssessmentState(diagnostic).report, full, readReadingAssessmentState(full).report);
+  const diagnosticReport = readReadingAssessmentState(diagnostic).report;
+  const fullReport = readReadingAssessmentState(full).report;
+  const compare = literacyAssessmentComparison(diagnosticReport, full, fullReport);
   return `
     <article class="narrow">
       <a class="breadcrumb" href="#${route}">${name} study guide</a>
@@ -143,6 +154,7 @@ function literacyProgressPage(exam) {
         ${button("Open practice", route + "/practice")}
       </div>
       ${compare}
+      ${exam === praxis5002Exam ? praxis5002StudyPriorities(fullReport ? full : diagnostic, fullReport || diagnosticReport) : ""}
       <section class="panel subsection">
         <h2>Topic Progress</h2>
         <p>Open a topic to mark completion, set confidence, or choose a study date.</p>
@@ -168,7 +180,7 @@ function literacyProgressPage(exam) {
 function literacyAssessmentComparison(diagnosticReport, fullKey, fullReport) {
   const full = readingAssessments[fullKey];
   const route = full.guide.route;
-  const diagnosticKey = fullKey === "full-exam" ? "diagnostic" : "nes-890-diagnostic";
+  const diagnosticKey = literacyExamForAssessment(fullKey).diagnostic;
   if (!diagnosticReport && !fullReport) return "";
   const baseline = diagnosticReport ? readingAssessmentItemResults(diagnosticKey, diagnosticReport) : [];
   const final = fullReport ? readingAssessmentItemResults(fullKey, fullReport) : [];
@@ -194,7 +206,7 @@ function literacyAssessmentComparison(diagnosticReport, fullKey, fullReport) {
           </tr>`).join("")}</tbody>
         </table>
       </div>
-      <p class="meta">Selected-response counts from different question sets. Review writing separately on each results page.</p>
+      <p class="meta">Selected-response counts from different question sets. ${full.written.length ? "Review writing separately on each results page." : ""}</p>
       <div class="actions">
         ${diagnosticReport ? button("Diagnostic results", route + "/diagnostic/results") : button("Open diagnostic", route + "/diagnostic")}
         ${fullReport ? button("Full-length results", route + "/full-exam/results") : button("Open full-length exam", route + "/full-exam")}
@@ -222,7 +234,7 @@ function literacyRegistrationPage(exam) {
         <ol class="refs">
           <li>Take the diagnostic without notes. Review priority areas and open a topic that addresses each missed skill.</li>
           <li>Study the example, answer the topic quiz, and use short practice sets to see whether you can transfer the skill to a new case.</li>
-          <li>Draft a written response, self-score against the provider’s criteria, and revise the part that needs stronger evidence or rationale.</li>
+          ${readingAssessments[full].written.length ? "<li>Draft a written response, self-score against the provider’s criteria, and revise the part that needs stronger evidence or rationale.</li>" : "<li>Retry missed questions without notes. Explain why each answer fits the evidence before moving on.</li>"}
           <li>Use the full-length attempt to rehearse pacing. Compare section results and choose the next area to practice.</li>
         </ol>
         <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))} ${button("Open my study plan", route + "/progress")} ${button("Open full-length exam", readingAssessmentPath(full))}</div>
@@ -249,9 +261,9 @@ const literacyDiagnosticTopics = {
 
 function literacyDiagnosticLinks(kind, missed) {
   const topics = literacyDiagnosticTopics[kind];
-  if (!topics) return "";
-  const exam = kind === "diagnostic" ? "praxis-5205" : "nes-890";
-  const ids = new Set(missed.map(item => topics[item.number - 1]));
+  const entry = literacyExamForAssessment(kind);
+  const exam = Object.keys(literacyStudyRoutes).find(id => literacyStudyRoutes[id] === entry);
+  const ids = new Set(missed.map(item => item.topic || topics?.[item.number - 1]));
   const suggestions = [...ids].map(id => literacyTopicByExam[exam].get(id)).filter(Boolean);
   return suggestions.length ? `
     <ul class="refs">${suggestions.map(topic => `<li><a href="#${topic.path}">${html(topic.title)}</a></li>`).join("")}</ul>` : "";

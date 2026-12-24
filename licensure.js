@@ -176,13 +176,14 @@ function elementaryEducationFramework(state) {
             <caption>Tennessee qualifying scores</caption>
             <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
             <tbody>
-              <tr><th scope="row">5002 · Reading and Language Arts</th><td>157</td></tr>
+              <tr><th scope="row"><a href="#${praxis5002Route}">5002 · Reading and Language Arts</a></th><td>157</td></tr>
               <tr><th scope="row">5003 · Mathematics</th><td>157</td></tr>
               <tr><th scope="row">5004 · Social Studies</th><td>155</td></tr>
               <tr><th scope="row">5005 · Science</th><td>159</td></tr>
             </tbody>
           </table>
-          ${link("https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5001.pdf", "ETS Preparation Materials (5002–5005)")}
+          ${button("Open Praxis 5002 Study Guide", praxis5002Route, true)}
+          ${link(praxis5002Companion, "ETS Preparation Materials (5002–5005)")}
           ${link("https://praxis.ets.org/test/elementary-education-multiple-subjects-subtests-5001.html", "ETS Test Details and Registration (5001–5005)")}
         </article>
         <article class="card elementary-option">
@@ -210,8 +211,8 @@ function elementaryEducationFramework(state) {
     <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
       <h2 id="elementary-prep">Study Guides in Development</h2>
       <ul class="refs">
-        <li><strong>Content knowledge</strong> · Lessons in reading and language arts, mathematics, social studies, and science, with a topic map for each provider’s subtests.</li>
-        <li><strong>Practice and review</strong> · Topic checks, subtest practice, and study recommendations based on missed questions.</li>
+        <li><strong>Content knowledge</strong> · Study guides for mathematics, social studies, and science.</li>
+        <li><strong>Practice and review</strong> · Practice and study plans for the remaining content subtests.</li>
       </ul>
     </section>
     <p class="elementary-source muted">Requirements reflect the Carson-Newman advising sheet for October 6, 2026 through August 31, 2027. Confirm your selections with your advisor before registering.

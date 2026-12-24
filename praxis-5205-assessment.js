@@ -33,6 +33,24 @@ const nesReadingGuide = {
 };
 
 const readingAssessments = {
+  "praxis-5002-diagnostic": {
+    guide: praxis5002Guide,
+    route: "diagnostic",
+    title: "Praxis 5002 Diagnostic",
+    description: "Complete 32 untimed questions across the two ETS content categories. Submit to receive a study plan linked to the exact topics you missed.",
+    items: praxis5002AssessmentBank.diagnostic,
+    written: []
+  },
+  "praxis-5002-full-exam": {
+    guide: praxis5002Guide,
+    route: "full-exam",
+    title: "Praxis 5002 Full-Length Practice Exam",
+    description: "Answer 80 original practice questions in 90 minutes, with 38 Reading questions and 42 Writing, Speaking, and Listening questions.",
+    pacing: "This simulation includes single-answer and multiple-answer questions. The timer continues if you leave or refresh. Aim to answer a question in about a minute, flag harder items, and use remaining time for review.",
+    minutes: 90,
+    items: praxis5002AssessmentBank["full-exam"],
+    written: []
+  },
   diagnostic: {
     guide: praxisReadingGuide,
     route: "diagnostic",
@@ -158,7 +176,7 @@ function readingAssessmentIntro(kind, state) {
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
       ${intro(config.title, config.description)}
       <section class="panel">
-        <p>${diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
+        <p>${!config.written.length ? "Flag questions and review your choices before submitting. Explanations are available after submission." : diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
         ${config.pacing ? `<p>${html(config.pacing)}</p>` : ""}
         <p class="muted">Attempts and results are saved in this browser when local storage is available.</p>
         <div class="actions">
@@ -179,8 +197,9 @@ function readingAssessmentPosition(run, questionCount) {
 function readingAssessmentProgressLabel(run, kind) {
   const items = readingAssessmentItems(kind).length;
   const count = readingAssessmentPosition(run, items);
-  return count.answered + " of " + items + " selected responses · " +
-    count.written + " of " + readingAssessments[kind].written.length + " written responses";
+  const written = readingAssessments[kind].written.length;
+  return count.answered + " of " + items + " selected responses" +
+    (written ? " · " + count.written + " of " + written + " written responses" : "");
 }
 
 function readingAssessmentJumpState(run, index, itemCount) {
@@ -213,6 +232,7 @@ function readingAssessmentSession(kind, run) {
   const total = items.length + config.written.length;
   const count = readingAssessmentPosition(run, items.length);
   const question = items[run.index];
+  const selected = run.answers[run.index];
   const atReview = run.index === total;
   const writtenIndex = run.index - items.length;
   const written = config.written[writtenIndex];
@@ -237,7 +257,8 @@ function readingAssessmentSession(kind, run) {
           <fieldset class="literacy-question reading-exam-choices">
             <legend>${html(question.prompt)}</legend>
             ${run.order[run.index].map(option => `<label class="choice">
-              <input name="reading-exam-answer" type="radio" value="${option}" data-reading-answer ${run.answers[run.index] === option ? "checked" : ""}>
+              <input name="reading-exam-answer" type="${question.correct ? "checkbox" : "radio"}" value="${option}" data-reading-answer
+                ${(question.correct ? Array.isArray(selected) && selected.includes(option) : selected === option) ? "checked" : ""}>
               <span>${html(question.options[option])}</span></label>`).join("")}
           </fieldset>` : written ? `
           <h2 id="reading-exam-item" tabindex="-1">Written Response ${writtenIndex + 1} of ${config.written.length}</h2>
@@ -248,9 +269,9 @@ function readingAssessmentSession(kind, run) {
           <label class="reading-draft-label" for="reading-exam-draft">Your response</label>
           <textarea id="reading-exam-draft" data-reading-draft="${writtenIndex}" rows="12" maxlength="16000">${html(run.responses[writtenIndex] || "")}</textarea>` : `
           <h2 id="reading-exam-item" tabindex="-1">Review and Submit</h2>
-          <p>${items.length - count.answered} selected-response and ${config.written.length - count.written} written items unanswered.</p>
+          <p>${items.length - count.answered} selected-response ${config.written.length ? "and " + (config.written.length - count.written) + " written " : ""}items unanswered.</p>
           ${marked.length ? `<p>Flagged for review: ${marked.sort((a, b) => a - b).map(index => index < items.length ? "Question " + (index + 1) : "Written response " + (index - items.length + 1)).join(", ")}.</p>` : ""}
-          <p>Submitting ends this attempt and reveals the answers, explanations, and writing rubrics.</p>`}
+          <p>Submitting ends this attempt and reveals the answers and explanations${config.written.length ? ", along with the writing rubrics" : ""}.</p>`}
         <div class="actions">
           ${run.index > 0 ? `<button type="button" class="button" data-reading-index="${run.index - 1}">Previous</button>` : ""}
           ${atReview
@@ -261,9 +282,9 @@ function readingAssessmentSession(kind, run) {
         </div>
       </section>
       <details class="panel subsection reading-exam-navigation" ${atReview ? "open" : ""}>
-        <summary>Jump to a question or written response</summary>
+        <summary>Jump to a question${config.written.length ? " or written response" : ""}</summary>
         <ol class="reading-jump-list">${itemLinks(0, items.length)}</ol>
-        <ol class="reading-jump-list">${itemLinks(items.length, total)}</ol>
+        ${config.written.length ? `<ol class="reading-jump-list">${itemLinks(items.length, total)}</ol>` : ""}
         <button type="button" class="button" data-reading-index="${total}">Review and submit</button>
       </details>
     </div>`;
@@ -285,12 +306,17 @@ function tickReadingAssessment(kind) {
 }
 
 function readingAssessmentItemResults(kind, report) {
-  return readingAssessmentItems(kind).map((item, index) => ({
-    ...item,
-    number: index + 1,
-    selected: report.answers[index],
-    right: report.answers[index] === 0
-  }));
+  return readingAssessmentItems(kind).map((item, index) => {
+    const selected = report.answers[index];
+    const right = item.correct
+      ? Array.isArray(selected) && selected.length === item.correct.length && item.correct.every(option => selected.includes(option))
+      : selected === 0;
+    return { ...item, number: index + 1, selected, right };
+  });
+}
+
+function readingAssessmentOptionText(item, selection) {
+  return (Array.isArray(selection) ? selection : [selection]).map(option => item.options[option]).join(" · ");
 }
 
 function readingAssessmentStudyPlan(kind, results, report) {
@@ -306,7 +332,7 @@ function readingAssessmentStudyPlan(kind, results, report) {
     <section class="panel subsection" aria-labelledby="reading-plan-title">
       <h2 id="reading-plan-title">Your Study Plan</h2>
       ${priorities.some(entry => entry.missed.length) ? `
-        <p>Start with the areas where you missed the most. Review the topics listed, then take that section’s quiz.</p>
+        <p>Start with the area with the highest share of missed or skipped items. Study the linked topics, complete their quizzes, and retry missed questions before taking the timed exam.</p>
         <ol class="refs">
           ${priorities.filter(entry => entry.missed.length).map(({section, count, missed}) => `
             <li><a href="#${config.guide.route}/${section.id}">${html(section.title)}</a>
@@ -315,8 +341,8 @@ function readingAssessmentStudyPlan(kind, results, report) {
               ${literacyDiagnosticLinks(kind, missed)}
               <a href="#${guide.route}/practice/${section.id}">Practice this area</a>
             </li>`).join("")}
-        </ol>` : '<p>You answered every selected-response question correctly. Review your written work next.</p>'}
-      <h3 class="literacy-note">Written Response Practice</h3>
+        </ol>` : `<p>You answered every selected-response question correctly. ${config.written.length ? "Review your written work next." : "Use a timed attempt to check pacing and transfer."}</p>`}
+      ${config.written.length ? `<h3 class="literacy-note">Written Response Practice</h3>
       <ul class="refs">
         ${config.written.map((item, index) => {
           const writingScore = report.selfScores[index];
@@ -329,9 +355,9 @@ function readingAssessmentStudyPlan(kind, results, report) {
             ${guide === nesReadingGuide ? nesWritingNextCase(index, report) : ""}
           </li>`;
         }).join("")}
-      </ul>
+      </ul>` : ""}
       <div class="actions">
-        ${button(guide.writingLink, guide.route + "/" + guide.writingRoute + (guide === praxisReadingGuide ? "/workshop" : ""))}
+        ${config.written.length ? button(guide.writingLink, guide.route + "/" + guide.writingRoute + (guide === praxisReadingGuide ? "/workshop" : "")) : ""}
         ${guide.timedExamRoute ? button("Open full-length exam", guide.route + "/" + guide.timedExamRoute, true) : ""}
       </div>
     </section>`;
@@ -362,7 +388,7 @@ function readingAssessmentResults(kind, report) {
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
       ${intro(title, (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + " selected-response questions correct. " +
         (results.length - answered) + " unanswered.")}
-      ${diagnostic ? readingAssessmentStudyPlan(kind, results, report) : `
+      ${diagnostic ? (config.guide === praxis5002Guide ? praxis5002StudyPriorities(kind, report) : readingAssessmentStudyPlan(kind, results, report)) : `
         <section class="panel">
           <h2>${config.guide.resultsHeading || "Selected Responses by Category"}</h2>
           <ul class="refs">
@@ -373,12 +399,13 @@ function readingAssessmentResults(kind, report) {
           </ul>
           <p class="literacy-note">These results show the number of practice questions answered correctly. Official score reports use a scaled score.</p>
         </section>`}
-      ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(kind === "full-exam" ? "diagnostic" : "nes-890-diagnostic").report, kind, report) : ""}
+      ${!diagnostic && config.guide === praxis5002Guide ? praxis5002StudyPriorities(kind, report) : ""}
+      ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(literacyExamForAssessment(kind).diagnostic).report, kind, report) : ""}
       <div class="actions">
         <button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>
         ${button("Open my study plan", config.guide.route + "/progress")}
       </div>
-      <section class="lesson subsection praxis-reading-written">
+      ${config.written.length ? `<section class="lesson subsection praxis-reading-written">
         <h2>Review Your Written Responses</h2>
         <p>${config.guide.rubric} Review the model and scoring points before choosing.</p>
         ${config.written.map((item, index) => {
@@ -405,14 +432,15 @@ function readingAssessmentResults(kind, report) {
             ${config.guide === nesReadingGuide && !diagnostic ? `<div data-reading-recommendation="${index}">${nesWritingNextCase(index, report)}</div>` : ""}`;
         }).join("")}
         <p class="literacy-note"><a href="${config.guide.writingGuide}">${config.guide.writingGuideLabel}</a></p>
-      </section>
+      </section>` : ""}
       <details class="panel subsection reading-review">
         <summary>Review all ${results.length} selected-response answers</summary>
         <ol class="quiz-results">
           ${results.map(item => `<li><strong>${html(item.prompt)}</strong>
-            <p>${item.right ? "Correct." : item.selected == null ? "Unanswered." : "Your answer was “" + html(item.options[item.selected]) + ".”"}</p>
-            ${item.right ? "" : `<p><strong>Correct answer.</strong> ${html(item.options[0])}</p>`}
+            <p>${item.right ? "Correct." : item.selected == null ? "Unanswered." : "Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
+            ${item.right ? "" : `<p><strong>${item.correct ? "Correct answers." : "Correct answer."}</strong> ${html(readingAssessmentOptionText(item, item.correct || 0))}</p>`}
             <p>${html(item.explanation)}</p>
+            ${item.topic ? `<p><a href="#${literacyTopicByExam[praxis5002Exam].get(item.topic).path}">Study ${html(item.skill)}</a></p>` : ""}
           </li>`).join("")}
         </ol>
       </details>
@@ -495,7 +523,15 @@ document.addEventListener("change", event => {
     const active = activeReadingAssessmentRun(field);
     if (!active) return;
     const { kind, state } = active;
-    state.run.answers[state.run.index] = Number(field.value);
+    const { run } = state;
+    if (field.type === "checkbox") {
+      const options = [...field.closest("fieldset").querySelectorAll("[data-reading-answer]:checked")]
+        .map(option => Number(option.value));
+      if (options.length) run.answers[run.index] = options;
+      else delete run.answers[run.index];
+    } else {
+      run.answers[run.index] = Number(field.value);
+    }
     saveReadingAssessmentState(kind, state);
     updateReadingAssessmentProgress(active);
   }

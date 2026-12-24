@@ -27,12 +27,13 @@ function elementaryStudyStatus(key) {
 
 function elementaryStudyDashboard(exam, sections, route) {
   const praxis = exam === "praxis-5205";
-  const diagnosticKey = praxis ? "diagnostic" : "nes-890-diagnostic";
-  const timedKey = praxis ? "full-exam" : "nes-890-full-exam";
+  const foundations = exam === praxis5002Exam;
+  const { diagnostic: diagnosticKey, full: timedKey } = literacyStudyRoutes[exam];
   const diagnostic = elementaryStudyStatus(diagnosticKey);
   const timed = elementaryStudyStatus(timedKey);
-  const { lastSection, lastTopic, completed = {} } = elementaryDashboardProgress(exam);
-  const completedCount = sections.filter(section => completed[section.id]).length;
+  const { lastSection, lastTopic, completed = {}, topics = {} } = elementaryDashboardProgress(exam);
+  const curriculum = foundations ? [...literacyTopicByExam[exam].keys()] : sections.map(section => section.id);
+  const completedCount = curriculum.filter(id => foundations ? topics[id]?.done : completed[id]).length;
   const previous = sections.find(section => section.id === lastSection);
   const recent = literacyTopicByExam[exam].get(lastTopic);
   const browse = recent?.path || route + "/" + (previous || sections[0]).id;
@@ -55,7 +56,7 @@ function elementaryStudyDashboard(exam, sections, route) {
     nextMessage = "Compare your results by study area and choose what to practice next.";
   } else if (diagnostic.report) {
     nextLabel = "Open my study plan";
-    nextPath = route + "/progress";
+    nextPath = foundations ? diagnosticPath + "/results" : route + "/progress";
     nextMessage = "Review the skills your diagnostic identified before taking the timed exam.";
   } else if (previous || recent) {
     nextLabel = "Resume studying";
@@ -68,10 +69,10 @@ function elementaryStudyDashboard(exam, sections, route) {
       <p>${html(nextMessage)}</p>
       <div class="actions">
         ${button(nextLabel, nextPath, true)}
-        ${button(praxis ? "Browse content categories and topics" : "Browse all 11 objectives", route + "/topics")}
+        ${button(exam === "nes-890" ? "Browse all 11 objectives" : "Browse content categories and topics", route + "/topics")}
       </div>
-      <label class="subsection reading-progress-label" for="elementary-lesson-progress">Lessons marked complete · ${completedCount} of ${sections.length}</label>
-      <progress id="elementary-lesson-progress" value="${completedCount}" max="${sections.length}"></progress>
+      <label class="subsection reading-progress-label" for="elementary-lesson-progress">${foundations ? "Topics" : "Lessons"} marked complete · ${completedCount} of ${curriculum.length}</label>
+      <progress id="elementary-lesson-progress" value="${completedCount}" max="${curriculum.length}"></progress>
       ${elementaryAccountAccess(exam)}
       <div class="actions">
         ${button("Open practice sets", route + "/practice")}
@@ -92,13 +93,13 @@ function elementaryStudyDashboard(exam, sections, route) {
         </article>
         <article class="card practice-card">
           <h3>Full-Length Practice Exam</h3>
-          <p>${praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
+          <p>${foundations ? "80 selected-response questions in 90 minutes." : praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
           <div class="actions">
             ${button(timed.run ? "Resume timed exam" : "Open full-length exam", timedPath + (timed.run ? "/session" : ""))}
             ${timed.report ? button("Latest exam results", timedPath + "/results") : ""}
           </div>
         </article>
-        ${praxis ? `
+        ${foundations ? "" : praxis ? `
           <article class="card practice-card">
             <h3>Open Response Preparation</h3>
             <p>Practice all three written-response areas with 12 classroom cases, model answers, and scoring guidance.</p>
