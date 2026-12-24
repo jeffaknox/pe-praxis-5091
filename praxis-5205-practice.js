@@ -435,20 +435,93 @@ const praxisReadingWrittenCases = [
   }
 ];
 
+const praxisReadingRehearsalCases = [
+  {
+    title: "Nia · Linking sounds to a digraph",
+    scenario: "A first grader reads sip, sat, and lap accurately. With no letters visible she segments ship as /sh/ /ĭ/ /p/. She reads printed ship as “sip” and shop as “sop.” She writes sop when asked to spell “shop.”",
+    tasks: [
+      "Describe one demonstrated strength and identify the instructional priority, citing at least two observations.",
+      "Outline an explicit learning activity and describe how you would check whether Nia applies the skill independently."
+    ],
+    model: [
+      "Nia can segment the three sounds in ship orally. She also reads familiar single-consonant patterns such as sip and sat. Her priority is applying the sh digraph in print. She gives /s/ for sh when reading both ship and shop, and writes s for the initial sound in shop. Her oral segmentation shows that she already hears /sh/ in ship.",
+      "I would model placing one counter for each sound in shop, then replace the first counter with a tile labeled sh and the remaining counters with o and p. Nia would read the whole word and then contrast shop with sop, explaining which spelling changed. In guided dictation she would tap each sound, write the letters that represent it, and reread the word. I would then give unfamiliar words with known spellings, such as shed and shin for reading and shut for dictation, and record whether she consistently uses sh for /sh/ without a cue."
+    ],
+    scoring: "The response uses the oral task to locate an existing strength, uses both print errors to isolate the sound–spelling gap, and checks the correspondence in both reading and spelling."
+  },
+  {
+    title: "Eli · Applying a vocabulary strategy",
+    scenario: "In a fourth-grade science passage, Eli correctly paraphrases a sentence explaining how water enters the soil. He reads impermeable accurately. Asked why rain pools on an impermeable surface, he says the surface absorbs water and overlooks the next sentence saying water cannot pass through.",
+    tasks: [
+      "Explain the likely difficulty using two details, then describe a brief question or task to test that interpretation.",
+      "Describe and justify a strategy for this passage and explain how you would check independent use."
+    ],
+    model: [
+      "Eli can decode impermeable and paraphrase another sentence in the same text. His misunderstanding is consistent with a gap in word meaning or in using context to resolve the word. He assigns the opposite meaning and overlooks an explicit clue. I would ask him to explain what water cannot pass through means and show where that sentence helps define impermeable. His explanation would help distinguish a sentence-comprehension difficulty from a missed connection between the clue and the word.",
+      "I would model underlining cannot pass through, using it to propose a definition, and rereading the first sentence to check that water pooling makes sense. If appropriate, I would contrast permeable and impermeable using a sponge and a sealed lid and then show how im- changes the base meaning. Eli would repeat the reasoning with a new term in a short passage containing a useful clue. I would check whether he can propose a meaning, cite the clue, and explain how the meaning fits the passage."
+    ],
+    scoring: "The reasoning distinguishes oral word reading from meaning and uses a follow-up check to avoid overclaiming the source of the difficulty."
+  },
+  {
+    title: "Asha and Ben · Preserving a shared goal",
+    scenario: "A fifth-grade class must infer an author’s position and justify it with two details. Asha paraphrases both details accurately after a teacher clarifies a dense sentence but struggles to parse similar sentences independently. Ben explains and supports the position independently and can identify a detail that appears to conflict with it.",
+    tasks: [
+      "Choose an instructional scaffold for Asha and an extension for Ben. Justify each from the work shown.",
+      "Describe an independent task and common scoring criteria the teacher can use to assess both."
+    ],
+    model: [
+      "I would teach Asha to divide a dense sentence into meaningful clauses, identify what each clause says about its subject, and restate the sentence in her own words. I would model one sentence from a different passage, guide Asha through another, and gradually remove the markings. Since she can paraphrase key details after clarification, the scaffold targets independent access to the sentence while preserving the inference goal.",
+      "I would ask Ben to explain how the author’s position can accommodate the seemingly conflicting detail, or whether it weakens his inference. His independent explanation and identification of the contradictory detail show he is ready to consider the limits of the evidence. I would assess both with a new passage and ask them to infer the position and justify it with two relevant details. The shared criteria would be an accurate inference, two appropriate details, and an explanation of how the details support it. I would discuss Ben’s extension separately from the shared score."
+    ],
+    scoring: "Look for separate, evidence-based teaching choices and one common assessment goal. Both students must generate the inference and support it themselves."
+  }
+];
+
+const praxisReadingRevisionExamples = [
+  ["Jalen needs phonemic awareness. I would practice blends.", "He already segments all four spoken phonemes in stop, clap, and trip. Contrast lap with clap in print, have him map one letter to each sound, and check whether he retains both consonants in a fresh reading and dictation sample."],
+  ["I would use a graphic organizer and ask students questions.", "Have students draw arrows from exposed soil to runoff to sediment in the stream. Ask each student to cite the sentence that supports one arrow. On a fresh passage, check for correct causal direction and evidence for the connection."],
+  ["I would help Luz and give Marcus more reading.", "Have Luz rehearse how each cited detail supports its author’s reason, then write the comparison independently. Give Marcus a third source that complicates one argument. Score both on accurate positions, relevant evidence, and an explicit comparison."]
+];
+
 function praxisReadingWrittenPractice() {
   return `
     <section class="lesson subsection praxis-reading-written" aria-labelledby="praxis-reading-written-practice">
-      <h2 id="praxis-reading-written-practice">Constructed-Response Practice</h2>
-      <p>Write your response before opening the model. Check that you answer each task, cite specific student evidence, and explain why your teaching choice fits.</p>
-      ${praxisReadingWrittenCases.map(practice => `
-        <h3>${html(practice.title)}</h3>
-        <p class="literacy-note">${html(practice.scenario)}</p>
-        <ol class="refs">${practice.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
-        <details class="literacy-reveal">
-          <summary>Review the model response and scoring check</summary>
-          ${practice.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
-          <p><strong>Scoring check.</strong> ${html(practice.scoring)}</p>
-        </details>`).join("")}
-      <p class="literacy-note"><a href="${praxisReadingCompanion}#page=23">ETS constructed-response scoring guidance</a></p>
+      <h2 id="praxis-reading-written-practice" tabindex="-1">Constructed-Response Workshop</h2>
+      <p>Practice the three kinds of classroom decisions in the ETS framework: developing emergent literacy learners, supporting independent literacy learners, and responding to diverse learners. Follow the task verbs and answer each part using the evidence supplied.</p>
+      <ol class="refs">
+        <li><strong>Plan.</strong> List every required action. Beside each one, write the student observation or exhibit detail you will use.</li>
+        <li><strong>Write.</strong> Name the skill precisely. Describe what the teacher and students will do and explain why those actions fit. If the prompt asks you to assess progress, give a new task and observable success criteria.</li>
+        <li><strong>Review.</strong> Check every task against the response. Replace broad claims about student ability with claims the available evidence supports.</li>
+      </ol>
+      <p><strong>Self-score on the ETS 0–3 scale.</strong> Use 3 for specific answers to all parts with accurate instruction and strong supporting reasons. Use 2 for generally appropriate answers with adequate support. Use 1 for partial work or weak understanding. Use 0 when the response shows no relevant understanding, is blank, or goes off topic.</p>
+      <p><a href="${praxisReadingCompanion}#page=23">ETS constructed-response scoring guide and sample responses</a></p>
+    </section>
+    ${praxisReadingWrittenCases.map((worked, index) => `
+      <section class="lesson subsection">
+        <h2>${html(worked.title)}</h2>
+        ${[worked, praxisReadingRehearsalCases[index]].map((practice, caseIndex) => `
+          <h3>${caseIndex === 0 ? "Worked example" : html(practice.title)}</h3>
+          <p>${html(practice.scenario)}</p>
+          <ol class="refs">${practice.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
+          ${readingPracticeDraft("praxis-5205", "category-six-" + index + "-" + caseIndex)}
+          <details class="literacy-reveal">
+            <summary>Review the model response and scoring check</summary>
+            ${practice.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
+            <p><strong>Scoring check.</strong> ${html(practice.scoring)}</p>
+          </details>
+          ${caseIndex === 0 ? `<details class="literacy-reveal">
+            <summary>Compare a partial answer with a revision</summary>
+            <p><strong>Partial answer.</strong> ${html(praxisReadingRevisionExamples[index][0])}</p>
+            <p><strong>Revision.</strong> ${html(praxisReadingRevisionExamples[index][1])}</p>
+            <p>Check what evidence the revision adds, what the teacher would actually do, and which parts of the full prompt still need a response.</p>
+          </details>` : ""}`).join("")}
+      </section>`).join("")}
+    <section class="lesson subsection">
+      <h2>Rehearse All Three Responses</h2>
+      <p>Choose one case per area. Finish all three drafts before opening the models. Score them, revise the weakest one, and use the full-length exam to practice again with different exhibits.</p>
+      <div class="actions">
+        ${button("Open diagnostic", praxisReadingRoute + "/diagnostic")}
+        ${button("Open full-length exam", praxisReadingRoute + "/full-exam")}
+      </div>
     </section>`;
 }

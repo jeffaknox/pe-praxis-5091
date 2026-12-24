@@ -6,7 +6,7 @@ const praxisReadingGuide = {
   sections: praxisReadingSections.slice(0, 5),
   storagePrefix: "praxis-5205-assessment-v1-",
   writingRoute: "assessment-instruction",
-  writingLink: "Practice instructional decision making",
+  writingLink: "Open the Praxis writing workshop",
   writingGuide: praxisReadingCompanion + "#page=23",
   writingGuideLabel: "ETS constructed-response scoring guidance",
   timedExamRoute: "full-exam",
@@ -100,7 +100,7 @@ function saveReadingAssessmentState(kind, state) {
 
 function praxisReadingPageContent(topic, activity, section) {
   if (!topic) return praxisReadingHome();
-  if (section && (!activity || /^topic-[1-9]\d*$/.test(activity))) return praxisReadingSection(section);
+  if (section && (!activity || /^topic-[1-9]\d*$/.test(activity) || (topic === "assessment-instruction" && activity === "workshop"))) return praxisReadingSection(section);
   return Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ?
     readingAssessmentPage(topic, activity) : notFound();
 }
@@ -320,14 +320,27 @@ function readingAssessmentStudyPlan(kind, results, report) {
             writingScore == null ? "Compare your response with the model below and enter a self-score." :
             writingScore !== guide.topScore ? "Revise your response using the criteria you missed, then practice another case." :
             "Try a different case without notes to see if you can repeat your performance.";
-          return `<li><strong>${html(item.title)}.</strong> ${next}</li>`;
+          return `<li><strong>${html(item.title)}.</strong> ${next}
+            ${guide === nesReadingGuide ? nesWritingNextCase(index, report) : ""}
+          </li>`;
         }).join("")}
       </ul>
       <div class="actions">
-        ${button(guide.writingLink, guide.route + "/" + guide.writingRoute)}
+        ${button(guide.writingLink, guide.route + "/" + guide.writingRoute + (guide === praxisReadingGuide ? "/workshop" : ""))}
         ${guide.timedExamRoute ? button("Open full-length exam", guide.route + "/" + guide.timedExamRoute, true) : ""}
       </div>
     </section>`;
+}
+
+function nesReadingRevisionPicker(index, report) {
+  return `
+    <label class="reading-score-label">Revision focus
+      <select data-reading-revision="${index}">
+        <option value="">Choose a focus</option>
+        ${Object.entries(nesWritingRevisionGoals).map(([key, [label]]) =>
+          `<option value="${key}" ${report.revisionGoals?.[index] === key ? "selected" : ""}>${html(label)}</option>`).join("")}
+      </select>
+    </label>`;
 }
 
 function readingAssessmentResults(kind, report) {
@@ -376,8 +389,10 @@ function readingAssessmentResults(kind, report) {
                   ${config.guide.scoreOptions.map(score => `<option value="${score}" ${report.selfScores[index] === score ? "selected" : ""}>${score === "U" ? "U · Unscorable" : score + " of " + config.guide.topScore}</option>`).join("")}
                 </select>
               </label>
-              ${diagnostic ? '<p data-reading-score-status role="status"></p>' : ""}` : ""}
-            </details>`;
+              ${config.guide === nesReadingGuide ? nesReadingRevisionPicker(index, report) : ""}
+              <p data-reading-score-status role="status"></p>` : ""}
+            </details>
+            ${config.guide === nesReadingGuide && !diagnostic ? `<div data-reading-recommendation="${index}">${nesWritingNextCase(index, report)}</div>` : ""}`;
         }).join("")}
         <p class="literacy-note"><a href="${config.guide.writingGuide}">${config.guide.writingGuideLabel}</a></p>
       </section>
@@ -474,18 +489,29 @@ document.addEventListener("change", event => {
     saveReadingAssessmentState(kind, state);
     updateReadingAssessmentProgress(active);
   }
-  if (field.hasAttribute("data-reading-score")) {
+  if (field.hasAttribute("data-reading-score") || field.hasAttribute("data-reading-revision")) {
     const holder = field.closest("[data-reading-report]");
     const kind = holder.dataset.readingReport;
+    const config = readingAssessments[kind];
     const state = readReadingAssessmentState(kind);
     if (!state.report) return;
-    const index = Number(field.dataset.readingScore);
-    if (field.value === "") delete state.report.selfScores[index];
-    else state.report.selfScores[index] = readingAssessments[kind].guide.scoreOptions.find(score => String(score) === field.value);
+    const index = Number(field.dataset.readingScore ?? field.dataset.readingRevision);
+    const isRevision = field.hasAttribute("data-reading-revision");
+    const selections = isRevision ? (state.report.revisionGoals ??= {}) : state.report.selfScores;
+    const value = isRevision ? (Object.hasOwn(nesWritingRevisionGoals, field.value) ? field.value : undefined) :
+      config.guide.scoreOptions.find(score => String(score) === field.value);
+    if (value === undefined) delete selections[index];
+    else selections[index] = value;
     saveReadingAssessmentState(kind, state);
-    if (readingAssessments[kind].route === "diagnostic") {
+    const status = field.closest("details").querySelector("[data-reading-score-status]");
+    if (config.route === "diagnostic") {
       holder.querySelector("#reading-plan-title").parentElement.outerHTML = readingAssessmentStudyPlan(kind, readingAssessmentItemResults(kind, state.report), state.report);
-      field.closest("details").querySelector("[data-reading-score-status]").textContent = "Study plan updated.";
+      status.textContent = "Study plan updated.";
+    } else if (config.guide === nesReadingGuide) {
+      holder.querySelector('[data-reading-recommendation="' + index + '"]').innerHTML = nesWritingNextCase(index, state.report);
+      status.textContent = "Practice recommendation updated.";
+    } else {
+      status.textContent = "Self-score updated.";
     }
   }
 });

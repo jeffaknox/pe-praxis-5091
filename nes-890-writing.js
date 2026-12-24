@@ -77,25 +77,31 @@ const nesWritingPracticeCases = [
 
 function nesWritingCase(item, index, workedExample) {
   const practiceId = item.id || "worked-" + item.objective;
-  const storageKey = "nes-890-writing:" + practiceId;
-  const draft = stored(storageKey) || "";
-  const draftId = "nes-writing-" + practiceId;
   return `
     <section class="lesson subsection">
       <span class="kicker">Objective ${item.objective} · ${workedExample ? "Worked example" : "Practice case " + index}</span>
-      <h3>${html(item.title)}</h3>
+      <h3 id="writing-case-${practiceId}" tabindex="-1">${html(item.title)}</h3>
       <p>${html(item.scenario)}</p>
       <p>${html(item.additional)}</p>
       <p><strong>Your task.</strong> Identify one significant strength and one specific need with exhibit evidence for each. Teach the need with one concrete activity and explain how the activity addresses the pattern you identified. Aim for approximately 150–300 words.</p>
-      <label for="${draftId}">Practice draft</label>
-      <textarea id="${draftId}" class="nes-writing-draft" data-nes-writing-draft="${storageKey}" aria-describedby="${draftId}-status" rows="8" maxlength="16000">${html(draft)}</textarea>
-      <p class="meta" id="${draftId}-status">${nesWritingWordCount(draft)} · Drafts save in this browser.</p>
+      ${readingPracticeDraft("nes-890", practiceId)}
       <details class="literacy-reveal">
         <summary>Review the model and scoring notes</summary>
         ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
         <p><strong>Scoring notes.</strong> ${html(item.check)}</p>
       </details>
     </section>`;
+}
+
+function readingPracticeDraft(exam, id) {
+  const key = exam + "-writing:" + id;
+  const draft = stored(key);
+  const value = typeof draft === "string" ? draft : "";
+  const field = (exam === "nes-890" ? "nes" : "praxis") + "-writing-" + id;
+  return `
+    <label for="${field}">Practice draft</label>
+    <textarea id="${field}" class="nes-writing-draft" data-nes-writing-draft="${key}" aria-describedby="${field}-status" rows="8" maxlength="16000">${html(value)}</textarea>
+    <p class="meta" id="${field}-status">${nesWritingWordCount(value)} · Drafts save in this browser.</p>`;
 }
 
 function nesWritingWordCount(value) {
@@ -172,4 +178,30 @@ function nesReadingResponsePractice() {
         ${button("Open full-length exam", nesReadingRoute + "/full-exam")}
       </div>
     </section>`;
+}
+
+const nesWritingRevisionGoals = {
+  purpose: ["Completing the task", "Mark the four tasks in your draft. Add the first missing part and connect it to the same student need.", "oral-segmentation", "informational-central-idea"],
+  knowledge: ["Naming the skill and choosing instruction", "Replace a broad skill label with the specific pattern. Revise the teaching routine to target that pattern.", "vowel-teams", "academic-sentence"],
+  support: ["Citing exhibit evidence", "Add a specific example for both your strength and need. Explain how each example supports your conclusion.", "vowel-teams", "character-inference"],
+  rationale: ["Explaining why the instruction fits", "Explain how the student’s actions in the routine address the observed difficulty. Give an example of improvement on a fresh item.", "passage-phrasing", "informational-central-idea"]
+};
+
+function nesWritingNextCase(index, report) {
+  const slot = index === 0 ? 2 : 3;
+  const focus = report.revisionGoals?.[index];
+  const goal = Object.hasOwn(nesWritingRevisionGoals, focus) ? nesWritingRevisionGoals[focus] : null;
+  const score = report.selfScores[index];
+  const response = report.responses[index]?.trim();
+  const caseId = goal ? goal[slot] : score === 4 ? ["passage-phrasing", "academic-sentence"][index] :
+    ["vowel-teams", "character-inference"][index];
+  const item = nesWritingPracticeCases.find(practice => practice.id === caseId);
+  const path = nesReadingRoute + "/open-response/case-";
+  const revisit = nesWritingPracticeCases.find(practice => practice.objective === item.objective && practice !== item);
+  const guidance = goal ? goal[1] : !response ? "Start with the worked example, then draft this case before opening its model." :
+    score === 4 ? "Write this case without notes to see whether you can repeat your performance." :
+    "Compare your draft with the model, then try this case. Select a revision focus to get a more specific starting point.";
+  return `<p>${html(guidance)} ${!response && !goal ? `<a href="#${path}worked-${item.objective}">Open the worked example</a>. ` : ""}
+    <a href="#${path}${item.id}">Practice ${html(item.title)}</a>.
+    <a href="#${path}${revisit.id}">Try ${html(revisit.title)} to check transfer</a>.</p>`;
 }

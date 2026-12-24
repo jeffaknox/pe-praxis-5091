@@ -92,7 +92,12 @@ function elementaryStudyDashboard(exam, sections, route) {
             ${timed.report ? button("Latest exam results", timedPath + "/results") : ""}
           </div>
         </article>
-        ${praxis ? "" : `
+        ${praxis ? `
+          <article class="card practice-card">
+            <h3>Constructed-Response Workshop</h3>
+            <p>Practice all three written-response areas with six classroom cases, model answers, and scoring guidance.</p>
+            <div class="actions">${button("Practice constructed responses", route + "/assessment-instruction/workshop")}</div>
+          </article>` : `
           <article class="card practice-card">
             <h3>Open-Response Workshop</h3>
             <p>Prepare for both written assignments with eight practice cases, model responses, and a scoring guide.</p>
@@ -140,7 +145,11 @@ function elementaryLessonCompletion(exam, section) {
 
 function focusElementaryTopic() {
   const topic = location.hash.match(/^#tennessee\/elementary-education\/(praxis-5205|nes-890)\/[^/]+\/topic-([1-9]\d*)$/);
-  const heading = topic && document.getElementById("elementary-topic-" + topic[2]);
+  const writingCase = location.hash.match(/^#tennessee\/elementary-education\/nes-890\/open-response\/case-([a-z0-9-]+)$/);
+  const workshop = location.hash === "#" + praxisReadingRoute + "/assessment-instruction/workshop";
+  const headingId = writingCase ? "writing-case-" + writingCase[1] : workshop ? "praxis-reading-written-practice" :
+    topic ? "elementary-topic-" + topic[2] : null;
+  const heading = headingId && document.getElementById(headingId);
   if (!heading) return;
   heading.focus({ preventScroll: true });
   heading.scrollIntoView({ block: "start" });
