@@ -983,14 +983,15 @@ function render() {
   const literacyPage = endorsement?.slug === "elementary-education" && detail === "literacy";
   const elementaryChoicePage = endorsement?.slug === "elementary-education" && detail === "exam-choice";
   const praxisReadingPage = endorsement?.slug === "elementary-education" && detail === "praxis-5205";
-  const readingSection = praxisReadingPage ? praxisReadingSections.find(section => section.id === topic) : null;
+  const readingSection = praxisReadingPage ? [...praxisReadingSections, praxisAcrossCategories].find(section => section.id === topic) : null;
+  const praxisContentTopic = praxis5205TopicFor(readingSection, activity);
   const nesReadingPage = endorsement?.slug === "elementary-education" && detail === "nes-890";
   const nesReadingSection = nesReadingPage ? nesReadingSections.find(section => section.id === topic) : null;
   const nes890Objective = nesReadingPage && topic?.startsWith("objective-")
     ? nes890Objectives.find(objective => topic === "objective-" + objective.id) : null;
   const nes890Topic = nes890Objective?.topics.find(([id]) => id === activity);
-  const elementaryReadingSection = readingSection || nesReadingSection || nes890Objective?.section;
-  if (elementaryReadingSection && (!activity || /^topic-[1-9]\d*$/.test(activity) || nes890Topic)) {
+  const elementaryReadingSection = (readingSection === praxisAcrossCategories ? null : readingSection) || nesReadingSection || nes890Objective?.section;
+  if (elementaryReadingSection && (!activity || /^topic-[1-9]\d*$/.test(activity) || nes890Topic || praxisContentTopic)) {
     rememberElementaryLesson(detail, elementaryReadingSection.id);
   }
   const nesReadingAssessmentKey = "nes-890-" + topic;
@@ -999,7 +1000,7 @@ function render() {
   const peEndorsementPage = Boolean(endorsement?.study);
   const sharedPage = peEndorsementPage || ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
-  document.title = praxisReadingPage ? (readingSection?.title ||
+  document.title = praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
     nesReadingPage ? (nesReadingAssessment?.title || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
     elementaryChoicePage ? "Which exam should I take? | Elementary Education K–5" :
@@ -1035,10 +1036,10 @@ function render() {
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
   const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
-  main.innerHTML = praxisReadingPage && topic === "topics" ? elementaryStudyTopics("praxis-5205", praxisReadingSections, praxisReadingRoute) :
+  main.innerHTML = praxisReadingPage && topic === "topics" ? praxis5205TopicIndex() :
     nesReadingPage && topic === "topics" ? nes890ObjectiveIndex() :
     nes890Objective && (!activity || nes890Topic) ? nes890ObjectivePage(nes890Objective, nes890Topic) :
-    praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection) :
+    praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection, praxisContentTopic) :
     nesReadingAssessment ? readingAssessmentPage(nesReadingAssessmentKey, activity) :
     nesReadingPage ? (topic ? (nesReadingSection ? nesReadingLesson(nesReadingSection) : notFound()) : nesReadingHome()) :
     elementaryChoicePage ? elementaryExamChoice(state) :

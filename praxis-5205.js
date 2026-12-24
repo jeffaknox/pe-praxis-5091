@@ -130,8 +130,8 @@ function praxisReadingHome() {
       ${elementaryStudyDashboard("praxis-5205", praxisReadingSections, praxisReadingRoute)}
     <section class="subsection" aria-labelledby="praxis-reading-sections">
         <div class="heading">
-          <h2 id="praxis-reading-sections">Study by ETS Category</h2>
-          <p>Each study page includes a 15-question quiz. Category weights and exam question counts are approximate.</p>
+          <h2 id="praxis-reading-sections">ETS Content Categories</h2>
+          <p>Open a category for its content topics and 15-question review quiz. Category weights and exam question counts are approximate.</p>
         </div>
         <div class="grid">
           ${praxisReadingSections.map(section => `
@@ -140,6 +140,10 @@ function praxisReadingHome() {
               <p>${html(section.summary)}</p>
               <p class="meta">${section.weight}% of exam score · ${section.items} ${section.number === "VI" ? "written responses" : "selected-response questions"}</p>
             </a>`).join("")}
+          <a class="card category-card praxis-reading-card" href="#${praxisReadingRoute}/${praxisAcrossCategories.id}">
+            <h3>${html(praxisAcrossCategories.title)}</h3>
+            <p>${html(praxisAcrossCategories.summary)}</p>
+          </a>
         </div>
       </section>
       <p class="elementary-source"><a href="${praxisReadingCompanion}#page=3">ETS Study Companion and test blueprint</a></p>
@@ -159,6 +163,8 @@ function praxisReadingSection(section) {
         <h1>${html(section.title)}</h1>
         <p>${html(section.summary)}</p>
       </header>
+      ${section.number === "VI" ? `<div class="actions subsection">${button("Open Response Preparation", praxisReadingRoute + "/assessment-instruction/workshop", true)}</div>` : ""}
+      ${praxis5205TopicLinks(section)}
       ${section.topics.map(([title, description], topicIndex) => `
         <section class="lesson subsection">
           <h2 id="elementary-topic-${topicIndex + 1}" tabindex="-1">${html(title)}</h2>
@@ -174,7 +180,6 @@ function praxisReadingSection(section) {
         </details>
       </section>
       ${literacyKnowledgeCheck("praxis-5205-" + section.id + "-check")}
-      ${section.number === "VI" ? praxisReadingWrittenPractice() : ""}
       <ul class="refs subsection">
         <li><a href="${praxisReadingCompanion}#page=${section.sourcePage}">ETS content outline for Category ${section.number}</a></li>
         ${sharedPractice ? '<li><a href="#tennessee/elementary-education/literacy">Shared phonics lesson and Praxis writing exercise</a></li>' : ""}

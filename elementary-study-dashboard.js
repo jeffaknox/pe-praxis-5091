@@ -67,7 +67,7 @@ function elementaryStudyDashboard(exam, sections, route) {
       <p>${html(nextMessage)}</p>
       <div class="actions">
         ${button(nextLabel, nextPath, true)}
-        ${button(praxis ? "Browse study topics" : "Browse all 11 objectives", route + "/topics")}
+        ${button(praxis ? "Browse content categories and topics" : "Browse all 11 objectives", route + "/topics")}
       </div>
       <label class="subsection reading-progress-label" for="elementary-lesson-progress">Lessons marked complete · ${completedCount} of ${sections.length}</label>
       <progress id="elementary-lesson-progress" value="${completedCount}" max="${sections.length}"></progress>
@@ -94,8 +94,8 @@ function elementaryStudyDashboard(exam, sections, route) {
         </article>
         ${praxis ? `
           <article class="card practice-card">
-            <h3>Constructed-Response Workshop</h3>
-            <p>Practice all three written-response areas with six classroom cases, model answers, and scoring guidance.</p>
+            <h3>Open Response Preparation</h3>
+            <p>Practice all three written-response areas with 12 classroom cases, model answers, and scoring guidance.</p>
             <div class="actions">${button("Practice constructed responses", route + "/assessment-instruction/workshop")}</div>
           </article>` : `
           <article class="card practice-card">
@@ -114,28 +114,6 @@ function elementaryAccountAccess(context) {
     : "Sign in with the same account you use for the PE study guides to sync Elementary Education lesson completion.";
   return `<p class="muted">${message}</p>
     <div class="actions">${button(state.user ? "Manage account" : "Sign in or create an account", "account/" + context)}</div>`;
-}
-
-function elementaryStudyTopics(exam, sections, route) {
-  const { completed = {} } = elementaryDashboardProgress(exam);
-  return `
-    <div class="narrow">
-      <a class="breadcrumb" href="#${route}">Back to study guide</a>
-      ${intro("Browse Study Topics", "Open a lesson or jump to the part you want to review.")}
-      ${sections.map(section => {
-        const path = route + "/" + section.id;
-        const headings = section.topics?.map(([title]) => title) || section.lessons.map(([, title]) => title);
-        const extended = elementaryReadingDepthLessons[exam][section.id].topics.map(([title]) => title);
-        return `<section class="panel subsection">
-          <h2><a href="#${path}">${html(section.title)}</a></h2>
-          ${completed[section.id] ? '<p class="muted">Marked complete</p>' : ""}
-          <ul class="refs">
-            ${headings.concat(extended).map((title, index) =>
-              `<li><a href="#${path}/topic-${index + 1}">${html(title)}</a></li>`).join("")}
-          </ul>
-        </section>`;
-      }).join("")}
-    </div>`;
 }
 
 function elementaryLessonCompletion(exam, section) {

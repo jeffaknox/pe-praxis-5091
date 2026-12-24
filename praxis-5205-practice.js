@@ -483,31 +483,125 @@ const praxisReadingRevisionExamples = [
   ["I would help Luz and give Marcus more reading.", "Have Luz rehearse how each cited detail supports its author’s reason, then write the comparison independently. Give Marcus a third source that complicates one argument. Score both on accurate positions, relevant evidence, and an explicit comparison."]
 ];
 
+const praxis5205WorkbookWriting = [
+  [
+    {
+      id: "sound-blending",
+      title: "Workbook Practice 1 · Emergent readers",
+      scenario: "A kindergarten class identifies rhymes and blends syllables. Four students cannot blend /s/ /ă/ /t/ orally and confuse medial sounds. They name most uppercase letters.",
+      tasks: ["Identify two relevant assessment next steps.", "Describe two instructional activities and explain the purpose of each."],
+      plan: "Begin with an individual oral blending and segmentation probe, including medial sound isolation. Check letter–sound correspondence separately. Plan a modeled oral blending routine with counters and a guided sound-to-letter task once the underlying oral response is secure.",
+      model: [
+        "First I would assess each student individually without print. I would sample blending two and three phonemes, segmenting three-phoneme words, and identifying medial sounds in familiar words. These separate items establish whether the difficulty is blending alone or also hearing and locating the vowel. Second, I would present a small mixed set of taught letters and ask for their sounds. The group’s uppercase naming does not establish sound retrieval, so this second probe identifies whether sound-to-print instruction also needs attention.",
+        "For oral blending, I would sweep counters together while joining the sounds through the vowel, avoiding extra vowels on consonants. Students would practice with me and then blend unfamiliar words aloud. This gives them a model of holding the sounds in sequence and combining them. In a second activity, when they can hear the three sounds, I would have students segment a word with counters and replace the counters with taught graphemes. This makes the speech-to-print correspondence explicit. I would record independent responses on new oral blends and new mapped words across sessions."
+      ],
+      check: "Count two assessment decisions and two activities. Explain separately what the oral-only probe establishes and what the letter-based probe establishes."
+    },
+    {
+      id: "silent-e",
+      title: "Workbook Practice 2 · Beginning decoding",
+      scenario: "First graders read CVC words accurately but read cape as cap, bike as bik, and cube as cub. Their spelling samples also omit final e.",
+      tasks: ["Identify and explain the instructional priority with evidence.", "Describe two targeted activities and a measure of progress."],
+      plan: "Cite the accurate closed syllables and errors in both reading and spelling. Contrast short-vowel and silent-e words, then use encoding and controlled connected-text practice. Use new CVC/CVCe items to check decoding and spelling.",
+      model: [
+        "The priority is applying the vowel–consonant–e pattern during both decoding and encoding. Their correct CVC reading supplies a useful contrast. In cape, bike and cube they read the vowel as if the final e were absent, and the same omission occurs in spelling.",
+        "First, I would build cap and cape with tiles, model the change in the vowel pronunciation, and have students sort pairs such as kit and kite by the complete vowel spelling. I would model the contrast and correct substitutions by returning to the spelling before rereading. Second, I would dictate mixed examples, ask students to write and reread their spellings, and have them use the same pattern in a short decodable passage. Dictation requires them to retrieve the pattern, and the sentences check its use under connected-text demands. I would record independent accuracy on new CVC and CVCe items in reading and dictation so that success could not be explained by memorization of the lesson pairs."
+      ],
+      check: "Use the same narrow pattern across both activities and the progress measure. Cite evidence from reading and spelling, not just a broad statement that the class needs phonics."
+    }
+  ],
+  [
+    {
+      id: "science-vocabulary",
+      title: "Workbook Practice 1 · Independent reading",
+      scenario: "A fourth grader reads a science passage with 98% word accuracy and appropriate phrasing. The student cannot explain evaporation or condensation and summarizes by listing isolated facts.",
+      tasks: ["Identify two priority needs.", "Describe and justify one targeted strategy for each need."],
+      plan: "Separate knowledge of key science terms from synthesis of central ideas. Teach the terms with accessible definitions, examples, diagrams or meaningful parts. Use paragraph gists and an organizer to build a coherent summary.",
+      model: [
+        "The student demonstrates accurate word reading and appropriate phrasing in this passage, so I would focus first on disciplinary vocabulary and synthesizing a central idea. The student cannot explain evaporation or condensation, and the list of facts does not explain their relationships. These are distinct concerns.",
+        "I would teach the two words with a simple model of water changing states. Students would match examples and nonexamples to each process, explain the change in their own words, and then reread the paragraph using those terms. This gives the names meaningful referents and supports interpretation of the scientific explanation. For synthesis I would model giving each paragraph a short gist, joining the gists into one statement about the process and selecting two connected supporting details. The learner would use the same routine with another passage and then write a brief summary. This builds on the ability to locate facts and teaches how to organize them into a coherent explanation. I would check each objective separately using a new vocabulary example and an independent summary."
+      ],
+      check: "A strong response uses fluency as a strength, names both comprehension needs, and gives a different teaching method and rationale for each."
+    },
+    {
+      id: "coherent-writing",
+      title: "Workbook Practice 2 · Writing and comprehension",
+      scenario: "A fifth grader explains a text accurately aloud but writes short, disconnected sentences with vague pronouns and no supporting evidence.",
+      tasks: ["Identify two writing needs based on the evidence.", "Describe and justify two strategies that integrate reading and writing."],
+      plan: "Treat the oral explanation as a comprehension asset. Target connected syntax and clear references, then use an evidence organizer to link a textual detail to a written claim and explanation.",
+      model: [
+        "I would target coherence at the sentence level and evidence-based elaboration. The short, disconnected sentences and vague pronouns leave readers uncertain about how the ideas relate and what each pronoun refers to. The draft also omits text evidence even though the student explains the text accurately aloud, so the written sample alone does not establish a comprehension deficit.",
+        "For coherence, I would compare a clear sentence in the source with two of the student’s short sentences, model replacing a vague pronoun with its intended noun, and combine the ideas with a connective that expresses their actual relation. The student would read both versions aloud and explain which is easier to follow. For evidence, I would model rereading a relevant paragraph, selecting one detail that supports a claim, and drafting a sentence explaining the connection. The student would rehearse the reasoning orally before drafting independently. The first routine clarifies syntax and reference. The second uses the student’s oral understanding to develop written support. I would monitor both with separate criteria for coherent sentences and evidence-to-claim reasoning."
+      ],
+      check: "Give a sentence-level move and a text-evidence move. Neither should assume that the strong oral interpretation is absent."
+    }
+  ],
+  [
+    {
+      id: "diverse-classroom",
+      title: "Workbook Practice 1 · Diverse classroom",
+      scenario: "A sixth-grade social studies class includes advanced readers, multilingual students with strong oral content knowledge but limited academic English, and readers struggling with unfamiliar multisyllabic words.",
+      tasks: ["Describe two grouping practices and explain one benefit of each.", "Describe two differentiated instructional strategies and explain the purpose of each."],
+      plan: "Use temporary skill groups for word analysis and mixed groups for interpreting sources. Preteach essential academic words with examples, visuals and useful cognates. Scaffold evidence-based annotation and oral rehearsal, and extend ready learners through comparison of primary and secondary sources.",
+      model: [
+        "I would form a short-term skills group using a word-reading probe to identify who needs work with syllables or meaningful word parts. Students would read and spell unfamiliar social studies terms with the same patterns, receiving immediate feedback. This concentrates practice on the actual decoding barrier and lets me regroup after a fresh check. I would also use mixed groups for a common source-analysis discussion, assigning each student a role in finding, explaining or questioning evidence. This draws on the students’ varied knowledge and language strengths while holding each member accountable for one contribution.",
+        "Before reading, I would explicitly teach a few essential academic words using accessible definitions, examples, visuals and useful cognates. Students would rehearse an explanation of each word in context so knowledge of the topic can transfer to academic English. During source analysis I would model marking a claim and the detail supporting it, then fade an annotation guide and have students explain their evidence orally before writing. This preserves the common reasoning goal. Students already ready for independent comparison would use a primary and secondary source and evaluate what each can establish."
+      ],
+      check: "Make the two grouping benefits and two differentiated purposes explicit. An extension can add depth while the shared content goal remains rigorous."
+    },
+    {
+      id: "varied-profiles",
+      title: "Workbook Practice 2 · Varied learning profiles",
+      scenario: "A third-grade class includes a student with persistent decoding difficulties, a strong reader who needs enrichment, and a multilingual learner with strong decoding but limited unfamiliar English vocabulary.",
+      tasks: ["Propose and justify one instructional adjustment for each learner.", "Identify two fair ways to monitor progress and explain how the results inform instruction."],
+      plan: "Use cumulative decoding intervention, deeper analysis with challenging texts, and vocabulary support through context, discussion and home-language connections where relevant. Monitor with skill-specific measures and repeated formative checks that preserve the assessed skill.",
+      model: [
+        "For the student with persistent decoding difficulties, I would use a diagnostic probe to identify the pattern, then deliver explicit small-group instruction with modeling, cumulative word reading, encoding and brief decodable text. For the advanced reader, I would choose challenging paired texts and ask for comparison of the authors’ reasoning, which adds complexity rather than simply more pages. For the multilingual learner I would teach essential words in context using examples, discussion and useful home-language connections. This preserves the learner’s ability to decode while expanding access to unfamiliar meanings.",
+        "First, I would collect short comparable skill-specific probes: unfamiliar words for decoding, word explanation in a fresh context for vocabulary, and an evidence-based comparison for enrichment. Supports would protect access without supplying the target response. Second, I would collect repeated formative applications in connected reading or discussion and score them with stable criteria over time. Comparing both kinds of evidence would help me decide whether the skill generalizes, keep or revise supports, and regroup when the evidence changes."
+      ],
+      check: "Account for all three profiles, then describe two monitoring approaches and how each informs instruction. Keep accommodations aligned with the construct."
+    }
+  ]
+];
+
 function praxisReadingWrittenPractice() {
   return `
     <section class="lesson subsection praxis-reading-written" aria-labelledby="praxis-reading-written-practice">
-      <h2 id="praxis-reading-written-practice" tabindex="-1">Constructed-Response Workshop</h2>
-      <p>Practice the three kinds of classroom decisions in the ETS framework: developing emergent literacy learners, supporting independent literacy learners, and responding to diverse learners. Follow the task verbs and answer each part using the evidence supplied.</p>
+      <h1 id="praxis-reading-written-practice" tabindex="-1">Open Response Preparation</h1>
+      <p>Practice the three kinds of classroom decisions in the ETS framework: developing emergent literacy learners, supporting independent literacy learners, and responding to diverse learners. Together the three constructed responses account for about 25% of the score. Follow the task verbs and answer each part using the evidence supplied.</p>
       <ol class="refs">
-        <li><strong>Plan.</strong> List every required action. Beside each one, write the student observation or exhibit detail you will use.</li>
+        <li><strong>Plan.</strong> List every required action and count how many responses it asks for. If asked for two strategies, plan two distinct strategies, how to carry out each, and the purpose or benefit of each. Beside each action, note the student evidence you will cite.</li>
         <li><strong>Write.</strong> Name the skill precisely. Describe what the teacher and students will do and explain why those actions fit. If the prompt asks you to assess progress, give a new task and observable success criteria.</li>
         <li><strong>Review.</strong> Check every task against the response. Replace broad claims about student ability with claims the available evidence supports.</li>
       </ol>
-      <p><strong>Self-score on the ETS 0–3 scale.</strong> Use 3 for specific answers to all parts with accurate instruction and strong supporting reasons. Use 2 for generally appropriate answers with adequate support. Use 1 for partial work or weak understanding. Use 0 when the response shows no relevant understanding, is blank, or goes off topic.</p>
+      <h2>Practice Pacing</h2>
+      <p>ETS suggests 10 minutes for its sample task. For rehearsal, try one minute to plan, eight to write, and one to review. The Study Companion gives no fixed word count. Follow the actual prompt and cover every required part in clear prose.</p>
+      <h2>Apply the ETS 0–3 Scale</h2>
+      <ul class="refs">
+        <li><strong>3 · Thorough understanding.</strong> Answers every part specifically, uses accurate literacy knowledge, and supports each instructional decision with meaningful evidence and rationale.</li>
+        <li><strong>2 · General understanding.</strong> Answers most or all parts adequately with generally sound knowledge and support. Look for an implementation step, purpose, or benefit that needs more development.</li>
+        <li><strong>1 · Limited understanding.</strong> Addresses some parts at a basic level. Crucial details, relevant evidence, or rationale may be missing and terminology may be inaccurate. Replace broad advice with a case-specific action.</li>
+        <li><strong>0 · No demonstrated understanding.</strong> The answer has no appropriate response, contains serious conceptual errors, is blank or completely off-topic, or is written in a language other than English. Apply your relevant literacy knowledge directly to the case.</li>
+      </ul>
       <p><a href="${praxisReadingCompanion}#page=23">ETS constructed-response scoring guide and sample responses</a></p>
     </section>
     ${praxisReadingWrittenCases.map((worked, index) => `
       <section class="lesson subsection">
         <h2>${html(worked.title)}</h2>
-        ${[worked, praxisReadingRehearsalCases[index]].map((practice, caseIndex) => `
+        <p><a href="#${praxis5205TopicPath(praxisReadingSections[5], ["VI.A", "VI.B", "VI.C"][index])}">Study the related Category VI topic</a></p>
+        ${[worked, praxisReadingRehearsalCases[index], ...praxis5205WorkbookWriting[index]].map((practice, caseIndex) => `
           <h3>${caseIndex === 0 ? "Worked example" : html(practice.title)}</h3>
           <p>${html(practice.scenario)}</p>
           <ol class="refs">${practice.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
-          ${readingPracticeDraft("praxis-5205", "category-six-" + index + "-" + caseIndex)}
+          ${practice.plan ? `<details class="literacy-reveal">
+            <summary>Review the workbook planning guide</summary>
+            <p>${html(practice.plan)}</p>
+          </details>` : ""}
+          ${readingPracticeDraft("praxis-5205", practice.id ? "workbook-" + practice.id : "category-six-" + index + "-" + caseIndex)}
           <details class="literacy-reveal">
             <summary>Review the model response and scoring check</summary>
             ${practice.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
-            <p><strong>Scoring check.</strong> ${html(practice.scoring)}</p>
+            <p><strong>Scoring check.</strong> ${html(practice.scoring || practice.check)}</p>
           </details>
           ${caseIndex === 0 ? `<details class="literacy-reveal">
             <summary>Compare a partial answer with a revision</summary>
@@ -517,6 +611,13 @@ function praxisReadingWrittenPractice() {
           </details>` : ""}`).join("")}
       </section>`).join("")}
     <section class="lesson subsection">
+      <h2>Final Revision Checklist</h2>
+      <ul class="refs">
+        <li>Answer each task and supply the requested number of distinct recommendations.</li>
+        <li>Use accurate literacy terminology and cite specific evidence from the student or class scenario.</li>
+        <li>Describe actions another teacher could carry out and explain why each action fits.</li>
+        <li>Check organization, clarity, and relevance. Make sure every claimed benefit connects to the learner evidence.</li>
+      </ul>
       <h2>Rehearse All Three Responses</h2>
       <p>Choose one case per area. Finish all three drafts before opening the models. Score them, revise the weakest one, and use the full-length exam to practice again with different exhibits.</p>
       <div class="actions">
@@ -524,4 +625,11 @@ function praxisReadingWrittenPractice() {
         ${button("Open full-length exam", praxisReadingRoute + "/full-exam")}
       </div>
     </section>`;
+}
+
+function praxis5205WritingPage() {
+  return `<article class="narrow">
+    <a class="breadcrumb" href="#${praxisReadingRoute}/assessment-instruction">Category VI. Assessment and Instructional Decision Making</a>
+    ${praxisReadingWrittenPractice()}
+  </article>`;
 }

@@ -6,7 +6,7 @@ const praxisReadingGuide = {
   sections: praxisReadingSections.slice(0, 5),
   storagePrefix: "praxis-5205-assessment-v1-",
   writingRoute: "assessment-instruction",
-  writingLink: "Open the Praxis writing workshop",
+  writingLink: "Open Response Preparation",
   writingGuide: praxisReadingCompanion + "#page=23",
   writingGuideLabel: "ETS constructed-response scoring guidance",
   timedExamRoute: "full-exam",
@@ -98,9 +98,12 @@ function saveReadingAssessmentState(kind, state) {
   }
 }
 
-function praxisReadingPageContent(topic, activity, section) {
+function praxisReadingPageContent(topic, activity, section, contentTopic) {
   if (!topic) return praxisReadingHome();
-  if (section && (!activity || /^topic-[1-9]\d*$/.test(activity) || (topic === "assessment-instruction" && activity === "workshop"))) return praxisReadingSection(section);
+  if (contentTopic) return praxis5205TopicPage(section, contentTopic);
+  if (section === praxisAcrossCategories) return activity ? notFound() : praxis5205AssessmentOverview();
+  if (topic === "assessment-instruction" && activity === "workshop") return praxis5205WritingPage();
+  if (section && (!activity || /^topic-[1-9]\d*$/.test(activity))) return praxisReadingSection(section);
   return Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ?
     readingAssessmentPage(topic, activity) : notFound();
 }
