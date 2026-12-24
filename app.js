@@ -53,7 +53,8 @@ const account = window.createPraxisAccount?.({
     render();
   },
   refreshView: () => {
-    if (["#account", "#plan"].includes(location.hash)) render();
+    if (["#plan", "#tennessee/elementary-education", "#" + praxisReadingRoute, "#" + nesReadingRoute].includes(location.hash) ||
+      location.hash === "#account" || location.hash.startsWith("#account/")) render();
   },
 });
 
@@ -609,11 +610,21 @@ function assessmentProgress() {
     '<div class="actions">' + (revised ? startButton("Start timed practice", "timed", true) : button("Continue to the full-length exam", "exam-practice", true)) +
     '</div></section>';
 }
-function accountPage() {
+function accountPage(context) {
   const state = account?.state() || {};
-  const benefits = '<p>Use one optional account to sync progress across devices. Praxis 5091 saves its study plan, lesson progress, and practice results. NES 516 saves lesson quiz answers, in-progress practice and assessments, and the latest results for each set. Both guides are available to guests.</p>';
+  const elementaryGuides = {
+    elementary: ["Elementary Education K–5", "tennessee/elementary-education"],
+    "praxis-5205": ["Praxis 5205", praxisReadingRoute],
+    "nes-890": ["NES 890", nesReadingRoute]
+  };
+  const returnGuide = Object.hasOwn(elementaryGuides, context) ? elementaryGuides[context] : null;
+  const benefits = returnGuide
+    ? '<p>Use the same optional username and password as the PE study guides. Sign in to sync Elementary Education lesson completion across devices. Literacy exam attempts and results are saved in this browser.</p>'
+    : '<p>Use one optional account to sync progress across devices. Praxis 5091 saves its study plan, lesson progress, and practice results. NES 516 saves lesson quiz answers, in-progress practice and assessments, and the latest results for each set. Elementary Education saves lesson completion. The study guides are available to guests.</p>';
   const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
-  const guest = '<div class="actions">' + button("Praxis study plan", "plan") + button("NES progress", "nes/progress") + '</div>';
+  const guest = '<div class="actions">' + (returnGuide
+    ? button("Return to " + returnGuide[0], returnGuide[1])
+    : button("Praxis study plan", "plan") + button("NES progress", "nes/progress")) + '</div>';
   let controls;
   if (!state.configured) {
     controls = '<p>Account sign-in is awaiting setup. You can keep studying as a guest, with progress saved in this browser.</p>';
@@ -1013,9 +1024,14 @@ function render() {
   document.querySelectorAll("[data-nav]").forEach(a => {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
+    if (a.dataset.nav === "account" && endorsement?.slug === "elementary-education") {
+      a.href = "#account/" + (praxisReadingPage ? "praxis-5205" : nesReadingPage ? "nes-890" : "elementary");
+    } else if (a.dataset.nav === "account") {
+      a.href = page === "account" ? "#" + route : "#account";
+    }
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
-  const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
+  const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
   main.innerHTML = praxisReadingPage && topic === "topics" ? elementaryStudyTopics("praxis-5205", praxisReadingSections, praxisReadingRoute) :
     nesReadingPage && topic === "topics" ? elementaryStudyTopics("nes-890", nesReadingSections, nesReadingRoute) :
     praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection) :

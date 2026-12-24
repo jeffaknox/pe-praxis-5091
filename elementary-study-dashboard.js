@@ -71,7 +71,7 @@ function elementaryStudyDashboard(exam, sections, route) {
       </div>
       <label class="subsection reading-progress-label" for="elementary-lesson-progress">Lessons marked complete · ${completedCount} of ${sections.length}</label>
       <progress id="elementary-lesson-progress" value="${completedCount}" max="${sections.length}"></progress>
-      <p class="muted">Lesson completion syncs through your optional account. Exam attempts and results are saved in this browser.</p>
+      ${elementaryAccountAccess(exam)}
     </section>
     <section class="subsection" aria-labelledby="elementary-dashboard-practice">
       <h2 class="heading" id="elementary-dashboard-practice">Practice Exams</h2>
@@ -94,6 +94,15 @@ function elementaryStudyDashboard(exam, sections, route) {
         </article>
       </div>
     </section>`;
+}
+
+function elementaryAccountAccess(context) {
+  const state = account?.state() || {};
+  const message = state.user
+    ? `Signed in as <strong>${html(state.username)}</strong>. Lesson completion syncs through your account.`
+    : "Sign in with the same account you use for the PE study guides to sync Elementary Education lesson completion.";
+  return `<p class="muted">${message}</p>
+    <div class="actions">${button(state.user ? "Manage account" : "Sign in or create an account", "account/" + context)}</div>`;
 }
 
 function elementaryStudyTopics(exam, sections, route) {

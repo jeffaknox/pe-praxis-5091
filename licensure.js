@@ -108,6 +108,10 @@ function elementaryEducationFramework(state) {
         <img src="./elementary-classroom.jpg" width="1200" height="900" alt="An elementary teacher reading a picture book with three students" fetchpriority="high">
       </div>
     </header>
+    <section class="elementary-requirement panel" aria-labelledby="elementary-account-title">
+      <h2 id="elementary-account-title">Study Guide Account</h2>
+      ${elementaryAccountAccess("elementary")}
+    </section>
     <section class="elementary-requirement" aria-labelledby="elementary-literacy">
       <div class="heading">
         <h2 id="elementary-literacy">1. Choose a literacy assessment</h2>
