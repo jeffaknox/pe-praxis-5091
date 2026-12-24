@@ -67,7 +67,7 @@ function elementaryStudyDashboard(exam, sections, route) {
       <p>${html(nextMessage)}</p>
       <div class="actions">
         ${button(nextLabel, nextPath, true)}
-        ${button("Browse study topics", route + "/topics")}
+        ${button(praxis ? "Browse study topics" : "Browse all 11 objectives", route + "/topics")}
       </div>
       <label class="subsection reading-progress-label" for="elementary-lesson-progress">Lessons marked complete · ${completedCount} of ${sections.length}</label>
       <progress id="elementary-lesson-progress" value="${completedCount}" max="${sections.length}"></progress>
@@ -99,8 +99,8 @@ function elementaryStudyDashboard(exam, sections, route) {
             <div class="actions">${button("Practice constructed responses", route + "/assessment-instruction/workshop")}</div>
           </article>` : `
           <article class="card practice-card">
-            <h3>Open-Response Workshop</h3>
-            <p>Prepare for both written assignments with eight practice cases, model responses, and a scoring guide.</p>
+            <h3>Open Response Preparation</h3>
+            <p>Prepare for both written assignments with 12 classroom cases, model responses, and a scoring guide.</p>
             <div class="actions">${button("Practice written assignments", route + "/open-response")}</div>
           </article>`}
       </div>

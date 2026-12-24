@@ -107,7 +107,7 @@ const nesReadingSections = [
     title: "Integration of Knowledge and Understanding",
     objectives: "0010–0011",
     weight: 20,
-    summary: "Work through eight writing cases, model responses, and a scoring guide for both open-response assignments.",
+    summary: "Practice both written assignments with 12 classroom cases, model responses, and scoring guidance.",
     lessons: [
       [
         "0010",
@@ -167,7 +167,7 @@ function nesReadingHome() {
     <section class="subsection" aria-labelledby="nes-reading-sections">
       <div class="heading">
         <h2 id="nes-reading-sections">Study by Pearson Subarea</h2>
-        <p>Each subarea includes a 15-question quiz. Approximate weights refer to the total test score.</p>
+        <p>Open a subarea for its objective pages and 15-question quiz. Approximate weights refer to the total test score.</p>
       </div>
       <div class="grid">
         ${nesReadingSections.map(section => `
@@ -200,7 +200,7 @@ function nesReadingLesson(section) {
       ${section.lessons.map(([objective, title, ...paragraphs], topicIndex) => `
         <section class="lesson subsection">
           <span class="kicker">Objective ${objective}</span>
-          <h2 id="elementary-topic-${topicIndex + 1}" tabindex="-1">${html(title)}</h2>
+          <h2 id="elementary-topic-${topicIndex + 1}" tabindex="-1"><a href="#${nes890ObjectivePath(objective)}">${html(title)}</a></h2>
           ${paragraphs.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
         </section>`).join("")}
       ${elementaryReadingDepth("nes-890", section.id, section.lessons.length)}

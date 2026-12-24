@@ -75,6 +75,57 @@ const nesWritingPracticeCases = [
   }
 ];
 
+const nes890WorkbookWritingCases = [
+  {
+    id: "workbook-phonics",
+    objective: "0010",
+    title: "Workbook Practice A · Silent-e phonics",
+    scenario: "A first grader reads map, sit, sun, and shop accurately. On an unpracticed list, the student reads hope as hop, cute as cut, and make as mak. The student spells rope as rop.",
+    planning: "Strength: short-vowel closed syllables, including sh in shop. Need: silent-e vowel patterns across decoding and spelling. Plan to contrast hop and hope or cut and cute, map the spellings, sort and spell the words, and read a new decodable sentence.",
+    model: [
+      "The reader accurately applies short-vowel patterns in familiar closed syllables, including the digraph in shop. The substitutions for hope, cute, and make show a recurring need to apply final-e patterns when reading unfamiliar words. Writing rop for rope provides related spelling evidence. The child represents much of the word but omits the final letter that helps distinguish the long-vowel spelling from the closed-syllable pattern.",
+      "I would display hop and hope and model attending to the complete spelling before blending. The student would name the changed grapheme pattern and read the two words, then repeat the comparison with cut and cute. During guided practice the student would sort additional short- and long-vowel examples, move tiles to add or remove final e, spell words from dictation, and read a short decodable sentence. If the student read a long vowel as short, I would point to the pattern and ask the student to blend and reread. The contrast connects the written pattern to the vowel pronunciation in both reading and spelling. I would sample fresh items such as note and name in reading and dictation to see whether the child transfers the pattern."
+    ],
+    check: "Use the accurate decoding of shop as a strength and cite examples from both tasks. Explain what the contrast teaches the reader to notice before blending."
+  },
+  {
+    id: "workbook-fluency",
+    objective: "0010",
+    title: "Workbook Practice B · Fluency and phrasing",
+    scenario: "A third grader reads an unfamiliar passage with 98% accuracy and 83 correct words per minute. The student reads word by word, rarely pauses at commas, and does not group meaningful phrases.",
+    planning: "Strength: accurate word recognition in the sampled passage. Need: prosody and meaningful phrase grouping. Model phrasing and expression, practice with phrase cues and echo reading, then remove the marks. Check the phrasing and meaning of a fresh passage. The exhibit does not supply a rate benchmark.",
+    model: [
+      "The student reads words accurately in this passage, as shown by 98% accuracy. A stronger basis for instruction than the isolated rate of 83 words correct per minute is the teacher’s observation of word-by-word reading, few pauses at commas, and limited phrase grouping. This evidence points to a need in prosody. Without a comparable benchmark, the rate score alone does not indicate how urgent rate instruction is. Even an increase in speed could leave the observed phrasing difficulty intact.",
+      "I would read two sentences aloud while pointing to meaningful groups of words and explaining how a pause signals a clause boundary. The learner would echo the sentences, practice with slashes marking a few phrase boundaries, and compare two readings for how well each communicates meaning. I would have the student mark and read a new sentence independently, then remove the marks for a short passage. The routine uses the student’s accurate word reading and adds attention to how words work together in phrases. I would listen for accurate grouping and appropriate pauses in fresh text and ask the student to explain a relationship signaled by those boundaries."
+    ],
+    check: "Explain why the phrasing observations lead to the choice. Look for a plan to fade the cues and observe meaningful phrasing and comprehension in unfamiliar text."
+  },
+  {
+    id: "workbook-literary",
+    objective: "0011",
+    title: "Workbook Practice A · Literary inference",
+    scenario: "After reading a short story, a student identifies the setting and recounts the main events accurately. Asked why a character apologized, the student says “because she did,” despite details showing that the character had hurt a friend.",
+    planning: "Strength: literal comprehension and sequencing. Need: inferring motivation from actions and emotions. Think aloud about how passage evidence combines with relevant knowledge. Guide selection of two clues and gradually remove the prompts.",
+    model: [
+      "The student shows literal comprehension by identifying the setting and retelling the major events in sequence. The student’s answer to the apology question restates the event rather than explaining the character’s motivation. The details about hurting a friend give evidence for a possible motive, such as wanting to repair the relationship. I would target the connection between those details and an inference. The retelling indicates that retrieving the events is already a resource the student can use.",
+      "I would model a think-aloud with a short scene in which someone returns an item after noticing that its owner needs it. I would point to the relevant action, explain what I know about helping others, and connect those pieces to a plausible motive. In the apology story, the student would mark an action and an emotional or dialogue clue, propose a reason for the apology, and explain how the details support it. I would gradually fade the prompts and use a new scene to check independent transfer. The activity works because it turns the student’s accurate recollection into evidence for a reasoned interpretation and makes the missing reasoning step explicit."
+    ],
+    check: "Accept plausible motives supported by evidence. Check that the routine teaches the move from a detail to an inference and does not simply supply the character’s motive."
+  },
+  {
+    id: "workbook-informational",
+    objective: "0011",
+    title: "Workbook Practice B · Informational central idea",
+    scenario: "After reading an article about erosion, a student accurately defines erosion and recalls three facts. Asked for the main idea, the student answers “rocks” and lists unrelated details without explaining how they fit together.",
+    planning: "Strength: vocabulary and literal recall. Need: identifying a central idea and connecting supporting details. Model moving from a heading and paragraph gists to a central statement. Sort relevant and unrelated details, then write an evidence-based summary.",
+    model: [
+      "The student demonstrates vocabulary knowledge by accurately defining erosion and literal comprehension by recalling three facts from the article. The answer “rocks” gives a general topic but does not state the article’s point about it. The list of unrelated details also leaves their connections unexplained. The priority is synthesizing details into a central idea, rather than practicing isolated recall of terms that the student already understands.",
+      "I would use a main-idea organizer with space for the heading, a one-sentence central claim, and several linked details. I would model summarizing each paragraph in a short phrase, asking what the phrases together tell us, and testing a possible central statement with evidence from different paragraphs. The student would sort relevant and irrelevant details, draw a line connecting each relevant detail to the idea, and explain what it contributes. Then the student would write a brief summary in their own words and try the same process on a fresh article. This routine builds on fact retrieval by teaching the student to select and combine details that support a single coherent explanation."
+    ],
+    check: "Identify the topic-only answer and unsupported list as different from successful recall. Require the learner to explain the connection between each retained detail and the central idea."
+  }
+];
+
 function nesWritingCase(item, index, workedExample) {
   const practiceId = item.id || "worked-" + item.objective;
   return `
@@ -82,8 +133,12 @@ function nesWritingCase(item, index, workedExample) {
       <span class="kicker">Objective ${item.objective} · ${workedExample ? "Worked example" : "Practice case " + index}</span>
       <h3 id="writing-case-${practiceId}" tabindex="-1">${html(item.title)}</h3>
       <p>${html(item.scenario)}</p>
-      <p>${html(item.additional)}</p>
+      ${item.additional ? `<p>${html(item.additional)}</p>` : ""}
       <p><strong>Your task.</strong> Identify one significant strength and one specific need with exhibit evidence for each. Teach the need with one concrete activity and explain how the activity addresses the pattern you identified. Aim for approximately 150–300 words.</p>
+      ${item.planning ? `<details class="literacy-reveal">
+        <summary>Review the workbook planning guide</summary>
+        <p>${html(item.planning)}</p>
+      </details>` : ""}
       ${readingPracticeDraft("nes-890", practiceId)}
       <details class="literacy-reveal">
         <summary>Review the model and scoring notes</summary>
@@ -125,8 +180,8 @@ document.addEventListener("input", ({target}) => {
 function nesReadingResponsePractice() {
   return `
     <section class="lesson subsection">
-      <h2>Open-Response Workshop</h2>
-      <p>These two assignments account for about 20% of the test score, with about 10% for each. Pearson’s sample directions call for approximately 150–300 words per assignment. Practice with one case from each objective before trying the full-length exam.</p>
+      <h2>Open Response Preparation</h2>
+      <p>These two assignments account for about 20% of the test score, with about 10% for each. Pearson’s sample directions call for approximately 150–300 words per assignment. Write both responses in your own words. Read the directions and all exhibits before drafting, and use complete paragraphs. Practice with one case from each objective before trying the full-length exam.</p>
       <div class="literacy-table-wrap">
         <table class="literacy-table">
           <thead><tr><th scope="col">Assignment</th><th scope="col">Evidence to look for</th><th scope="col">Instruction to describe</th></tr></thead>
@@ -138,7 +193,7 @@ function nesReadingResponsePractice() {
       </div>
       <h3>Plan, Write, and Check</h3>
       <ol class="refs">
-        <li><strong>Choose one strength and one need.</strong> Jot two pieces of evidence for a pattern when available. Use the most specific claim the exhibits justify.</li>
+        <li><strong>Plan four short notes.</strong> Record a strength, a need, a targeted strategy, and why it should work. <strong>Choose one strength and one need.</strong> Jot two pieces of evidence for a pattern when available. Use the most specific claim the exhibits justify.</li>
         <li><strong>Write the analysis.</strong> Pair each skill label with what the student actually did. For comprehension, use relevant words or events from the passage alongside the student’s response.</li>
         <li><strong>Describe one activity.</strong> Name materials or give an example, then state what the teacher models, what the student practices, and what feedback the teacher gives.</li>
         <li><strong>Explain why it fits.</strong> Connect the task to the misread word, missed relationship, or other evidence. If space permits, include one fresh item that would show the student can apply the skill independently.</li>
@@ -166,11 +221,22 @@ function nesReadingResponsePractice() {
     ${nesReadingWriting.map((item, index) => `
       <section class="subsection" aria-labelledby="nes-writing-objective-${item.objective}">
         <h2 id="nes-writing-objective-${item.objective}">Assignment ${index + 1} · ${html(item.title)}</h2>
+        <p><a href="#${nes890ObjectivePath(item.objective)}">Study the four skills under objective ${item.objective}</a></p>
         ${nesWritingCase(item, 0, true)}
-        ${nesWritingPracticeCases.filter(practice => practice.objective === item.objective)
+        ${nes890WorkbookWritingCases.filter(practice => practice.objective === item.objective)
           .map((practice, practiceIndex) => nesWritingCase(practice, practiceIndex + 1, false)).join("")}
+        ${nesWritingPracticeCases.filter(practice => practice.objective === item.objective)
+          .map((practice, practiceIndex) => nesWritingCase(practice, practiceIndex + 3, false)).join("")}
       </section>`).join("")}
     <section class="lesson subsection">
+      <h2>Final Revision Checklist</h2>
+      <ul class="refs">
+        <li>Reread the directions and check that each original response is approximately 150–300 words.</li>
+        <li>Check that your strength and need are specific, accurate, and supported by separate examples from the exhibits.</li>
+        <li>Describe an instructional action the teacher and learner can carry out. Check that it fits the selected need.</li>
+        <li>Explain how the activity changes the learner’s reading process. Give a sign of independent improvement when useful.</li>
+        <li>Read for clarity in complete paragraphs. An educator should be able to identify the skill, evidence, teaching steps, and rationale without filling in missing details.</li>
+      </ul>
       <h2>Rehearse Both Assignments</h2>
       <p>Choose one case from each assignment. Draft both before opening the models, score each response, and revise the criterion you missed most often. Then use the diagnostic or full-length exam to repeat the process with new exhibits.</p>
       <div class="actions">
