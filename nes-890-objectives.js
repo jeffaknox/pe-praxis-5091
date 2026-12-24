@@ -175,6 +175,7 @@ function nes890ObjectivePage(objective, topic) {
             <p>${html(check)}</p>
           </details>
         </section>
+        ${deepStudyLesson(id)}
         ${literacyVideoStudy("nes-890", id)}
         ${literacyTopicControls("nes-890", id)}
         ${nes890TopicQuiz(id)}

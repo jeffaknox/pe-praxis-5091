@@ -359,3 +359,25 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 }
 [data-literacy-topic-controls] { min-width:0; }
 [data-literacy-topic-controls] .filters label.reading-lesson-completion { display:flex; align-items:center; margin:0; }
+
+.depth-lesson .depth-block { margin-top:1.45rem; padding-top:1.15rem; border-top:1px solid var(--rule); }
+.depth-block h3,.depth-block h4 { margin:0 0 .6rem; }
+.depth-block .meta + p { margin-top:.45rem; }
+.depth-flow { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr)); gap:.65rem; list-style:none; padding:0; margin:1rem 0; }
+.depth-flow li { padding:.8rem; border:1px solid var(--rule); border-top:3px solid var(--green); border-radius:.55rem; background:var(--surface); }
+.depth-flow strong,.depth-flow span { display:block; }
+.depth-flow span { margin-top:.3rem; }
+.depth-table-wrap caption { text-align:left; font-weight:750; padding:0 0 .55rem; }
+.depth-table-wrap .literacy-table { min-width:0; table-layout:fixed; }
+.depth-decision { margin:1rem 0 0; border:1px solid var(--rule); border-radius:.55rem; padding:.75rem; }
+.depth-decision legend { padding:0 .35rem; font-weight:750; }
+[data-depth-feedback]:not(:empty) { margin-top:.7rem; padding:.75rem; background:var(--pale); border-radius:.45rem; }
+.depth-watch { margin:0; padding-left:1.25rem; }
+.depth-watch li + li { margin-top:.85rem; }
+.depth-watch p { margin-top:.25rem; }
+.depth-photo img { aspect-ratio:16/9; object-fit:cover; border-radius:.65rem; }
+.depth-chart { margin:1rem 0; }
+.depth-chart > div + div { margin-top:.65rem; }
+.depth-chart dt { font-weight:700; }
+.depth-chart dd { display:flex; align-items:center; flex-wrap:wrap; gap:.35rem .75rem; margin:0; }
+.depth-chart meter { width:min(100%,14rem); height:1rem; accent-color:var(--green); }
