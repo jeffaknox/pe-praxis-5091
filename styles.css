@@ -392,3 +392,13 @@ nav .sa-nav:hover .sa-mark,nav .sa-nav[aria-current=page] .sa-mark {background:#
 @media(max-width:570px) {
   .audit-reasoning { grid-template-columns:minmax(0,1fr); }
 }
+
+.amber-study .literacy-table {min-width:0}
+.amber-study .literacy-table caption {text-align:left;font-weight:700;padding:.5rem 0}
+.amber-study .literacy-table th,.amber-study .literacy-table td {overflow-wrap:anywhere;vertical-align:top}
+.amber-study .depth-flow li {overflow-wrap:anywhere}
+.amber-study .literacy-reveal,.amber-writing .literacy-reveal {overflow-wrap:anywhere}
+.amber-skill-links {display:flex;flex-wrap:wrap;gap:.45rem .75rem;padding:0;list-style:none}
+.amber-story-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.75rem}
+.amber-story-grid figure {margin:0}
+.amber-study .depth-block[id] {scroll-margin-top:1rem}

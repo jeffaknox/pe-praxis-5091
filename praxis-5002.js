@@ -130,6 +130,7 @@ function praxis5002TopicPage(topic, activity) {
         <p>${html(model)}</p>
       </details>
     </section>
+    ${amberLessonStudy(id)}
     ${literacyTopicControls(praxis5002Exam, id)}
     ${readingTopicQuiz(praxis5002Exam, id)}
     <div class="actions">${previous ? button("Previous Topic: " + previous.title, previous.path) : ""}

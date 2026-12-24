@@ -104,7 +104,7 @@ function auditTorqueExplorer() {
 
 function auditDepthPractice(id) {
   const row = auditApplicationById.get(id);
-  if (!row) return "";
+  if (!row) return amberLessonStudy(id);
   const [title, exhibit, rationale, comparison, transfer, model, assets] = row;
   return `<section class="depth-lesson subsection audit-depth-practice" aria-labelledby="audit-application">
     <h2 id="audit-application">Worked Example and Independent Practice</h2>
@@ -121,7 +121,7 @@ function auditDepthPractice(id) {
       <p><strong>Self-check.</strong> Identify the evidence, explain the decision it supports, and state what a fresh observation should show.</p></details>
     </section>
     ${auditLearningMedia(id, assets.replace("book-illustration,", ""))}
-  </section>`;
+  </section>` + amberLessonStudy(id);
 }
 
 function auditWritingDepth(id) {

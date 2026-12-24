@@ -129,10 +129,11 @@ function elementaryLessonCompletion(exam, section) {
 }
 
 function focusElementaryTopic() {
+  const praxisSection = location.hash.match(/^#tennessee\/elementary-education\/praxis-5002\/[^/]+\/[^/]+\/section\/([a-z0-9-]+)$/);
   const topic = location.hash.match(/^#tennessee\/elementary-education\/(praxis-5205|nes-890)\/[^/]+\/topic-([1-9]\d*)$/);
   const writingCase = location.hash.match(/^#tennessee\/elementary-education\/nes-890\/open-response\/case-([a-z0-9-]+)$/);
   const workshop = location.hash === "#" + praxisReadingRoute + "/assessment-instruction/workshop";
-  const headingId = writingCase ? "writing-case-" + writingCase[1] : workshop ? "praxis-reading-written-practice" :
+  const headingId = praxisSection ? "praxis-5002-heading-" + praxisSection[1] : writingCase ? "writing-case-" + writingCase[1] : workshop ? "praxis-reading-written-practice" :
     topic ? "elementary-topic-" + topic[2] : null;
   const heading = headingId && document.getElementById(headingId);
   if (!heading) return;

@@ -128,6 +128,7 @@ const nes890WorkbookWritingCases = [
 
 function nesWritingCase(item, index, workedExample) {
   const practiceId = item.id || "worked-" + item.objective;
+  const scoredComparison = amberScoredWriting(practiceId, item);
   return `
     <section class="lesson subsection">
       <span class="kicker">Objective ${item.objective} · ${workedExample ? "Worked example" : "Practice case " + index}</span>
@@ -141,11 +142,11 @@ function nesWritingCase(item, index, workedExample) {
       </details>` : ""}
       ${readingPracticeDraft("nes-890", practiceId)}
       ${auditWritingDepth(practiceId)}
-      <details class="literacy-reveal">
+      ${scoredComparison || `<details class="literacy-reveal">
         <summary>Review the model and scoring notes</summary>
         ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
         <p><strong>Scoring notes.</strong> ${html(item.check)}</p>
-      </details>
+      </details>`}
     </section>`;
 }
 
