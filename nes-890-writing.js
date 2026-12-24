@@ -140,6 +140,7 @@ function nesWritingCase(item, index, workedExample) {
         <p>${html(item.planning)}</p>
       </details>` : ""}
       ${readingPracticeDraft("nes-890", practiceId)}
+      ${auditWritingDepth(practiceId)}
       <details class="literacy-reveal">
         <summary>Review the model and scoring notes</summary>
         ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}

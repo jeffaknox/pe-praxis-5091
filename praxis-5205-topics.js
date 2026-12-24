@@ -287,6 +287,7 @@ function praxis5205TopicPage(section, topic) {
           </details>
           <p class="elementary-source"><a href="${praxisReadingCompanion}#page=${html(pages.match(/^\d+/)[0])}">ETS Study Companion · pp. ${html(pages)}</a></p>
         </section>`).join("")}
+      ${auditDepthPractice(code)}
       ${literacyVideoStudy("praxis-5205", code)}
       ${literacyTopicControls("praxis-5205", code)}
       ${readingTopicQuiz("praxis-5205", code)}

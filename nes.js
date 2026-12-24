@@ -289,7 +289,7 @@ function nesLessonPage(lesson) {
       '<section class="subsection"><h2>Study each topic in depth</h2><ul class="refs">' +
       companions.map(item => '<li><a href="#nes/lesson/' + item.id + '">' + html(item.title) +
         '</a></li>').join("") + '</ul></section>' : '') +
-    nesReading(lesson.sections) +
+    nesReading(lesson.sections) + auditDepthPractice(lesson.id) +
     (["accommodations-and-access-in-pe", "adapted-pe-ieps-and-disability-supports"].includes(lesson.id) ?
       '<section class="subsection"><h2>Adapted PE course resources</h2><p>Carson-Newman Canvas materials require course access.</p><ul class="refs"><li>' +
       link("https://cn.instructure.com/courses/19435/modules/items/1277770", "Canvas adapted PE resource 1") +
