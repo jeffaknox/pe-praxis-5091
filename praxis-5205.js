@@ -146,7 +146,10 @@ function praxisReadingHome() {
           </a>
         </div>
       </section>
-      <p class="elementary-source"><a href="${praxisReadingCompanion}#page=3">ETS Study Companion and test blueprint</a></p>
+      <ul class="refs subsection">
+        <li>${literacyProviderLink("praxis-5205", "preparation")}</li>
+        <li>${literacyProviderLink("praxis-5205", "details")}</li>
+      </ul>
     </div>`;
 }
 

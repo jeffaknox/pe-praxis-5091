@@ -831,7 +831,59 @@ function nes890ComparableChoices(cases, index, type) {
   return bestPair;
 }
 
+const nes890CraftQuestions = [
+  ["In ‘I heard Ana laugh behind the curtain, so I knew she was mocking me,’ what can the reader verify from the narrator’s account alone?",
+    ["The narrator heard Ana laugh and interpreted it as mocking.", "Ana laughed at the narrator after recognizing their voice.", "Ana knew that the narrator could hear her interruption."],
+    ["The sound and the narrator’s interpretation are reported. Ana’s intention requires more evidence.", "The passage gives neither the cause of the laugh nor evidence that Ana recognized a voice.", "The passage does not give access to what Ana knew."]],
+  ["The narrator begins ‘Maya held the paper under her desk. She hoped the teacher had not noticed.’ Later a classmate says, ‘I saw what happened.’ Which analysis is supported by this excerpt?",
+    ["The narration is third person and gives access to Maya’s thoughts.", "The narration is first person because a character speaks as ‘I.’", "The narration is third person and gives equal access to both minds."],
+    ["The narration outside dialogue names Maya and reports what she hopes.", "The first-person pronoun is inside a character’s dialogue. It does not change the narrator.", "The classmate speaks aloud, but the excerpt does not report the classmate’s private thoughts."]],
+  ["A revised paragraph adds that the shopkeeper delayed opening because she had lost her keys. The original followed a customer who thought the shopkeeper was ignoring him. What question best checks understanding of the change?",
+    ["Which new detail changes how a reader might judge the delay?", "Which event happened first in the original version of the scene?", "Which word in the revision tells where the customer was standing?"],
+    ["Comparing the customer’s inference to the newly available reason connects narrator access with interpretation.", "Event order may help with retelling but does not test the effect of the new perspective.", "A setting detail does not test how access to a motive changes the reader’s judgment."]],
+  ["A student reads ‘By noon the playground was an oven; the benches burned our legs.’ Which response shows understanding of the metaphor?",
+    ["The comparison makes the afternoon heat feel intense and uncomfortable.", "The comparison clarifies how the playground equipment was arranged.", "The comparison suggests the children were trying to cook outdoors."],
+    ["The hot benches support an inference about intense heat, the quality shared with an oven.", "Arrangement is neither described by the comparison nor supported by the evidence around it.", "An oven evokes cooking, but the sentence’s context describes heat on the playground."]],
+  ["In a poem, each attempt to open a door ends with the same line, ‘Still it held.’ Which prompt best teaches the effect of repetition?",
+    ["Read the attempts aloud and explain how the returning line shapes expectation.", "Identify a nearby rhyme and explain which vowel sound the words share.", "List the page’s longer lines and explain where each complete sentence ends."],
+    ["The repeated line marks each setback and lets readers anticipate or question the next outcome.", "A rhyme exercise samples sound patterns but does not analyze the recurring line.", "Sentence boundaries can matter, but this question leaves out the repeated phrase and its effect."]],
+  ["A tale repeats a challenge three times. On the third attempt the character finally listens to advice and succeeds. Which question best connects the pattern to meaning?",
+    ["What changes on the third attempt, and how does it support a lesson?", "Which narrator describes the challenge, and which pronouns are used?", "Where does each attempt take place, and what objects appear there?"],
+    ["This question uses the repeated structure to investigate the meaning of the change.", "Narrator identification is a valid task with a different reading goal.", "Listing settings or objects would need an additional comparison to explain the recurring pattern."]],
+  ["A student says ‘Like a net, the branches caught the falling snow’ means a person set a trap. Which next step is most useful?",
+    ["Compare what nets do with what the branches do in this scene.", "Reread and mark which character speaks each line in this scene.", "Sort details from this scene into setting and character columns."],
+    ["Identifying the shared function helps the learner interpret the simile in context.", "Speaker labels do not address the literal interpretation of the comparison.", "Sorting story elements would leave unexplained how the comparison works."]],
+  ["Which feature best distinguishes how a short play presents a character’s fear from how a prose story might present it?",
+    ["A stage direction can tell an actor to step back before speaking.", "A setting description can name the location of a turning point.", "A sequence of events can lead from confusion to resolution."],
+    ["Stage directions are a convention of scripts and make fear visible through performance.", "Both formats can name settings, so this does not distinguish the presentation.", "Both forms can organize a progression toward resolution."]],
+  ["Compare ‘The rain tapped the roof’ with ‘The rain rattled the roof.’ Which explanation best analyzes the author’s word choice?",
+    ["‘Rattled’ suggests a rougher sound and can make the scene feel more unsettled.", "‘Rattled’ reveals what the narrator thinks about the people inside the house.", "‘Rattled’ indicates how long the storm has lasted since it first began."],
+    ["The contrast lies in the quality of sound and the atmosphere it can evoke.", "The sentence provides sensory detail without reporting an opinion about the people.", "Neither verb establishes the duration of the storm."]],
+  ["A reader labels a story third person because it uses ‘he.’ Which additional task would best assess understanding of point of view?",
+    ["Identify whose thoughts the text shares and what remains uncertain.", "List each character who is referred to by a name and a pronoun.", "Find three verbs showing what the main character does in a scene."],
+    ["Point-of-view analysis concerns access to information as well as pronoun form.", "Counting forms can identify grammar but does not show what readers can know.", "An action list does not distinguish observation from private perspective."]],
+  ["In a poem, ‘The wind whispered through the weeds,’ which explains how two devices work together?",
+    ["The wind takes on a human action, and repeated initial sounds reinforce the hush.", "The wind is compared with a silent object, and end rhyme marks the final pause.", "The wind expresses the speaker’s thoughts, and repetition shifts the point of view."],
+    ["‘Whispered’ personifies the wind. The repeated w sound can support a soft effect in this line.", "The line has no explicit object comparison or pair of line-ending rhymes.", "The line provides a description and does not give access to the speaker’s private thoughts."]],
+  ["Students compare an account told by a child with one told by that child’s older brother. Which product best demonstrates understanding of narrator perspective?",
+    ["An explanation of one shared event that cites a different interpretation from each version.", "A timeline of both versions that includes a description of each major event.", "A chart of dialogue tags that includes the name of every character who speaks."],
+    ["Different interpretations of the same event make the effect of perspective visible.", "A chronology would need an explanation of the different viewpoints to address this goal.", "Dialogue tags identify speakers but do not capture how the narrators interpret events."]],
+  ["A poem prints ‘One step. / One breath. / The bridge swayed.’ Which activity best tests the effect of the line breaks?",
+    ["Compare two readings that vary the pauses while keeping the words unchanged.", "Compare two readings that replace the verbs but keep the line breaks.", "Compare two readings that add end rhyme to the same number of lines."],
+    ["Keeping wording constant lets students hear how pausing and line boundaries affect tension.", "Changing verbs draws attention to diction, so it does not isolate the line breaks.", "Adding rhyme changes a different feature of sound."]],
+  ["A teacher wants students to distinguish a realistic story from a folktale using evidence beyond whether each text has humans in it. Which task best serves that goal?",
+    ["Compare how ordinary causes or traditional patterned events help explain the outcomes.", "Compare how many speaking characters appear in the opening of each narrative.", "Compare whether each story can be retold in chronological order after reading."],
+    ["Reasoning about conventions and their role in the outcome goes beyond a surface classification.", "The number of speakers can vary within both categories and gives weak genre evidence.", "Chronological organization can occur in both genres and provides weak differentiation."]],
+  ["A student writes, ‘The ending made me nervous because the sentences were short.’ Which feedback best develops the analysis?",
+    ["Point to the clipped sentences and explain what each makes you wait to find out.", "Add the name of the setting and describe where the ending takes place.", "Count the sentences and compare the total with the rest of the story."],
+    ["A specific link between the timing of information and the reader’s anticipation explains the craft effect.", "Naming the setting does not connect sentence construction to suspense.", "A count could accompany the observation but would not explain how pacing affects a reader."]]
+];
+
 function nes890QuizItem(id, index, type) {
+  if (id === "0006.5") {
+    const [prompt, options, explanations] = nes890CraftQuestions[type * 5 + index];
+    return { prompt, options, explanations };
+  }
   if (index === 0 && type === 0) {
     const [prompt, correct, first, second, ...explanations] = nes890ReviewedItems[id];
     return { prompt, options: [correct, first, second], explanations };

@@ -1,9 +1,23 @@
 "use strict";
 
 const literacyStudyRoutes = {
-  "praxis-5205": { route: praxisReadingRoute, name: "Praxis 5205", diagnostic: "diagnostic", full: "full-exam" },
-  "nes-890": { route: nesReadingRoute, name: "NES 890", diagnostic: "nes-890-diagnostic", full: "nes-890-full-exam" }
+  "praxis-5205": {
+    route: praxisReadingRoute, name: "Praxis 5205", diagnostic: "diagnostic", full: "full-exam",
+    provider: "ETS", testDetails: "https://praxis.ets.org/test/teaching-reading-elementary-5205.html",
+    preparation: praxisReadingCompanion
+  },
+  "nes-890": {
+    route: nesReadingRoute, name: "NES 890", diagnostic: "nes-890-diagnostic", full: "nes-890-full-exam",
+    provider: "Pearson", testDetails: "https://www.nestest.com/test/890",
+    preparation: "https://www.nestest.com/prepare/890"
+  }
 };
+
+function literacyProviderLink(exam, resource) {
+  const { provider, testDetails, preparation } = literacyStudyRoutes[exam];
+  return resource === "preparation" ? link(preparation, provider + " Preparation Materials") :
+    link(testDetails, provider + " Test Details and Registration");
+}
 
 function literacyStudyCatalog(exam) {
   if (exam === "praxis-5205") {
@@ -147,7 +161,7 @@ function literacyProgressPage(exam) {
           </details>`;
         }).join("")}
       </section>
-      <section class="panel subsection"><h2>Study Guide Account</h2>${elementaryAccountAccess(exam)}</section>
+      <section class="panel subsection"><h2>Teacher Licensure Exams Account</h2>${elementaryAccountAccess(exam)}</section>
     </article>`;
 }
 
@@ -189,13 +203,7 @@ function literacyAssessmentComparison(diagnosticReport, fullKey, fullReport) {
 }
 
 function literacyRegistrationPage(exam) {
-  const { route, name, diagnostic, full } = literacyStudyRoutes[exam];
-  const praxis = exam === "praxis-5205";
-  const provider = praxis ? "ETS" : "Pearson";
-  const official = praxis
-    ? "https://praxis.ets.org/test/teaching-reading-elementary-5205.html"
-    : "https://www.nestest.com/test/890";
-  const preparation = praxis ? praxisReadingCompanion : "https://www.nestest.com/prepare/890";
+  const { route, name, diagnostic, full, provider } = literacyStudyRoutes[exam];
   return `
     <article class="narrow">
       <a class="breadcrumb" href="#${route}">${name} study guide</a>
@@ -207,7 +215,7 @@ function literacyRegistrationPage(exam) {
           <li>Use ${provider}’s official page to review the current fee, appointment formats, accepted identification, and accommodation process before paying.</li>
           <li>Check the official score-report schedule and confirm required recipients with your program. Save the appointment confirmation and test-day instructions.</li>
         </ol>
-        <div class="actions">${link(official, "Open " + provider + " test details and registration")} ${link(preparation, "Official preparation materials")}</div>
+        <div class="actions">${literacyProviderLink(exam, "details")} ${literacyProviderLink(exam, "preparation")}</div>
       </section>
       <section class="panel subsection">
         <h2>Build Your Study Sequence</h2>

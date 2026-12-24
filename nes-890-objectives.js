@@ -160,6 +160,12 @@ function nes890ObjectivePage(objective, topic) {
         <section class="lesson">
           <h2>What to Know</h2>
           <p>${html(explanation)}</p>
+        </section>
+        <section class="lesson subsection">
+          <h2>Study the Skill</h2>
+          ${readingTopicSections(nesReadingTopicLessons[id])}
+        </section>
+        <section class="lesson subsection">
           <h2>Classroom Example</h2>
           <p>${html(example)}</p>
           <h2>Check Your Understanding</h2>
@@ -187,7 +193,11 @@ function nes890ObjectivePage(objective, topic) {
         <h1>${html(objective.title)}</h1>
         ${objective.overview.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
       </header>
-      <section class="panel">
+      <section class="lesson subsection">
+        <h2>How to Study This Objective</h2>
+        ${nesReadingObjectiveRoadmaps[objective.id].map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
+      </section>
+      <section class="panel subsection">
         <h2>Study Topics</h2>
         <ul class="refs">
         ${objective.topics.map(([id, title, , , , target]) => `

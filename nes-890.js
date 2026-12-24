@@ -179,8 +179,8 @@ function nesReadingHome() {
       </div>
     </section>
     <ul class="refs subsection">
-      <li><a href="${nesReadingFramework}">Pearson test design and objective framework</a></li>
-      <li><a href="https://ut.nesinc.com/TestView.aspx?f=HTML_FRAG%2FNT890_TestPage.html">Pearson registration and appointment details</a></li>
+      <li>${literacyProviderLink("nes-890", "preparation")}</li>
+      <li>${literacyProviderLink("nes-890", "details")}</li>
       <li><a href="#tennessee/elementary-education/literacy">Shared phonemic awareness and phonics lesson</a></li>
     </ul>`;
 }

@@ -516,6 +516,7 @@ document.addEventListener("change", event => {
     const status = field.closest("details").querySelector("[data-reading-score-status]");
     if (config.route === "diagnostic") {
       holder.querySelector("#reading-plan-title").parentElement.outerHTML = readingAssessmentStudyPlan(kind, readingAssessmentItemResults(kind, state.report), state.report);
+      formatStudyHeadings(holder);
       status.textContent = "Study plan updated.";
     } else if (config.guide === nesReadingGuide) {
       holder.querySelector('[data-reading-recommendation="' + index + '"]').innerHTML = nesWritingNextCase(index, state.report);

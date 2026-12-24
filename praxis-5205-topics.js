@@ -268,6 +268,10 @@ function praxis5205TopicPage(section, topic) {
         <span class="kicker">Praxis 5205 · Content Topic ${code}</span>
         <h1>${html(title)}</h1>
       </header>
+      <section class="lesson">
+        <h2>Study the Skill</h2>
+        ${praxisTopicStudyDetails(code)}
+      </section>
       ${outcomes.map(([id, target, prompt, pages, concept, example, check]) => `
         <section class="lesson subsection">
           <span class="kicker">Study outcome ${id}</span>

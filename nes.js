@@ -145,7 +145,7 @@ function peExamHome() {
     '<span class="meta">Four content categories, diagnostic, and practice tests</span></a>' +
     '<a class="card category-card" href="#nes"><h3>NES Physical Education</h3><p>National Evaluation Series · 516</p>' +
     '<span class="meta">Three domains, eight study hubs, and competency review</span></a></div>' +
-    '<p class="actions">' + button("Which exam should I take?", "register") + '</p></section>';
+    '<p class="actions">' + button("Which Exam Should I Take?", "register") + '</p></section>';
 }
 
 const nesFramework = "https://www.nestest.com/prepare/516";

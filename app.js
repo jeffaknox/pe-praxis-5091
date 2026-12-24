@@ -413,6 +413,7 @@ function anatomyActivity() {
 function refreshAnatomy(headingFocus) {
   const activity = main.querySelector("#anatomy-activity");
   activity.innerHTML = anatomyActivity();
+  formatStudyHeadings(activity);
   main.querySelectorAll("[data-anatomy-plate][aria-pressed]").forEach(button =>
     button.setAttribute("aria-pressed", String(button.dataset.anatomyPlate === anatomyRound.plateId)));
   activity.querySelector(headingFocus ? "#anatomy-prompt" : "[data-anatomy-next]")?.focus();
@@ -618,9 +619,10 @@ function accountPage(context) {
     "nes-890": ["NES 890", nesReadingRoute]
   };
   const returnGuide = Object.hasOwn(elementaryGuides, context) ? elementaryGuides[context] : null;
-  const benefits = returnGuide
-    ? '<p>Use the same optional username and password as the PE study guides. Sign in to sync Elementary Education topic progress and missed-question review across devices. Full exam attempts and written drafts are saved in this browser.</p>'
-    : '<p>Use one optional account to sync progress across devices. Praxis 5091 saves its study plan, lesson progress, and practice results. NES 516 saves lesson quiz answers, in-progress practice and assessments, and the latest results for each set. Elementary Education saves topic progress and missed-question review. The study guides are available to guests.</p>';
+  const benefits = '<p>One username and password work across all TeacherLicensureExams.com study guides. You can also study as a guest.</p>' +
+    (returnGuide
+      ? '<p>Signing in syncs Elementary Education topic progress and missed-question review across devices. Full exam attempts and written drafts are saved in this browser.</p>'
+      : '<p>Separate study progress is saved for each exam. In Elementary Education, signing in syncs topic progress and missed-question review. Full literacy exam attempts and written drafts are saved in this browser.</p>');
   const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
   const guest = '<div class="actions">' + (returnGuide
     ? button("Return to " + returnGuide[0], returnGuide[1])
@@ -651,7 +653,7 @@ function accountPage(context) {
         '<div class="actions"><button class="button">Create account</button></div></form></section>' :
         '<p>Account creation is temporarily closed. You can continue as a guest.</p>');
   }
-  return '<div class="narrow">' + intro("Study guide account", "Sign in or continue as a guest.") +
+  return '<div class="narrow">' + intro("Teacher Licensure Exams Account", "Sign in or continue as a guest.") +
     '<section class="panel reading-block">' + benefits + controls + guest + '</section></div>';
 }
 function plan() {
@@ -695,7 +697,7 @@ const examResources = {
 
 function registrationPage() {
   return '<div class="narrow"><article class="lesson exam-guide"><h1>Registration and Study Strategies</h1>' +
-    '<p class="subsection"><strong>Choose the guide for your exam.</strong> <a href="#home">Praxis 5091</a> includes a diagnostic and full-length practice. <a href="#nes">NES 516</a> includes competency-based lessons, quizzes, and a short study checkpoint.</p>' +
+    '<p class="subsection"><strong>Choose the guide for your exam.</strong> <a href="#home">Praxis 5091</a> includes a diagnostic and full-length practice. <a href="#nes">NES 516</a> includes competency-based lessons, quizzes, a diagnostic, and full-length practice.</p>' +
     '<section class="subsection reading-block"><h2>Compare Praxis 5091 and NES 516</h2>' +
     '<p>Tennessee educator preparation programs list both assessments for the K–12 PE content requirement when an exam is required. Confirm the test code, score deadline, and any other requirements with your preparation program before paying. If you seek licensure in another state, check that state’s requirements separately.</p>' +
     referenceTable(["Feature", "ETS Praxis 5091", "Pearson NES 516"], [
@@ -704,7 +706,7 @@ function registrationPage() {
       ["Testing time and average pace", "2 hours · about 60 seconds per question", "2 hours · about 72 seconds per question, plus 15 minutes of appointment time for the tutorial and agreement"],
       ["Listed exam fee", "$130", "$119"],
       ["Where to test", "Test center or online at home, subject to appointment availability", "Test center by appointment year-round. Online appointments are offered during one-week windows each month."],
-      ["Prep aligned to the exam", "This site’s diagnostic, study plan, and full-length practice plus the ETS Study Companion", "Pearson’s framework and sample items. Pearson includes an interactive practice test when you register."],
+      ["Prep aligned to the exam", "This site’s diagnostic, study plan, and full-length practice plus ETS preparation materials.", "This site’s diagnostic, study plan, and full-length practice plus Pearson preparation materials."],
     ]) +
     '<p class="meta">Fees and delivery details checked December 16, 2026. Confirm them when you register. The two scaled scores use different scales. The question counts and score cutoffs do not establish which exam is easier.</p>' +
     '<p>' + [link(examResources.state,"Tennessee candidate assessment guidance"), link(examResources.tnProgram,"Tennessee K–12 PE exam codes and scores"),
@@ -712,10 +714,10 @@ function registrationPage() {
     '<h3>What each exam emphasizes</h3>' +
     '<p><strong>Praxis 5091.</strong> About 30% covers content knowledge and student development, 25% management, motivation, and communication, 25% planning, instruction, and assessment, and 20% collaboration, reflection, and technology.</p>' +
     '<p><strong>NES 516.</strong> About 37% covers physical literacy and movement skills, 26% lifelong health-related fitness, and 37% the PE program, including instruction, assessment, and professional responsibilities. Both exams cover movement, fitness, and teaching. Their frameworks group and weight those topics differently.</p>' +
-    '<p>' + link(sources.ets[1],"ETS 5091 Study Companion") + ' · ' + link(examResources.nesPrepare,"Pearson 516 framework, sample questions, and practice") + '</p>' +
+    '<p>' + link(sources.ets[1],"ETS Preparation Materials (5091)") + ' · ' + link(examResources.nesPrepare,"Pearson Preparation Materials (516)") + '</p>' +
     '<h3>Advantages and trade-offs</h3><ul class="refs">' +
     '<li><strong>Praxis 5091.</strong> Choose it if you want your practice to match the diagnostic, pacing, and full-length exam on this site. The trade-offs are more questions in the same testing time and a slightly higher listed fee. Eligible candidates can check the ETS fee waiver below.</li>' +
-    '<li><strong>NES 516.</strong> Consider it if you prefer fewer questions in the same testing time, a lower listed fee, or the included Pearson practice test. Check at-home testing dates early. Use the NES lessons and study checkpoint to plan your review, then use Pearson’s official practice to prepare for the test format.</li></ul></section>' +
+    '<li><strong>NES 516.</strong> Consider it if you prefer fewer questions in the same testing time, a lower listed fee, or the included Pearson practice test. Check at-home testing dates early. Use the NES diagnostic to plan your review, then use the study checkpoint and full-length practice to check your progress.</li></ul></section>' +
     '<section class="subsection reading-block"><h2>Before you book either exam</h2><ol class="refs">' +
     '<li>Confirm the exam, qualifying score, and score deadline with your program. Carson-Newman candidates should check their program instructions.</li>' +
     '<li>Review accommodations and any available fee assistance before scheduling or paying.</li>' +
@@ -1007,7 +1009,7 @@ function render() {
   document.title = literacyTool ? literacyStudyRoutes[literacyExam].name + " " + ({practice: "Practice", progress: "Study Plan", registration: "Registration and Study"})[literacyTool] + " | Teacher Licensure Exams" : praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
     nesReadingPage ? (nesReadingAssessment?.title || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
-    elementaryChoicePage ? "Which exam should I take? | Elementary Education K–5" :
+    elementaryChoicePage ? "Which Exam Should I Take? | Elementary Education K–5" :
     literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
     endorsement ? endorsement.title + " | Teacher Licensure Exams" :
     directoryPage ? "Teacher Licensure Exams" : "PE Teacher Licensure Study Guide";
@@ -1066,6 +1068,8 @@ function render() {
   if (["practice", "exam-practice", "plan"].includes(page) && quiz) {
     main.insertAdjacentHTML("afterbegin", '<p class="panel">A practice session is in progress. ' + button("Resume practice", "quiz") + '</p>');
   }
+  formatStudyHeadings(main);
+  document.title = titleCaseHeading(document.title);
   if (nesPage && id === "session" && detail === "exam") {
     tickNesExam();
     if (saved.nes.assessments?.sessions.exam) clock = setInterval(tickNesExam, 1000);
@@ -1090,7 +1094,9 @@ function updatePlan(id, field, value) {
 main.addEventListener("input", event => {
   if (event.target.id === "lesson-search") {
     search = event.target.value;
-    document.querySelector("#topic-results").innerHTML = topicRows();
+    const results = document.querySelector("#topic-results");
+    results.innerHTML = topicRows();
+    formatStudyHeadings(results);
   }
 });
 main.addEventListener("change", event => {
@@ -1098,7 +1104,9 @@ main.addEventListener("change", event => {
   if (item.id === "category-filter") {
     selectedCategory = Number(item.value);
     history.replaceState(null, "", selectedCategory ? "#study/" + selectedCategory : "#study");
-    document.querySelector("#topic-results").innerHTML = topicRows();
+    const results = document.querySelector("#topic-results");
+    results.innerHTML = topicRows();
+    formatStudyHeadings(results);
   }
   if (item.dataset.field) updatePlan(item.dataset.lesson, item.dataset.field, item.type === "checkbox" ? item.checked : item.value);
   if (item.form?.id === "nes-checkpoint" && item.type === "radio" && item.checked) {

@@ -102,19 +102,19 @@ function elementaryEducationFramework(state) {
         <span class="kicker">Tennessee · Endorsement 120</span>
         <h1 id="elementary-title">Elementary Education K–5</h1>
         <p>Choose your Tennessee licensure exams, study with classroom examples, and practice with timed literacy tests.</p>
-        <div class="actions">${button("Which exam should I take?", elementaryRoute + "/exam-choice", true)}</div>
+        <div class="actions">${button("Which Exam Should I Take?", elementaryRoute + "/exam-choice", true)}</div>
       </div>
       <div class="elementary-hero-image">
         <img src="./elementary-classroom.jpg" width="1200" height="900" alt="An elementary teacher reading a picture book with three students" fetchpriority="high">
       </div>
     </header>
     <section class="elementary-requirement panel" aria-labelledby="elementary-account-title">
-      <h2 id="elementary-account-title">Study Guide Account</h2>
+      <h2 id="elementary-account-title">Teacher Licensure Exams Account</h2>
       ${elementaryAccountAccess("elementary")}
     </section>
     <section class="elementary-requirement" aria-labelledby="elementary-literacy">
       <div class="heading">
-        <h2 id="elementary-literacy">1. Choose a literacy assessment</h2>
+        <h2 id="elementary-literacy">1. Choose a Literacy Assessment</h2>
         <p>Both options assess how to teach and assess reading. Choose either one for this requirement.</p>
       </div>
       <div class="grid">
@@ -123,14 +123,16 @@ function elementaryEducationFramework(state) {
           <p>Teaching Reading: Elementary</p>
           <p class="elementary-score">Tennessee qualifying score <strong>159</strong></p>
           ${button("Open Praxis 5205 study guide", praxisReadingRoute, true)}
-          <a href="https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf">ETS study companion</a>
+          ${literacyProviderLink("praxis-5205", "preparation")}
+          ${literacyProviderLink("praxis-5205", "details")}
         </article>
         <article class="card elementary-option">
           <h3>NES 890</h3>
           <p>Foundations of Reading</p>
           <p class="elementary-score">Tennessee qualifying score <strong>240</strong></p>
           ${button("Open NES 890 study guide", nesReadingRoute, true)}
-          <a href="https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_obj_890.htm">Pearson test framework</a>
+          ${literacyProviderLink("nes-890", "preparation")}
+          ${literacyProviderLink("nes-890", "details")}
         </article>
       </div>
       <div class="actions">
@@ -163,7 +165,7 @@ function elementaryEducationFramework(state) {
     </section>
     <section class="elementary-requirement" aria-labelledby="elementary-content">
       <div class="heading">
-        <h2 id="elementary-content">2. Choose a content knowledge route</h2>
+        <h2 id="elementary-content">2. Choose a Content Knowledge Route</h2>
         <p>Pass all subtests in the route you choose. The NES subtest with Literacy is part of the content route, and you still need a separate literacy assessment from Step 1.</p>
       </div>
       <div class="grid">
@@ -180,7 +182,8 @@ function elementaryEducationFramework(state) {
               <tr><th scope="row">5005 · Science</th><td>159</td></tr>
             </tbody>
           </table>
-          <a href="https://praxis.ets.org/test/elementary-education-multiple-subjects-subtests-5001.html">ETS test details and study companion</a>
+          ${link("https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5001.pdf", "ETS Preparation Materials (5002–5005)")}
+          ${link("https://praxis.ets.org/test/elementary-education-multiple-subjects-subtests-5001.html", "ETS Test Details and Registration (5001–5005)")}
         </article>
         <article class="card elementary-option">
           <h3>NES Elementary Education</h3>
@@ -193,7 +196,14 @@ function elementaryEducationFramework(state) {
               <tr><th scope="row">114 · Subtest II with Numeracy</th><td>220</td></tr>
             </tbody>
           </table>
-          <a href="https://www.nestest.com/tests">Find subtests 113 and 114 in the Pearson NES test list</a>
+          <div class="actions">
+            ${link("https://www.nestest.com/prepare/113", "Pearson Preparation Materials (113)")}
+            ${link("https://www.nestest.com/prepare/114", "Pearson Preparation Materials (114)")}
+          </div>
+          <div class="actions">
+            ${link("https://www.nestest.com/test/113", "Pearson Test Details and Registration (113)")}
+            ${link("https://www.nestest.com/test/114", "Pearson Test Details and Registration (114)")}
+          </div>
         </article>
       </div>
     </section>
@@ -216,7 +226,7 @@ function elementaryExamChoice(state) {
       <a class="breadcrumb" href="#${elementaryRoute}">Elementary Education K–5</a>
       <header class="page-intro">
         <span class="kicker">Tennessee Elementary Education K–5</span>
-        <h1>Which exam should I take?</h1>
+        <h1>Which Exam Should I Take?</h1>
         <p>The exam pathway has two parts. Choose one literacy assessment and one complete content knowledge route.</p>
       </header>
       <section class="panel" aria-labelledby="elementary-compare-literacy">
@@ -228,7 +238,8 @@ function elementaryExamChoice(state) {
             <p><strong>150 minutes</strong><br>90 selected-response questions and 3 constructed responses</p>
             <p>Tennessee qualifying score <strong>159</strong></p>
             ${button("Study for Praxis 5205", praxisReadingRoute, true)}
-            <a href="${praxisReadingCompanion}#page=3">ETS test format and study companion</a>
+            ${literacyProviderLink("praxis-5205", "preparation")}
+            ${literacyProviderLink("praxis-5205", "details")}
           </article>
           <article class="card elementary-option">
             <h3>NES 890</h3>
@@ -236,7 +247,8 @@ function elementaryExamChoice(state) {
             <p><strong>4 hours of testing</strong><br>100 multiple-choice questions and 2 open-response assignments</p>
             <p>Tennessee qualifying score <strong>240</strong></p>
             ${button("Study for NES 890", nesReadingRoute, true)}
-            <a href="${nesReadingFramework}">Pearson test format and framework</a>
+            ${literacyProviderLink("nes-890", "preparation")}
+            ${literacyProviderLink("nes-890", "details")}
           </article>
         </div>
         <p class="subsection">If your program accepts either option, try the diagnostics and compare the writing prompts. Praxis asks you to explain instructional decisions across three responses. NES asks you to analyze evidence on foundational reading skills and reading comprehension in two responses. Check appointment availability and allow time for score reporting before you register.</p>
