@@ -91,7 +91,7 @@ function deepStudyLesson(id) {
     <p>${html(lesson.goal)}</p>
     ${photo ? depthPhoto(photo) : ""}
     <ol class="depth-flow" aria-label="Reasoning sequence">${lesson.flow.map(([label, description]) =>
-      `<li><strong>${html(label)}</strong><span>${html(description)}</span></li>`).join("")}</ol>
+      `<li><span class="flow-label">${html(label)}</span><span>${html(description)}</span></li>`).join("")}</ol>
     ${lesson.teach.map(([heading, ...paragraphs]) =>
       `<section class="depth-block"><h3>${html(heading)}</h3>${paragraphs.map(p => `<p>${html(p)}</p>`).join("")}</section>`).join("")}
     ${lesson.cases.map(({ title, context, table, reasoning }) => `
@@ -100,7 +100,7 @@ function deepStudyLesson(id) {
         ${table ? depthTable(table) : ""}
         <details class="literacy-reveal">
           <summary>Review the worked reasoning</summary>
-          ${reasoning.map(([label, p]) => `<p><strong>${html(label)}.</strong> ${html(p)}</p>`).join("")}
+          ${reasoning.map(([label, p]) => `<p>${html(label)}. ${html(p)}</p>`).join("")}
         </details>
       </section>`).join("")}
     ${depthEvidenceExplorer(id)}

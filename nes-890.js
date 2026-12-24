@@ -158,9 +158,9 @@ function nesReadingHome() {
       <h1>Foundations of Reading</h1>
       <p>Prepare for Tennessee’s Foundations of Reading assessment using Pearson’s four subareas.</p>
       <ul class="praxis-reading-format" aria-label="Exam format">
-        <li><strong>4 hours</strong> testing time</li>
-        <li><strong>100</strong> multiple-choice questions</li>
-        <li><strong>2</strong> open-response assignments</li>
+        <li>4 hours testing time</li>
+        <li>100 multiple-choice questions</li>
+        <li>2 open-response assignments</li>
       </ul>
     </header>
     ${elementaryStudyDashboard("nes-890", nesReadingSections, nesReadingRoute)}

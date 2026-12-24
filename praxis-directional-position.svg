@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="673" viewBox="0 0 1000 673" role="img" aria-labelledby="title desc"><title id="title">Read directions in anatomical position</title><desc id="desc">Front view with cranial, caudal, medial and lateral arrows. Right-facing profile with posterior arrow toward the back and anterior arrow toward the face.</desc><defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="673" viewBox="0 0 1000 673" role="img" aria-labelledby="title desc"><title id="title">Read Directions in Anatomical Position</title><desc id="desc">Front View with cranial, caudal, medial and lateral arrows. Right-facing profile with posterior arrow toward the back and anterior arrow toward the face.</desc><defs>
  <linearGradient id="skin" x2="1" y2="1"><stop stop-color="#f8e5d4"/><stop offset="1" stop-color="#dca88d"/></linearGradient>
  <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#7db8ad"/><stop offset="1" stop-color="#437e77"/></linearGradient>
  <marker id="arrow" orient="auto-start-reverse" markerWidth="8" markerHeight="8" refX="7" refY="4" viewBox="0 0 8 8"><path d="M0 0l8 4-8 4z" fill="#256760"/></marker>
  <style>
   text{font-family:system-ui,sans-serif;fill:#183a40}.title{font-size:31px;font-weight:760}.sub{font-size:17px;fill:#4a686a}.head{font-size:21px;font-weight:760}.tag{font-size:18px;font-weight:720}.note{font-size:16px;fill:#476663}.small{font-size:14px;fill:#476663}
   .panel{fill:#fff;stroke:#d5e3df;stroke-width:1.2}.skin{fill:url(#skin);stroke:#a67665;stroke-width:1.75}.cloth{fill:url(#cloth);stroke:#315f5b;stroke-width:1.75}.detail{fill:none;stroke:#a67665;stroke-width:1.25;stroke-linecap:round}.arrow{fill:none;stroke:#256760;stroke-width:2.6;marker-end:url(#arrow)}.pair{fill:none;stroke:#256760;stroke-width:2.6;marker-start:url(#arrow);marker-end:url(#arrow)}.guide{fill:none;stroke:#8eaaa4;stroke-width:1.7;stroke-dasharray:5 5}.leader{fill:none;stroke:#567973;stroke-width:1.5}
- </style></defs><rect width="1000" height="673" rx="24" fill="#f2f8f6"/><text class="title" x="33" y="54">Read directions in anatomical position</text>
+ </style></defs><rect width="1000" height="673" rx="24" fill="#f2f8f6"/><text class="title" x="33" y="54">Read Directions in Anatomical Position</text>
 <text class="sub" x="34" y="84">Stand upright, face forward, arms at your sides, palms forward.</text>
 <rect class="panel" x="32" y="107" width="464" height="537" rx="16"/>
 <rect class="panel" x="512" y="107" width="456" height="537" rx="16"/>
-<text class="head" x="55" y="144">Front view</text><text class="head" x="536" y="144">Side view</text><defs><g id="front">
+<text class="head" x="55" y="144">Front View</text><text class="head" x="536" y="144">Side View</text><defs><g id="front">
  <path class="skin" d="M-15 68l-3 18L-35 92Q-53 96-58 113l-12 54-15 56-4 12q-5 14-4 23l3 13q1 6 4 2l1-15 1 21q2 5 5 0l1-19 2 17q3 5 5-1v-23l6-5q4-4 0-7l-9 4 8-16 20-54 14-37 2 53-9 40 7 52 7 52 2 51-7 18q-1 6 6 7h22q8 0 8-6l-5-20 4-58 1-62 4-38 4 38 1 62 4 58-5 20q0 6 8 6h22q7-1 6-7l-7-18 2-51 7-52 7-52-9-40 2-53 14 37 20 54 8 16-9-4q-4 3 0 7l6 5v23q2 6 5 1l2-17 1 19q3 5 5 0l1-21 1 15q3 4 4-2l3-13q1-9-4-23l-4-12-15-56-12-54q-5-17-23-21L18 86 15 68Z"/>
  <path class="cloth" d="M-30 92q12 2 20 18h20q8-16 20-18l14 4q-7 22-8 47l-4 47q-5 12-6 29h-52q-1-17-6-29l-4-47q-1-25-8-47z"/>
  <path class="cloth" d="M-27 211Q0 219 27 211l9 20-3 52-28 1-5-31-5 31-28-1-3-52z"/>

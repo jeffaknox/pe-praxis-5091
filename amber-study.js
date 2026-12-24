@@ -34,8 +34,8 @@ function amberLessonStudy(id) {
     </div>
     <h3>Compare the Decisions</h3>
     <div class="depth-block" data-audit-explorer>
-      <label class="reading-progress-label">View a proposed decision
-        <select data-audit-view><option value="0">Best-supported decision</option><option value="1">Plausible alternative</option></select>
+      <label class="reading-progress-label">Decision to Examine
+        <select data-audit-view><option value="0">Best-Supported Decision</option><option value="1">Plausible Alternative</option></select>
       </label>
       <div class="feedback" data-audit-result="0"><p>${html(conclusion)}</p></div>
       <div class="feedback" data-audit-result="1" hidden><p>${html(alternative)}</p></div>
@@ -59,19 +59,19 @@ function amberScoredWriting(id, item) {
   const [draft, scoreReason, improvedReason, revise] = scoreCase;
   return `<section class="subsection depth-block amber-writing" aria-labelledby="${amberCaseKey(id)}-score">
     <h4 id="${amberCaseKey(id)}-score">Compare Practice Scores 3 and 4</h4>
-    <p>Use this comparison to assess your own draft. These are site-authored practice judgments on Pearson’s four-point scale.</p>
+    <p>Compare your draft with these practice responses using Pearson’s four-point scale.</p>
     <details class="literacy-reveal">
       <summary>Read the Score 3 Practice Response</summary>
       ${draft.split(" ~ ").map(part => `<p>${html(part)}</p>`).join("")}
-      <p><strong>Why this earns a practice 3.</strong> ${html(scoreReason)}</p>
+      <p>Why this earns a practice 3. ${html(scoreReason)}</p>
     </details>
     <details class="literacy-reveal">
       <summary>Read the Score 4 Practice Response</summary>
       ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
-      <p><strong>What raises this to a practice 4.</strong> ${html(improvedReason)}</p>
-      <p><strong>Scoring check.</strong> ${html(item.check)}</p>
+      <p>What raises this to a practice 4. ${html(improvedReason)}</p>
+      <p>Scoring check. ${html(item.check)}</p>
     </details>
-    <p><strong>Revise before checking the model.</strong> ${html(revise)}</p>
+    <h5>Revise Your Draft</h5><p>${html(revise)}</p>
     <p>${link("https://www.nestest.com/static/docs/NES_ScoringScale_890.pdf", "Pearson Performance Characteristics and Scoring Scale")}</p>
   </section>`;
 }

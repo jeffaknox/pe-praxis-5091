@@ -114,11 +114,11 @@ function praxis5002TopicPage(topic, activity) {
       <h2>Apply the Skill</h2><p>${html(transfer)}</p>
       <h2>Skills to Practice</h2>
       <ol class="refs">${praxis5002SkillNotes[id].map((note, index) =>
-        `<li><strong>${id}.${index + 1}</strong> ${html(note)}</li>`).join("")}</ol>
+        `<li>${id}.${index + 1} ${html(note)}</li>`).join("")}</ol>
     </section>
     ${id === "I.B.4" ? `<figure class="panel subsection">
       <img src="./audit-literary.jpg" alt="Two children outside a bakery, one holding an umbrella near a dog" width="850" height="480" style="max-width:100%;height:auto">
-      <figcaption><strong>Compare Words and Image.</strong> Original AI-generated illustration. “A dog waited while the children stood outside the bakery.” Identify what expressions, weather, and umbrellas add. Which motive would still require evidence from the story?</figcaption>
+      <figcaption>Compare Words and Image. Original AI-generated illustration. “A dog waited while the children stood outside the bakery.” Identify what expressions, weather, and umbrellas add. Which motive would still require evidence from the story?</figcaption>
     </figure>` : ""}
     ${lab ? praxis5002LabMarkup(lab) : ""}
     ${video ? `<section class="panel subsection">
@@ -159,7 +159,7 @@ function praxis5002StudyPriorities(kind, report) {
         <ol class="refs">${priorities.map(topic => {
           const skipped = topic.missed.filter(item => item.selected == null).length;
           return `<li><a href="#${topic.path}">${html(topic.title)}</a>
-            <strong> · ${topic.sampled.length - topic.missed.length} of ${topic.sampled.length} correct</strong>
+             · ${topic.sampled.length - topic.missed.length} of ${topic.sampled.length} correct
             ${skipped ? ` · ${skipped} skipped` : ""}</li>`;
         }).join("")}</ol>
         <p>For each priority, work through the example, try Independent Transfer before opening the model, and take the topic quiz. Retry the assessment questions after a break and explain each answer in your own words.</p>` :
@@ -180,7 +180,7 @@ function praxis5002LabMarkup([title, direction, views]) {
       `<button class="button" type="button" data-5002-view="${index}" aria-controls="praxis-5002-lab-${index}" aria-pressed="${index === 0}">${html(label)}</button>`).join("")}</div>
     <div aria-live="polite">${views.map(([, display, rationale], index) =>
       `<div id="praxis-5002-lab-${index}" data-5002-panel ${index ? "hidden" : ""}>
-        <p><strong>${html(display)}</strong></p><p>${html(rationale)}</p>
+        <p>${html(display)}</p><p>${html(rationale)}</p>
       </div>`).join("")}</div>
   </section>`;
 }

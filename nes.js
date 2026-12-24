@@ -282,7 +282,7 @@ function nesLessonPage(lesson) {
     '</a><span aria-hidden="true">›</span><a href="#nes/competency/' + lesson.code +
     '">Competency ' + lesson.code + '</a></nav><article class="lesson concept-page"><span class="kicker">Competency ' + lesson.code + ' · ' +
     html(competencyTitle) + '</span><h1>' + html(lesson.title) + '</h1>' +
-    '<div class="concept-objective"><strong>Study focus</strong><p>' + html(lesson.focus) + '</p></div>' +
+    '<div class="concept-objective">Study focus<p>' + html(lesson.focus) + '</p></div>' +
     '<div class="actions" aria-label="Lesson shortcuts"><button class="button" type="button" data-nes-go="nes-watch">Videos</button>' +
     '<button class="button" type="button" data-nes-go="nes-check-heading">15-question quiz</button></div>' +
     (companions.length ?
@@ -381,8 +381,8 @@ function answerNesQuestion(trigger, question) {
 }
 
 function nesAnswerFeedback([, choices, explanation], answer) {
-  return '<p><strong>' + (answer === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
-    '</strong> ' + html(explanation) + '</p>';
+  return '<p>' + (answer === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
+    ' ' + html(explanation) + '</p>';
 }
 
 function nesCheckpointPage() {
@@ -414,14 +414,14 @@ function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your N
         items.filter(answer => answer.choice === 0).length + ' of ' + items.length + ' correct</li>' : '';
     }).join("") + '</ul></section>' +
     '<section class="lesson subsection"><h2>What to study next</h2><ul class="refs">' +
-    review.map(({ code, title, missed, total }) => '<li><strong>' + html(title) + '</strong> · ' +
+    review.map(({ code, title, missed, total }) => '<li>' + html(title) + ' · ' +
       (total - missed) + ' of ' + total + ' correct' +
       (missed ? ' · <a href="#nes/competency/' + code + '">Study competency ' + code + '</a>' : '') +
       '</li>').join("") + '</ul></section><section class="lesson subsection"><h2>Review your answers</h2><ol class="refs">' +
     outcomes.map(({ item: [, prompt, choices, explanation], choice }) =>
-      '<li class="subsection"><strong>' + html(prompt) + '</strong><p>Your answer: ' + (choice < 0 ? 'Unanswered.' : sentence(choices[choice])) +
-      '</p><p><strong>' + (choice === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
-      '</strong> ' + html(explanation) + '</p></li>').join("") + '</ol></section></div>';
+      '<li class="subsection">' + html(prompt) + '<p>Your answer: ' + (choice < 0 ? 'Unanswered.' : sentence(choices[choice])) +
+      '</p><p>' + (choice === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
+      ' ' + html(explanation) + '</p></li>').join("") + '</ol></section></div>';
 }
 
 function nesProgressPage() {

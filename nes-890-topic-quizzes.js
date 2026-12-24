@@ -899,9 +899,9 @@ function literacyCaseQuizItem(cases, index, type) {
     options: [studyCase, ...comparisonCases].map(item => item[type + 1]),
     explanations: [studyCase[4], ...comparisonCases.map(peer => {
       const distinctions = [
-        "That interpretation fits this observation: " + peer[0],
-        "That action fits a different target: " + peer[1] + ".",
-        "That result addresses a different target: " + peer[1] + "."
+        "This interpretation would fit another observation. " + peer[0],
+        "This action addresses " + "“" + peer[1].replace(/\.$/, "") + ".”",
+        "This result would provide evidence about " + "“" + peer[1].replace(/\.$/, "") + ".”"
       ];
       return distinctions[type] + " " + studyCase[4];
     })]
@@ -961,9 +961,9 @@ document.addEventListener("click", event => {
   }
   button.setAttribute("aria-describedby", feedback.id);
   feedback.innerHTML = correct
-    ? `<p class="feedback"><strong>Correct.</strong> ${html(item.explanations[0])}</p>`
-    : `<p class="feedback"><strong>Incorrect.</strong> ${html(item.explanations[choice])}
-        <br><strong>Correct answer</strong> · ${html(item.options[0])}</p>`;
+    ? `<p class="feedback">Correct. ${html(item.explanations[0])}</p>`
+    : `<p class="feedback">Incorrect. ${html(item.explanations[choice])}
+        <br>Correct answer · ${html(item.options[0])}</p>`;
   const answered = form.querySelectorAll("[data-answered]").length;
   const count = questions.length;
   updateLiteracyReview(exam, [["topic:" + id + ":" + index, correct]]);

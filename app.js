@@ -108,9 +108,9 @@ function home() {
     '<div class="actions">' + button("Browse concept pages", "study", true) + startButton("Take the diagnostic", "diagnostic") +
     '</div></div><div class="hero-image" role="img" aria-label="Physical education teacher demonstrating a skill in a school gym"></div></section>' +
     '<nav class="strip" aria-label="Study shortcuts">' +
-    '<a href="#study"><strong>Browse ' + concepts.length + ' concepts</strong><span>Read a lesson and check your understanding</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
-    '<a href="#practice"><strong>Practice with ' + (bank.length + mock.length + statistics.length) + ' questions</strong><span>Choose a diagnostic, drill, or review set</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
-    '<a href="#exam-practice"><strong>Full-length practice exam</strong><span>120 questions · 2 hours</span><span class="strip-arrow" aria-hidden="true">→</span></a></nav>' +
+    '<a href="#study"><span class="strip-title">Browse ' + concepts.length + ' Concepts</span><span>Read a lesson and take its quiz.</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
+    '<a href="#practice"><span class="strip-title">Practice With ' + (bank.length + mock.length + statistics.length) + ' Questions</span><span>Choose a diagnostic, drill, or review set.</span><span class="strip-arrow" aria-hidden="true">→</span></a>' +
+    '<a href="#exam-practice"><span class="strip-title">Full-Length Practice Exam</span><span>120 questions · 2 hours</span><span class="strip-arrow" aria-hidden="true">→</span></a></nav>' +
     '<section aria-labelledby="categories"><div class="heading"><h2 id="categories">Study by Category</h2>' +
     '<p>Use the exam weights to plan your time, then spend extra time on the topics you miss.</p></div>' +
     '<div class="grid category-grid">' + categories.map(categoryCard).join("") + '</div></section>';
@@ -260,7 +260,7 @@ function rankingExercises() {
       html(item.scenario) + '</p><form data-ranking="' + index + '">' +
       shuffled([0, 1, 2]).map(choice => '<label class="choice ranking-option"><span>' + html(item.choices[choice][0]) +
         '</span><select name="rank-' + choice + '" required aria-label="Rank: ' + html(item.choices[choice][0]) +
-        '"><option value="">Choose rank</option><option value="0">1 — Least effective</option><option value="1">2 — Partly effective</option><option value="2">3 — Most effective</option></select></label>').join("") +
+        '"><option value="">Choose rank</option><option value="0">1. Least Effective</option><option value="1">2. Partly Effective</option><option value="2">3. Most Effective</option></select></label>').join("") +
       '<button class="button primary" type="submit">Check my ranking</button><div data-ranking-feedback aria-live="polite"></div></form></section>').join("");
 }
 
@@ -292,9 +292,9 @@ function scoreRanking(form) {
     return;
   }
   const correct = ranks.every((rank, index) => rank === index);
-  feedback.innerHTML = '<div class="feedback"><strong>' + (correct ? 'Correct ranking.' : 'Review the ranking below.') +
-    '</strong><ol class="refs">' + item.choices.map(([option, reason]) =>
-      '<li><strong>' + html(option) + '</strong> ' + html(reason) + '</li>').join("") + '</ol></div>';
+  feedback.innerHTML = '<div class="feedback">' + (correct ? 'Correct ranking.' : 'Review the ranking below.') +
+    '<ol class="refs">' + item.choices.map(([option, reason]) =>
+      '<li>' + html(option) + ' ' + html(reason) + '</li>').join("") + '</ol></div>';
 }
 
 function referenceTable(headers, rows) {
@@ -342,7 +342,7 @@ function appliedCase(resource, code, showVideo = true) {
   return '<section class="subsection reading-block applied-case"><h2>' + html(resource.title) + '</h2>' +
     resource.sections.map(([heading, body]) => '<h3>' + html(heading) + '</h3><p>' + html(body) + '</p>').join("") +
     (resource.decisions ?? []).map(decision =>
-      '<aside><h3>' + html(decision.prompt) + '</h3>' +
+      '<aside><p class="decision-prompt">' + html(decision.prompt) + '</p>' +
       decision.options.map(([label, feedback]) =>
         '<details><summary>' + html(label) + '</summary><p>' + html(feedback) + '</p></details>').join("") +
       '</aside>').join("") +
@@ -431,7 +431,7 @@ function conceptPage(concept) {
     ' · ' + html(conceptGroups[concept.group]) + '</span><h1>' + html(concept.title) +
     '</h1><p class="meta concept-meta">Workbook cell ' + html(concept.cell) + ' · ' +
     concept.videoIds.length + (concept.videoIds.length === 1 ? ' video' : ' videos') + '</p>' +
-    '<div class="concept-objective"><strong>Study focus</strong><p>' + html(concept.topic) + '</p></div>' +
+    '<div class="concept-objective">Study focus<p>' + html(concept.topic) + '</p></div>' +
     (concept.codes === "1.A.5" ? '<div class="actions"><button type="button" class="button primary" data-anatomy-open>Try diagram identification</button></div>' : '') +
     concept.sections.map(([heading, body]) => '<section class="subsection reading-block"><h2>' + html(heading) +
       '</h2><p>' + html(body) + '</p></section>').join("") +
@@ -474,8 +474,8 @@ function conceptPage(concept) {
     (next ? button("Next concept", topicRoute(next)) : '') + '</div></article></div>';
 }
 function explainAnswer(question, correct) {
-  return '<strong>' + (correct ? 'Correct.' : 'Correct answer: ' + sentence(question.choices[0])) +
-    '</strong> ' + html(question.explanation);
+  return '' + (correct ? 'Correct.' : 'Correct answer: ' + sentence(question.choices[0])) +
+    ' ' + html(question.explanation);
 }
 function recordPracticeAnswer(question, correct) {
   const missed = new Set(saved.missed);
@@ -581,10 +581,10 @@ function assessmentProgress() {
   const comparison = revised && diagnostic && diagnostic.finishedAt <= full.finishedAt ? diagnostic : null;
   const stage = revised ? "Your revised plan after the full-length exam" : "Your personalized plan from the pre-test";
   return '<section class="panel subsection"><h2>' + stage + '</h2>' +
-    '<p><strong>' + latest.right + ' of ' + latest.total + ' correct.</strong> ' +
+    '<p>' + latest.right + ' of ' + latest.total + ' correct. ' +
     (latest.unanswered ? latest.unanswered + ' unanswered. Review skipped sections and practice pacing. ' : '') +
     'Section results are based on the questions sampled.</p>' +
-    (strengths.length ? '<p><strong>Current strengths:</strong> ' + html(strengths.map(section => section.title).join(", ")) +
+    (strengths.length ? '<p>Current strengths: ' + html(strengths.map(section => section.title).join(", ")) +
       '. Revisit them with short mixed practice.</p>' : '') +
     '<div class="study-table-wrap"><table class="study-table"><caption>Scores by study section</caption><thead><tr><th scope="col">Section</th>' +
     (comparison ? '<th scope="col">Pre-test</th>' : '') + '<th scope="col">Latest</th><th scope="col">Study focus</th></tr></thead><tbody>' +
@@ -600,7 +600,7 @@ function assessmentProgress() {
     '<section class="panel subsection"><h2>Study in this order</h2>' +
     (priorities.length ? '<p>Start with the first section. Read each listed topic, write out why you missed or skipped the question, and complete the topic check. Revisit errors in missed-question practice before moving on.</p>' +
       '<ol class="refs">' + priorities.map(section =>
-      '<li><strong>' + html(section.title) + '</strong><ul>' + section.review.map(id => topicById.get(id)).filter(Boolean).map(topic =>
+      '<li>' + html(section.title) + '<ul>' + section.review.map(id => topicById.get(id)).filter(Boolean).map(topic =>
         '<li><a href="#' + topicRoute(topic) + '">' + html(topic.title) + '</a>' +
         (saved.plan[topic.id]?.done ? ' · Marked complete' : '') + '</li>').join("") +
       '</ul></li>').join("") + '</ol>' :
@@ -654,7 +654,7 @@ function accountPage(context) {
   } else if (!state.ready) {
     controls = status;
   } else if (state.user) {
-    controls = '<p>Signed in as <strong>' + html(state.username) + '</strong>.</p>' + status +
+    controls = '<p>Signed in as ' + html(state.username) + '.</p>' + status +
       '<div class="actions">' + (state.conflict
         ? '<button type="button" class="button" data-account-action="keep-account">Use account progress</button>' +
           '<button type="button" class="button" data-account-action="keep-device">Keep this device’s progress</button>'
@@ -679,7 +679,7 @@ function accountPage(context) {
 }
 function plan() {
   return intro("My Study Plan", "Take the pre-test, work through your priorities, and take the full-length exam to get a revised plan.") +
-    '<div class="panel plan-summary"><strong>' + completedCount() + ' of ' + concepts.length + ' concepts complete.</strong>' +
+    '<div class="panel plan-summary">' + completedCount() + ' of ' + concepts.length + ' concepts complete.' +
     '<p class="meta">' + (account?.state().user ? html(account.state().status) :
       storageEnabled ? 'Guest progress and results are saved in this browser.' : 'Browser storage is unavailable. Progress is kept for this session.') + '</p>' +
     '<div class="actions">' + button(account?.state().user ? "Manage account" : "Optional sign-in for cross-device progress", "account/praxis-5091") + '</div></div>' +
@@ -718,7 +718,7 @@ const examResources = {
 
 function registrationPage() {
   return '<div class="narrow"><article class="lesson exam-guide"><h1>Registration and Study Strategies</h1>' +
-    '<p class="subsection"><strong>Choose the guide for your exam.</strong> <a href="#home">Praxis 5091</a> includes a diagnostic and full-length practice. <a href="#nes">NES 516</a> includes competency-based lessons, quizzes, a diagnostic, and full-length practice.</p>' +
+    '<p class="subsection"><a href="#home">Praxis 5091</a> includes a diagnostic and full-length practice. <a href="#nes">NES 516</a> includes competency-based lessons, quizzes, a diagnostic, and full-length practice.</p>' +
     '<section class="subsection reading-block"><h2>Compare Praxis 5091 and NES 516</h2>' +
     '<p>Tennessee educator preparation programs list both assessments for the K–12 PE content requirement when an exam is required. Confirm the test code, score deadline, and any other requirements with your preparation program before paying. If you seek licensure in another state, check that state’s requirements separately.</p>' +
     referenceTable(["Feature", "ETS Praxis 5091", "Pearson NES 516"], [
@@ -733,12 +733,12 @@ function registrationPage() {
     '<p>' + [link(examResources.state,"Tennessee candidate assessment guidance"), link(examResources.tnProgram,"Tennessee K–12 PE exam codes and scores"),
       link(examResources.praxis,"ETS 5091 test details"), link(examResources.nes,"Pearson 516 test details")].join(" · ") + '</p>' +
     '<h3>What each exam emphasizes</h3>' +
-    '<p><strong>Praxis 5091.</strong> About 30% covers content knowledge and student development, 25% management, motivation, and communication, 25% planning, instruction, and assessment, and 20% collaboration, reflection, and technology.</p>' +
-    '<p><strong>NES 516.</strong> About 37% covers physical literacy and movement skills, 26% lifelong health-related fitness, and 37% the PE program, including instruction, assessment, and professional responsibilities. Both exams cover movement, fitness, and teaching. Their frameworks group and weight those topics differently.</p>' +
+    '<p>Praxis 5091. About 30% covers content knowledge and student development, 25% management, motivation, and communication, 25% planning, instruction, and assessment, and 20% collaboration, reflection, and technology.</p>' +
+    '<p>NES 516. About 37% covers physical literacy and movement skills, 26% lifelong health-related fitness, and 37% the PE program, including instruction, assessment, and professional responsibilities. Both exams cover movement, fitness, and teaching. Their frameworks group and weight those topics differently.</p>' +
     '<p>' + link(sources.ets[1],"ETS Preparation Materials (5091)") + ' · ' + link(examResources.nesPrepare,"Pearson Preparation Materials (516)") + '</p>' +
     '<h3>Advantages and trade-offs</h3><ul class="refs">' +
-    '<li><strong>Praxis 5091.</strong> Choose it if you want your practice to match the diagnostic, pacing, and full-length exam on this site. The trade-offs are more questions in the same testing time and a slightly higher listed fee. Eligible candidates can check the ETS fee waiver below.</li>' +
-    '<li><strong>NES 516.</strong> Consider it if you prefer fewer questions in the same testing time, a lower listed fee, or the included Pearson practice test. Check at-home testing dates early. Use the NES diagnostic to plan your review, then use the study checkpoint and full-length practice to check your progress.</li></ul></section>' +
+    '<li>Praxis 5091. Choose it if you want your practice to match the diagnostic, pacing, and full-length exam on this site. The trade-offs are more questions in the same testing time and a slightly higher listed fee. Eligible candidates can check the ETS fee waiver below.</li>' +
+    '<li>NES 516. Consider it if you prefer fewer questions in the same testing time, a lower listed fee, or the included Pearson practice test. Check at-home testing dates early. Use the NES diagnostic to plan your review, then use the study checkpoint and full-length practice to check your progress.</li></ul></section>' +
     '<section class="subsection reading-block"><h2>Before you book either exam</h2><ol class="refs">' +
     '<li>Confirm the exam, qualifying score, and score deadline with your program. Carson-Newman candidates should check their program instructions.</li>' +
     '<li>Review accommodations and any available fee assistance before scheduling or paying.</li>' +
@@ -746,9 +746,9 @@ function registrationPage() {
     '<div class="actions">' + link(examResources.praxis,"Open ETS Praxis 5091 registration") + ' · ' +
     link(examResources.nes,"Open Pearson NES 516 registration") + '</div></section>' +
     '<section class="subsection reading-block"><h2>How to register for Praxis 5091</h2><ol class="refs">' +
-    '<li>Open the ETS 5091 test page, sign in or create a Praxis account, and select <strong>Physical Education: Content Knowledge (5091)</strong>. Enter your name as it appears on your required test-day ID.</li>' +
+    '<li>Open the ETS 5091 test page, sign in or create a Praxis account, and select Physical Education: Content Knowledge (5091). Enter your name as it appears on your required test-day ID.</li>' +
     '<li>Choose a test center or at-home testing if offered. Pick a date that gives you time to prepare and receive scores by your program deadline. For at-home testing, review the equipment, room, and check-in requirements first.</li>' +
-    '<li>Follow ETS Tennessee score-reporting instructions. Select the Tennessee Department of Education, recipient <strong>8190</strong>, and confirm the correct Carson-Newman recipient with your program if it needs a copy.</li>' +
+    '<li>Follow ETS Tennessee score-reporting instructions. Select the Tennessee Department of Education, recipient 8190, and confirm the correct Carson-Newman recipient with your program if it needs a copy.</li>' +
     '<li>Review the total fee and test date, then submit. Save the confirmation and review the ID, arrival, and score reporting instructions in your account.</li></ol>' +
     '<p>' + link(examResources.praxis,"ETS Praxis 5091 test and scheduling page") + ' · ' + link(examResources.register,"ETS registration steps") + '</p>' +
     '<h3>Fee waivers and accommodations</h3><p>Eligible candidates may have the fee waived for one Praxis Subject Test. ETS limits waivers and lists the financial aid, enrollment, and documentation requirements. Apply early and review the instructions before paying.</p>' +
@@ -761,18 +761,18 @@ function registrationPage() {
     '<p>' + link(examResources.nes,"Pearson NES 516 registration and score reporting") + ' · ' +
     link(examResources.nesPrepare,"Pearson NES 516 preparation materials") + '</p></section>' +
     '<section class="subsection reading-block"><h2>How to study for Praxis 5091</h2><ol class="refs">' +
-    '<li><strong>Start with a diagnostic.</strong> Take it without notes and list the concepts you missed or guessed. Use the four ETS categories and their weights to set priorities.</li>' +
-    '<li><strong>Study in short, spaced sessions.</strong> Read a weak topic, use its video prompt, then explain the idea without notes. End with the lesson quiz and revisit missed concepts several days later.</li>' +
-    '<li><strong>Practice PE decisions.</strong> Explain why your choice fits the grade band, learning target, and evidence. In ranking questions, identify the barrier and compare how well each choice addresses it.</li>' +
-    '<li><strong>Rehearse the real format.</strong> Set aside two hours for a 120-question simulation. Use the results to revisit errors by topic. Practice percentages are useful for setting priorities, while Tennessee’s qualifying scores are scaled official scores.</li></ol>' +
+    '<li>Start with a diagnostic. Take it without notes and list the concepts you missed or guessed. Use the four ETS categories and their weights to set priorities.</li>' +
+    '<li>Study in short, spaced sessions. Read a weak topic, use its video prompt, then explain the idea without notes. End with the lesson quiz and revisit missed concepts several days later.</li>' +
+    '<li>Practice PE decisions. Explain why your choice fits the grade band, learning target, and evidence. In ranking questions, identify the barrier and compare how well each choice addresses it.</li>' +
+    '<li>Rehearse the real format. Set aside two hours for a 120-question simulation. Use the results to revisit errors by topic. Practice percentages are useful for setting priorities, while Tennessee’s qualifying scores are scaled official scores.</li></ol>' +
     '<p>For test anxiety, rehearse your testing routine, practice pacing, and prepare your ID and test environment in advance. If you get stuck during practice, flag the question, keep moving, and return when time allows.</p>' +
     '<div class="actions">' + startButton("Take the diagnostic", "diagnostic", true) + button("Open My Study Plan", "plan") + button("Practice a timed exam", "practice") + '</div>' +
     '<p>' + link(sources.ets[1],sources.ets[0]) + ' · ' + link(examResources.anxiety,"ETS guide to reducing test anxiety") + '</p></section>' +
     '<section class="subsection reading-block"><h2>240 Tutoring with the Carson-Newman discount</h2>' +
-    '<p>Carson-Newman’s instructions advertise <strong>at least 50% off</strong> through the CNU link. Confirm the current checkout price, eligibility, and test coverage before paying. 240 Tutoring lists Praxis 5091. The Praxis subscription includes access to the available Praxis guides in that series, with no separate subscription for each included test.</p>' +
+    '<p>Carson-Newman’s instructions advertise at least 50% off through the CNU link. Confirm the current checkout price, eligibility, and test coverage before paying. 240 Tutoring lists Praxis 5091. The Praxis subscription includes access to the available Praxis guides in that series, with no separate subscription for each included test.</p>' +
     '<p>Subscribe when you are ready to start. The subscription bills when you enroll and renews monthly until you cancel. Review the renewal date and cancellation instructions when signing up.</p>' +
     '<p>Take the diagnostic and use the personalized study plan. Work through the lessons in the recommended order before jumping into flashcards and quizzes. Use the three included practice-test attempts to check readiness after working through the material.</p>' +
-    '<p><strong>Refund terms.</strong> The provider requires at least 90% on one of the three matching practice-test attempts before the official exam. If you fail the matching official exam, you may qualify for a refund of up to two months of subscription payments. The provider also requires you to take the exam within 30 days after the qualifying subscription ends and submit an unaltered official score report and request within three months of the failed attempt. Read the full terms before relying on the offer.</p>' +
+    '<p>Refund terms. The provider requires at least 90% on one of the three matching practice-test attempts before the official exam. If you fail the matching official exam, you may qualify for a refund of up to two months of subscription payments. The provider also requires you to take the exam within 30 days after the qualifying subscription ends and submit an unaltered official score report and request within three months of the failed attempt. Read the full terms before relying on the offer.</p>' +
     '<div class="actions"><a class="button primary" href="' + html(examResources.cnu) + '" target="_blank" rel="noopener noreferrer">Open the CNU discount</a></div>' +
     '<p>' + link(examResources.guide240,"240 Tutoring 5091 guide") + ' · ' + link(examResources.price240,"Billing and cancellation") + ' · ' + link(examResources.terms240,"Full refund terms") + '</p></section>' +
     '<section class="subsection reading-block"><h2>Other commercial prep options</h2><ul class="refs"><li>' +
@@ -985,9 +985,9 @@ function resultPage(report = results || saved.lastAssessmentResult) {
     '<section class="panel"><h2>Results by category</h2><ul class="refs">' + sections +
     '</ul><div class="actions">' + button("Open my study plan", "plan", true) + button("More practice", "practice") + '</div></section>' +
     '<section class="panel subsection"><h2>Question review</h2><ol class="quiz-results">' +
-    report.items.map(item => '<li><h3>' + html(item.prompt) + '</h3><p><strong>' + (item.correct ? 'Correct' : 'Review needed') +
-      '</strong> · Your answer: ' + html(item.response || 'Unanswered') + '</p><p><strong>Correct answer: ' +
-      sentence(item.choices[0]) + '</strong> ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
+    report.items.map(item => '<li><p class="result-prompt">' + html(item.prompt) + '</p><p>' + (item.correct ? 'Correct' : 'Review needed') +
+      ' · Your answer: ' + html(item.response || 'Unanswered') + '</p><p>Correct answer: ' +
+      sentence(item.choices[0]) + ' ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
       '">Study ' + html(topicById.get(item.lesson).title) + '</a></li>').join("") + '</ol></section></div>';
 }
 function tick() {

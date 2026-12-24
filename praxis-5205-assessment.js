@@ -223,7 +223,7 @@ function updateReadingAssessmentProgress(active) {
 
 function readingWrittenEvidence(item) {
   return `<p>${html(item.scenario)}</p>${(item.exhibits || []).map(([title, evidence]) =>
-    `<p><strong>${html(title)}.</strong> ${html(evidence)}</p>`).join("")}`;
+    `<p>${html(title)}. ${html(evidence)}</p>`).join("")}`;
 }
 
 function readingAssessmentSession(kind, run) {
@@ -262,7 +262,7 @@ function readingAssessmentSession(kind, run) {
               <span>${html(question.options[option])}</span></label>`).join("")}
           </fieldset>` : written ? `
           <h2 id="reading-exam-item" tabindex="-1">Written Response ${writtenIndex + 1} of ${config.written.length}</h2>
-          <p><strong>${html(written.title)}</strong></p>
+          <p>${html(written.title)}</p>
           ${readingWrittenEvidence(written)}
           <ol class="refs">${written.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
           ${config.guide.responseDirections ? `<p class="literacy-note">${html(config.guide.responseDirections)}</p>` : ""}
@@ -336,7 +336,7 @@ function readingAssessmentStudyPlan(kind, results, report) {
         <ol class="refs">
           ${priorities.filter(entry => entry.missed.length).map(({section, count, missed}) => `
             <li><a href="#${config.guide.route}/${section.id}">${html(section.title)}</a>
-              <strong> · ${count - missed.length} of ${count} correct</strong>
+               · ${count - missed.length} of ${count} correct
               <div>Review ${html([...new Set(missed.map(item => item.skill))].join(", "))}.</div>
               ${literacyDiagnosticLinks(kind, missed)}
               <a href="#${guide.route}/practice/${section.id}">Practice this area</a>
@@ -351,7 +351,7 @@ function readingAssessmentStudyPlan(kind, results, report) {
             writingScore == null ? "Compare your response with the model below and enter a self-score." :
             writingScore !== guide.topScore ? "Revise your response using the criteria you missed, then practice another case." :
             "Try a different case without notes to see if you can repeat your performance.";
-          return `<li><strong>${html(item.title)}.</strong> ${next}
+          return `<li>${html(item.title)}. ${next}
             ${guide === nesReadingGuide ? nesWritingNextCase(index, report) : ""}
           </li>`;
         }).join("")}
@@ -415,11 +415,11 @@ function readingAssessmentResults(kind, report) {
               <summary>Review the prompt, your response, and the model</summary>
               ${readingWrittenEvidence(item)}
               <ol class="refs">${item.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
-              <p><strong>Your response</strong></p>
+              <p>Your response</p>
               <p class="reading-response-copy">${html(response || "Unanswered")}</p>
-              <p><strong>Model response</strong></p>
+              <p>Model response</p>
               ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
-              <p><strong>Scoring check.</strong> ${html(item.scoring)}</p>
+              <p>Scoring check. ${html(item.scoring)}</p>
               ${response ? `<label class="reading-score-label">Your self-score
                 <select data-reading-score="${index}">
                   <option value="">Choose a score</option>
@@ -436,9 +436,9 @@ function readingAssessmentResults(kind, report) {
       <details class="panel subsection reading-review">
         <summary>Review all ${results.length} selected-response answers</summary>
         <ol class="quiz-results">
-          ${results.map(item => `<li><strong>${html(item.prompt)}</strong>
+          ${results.map(item => `<li>${html(item.prompt)}
             <p>${item.right ? "Correct." : item.selected == null ? "Unanswered." : "Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
-            ${item.right ? "" : `<p><strong>${item.correct ? "Correct answers." : "Correct answer."}</strong> ${html(readingAssessmentOptionText(item, item.correct || 0))}</p>`}
+            ${item.right ? "" : `<p>${item.correct ? "Correct answers." : "Correct answer."} ${html(readingAssessmentOptionText(item, item.correct || 0))}</p>`}
             <p>${html(item.explanation)}</p>
             ${item.topic ? `<p><a href="#${literacyTopicByExam[praxis5002Exam].get(item.topic).path}">Study ${html(item.skill)}</a></p>` : ""}
           </li>`).join("")}

@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="749" viewBox="0 0 1000 749" role="img" aria-labelledby="title desc"><title id="title">Attachment, depth, and body orientation</title><desc id="desc">An arm shows proximal toward the shoulder and distal toward the hand. Four tissue layers show superficial to deep. A dog profile distinguishes dorsal back-side and ventral belly-side from headward.</desc><defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="749" viewBox="0 0 1000 749" role="img" aria-labelledby="title desc"><title id="title">Attachment, Depth, and Body Orientation</title><desc id="desc">An arm shows proximal toward the shoulder and distal toward the hand. Four tissue layers show superficial to deep. A dog profile distinguishes dorsal back-side and ventral belly-side from headward.</desc><defs>
  <linearGradient id="skin" x2="1" y2="1"><stop stop-color="#f8e5d4"/><stop offset="1" stop-color="#dca88d"/></linearGradient>
  <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#7db8ad"/><stop offset="1" stop-color="#437e77"/></linearGradient>
  <marker id="arrow" orient="auto-start-reverse" markerWidth="8" markerHeight="8" refX="7" refY="4" viewBox="0 0 8 8"><path d="M0 0l8 4-8 4z" fill="#256760"/></marker>
  <style>
   text{font-family:system-ui,sans-serif;fill:#183a40}.title{font-size:31px;font-weight:760}.sub{font-size:17px;fill:#4a686a}.head{font-size:21px;font-weight:760}.tag{font-size:18px;font-weight:720}.note{font-size:16px;fill:#476663}.small{font-size:14px;fill:#476663}
   .panel{fill:#fff;stroke:#d5e3df;stroke-width:1.2}.skin{fill:url(#skin);stroke:#a67665;stroke-width:1.75}.cloth{fill:url(#cloth);stroke:#315f5b;stroke-width:1.75}.detail{fill:none;stroke:#a67665;stroke-width:1.25;stroke-linecap:round}.arrow{fill:none;stroke:#256760;stroke-width:2.6;marker-end:url(#arrow)}.pair{fill:none;stroke:#256760;stroke-width:2.6;marker-start:url(#arrow);marker-end:url(#arrow)}.guide{fill:none;stroke:#8eaaa4;stroke-width:1.7;stroke-dasharray:5 5}.leader{fill:none;stroke:#567973;stroke-width:1.5}
- </style></defs><rect width="1000" height="749" rx="24" fill="#f2f8f6"/><text class="title" x="32" y="54">Attachment, depth, and body orientation</text>
+ </style></defs><rect width="1000" height="749" rx="24" fill="#f2f8f6"/><text class="title" x="32" y="54">Attachment, Depth, and Body Orientation</text>
 <text class="sub" x="33" y="84">Start with a reference point, the body surface, or the side of the body.</text>
 <rect class="panel" x="32" y="108" width="936" height="192" rx="16"/>
 <rect class="panel" x="32" y="315" width="936" height="186" rx="16"/>
 <rect class="panel" x="32" y="516" width="936" height="207" rx="16"/>
 
-<text class="head" x="56" y="143">From the limb’s attachment</text>
+<text class="head" x="56" y="143">From the Limb’s Attachment</text>
 <text class="note" x="56" y="169">Compare two points on the same limb.</text>
 <path class="cloth" d="M345 184q18-16 44-11l37 13-2 47-78-1z"/>
 <path class="skin" d="M412 188q20-9 42-1l108 15q12 2 26-2l113-10q13-1 23 2l40 12 25 0q12 0 12 5-3 6-13 6l-15 1 23 3q9 0 8 5t-10 4l-19-1 16 4q8 2 6 6-2 3-10 3l-40-4-28-9q-14-4-26-3l-106 10q-17 0-31-3l-113-3q-20 0-29-15-6-12-2-25z"/>
@@ -21,7 +21,7 @@
 <text class="tag" x="414" y="279">Proximal</text><text class="tag" x="713" y="279">Distal</text>
 <text class="small" x="504" y="278">Nearer attachment</text><text class="small" x="775" y="278">Farther from attachment</text>
 
-<text class="head" x="56" y="350">From the body surface</text>
+<text class="head" x="56" y="350">From the Body Surface</text>
 <text class="note" x="56" y="377">The skin lies superficial to muscle and bone.</text>
 <path d="M355 366Q522 343 704 366v17Q523 360 355 383Z" fill="#b87765" stroke="#966356"/>
 <path d="M355 383Q523 360 704 383v30Q523 390 355 413Z" fill="#fad59b" stroke="#c99d68"/>
@@ -33,7 +33,7 @@
 <path class="pair" d="M830 369v100"/>
 <text class="tag" x="844" y="374">Superficial</text><text class="tag" x="844" y="474">Deep</text>
 
-<text class="head" x="56" y="551">Back-side and belly-side</text>
+<text class="head" x="56" y="551">Back Side and Belly Side</text>
 <text class="note" x="56" y="578">On a four-legged animal, dorsal is up toward the back</text>
 <text class="note" x="56" y="601">and ventral is down toward the belly.</text>
 <text class="small" x="56" y="633">The head and tail establish a different direction.</text>

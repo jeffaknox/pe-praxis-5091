@@ -570,18 +570,18 @@ function praxisReadingWrittenPractice() {
       <h1 id="praxis-reading-written-practice" tabindex="-1">Open Response Preparation</h1>
       <p>Practice the three kinds of classroom decisions in the ETS framework: developing emergent literacy learners, supporting independent literacy learners, and responding to diverse learners. Together the three constructed responses account for about 25% of the score. Follow the task verbs and answer each part using the evidence supplied.</p>
       <ol class="refs">
-        <li><strong>Plan.</strong> List every required action and count how many responses it asks for. If asked for two strategies, plan two distinct strategies, how to carry out each, and the purpose or benefit of each. Beside each action, note the student evidence you will cite.</li>
-        <li><strong>Write.</strong> Name the skill precisely. Describe what the teacher and students will do and explain why those actions fit. If the prompt asks you to assess progress, give a new task and observable success criteria.</li>
-        <li><strong>Review.</strong> Check every task against the response. Replace broad claims about student ability with claims the available evidence supports.</li>
+        <li>Plan. List every required action and count how many responses it asks for. If asked for two strategies, plan two distinct strategies, how to carry out each, and the purpose or benefit of each. Beside each action, note the student evidence you will cite.</li>
+        <li>Write. Name the skill precisely. Describe what the teacher and students will do and explain why those actions fit. If the prompt asks you to assess progress, give a new task and observable success criteria.</li>
+        <li>Review. Check every task against the response. Replace broad claims about student ability with claims the available evidence supports.</li>
       </ol>
       <h2>Practice Pacing</h2>
       <p>ETS suggests 10 minutes for its sample task. For rehearsal, try one minute to plan, eight to write, and one to review. The Study Companion gives no fixed word count. Follow the actual prompt and cover every required part in clear prose.</p>
       <h2>Apply the ETS 0–3 Scale</h2>
       <ul class="refs">
-        <li><strong>3 · Thorough understanding.</strong> Answers every part specifically, uses accurate literacy knowledge, and supports each instructional decision with meaningful evidence and rationale.</li>
-        <li><strong>2 · General understanding.</strong> Answers most or all parts adequately with generally sound knowledge and support. Look for an implementation step, purpose, or benefit that needs more development.</li>
-        <li><strong>1 · Limited understanding.</strong> Addresses some parts at a basic level. Crucial details, relevant evidence, or rationale may be missing and terminology may be inaccurate. Replace broad advice with a case-specific action.</li>
-        <li><strong>0 · No demonstrated understanding.</strong> The answer has no appropriate response, contains serious conceptual errors, is blank or completely off-topic, or is written in a language other than English. Apply your relevant literacy knowledge directly to the case.</li>
+        <li>3 · Thorough understanding. Answers every part specifically, uses accurate literacy knowledge, and supports each instructional decision with meaningful evidence and rationale.</li>
+        <li>2 · General understanding. Answers most or all parts adequately with generally sound knowledge and support. Look for an implementation step, purpose, or benefit that needs more development.</li>
+        <li>1 · Limited understanding. Addresses some parts at a basic level. Crucial details, relevant evidence, or rationale may be missing and terminology may be inaccurate. Replace broad advice with a case-specific action.</li>
+        <li>0 · No demonstrated understanding. The answer has no appropriate response, contains serious conceptual errors, is blank or completely off-topic, or is written in a language other than English. Apply your relevant literacy knowledge directly to the case.</li>
       </ul>
       <p><a href="${praxisReadingCompanion}#page=23">ETS constructed-response scoring guide and sample responses</a></p>
     </section>
@@ -601,12 +601,12 @@ function praxisReadingWrittenPractice() {
           <details class="literacy-reveal">
             <summary>Review the model response and scoring check</summary>
             ${practice.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
-            <p><strong>Scoring check.</strong> ${html(practice.scoring || practice.check)}</p>
+            <p>Scoring check. ${html(practice.scoring || practice.check)}</p>
           </details>
           ${caseIndex === 0 ? `<details class="literacy-reveal">
             <summary>Compare a partial answer with a revision</summary>
-            <p><strong>Partial answer.</strong> ${html(praxisReadingRevisionExamples[index][0])}</p>
-            <p><strong>Revision.</strong> ${html(praxisReadingRevisionExamples[index][1])}</p>
+            <p>Partial answer. ${html(praxisReadingRevisionExamples[index][0])}</p>
+            <p>Revision. ${html(praxisReadingRevisionExamples[index][1])}</p>
             <p>Check what evidence the revision adds, what the teacher would actually do, and which parts of the full prompt still need a response.</p>
           </details>` : ""}`).join("")}
       </section>`).join("")}

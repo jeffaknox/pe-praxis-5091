@@ -122,9 +122,9 @@ function praxisReadingHome() {
         <h1>Teaching Reading: Elementary</h1>
         <p>Study the six ETS categories and apply what you learn to elementary classroom cases.</p>
         <ul class="praxis-reading-format" aria-label="Exam format">
-          <li><strong>150</strong> minutes</li>
-          <li><strong>90</strong> selected-response questions</li>
-          <li><strong>3</strong> constructed responses</li>
+          <li>150 minutes</li>
+          <li>90 selected-response questions</li>
+          <li>3 constructed responses</li>
         </ul>
       </header>
       ${elementaryStudyDashboard("praxis-5205", praxisReadingSections, praxisReadingRoute)}

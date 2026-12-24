@@ -117,7 +117,7 @@ function elementaryStudyDashboard(exam, sections, route) {
 function elementaryAccountAccess(context) {
   const state = account?.state() || {};
   const message = state.user
-    ? `Signed in as <strong>${html(state.username)}</strong>. Your account works across all TeacherLicensureExams.com study guides.`
+    ? `Signed in as ${html(state.username)}. Your account works across all TeacherLicensureExams.com study guides.`
     : "One TeacherLicensureExams.com account works across all study guides. Sign in to sync topic progress and missed-question review across devices.";
   return `<p class="muted">${message}</p>
     <div class="actions">${button(state.user ? "Manage account" : "Sign in or create an account", "account/" + context)}</div>`;

@@ -116,7 +116,7 @@ function literacyPracticeCards(exam, selectedSection) {
           ${queueCount ? start("missed", "Retry missed questions") : "<p>Questions appear here after an incorrect answer in a topic quiz or a practice set, or after an assessment is submitted.</p>"}</section>
       </div>
       <section class="panel subsection"><h2>Practice by ${exam === "nes-890" ? "Subarea" : "Content Category"}</h2>
-        ${selected ? `<p>Recommended review · <strong>${html(selected.title)}</strong></p>` : ""}
+        ${selected ? `<p>Recommended review · ${html(selected.title)}</p>` : ""}
         <p>Answer 15 questions from one area with feedback as you go.</p>
         <div class="actions">${sections.map(section => start("section", section.title, section.id)).join("")}</div>
       </section>
@@ -212,9 +212,9 @@ function literacyPracticeView(exam, activity) {
 function literacyAnswerFeedback(item, selected) {
   const correct = selected === item.answer;
   const explanation = item.explanations?.[selected] || item.explanation || "";
-  const right = correct ? "" : `<br><strong>Correct answer</strong> · ${html(item.options[item.answer])}`;
+  const right = correct ? "" : `<br>Correct answer · ${html(item.options[item.answer])}`;
   const lesson = !correct && item.path ? ` <a href="#${item.path}">Review the lesson</a>` : "";
-  return `<p class="feedback"><strong>${correct ? "Correct." : selected === undefined ? "Unanswered." : "Incorrect."}</strong> ${html(explanation || item.explanations?.[item.answer])}${right}${lesson}</p>`;
+  return `<p class="feedback">${correct ? "Correct." : selected === undefined ? "Unanswered." : "Incorrect."} ${html(explanation || item.explanations?.[item.answer])}${right}${lesson}</p>`;
 }
 
 function literacyPracticeResults(exam, report) {
@@ -229,7 +229,7 @@ function literacyPracticeResults(exam, report) {
       ${intro(report.title + " Results", (report.timedOut ? "Time expired. " : "") + correct + " of " + questions.length + " correct.")}
       <div class="actions">${button("Open missed-question review", route + "/practice", true)} ${button("Open my study plan", route + "/progress")}</div>
       <section class="lesson subsection"><h2>Review Your Answers</h2>
-        <ol class="quiz-results">${questions.map((item, index) => item ? `<li><strong>${html(item.prompt)}</strong>
+        <ol class="quiz-results">${questions.map((item, index) => item ? `<li>${html(item.prompt)}
           <p>Your answer · ${html(item.options[report.answers[index]] ?? "Unanswered")}</p>${literacyAnswerFeedback(item, report.answers[index])}</li>` : "").join("")}</ol>
       </section>
     </article>`;

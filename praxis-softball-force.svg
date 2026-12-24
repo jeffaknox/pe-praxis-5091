@@ -12,7 +12,7 @@
     <path d="M179 211l69-70"/><path d="M249 135l-64-65"/><path d="M530 72l-65 65"/>
   </g>
   <g fill="#173d44" font-family="system-ui,sans-serif" text-anchor="middle" font-size="18">
-    <text x="180" y="32" font-weight="bold">Runner on first</text><text x="540" y="32" font-weight="bold">Runner on second only</text>
+    <text x="180" y="32" font-weight="bold">Runner on First</text><text x="540" y="32" font-weight="bold">Runner on Second Only</text>
     <text x="180" y="273">Force at second</text><text x="540" y="273">Tag the runner going to third</text>
     <text x="180" y="295" font-size="15">A fair grounder forces the runner to advance.</text>
     <text x="540" y="295" font-size="15">The runner on second can stay.</text>

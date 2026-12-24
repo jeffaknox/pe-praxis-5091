@@ -135,7 +135,7 @@ function nesWritingCase(item, index, workedExample) {
       <h3 id="writing-case-${practiceId}" tabindex="-1">${html(item.title)}</h3>
       <p>${html(item.scenario)}</p>
       ${item.additional ? `<p>${html(item.additional)}</p>` : ""}
-      <p><strong>Your task.</strong> Identify one significant strength and one specific need with exhibit evidence for each. Teach the need with one concrete activity and explain how the activity addresses the pattern you identified. Aim for approximately 150–300 words.</p>
+      <p>Your task. Identify one significant strength and one specific need with exhibit evidence for each. Teach the need with one concrete activity and explain how the activity addresses the pattern you identified. Aim for approximately 150–300 words.</p>
       ${item.planning ? `<details class="literacy-reveal">
         <summary>Review the workbook planning guide</summary>
         <p>${html(item.planning)}</p>
@@ -145,7 +145,7 @@ function nesWritingCase(item, index, workedExample) {
       ${scoredComparison || `<details class="literacy-reveal">
         <summary>Review the model and scoring notes</summary>
         ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
-        <p><strong>Scoring notes.</strong> ${html(item.check)}</p>
+        <p>Scoring notes. ${html(item.check)}</p>
       </details>`}
     </section>`;
 }
@@ -195,24 +195,24 @@ function nesReadingResponsePractice() {
       </div>
       <h3>Plan, Write, and Check</h3>
       <ol class="refs">
-        <li><strong>Plan four short notes.</strong> Record a strength, a need, a targeted strategy, and why it should work. <strong>Choose one strength and one need.</strong> Jot two pieces of evidence for a pattern when available. Use the most specific claim the exhibits justify.</li>
-        <li><strong>Write the analysis.</strong> Pair each skill label with what the student actually did. For comprehension, use relevant words or events from the passage alongside the student’s response.</li>
-        <li><strong>Describe one activity.</strong> Name materials or give an example, then state what the teacher models, what the student practices, and what feedback the teacher gives.</li>
-        <li><strong>Explain why it fits.</strong> Connect the task to the misread word, missed relationship, or other evidence. If space permits, include one fresh item that would show the student can apply the skill independently.</li>
+        <li>Plan four notes: one strength, one need, a teaching strategy, and why it fits. Jot two pieces of evidence for a pattern when available. Use the most specific claim the exhibits justify.</li>
+        <li>Write the analysis. Pair each skill label with what the student actually did. For comprehension, use relevant words or events from the passage alongside the student’s response.</li>
+        <li>Describe one activity. Name materials or give an example, then state what the teacher models, what the student practices, and what feedback the teacher gives.</li>
+        <li>Explain why it fits. Connect the task to the misread word, missed relationship, or other evidence. If space permits, include one fresh item that would show the student can apply the skill independently.</li>
       </ol>
       <p>For a timed rehearsal, try 20 minutes per case as a starting point: 4 to read and plan, 12 to write, and 4 to review. Adjust your budget based on your full-length practice.</p>
       <h3>Score and Revise Your Draft</h3>
       <ul class="refs">
-        <li><strong>Purpose.</strong> Underline where you answer each of the four tasks. Add any missing part.</li>
-        <li><strong>Subject knowledge.</strong> Circle the skill labels. Check that your terminology and teaching routine match the evidence.</li>
-        <li><strong>Support.</strong> Box the specific words, answers, or behaviors that demonstrate the strength and need. Replace general claims with evidence.</li>
-        <li><strong>Rationale.</strong> Mark the sentence explaining how the routine will move this learner toward the target. Rewrite it if it could apply to any lesson.</li>
+        <li>Purpose. Underline where you answer each of the four tasks. Add any missing part.</li>
+        <li>Subject knowledge. Circle the skill labels. Check that your terminology and teaching routine match the evidence.</li>
+        <li>Support. Box the specific words, answers, or behaviors that demonstrate the strength and need. Replace general claims with evidence.</li>
+        <li>Rationale. Mark the sentence explaining how the routine will move this learner toward the target. Rewrite it if it could apply to any lesson.</li>
       </ul>
       <p>Use Pearson’s holistic 1–4 scale after the four checks. A 4 reflects a complete, accurate, well-supported response with clear reasoning. A 3 generally meets the task with adequate evidence and reasoning. A 2 is partial or uneven. A 1 shows limited understanding and support. Use one overall practice score per case.</p>
       <details class="literacy-reveal">
         <summary>See how to revise a vague recommendation</summary>
-        <p><strong>First draft.</strong> “Dev understands the article but has trouble with higher-order thinking. I would use a graphic organizer to improve comprehension.”</p>
-        <p><strong>Targeted revision.</strong> “Dev accurately recalls the 18% increase and identifies both the added hours and the robotics club. He treats one parent’s experience as proof that the new hours caused the overall increase. I would model sorting details by what they establish and what they leave open. Dev would use the parent’s account and the concurrent club to write a qualified conclusion. This gives him a way to test whether a detail supports the size and certainty of his claim.”</p>
+        <p>First draft. “Dev understands the article but has trouble with higher-order thinking. I would use a graphic organizer to improve comprehension.”</p>
+        <p>Targeted revision. “Dev accurately recalls the 18% increase and identifies both the added hours and the robotics club. He treats one parent’s experience as proof that the new hours caused the overall increase. I would model sorting details by what they establish and what they leave open. Dev would use the parent’s account and the concurrent club to write a qualified conclusion. This gives him a way to test whether a detail supports the size and certainty of his claim.”</p>
         <p>The revision supplies evidence for each claim, tells Dev what to do with the organizer, and explains the reasoning the routine develops. Expand it to a full response during practice.</p>
       </details>
       <ul class="refs subsection">

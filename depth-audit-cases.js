@@ -85,7 +85,7 @@ function auditEvidenceExplorer(id) {
     <label class="reading-progress-label">Evidence to Interpret
       <select data-audit-view>${views.map(([name], index) => `<option value="${index}">${html(name)}</option>`).join("")}</select>
     </label>
-    ${views.map(([name, data, note], index) => `<div class="feedback" data-audit-result="${index}" ${index ? "hidden" : ""}><p><strong>${html(data)}</strong></p><p>${html(note)}</p></div>`).join("")}
+    ${views.map(([name, data, note], index) => `<div class="feedback" data-audit-result="${index}" ${index ? "hidden" : ""}><p>${html(data)}</p><p>${html(note)}</p></div>`).join("")}
     <p data-audit-status role="status"></p>
   </div>`;
 }
@@ -111,14 +111,14 @@ function auditDepthPractice(id) {
     <div class="depth-block"><h3>${html(title)}</h3><p class="meta">Original practice case</p><p>${html(exhibit)}</p>
       ${assets.includes("book-illustration") ? auditLearningMedia(id, "book-illustration") : ""}
       <ol class="depth-flow audit-reasoning" aria-label="Worked reasoning comparison">
-        <li><strong>Reason From the Evidence</strong><span>${html(rationale)}</span></li>
-        <li><strong>Compare Another Explanation or Approach</strong><span>${html(comparison)}</span></li>
+        <li><span class="flow-label">Reason From the Evidence</span><span>${html(rationale)}</span></li>
+        <li><span class="flow-label">Consider Another Option</span><span>${html(comparison)}</span></li>
       </ol>
     </div>
     ${id === "biomechanics-and-kinesiology" ? auditTorqueExplorer() : auditEvidenceExplorer(id)}
     <section class="depth-block"><h3>Independent Transfer Case</h3><p>${html(transfer)}</p>
       <details class="literacy-reveal"><summary>Compare Your Response With the Model</summary><p>${html(model)}</p>
-      <p><strong>Self-check.</strong> Identify the evidence, explain the decision it supports, and state what a fresh observation should show.</p></details>
+      </details>
     </section>
     ${auditLearningMedia(id, assets.replace("book-illustration,", ""))}
   </section>` + amberLessonStudy(id);
@@ -130,14 +130,14 @@ function auditWritingDepth(id) {
   const [title, partial, developed, comparison, transfer, model] = row;
   return `<section class="subsection audit-writing-practice"><h4>${html(title)}</h4>
     <details class="literacy-reveal"><summary>Compare Two Draft Excerpts</summary>
-      <p><strong>Partial response.</strong> ${html(partial)}</p>
-      <p><strong>Better supported response.</strong> ${html(developed)}</p>
-      <p><strong>What changes the score.</strong> ${html(comparison)}</p>
+      <p>Partial response. ${html(partial)}</p>
+      <p>Better supported response. ${html(developed)}</p>
+      <p>What changes the score. ${html(comparison)}</p>
     </details>
     <h4 class="subsection">Independent Writing Case</h4><p>${html(transfer)}</p>
     <p class="meta">Use the same task structure: cite one strength and one need, describe instruction, and explain how it addresses the need.</p>
     <details class="literacy-reveal"><summary>Review the Independent Case Criteria</summary>
-      <p>${html(model)}</p><p>Check that your response uses this exhibit’s actual evidence, connects the routine to the need, and gives an independent measure.</p>
+      <p>${html(model)}</p>
     </details>
   </section>`;
 }

@@ -117,7 +117,7 @@ function elementaryLiteracyPage(state) {
 
       <section class="lesson" aria-labelledby="literacy-map-title">
         <h2 id="literacy-map-title">How the Literacy Exams Align</h2>
-        <p><strong>Praxis 5205</strong> has 90 selected-response questions and 3 constructed responses. <strong>NES 890</strong> has 100 multiple-choice questions and 2 open responses, one on foundational skills and one on reading comprehension.</p>
+        <p>Praxis 5205 has 90 selected-response questions and 3 constructed responses. NES 890 has 100 multiple-choice questions and 2 open responses, one on foundational skills and one on reading comprehension.</p>
         <div class="literacy-table-wrap" tabindex="0" role="region" aria-label="Literacy exam alignment">
           <table class="literacy-table">
             <thead><tr><th scope="col">Study topic</th><th scope="col">Praxis 5205</th><th scope="col">NES 890</th></tr></thead>
@@ -141,12 +141,12 @@ function elementaryLiteracyPage(state) {
         <h2 id="literacy-sounds-title">From Spoken Sounds to Print</h2>
         <h3>Listen for the Unit of Sound</h3>
         <ul class="refs">
-          <li><strong>Phonological awareness</strong> includes noticing and working with syllables, rhyme, onset and rime, and individual sounds. Clapping the two syllables in “sunset” is one example.</li>
-          <li><strong>Phonemic awareness</strong> deals with individual sounds in spoken words. Blend /m/ /ă/ /p/ to say “map,” segment “map” into three sounds, or change /m/ to /t/ to say “tap.” You can assess these skills orally.</li>
-          <li><strong>Phonics</strong> links sounds to their spellings. A student decodes <em>map</em> by using the letters to read the word. A student encodes it by hearing the sounds and choosing letters to spell them.</li>
+          <li><dfn>Phonological awareness</dfn> includes noticing and working with syllables, rhyme, onset and rime, and individual sounds. Clapping the two syllables in “sunset” is one example.</li>
+          <li><dfn>Phonemic awareness</dfn> deals with individual sounds in spoken words. Blend /m/ /ă/ /p/ to say “map,” segment “map” into three sounds, or change /m/ to /t/ to say “tap.” You can assess these skills orally.</li>
+          <li><dfn>Phonics</dfn> links sounds to their spellings. A student decodes <em>map</em> by using the letters to read the word. A student encodes it by hearing the sounds and choosing letters to spell them.</li>
         </ul>
         <h3>Teach Sound–Spelling Connections</h3>
-        <p>The alphabetic principle is the understanding that written letters and letter groups represent speech sounds. Use one sound box per phoneme. The word <em>ship</em> has four letters and three phonemes, so the student places <strong>sh</strong>, <strong>i</strong>, and <strong>p</strong> in three boxes. In <em>slip</em>, the blend <strong>sl</strong> represents two phonemes and needs two boxes.</p>
+        <p>The alphabetic principle is the understanding that written letters and letter groups represent speech sounds. Use one sound box per phoneme. The word <em>ship</em> has four letters and three phonemes, so the student places sh, i, and p in three boxes. In <em>slip</em>, the blend sl represents two phonemes and needs two boxes.</p>
         <ol class="refs">
           <li>Say a word and model how to segment it aloud. Students move one counter for each sound.</li>
           <li>Replace the counters with letters or letter groups the class has learned. Students blend the sounds to read the word.</li>
@@ -170,8 +170,8 @@ function elementaryLiteracyPage(state) {
         </table>
         <details class="literacy-reveal">
           <summary>Review the instructional decision</summary>
-          <p>Mia segments individual sounds in the words sampled. She also uses short <em>a</em> successfully in the sampled words. Her repeated short-<em>i</em> substitutions in reading and spelling point to a need to connect /ĭ/ with <strong>i</strong> and distinguish it from /ă/ with <strong>a</strong>.</p>
-          <p>After modeling /ĭ/ → <strong>i</strong>, have her build and read <em>pat</em> and <em>pit</em>, changing only the vowel tile. Then dictate a different pair for her to map and write. In a later check, ask her to read and spell new words with both vowels. Record whether she maps the medial sound accurately in each task and use the pattern to plan the next lesson.</p>
+          <p>Mia segments individual sounds in the words sampled. She also uses short <em>a</em> successfully in the sampled words. Her repeated short-<em>i</em> substitutions in reading and spelling point to a need to connect /ĭ/ with i and distinguish it from /ă/ with a.</p>
+          <p>After modeling /ĭ/ → i, have her build and read <em>pat</em> and <em>pit</em>, changing only the vowel tile. Then dictate a different pair for her to map and write. In a later check, ask her to read and spell new words with both vowels. Record whether she maps the medial sound accurately in each task and use the pattern to plan the next lesson.</p>
         </details>
       </section>
 
@@ -187,9 +187,9 @@ function elementaryLiteracyPage(state) {
         </ol>
         <details class="literacy-reveal">
           <summary>Reveal the Praxis model response and scoring check</summary>
-          <p><strong>Task 1.</strong> Mia needs to apply the short-<em>i</em> sound–spelling correspondence in CVC words. She segments “sit” and “pin” accurately when she hears them, but reads <em>sit</em> as “sat” and writes <em>fat</em> for “fit.” The pattern appears when she has to connect the medial sound and letter in print.</p>
-          <p><strong>Task 2.</strong> In a small group with the same need, I would say “pit,” model pushing a counter for each sound, and replace the middle counter with <strong>i</strong> while saying /ĭ/. Students would read <em>pit</em>, change <strong>i</strong> to <strong>a</strong> to read <em>pat</em>, then spell a different short-<em>i</em> word from dictation. Keeping the consonants fixed during the model draws attention to how changing the middle letter changes the sound. The next day I would record the medial vowel on fresh reading items such as <em>rid</em> and <em>mad</em> and fresh dictated items such as “hid” and “bag.” If <em>i</em> errors persist in either task, I would reteach and practice that direction of the sound–spelling connection.</p>
-          <p><strong>Self-score.</strong> ETS uses a 0–3 rubric. Check that you answered both tasks, used accurate terminology, supported the diagnosis with specific evidence, and explained your teaching and assessment choices.</p>
+          <p>Task 1. Mia needs to apply the short-<em>i</em> sound–spelling correspondence in CVC words. She segments “sit” and “pin” accurately when she hears them, but reads <em>sit</em> as “sat” and writes <em>fat</em> for “fit.” The pattern appears when she has to connect the medial sound and letter in print.</p>
+          <p>Task 2. In a small group with the same need, I would say “pit,” model pushing a counter for each sound, and replace the middle counter with i while saying /ĭ/. Students would read <em>pit</em>, change i to a to read <em>pat</em>, then spell a different short-<em>i</em> word from dictation. Keeping the consonants fixed during the model draws attention to how changing the middle letter changes the sound. The next day I would record the medial vowel on fresh reading items such as <em>rid</em> and <em>mad</em> and fresh dictated items such as “hid” and “bag.” If <em>i</em> errors persist in either task, I would reteach and practice that direction of the sound–spelling connection.</p>
+          <p>Self-score. ETS uses a 0–3 rubric. Check that you answered both tasks, used accurate terminology, supported the diagnosis with specific evidence, and explained your teaching and assessment choices.</p>
         </details>
       </section>
 
@@ -204,8 +204,8 @@ function elementaryLiteracyPage(state) {
         <details class="literacy-reveal">
           <summary>Reveal the NES model response and scoring check</summary>
           <p>Luis shows strength in segmenting the individual sounds in words with the sound /sh/. He identifies each sound in “ship” and “shop” when no print is present. His most significant need in this sample is connecting the digraph <em>sh</em> to the single sound /sh/. He reads <em>shed</em> as “sed” and <em>mash</em> as “mass,” so the pattern occurs in both initial and final positions. His spelling <em>sop</em> for “shop” also shows difficulty representing /sh/ in print.</p>
-          <p>I would model the correspondence with sound boxes. After saying “shop,” I would have Luis move three counters for the sounds he already hears. I would replace the first counter with a tile printed <strong>sh</strong> and have him blend the whole word. We would repeat the routine with <em>fish</em> to practice the digraph in final position. He would then read and spell new examples with known letters, such as <em>shut</em> and <em>dish</em>. This routine uses his oral segmentation strength to connect one phoneme to its two-letter spelling. Practicing in both positions helps him look for the letters together wherever the digraph appears.</p>
-          <p><strong>Self-score.</strong> Use Pearson’s four criteria. Check that you fulfilled the prompt, applied foundational reading knowledge accurately, supported your claims with evidence, and explained how your routine addresses the need.</p>
+          <p>I would model the correspondence with sound boxes. After saying “shop,” I would have Luis move three counters for the sounds he already hears. I would replace the first counter with a tile printed sh and have him blend the whole word. We would repeat the routine with <em>fish</em> to practice the digraph in final position. He would then read and spell new examples with known letters, such as <em>shut</em> and <em>dish</em>. This routine uses his oral segmentation strength to connect one phoneme to its two-letter spelling. Practicing in both positions helps him look for the letters together wherever the digraph appears.</p>
+          <p>Self-score. Use Pearson’s four criteria. Check that you fulfilled the prompt, applied foundational reading knowledge accurately, supported your claims with evidence, and explained how your routine addresses the need.</p>
         </details>
         <ul class="refs"><li><a href="https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_CRI_890.htm">Pearson open-response directions and scoring information</a></li></ul>
       </section>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 595" width="1160" height="595" role="img" aria-labelledby="title desc">
-<title id="title">Inside a skeletal muscle</title>
+<title id="title">Inside a Skeletal Muscle</title>
 <desc id="desc">A bent arm locates the biceps. A single continuous cutaway pulls one fascicle from the whole muscle, one muscle fiber from the fascicle, and one myofibril from the fiber.</desc>
 <defs>
   <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f9e6d4"/><stop offset=".65" stop-color="#dfa88e"/><stop offset="1" stop-color="#c38573"/></linearGradient>
@@ -11,7 +11,7 @@
   <style>
   text{font-family:system-ui,sans-serif;fill:#18383c}
   .lead{fill:none;stroke:#597375;stroke-width:1.6;stroke-linejoin:round}
-  .dot{fill:#597375} .label{font-size:20px;font-weight:700} .note{font-size:16px;fill:#496468}
+  .dot{fill:#597375} .label{font-size:20px;font-weight:550} .note{font-size:16px;fill:#496468}
   .bundle{fill:#e58e85;stroke:#a44952;stroke-width:1.5} .selected{fill:#ffe5d2;stroke:#88424c;stroke-width:2}
   .seed{fill:#a53c4d} .pale{fill:#af5161;stroke:#f7b9af;stroke-width:1}
   .myofibril{fill:#a95266;stroke:#ec9f9f;stroke-width:1} .faint{fill:none;stroke:#ffd5c2;stroke-width:2.5;opacity:.58}
@@ -19,7 +19,7 @@
 </defs>
 <rect width="1160" height="595" rx="20" fill="#fbfaf6"/>
 <path d="M28 102H1132" stroke="#d5e1dc"/>
-<text x="29" y="49" font-size="32" font-weight="760">Inside a skeletal muscle</text>
+<text x="29" y="49" font-size="32" font-weight="760">Inside a Skeletal Muscle</text>
 <text x="30" y="77" class="note">Follow the cutaway from the biceps to the structures inside a single muscle cell.</text>
 
 <!-- Bent arm with biceps highlighted -->

@@ -186,7 +186,7 @@ function literacyAssessmentComparison(diagnosticReport, fullKey, fullReport) {
   const final = fullReport ? readingAssessmentItemResults(fullKey, fullReport) : [];
   const score = (items, section) => {
     const sample = items.filter(item => item.section === section);
-    return sample.length ? sample.filter(item => item.right).length + " / " + sample.length : "—";
+    return sample.length ? sample.filter(item => item.right).length + " / " + sample.length : "No Attempt";
   };
   const rows = full.guide.sections.map(section => {
     const sample = final.filter(item => item.section === section.id);
@@ -298,6 +298,6 @@ function literacyVideoStudy(exam, id) {
     <section class="panel subsection">
       <h2>Watch and Apply</h2>
       <p>${link(url, title)} · Institute of Education Sciences</p>
-      <p><strong>Focus question.</strong> ${html(prompt)}</p>
+      <p>Focus question. ${html(prompt)}</p>
     </section>`;
 }

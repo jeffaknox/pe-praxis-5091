@@ -16,7 +16,7 @@ const licensureStates = [
         title: "Elementary Education",
         grades: "K–5",
         framework: elementaryEducationFramework,
-        summary: "Exam paths and study guides for Praxis 5205 and NES 890"
+        summary: "Praxis 5205, NES 890, and Praxis 5002 study guides and practice exams"
       },
       {
         slug: "integrated-early-childhood",
@@ -69,8 +69,8 @@ function licensureHome(state = licensureStates[0]) {
   return '<section class="licensure-hero" aria-labelledby="licensure-title"><div>' +
     '<h1 id="licensure-title">Teacher Licensure Exams</h1>' +
     '<p>Find your teaching endorsement and prepare for your licensure exams.</p></div>' +
-    '<div class="licensure-launch"><span>Now serving</span><strong>' + html(state.title) + '</strong>' +
-    '<p>Starting with teacher candidates at ' + html(state.launchProgram) + '.</p></div></section>' +
+    '<div class="licensure-launch"><h2>' + html(state.title) + '</h2>' +
+    '<p>Includes licensure pathways used by ' + html(state.launchProgram) + '.</p></div></section>' +
     stateLinks +
     '<section class="licensure-directory" aria-labelledby="licensure-endorsements">' +
     '<h2 id="licensure-endorsements">' + html(state.title) + ' Endorsements</h2>' +
@@ -89,8 +89,7 @@ function endorsementPage(state, endorsement) {
     '<span class="kicker">' + html(state.title) + ' · Grades ' + html(endorsement.grades) + '</span>' +
     '<h1 id="endorsement-title">' + html(endorsement.title) + '</h1>' +
     endorsementStatus(endorsement) +
-    '<p>This guide will cover ' + html(endorsement.summary.toLowerCase()) +
-    ' for this endorsement.</p></section>';
+    '<p>Planned topics include ' + html(endorsement.summary[0].toLowerCase() + endorsement.summary.slice(1)) + '.</p></section>';
 }
 
 function elementaryEducationFramework(state) {
@@ -121,7 +120,7 @@ function elementaryEducationFramework(state) {
         <article class="card elementary-option">
           <h3>Praxis 5205</h3>
           <p>Teaching Reading: Elementary</p>
-          <p class="elementary-score">Tennessee qualifying score <strong>159</strong></p>
+          <p class="elementary-score">Tennessee qualifying score 159</p>
           ${button("Open Praxis 5205 study guide", praxisReadingRoute, true)}
           ${literacyProviderLink("praxis-5205", "preparation")}
           ${literacyProviderLink("praxis-5205", "details")}
@@ -129,7 +128,7 @@ function elementaryEducationFramework(state) {
         <article class="card elementary-option">
           <h3>NES 890</h3>
           <p>Foundations of Reading</p>
-          <p class="elementary-score">Tennessee qualifying score <strong>240</strong></p>
+          <p class="elementary-score">Tennessee qualifying score 240</p>
           ${button("Open NES 890 study guide", nesReadingRoute, true)}
           ${literacyProviderLink("nes-890", "preparation")}
           ${literacyProviderLink("nes-890", "details")}
@@ -171,7 +170,7 @@ function elementaryEducationFramework(state) {
       <div class="grid">
         <article class="card elementary-option">
           <h3>Praxis Multiple Subjects</h3>
-          <p>Register for all four together with <strong>5001</strong>, or schedule the subtests individually.</p>
+          <p>Register for all four together with 5001, or schedule the subtests individually.</p>
           <table>
             <caption>Tennessee qualifying scores</caption>
             <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
@@ -211,8 +210,8 @@ function elementaryEducationFramework(state) {
     <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
       <h2 id="elementary-prep">Study Guides in Development</h2>
       <ul class="refs">
-        <li><strong>Content knowledge</strong> · Study guides for mathematics, social studies, and science.</li>
-        <li><strong>Practice and review</strong> · Practice and study plans for the remaining content subtests.</li>
+        <li>Content knowledge · Study guides for mathematics, social studies, and science.</li>
+        <li>Practice and review · Practice and study plans for the remaining content subtests.</li>
       </ul>
     </section>
     <p class="elementary-source muted">Requirements reflect the Carson-Newman advising sheet for October 6, 2026 through August 31, 2027. Confirm your selections with your advisor before registering.
@@ -236,8 +235,8 @@ function elementaryExamChoice(state) {
           <article class="card elementary-option">
             <h3>Praxis 5205</h3>
             <p>Teaching Reading: Elementary</p>
-            <p><strong>150 minutes</strong><br>90 selected-response questions and 3 constructed responses</p>
-            <p>Tennessee qualifying score <strong>159</strong></p>
+            <p>150 minutes<br>90 selected-response questions and 3 constructed responses</p>
+            <p>Tennessee qualifying score 159</p>
             ${button("Study for Praxis 5205", praxisReadingRoute, true)}
             ${literacyProviderLink("praxis-5205", "preparation")}
             ${literacyProviderLink("praxis-5205", "details")}
@@ -245,8 +244,8 @@ function elementaryExamChoice(state) {
           <article class="card elementary-option">
             <h3>NES 890</h3>
             <p>Foundations of Reading</p>
-            <p><strong>4 hours of testing</strong><br>100 multiple-choice questions and 2 open-response assignments</p>
-            <p>Tennessee qualifying score <strong>240</strong></p>
+            <p>4 hours of testing<br>100 multiple-choice questions and 2 open-response assignments</p>
+            <p>Tennessee qualifying score 240</p>
             ${button("Study for NES 890", nesReadingRoute, true)}
             ${literacyProviderLink("nes-890", "preparation")}
             ${literacyProviderLink("nes-890", "details")}
@@ -256,8 +255,8 @@ function elementaryExamChoice(state) {
       </section>
       <section class="panel subsection" aria-labelledby="elementary-compare-content">
         <h2 id="elementary-compare-content">Choose a Content Knowledge Route</h2>
-        <p><strong>Praxis.</strong> Complete all four Elementary Education Multiple Subjects subtests, 5002–5005. Use 5001 to book them together, or schedule them individually.</p>
-        <p><strong>NES.</strong> Complete both Elementary Education subtests, 113 and 114. The literacy component of 113 is part of the content route. You still need a separate literacy assessment.</p>
+        <p>Praxis. Complete all four Elementary Education Multiple Subjects subtests, 5002–5005. Use 5001 to book them together, or schedule them individually.</p>
+        <p>NES. Complete both Elementary Education subtests, 113 and 114. The literacy component of 113 is part of the content route. You still need a separate literacy assessment.</p>
         <p>Confirm your test codes and any program-specific requirements with your advisor before registering.</p>
         <div class="actions">${button("View the Elementary Education exam codes and qualifying scores", elementaryRoute)}</div>
       </section>
