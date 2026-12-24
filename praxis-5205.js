@@ -127,25 +127,8 @@ function praxisReadingHome() {
           <li><strong>3</strong> constructed responses</li>
         </ul>
       </header>
-      <section class="subsection" aria-labelledby="praxis-reading-assessments">
-        <h2 class="heading" id="praxis-reading-assessments">Practice Exams</h2>
-        <div class="grid">
-          <article class="card practice-card">
-            <h3>Diagnostic and Study Plan</h3>
-            <p>Take an untimed diagnostic. Get a study plan that links missed skills to the relevant lessons and quizzes.</p>
-            <div class="actions">
-              ${button("Open diagnostic", praxisReadingRoute + "/diagnostic", true)}
-              ${button("My study plan", praxisReadingRoute + "/diagnostic/results")}
-            </div>
-          </article>
-          <article class="card practice-card">
-            <h3>Full-Length Practice Exam</h3>
-            <p>Practice with 90 selected-response questions and three written tasks in one 150-minute session.</p>
-            <div class="actions">${button("Open full-length exam", praxisReadingRoute + "/full-exam", true)}</div>
-          </article>
-        </div>
-      </section>
-      <section class="subsection" aria-labelledby="praxis-reading-sections">
+      ${elementaryStudyDashboard("praxis-5205", praxisReadingSections, praxisReadingRoute)}
+    <section class="subsection" aria-labelledby="praxis-reading-sections">
         <div class="heading">
           <h2 id="praxis-reading-sections">Study by ETS Category</h2>
           <p>Each study page includes a 15-question quiz. Category weights and exam question counts are approximate.</p>
@@ -176,12 +159,12 @@ function praxisReadingSection(section) {
         <h1>${html(section.title)}</h1>
         <p>${html(section.summary)}</p>
       </header>
-      ${section.topics.map(([title, description]) => `
+      ${section.topics.map(([title, description], topicIndex) => `
         <section class="lesson subsection">
-          <h2>${html(title)}</h2>
+          <h2 id="elementary-topic-${topicIndex + 1}" tabindex="-1">${html(title)}</h2>
           <p>${html(description)}</p>
         </section>`).join("")}
-      ${elementaryReadingDepth("praxis-5205", section.id)}
+      ${elementaryReadingDepth("praxis-5205", section.id, section.topics.length)}
       <section class="lesson subsection">
         <h2>Apply It to a Classroom Case</h2>
         <p>${html(section.scenario)}</p>
@@ -196,6 +179,7 @@ function praxisReadingSection(section) {
         <li><a href="${praxisReadingCompanion}#page=${section.sourcePage}">ETS content outline for Category ${section.number}</a></li>
         ${sharedPractice ? '<li><a href="#tennessee/elementary-education/literacy">Shared phonics lesson and Praxis writing exercise</a></li>' : ""}
       </ul>
+      ${elementaryLessonCompletion("praxis-5205", section.id)}
       <nav aria-label="Praxis 5205 study sections" class="actions">
         ${previous ? button("Previous section", praxisReadingRoute + "/" + previous.id) : ""}
         ${next ? button("Next section", praxisReadingRoute + "/" + next.id, true) : button("All six sections", praxisReadingRoute, true)}

@@ -975,6 +975,10 @@ function render() {
   const readingSection = praxisReadingPage ? praxisReadingSections.find(section => section.id === topic) : null;
   const nesReadingPage = endorsement?.slug === "elementary-education" && detail === "nes-890";
   const nesReadingSection = nesReadingPage ? nesReadingSections.find(section => section.id === topic) : null;
+  const elementaryReadingSection = readingSection || nesReadingSection;
+  if (elementaryReadingSection && (!activity || /^topic-[1-9]\d*$/.test(activity))) {
+    rememberElementaryLesson(detail, elementaryReadingSection.id);
+  }
   const nesReadingAssessmentKey = "nes-890-" + topic;
   const nesReadingAssessment = nesReadingPage && Object.hasOwn(readingAssessments, nesReadingAssessmentKey) ? readingAssessments[nesReadingAssessmentKey] : null;
   const directoryPage = page === "licensure" || Boolean(state);
@@ -1012,7 +1016,9 @@ function render() {
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
   const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
-  main.innerHTML = praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection) :
+  main.innerHTML = praxisReadingPage && topic === "topics" ? elementaryStudyTopics("praxis-5205", praxisReadingSections, praxisReadingRoute) :
+    nesReadingPage && topic === "topics" ? elementaryStudyTopics("nes-890", nesReadingSections, nesReadingRoute) :
+    praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection) :
     nesReadingAssessment ? readingAssessmentPage(nesReadingAssessmentKey, activity) :
     nesReadingPage ? (topic ? (nesReadingSection ? nesReadingLesson(nesReadingSection) : notFound()) : nesReadingHome()) :
     elementaryChoicePage ? elementaryExamChoice(state) :
@@ -1294,6 +1300,8 @@ window.addEventListener("hashchange", () => {
   render();
   window.scrollTo(0, 0);
   main.focus({ preventScroll: true });
+  focusElementaryTopic();
 });
 render();
+focusElementaryTopic();
 account?.connect();

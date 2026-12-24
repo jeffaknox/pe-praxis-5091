@@ -165,24 +165,7 @@ function nesReadingHome() {
         <li><strong>2</strong> open-response assignments</li>
       </ul>
     </header>
-    <section class="subsection" aria-labelledby="nes-reading-practice">
-      <h2 class="heading" id="nes-reading-practice">Practice Exams</h2>
-      <div class="grid">
-        <article class="card practice-card">
-          <h3>Diagnostic and Study Plan</h3>
-          <p>Answer 30 untimed questions and try both written assignments. Your results link you to the skills to review.</p>
-          <div class="actions">
-            ${button("Open NES 890 diagnostic", nesReadingRoute + "/diagnostic", true)}
-            ${button("My NES 890 study plan", nesReadingRoute + "/diagnostic/results")}
-          </div>
-        </article>
-        <article class="card practice-card">
-          <h3>Full-Length Practice Exam</h3>
-          <p>Complete 100 new multiple-choice questions and two written assignments in a four-hour practice session.</p>
-          <div class="actions">${button("Open NES 890 full-length exam", nesReadingRoute + "/full-exam", true)}</div>
-        </article>
-      </div>
-    </section>
+    ${elementaryStudyDashboard("nes-890", nesReadingSections, nesReadingRoute)}
     <section class="subsection" aria-labelledby="nes-reading-sections">
       <div class="heading">
         <h2 id="nes-reading-sections">Study by Pearson Subarea</h2>
@@ -216,13 +199,13 @@ function nesReadingLesson(section) {
         <p>${html(section.summary)}</p>
         ${section.id === "open-response" ? "<p>On test day, this subarea is written. The quiz on this page helps you practice interpreting exhibits and choosing what to include in a response.</p>" : ""}
       </header>
-      ${section.lessons.map(([objective, title, ...paragraphs]) => `
+      ${section.lessons.map(([objective, title, ...paragraphs], topicIndex) => `
         <section class="lesson subsection">
           <span class="kicker">Objective ${objective}</span>
-          <h2>${html(title)}</h2>
+          <h2 id="elementary-topic-${topicIndex + 1}" tabindex="-1">${html(title)}</h2>
           ${paragraphs.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
         </section>`).join("")}
-      ${elementaryReadingDepth("nes-890", section.id)}
+      ${elementaryReadingDepth("nes-890", section.id, section.lessons.length)}
       ${section.case ? `
         <section class="lesson subsection">
           <h2>Apply It to a Classroom Case</h2>
@@ -234,6 +217,7 @@ function nesReadingLesson(section) {
         </section>` : nesReadingResponsePractice()}
       ${literacyKnowledgeCheck("nes-890-" + section.id + "-check")}
       <p class="elementary-source"><a href="${nesReadingFramework}">Pearson framework and objectives</a></p>
+      ${elementaryLessonCompletion("nes-890", section.id)}
       <nav aria-label="NES 890 study sections" class="actions">
         ${button("All four subareas", nesReadingRoute)}
         ${next ? button("Next subarea", nesReadingRoute + "/" + next.id, true) : ""}

@@ -100,7 +100,7 @@ function saveReadingAssessmentState(kind, state) {
 
 function praxisReadingPageContent(topic, activity, section) {
   if (!topic) return praxisReadingHome();
-  if (section && !activity) return praxisReadingSection(section);
+  if (section && (!activity || /^topic-[1-9]\d*$/.test(activity))) return praxisReadingSection(section);
   return Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ?
     readingAssessmentPage(topic, activity) : notFound();
 }

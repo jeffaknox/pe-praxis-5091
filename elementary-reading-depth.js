@@ -8,14 +8,14 @@ const readingInstructionSources = {
   multilingual: ["What Works Clearinghouse guide to academic content and literacy for English learners", "https://ies.ed.gov/ncee/wwc/PracticeGuide/19"]
 };
 
-function elementaryReadingDepth(exam, id) {
+function elementaryReadingDepth(exam, id, topicOffset = null) {
   const depth = elementaryReadingDepthLessons[exam][id];
   return `
     <section class="lesson subsection reading-depth" aria-labelledby="reading-depth-title">
       <h2 id="reading-depth-title">${html(depth.title)}</h2>
-      ${depth.topics.map(([title, ...paragraphs]) => `
+      ${depth.topics.map(([title, ...paragraphs], index) => `
         <section>
-          <h3>${html(title)}</h3>
+          <h3${topicOffset === null ? "" : ` id="elementary-topic-${topicOffset + index + 1}" tabindex="-1"`}>${html(title)}</h3>
           ${paragraphs.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
         </section>`).join("")}
       <section aria-labelledby="reading-evidence-title">
