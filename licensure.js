@@ -94,12 +94,19 @@ function endorsementPage(state, endorsement) {
 }
 
 function elementaryEducationFramework(state) {
+  const elementaryRoute = state.slug + "/elementary-education";
   return `
     <a class="breadcrumb" href="#${state.slug}">Tennessee endorsements</a>
-    <header class="licensure-placeholder" aria-labelledby="elementary-title">
-      <span class="kicker">Tennessee · Endorsement 120</span>
-      <h1 id="elementary-title">Elementary Education K–5</h1>
-      <p>For the exam pathway, choose one literacy assessment and one complete content knowledge route. Each requirement has a Praxis and an NES option.</p>
+    <header class="hero elementary-hero" aria-labelledby="elementary-title">
+      <div class="hero-copy">
+        <span class="kicker">Tennessee · Endorsement 120</span>
+        <h1 id="elementary-title">Elementary Education K–5</h1>
+        <p>Choose your Tennessee licensure exams, study with classroom examples, and practice with timed literacy tests.</p>
+        <div class="actions">${button("Which exam should I take?", elementaryRoute + "/exam-choice", true)}</div>
+      </div>
+      <div class="elementary-hero-image">
+        <img src="./elementary-classroom.jpg" width="1200" height="900" alt="An elementary teacher reading a picture book with three students" fetchpriority="high">
+      </div>
     </header>
     <section class="elementary-requirement" aria-labelledby="elementary-literacy">
       <div class="heading">
@@ -124,6 +131,30 @@ function elementaryEducationFramework(state) {
       </div>
       <div class="actions">
         <a class="button primary" href="#${state.slug}/elementary-education/literacy">Study phonemic awareness and phonics</a>
+      </div>
+    </section>
+    <section class="elementary-requirement" aria-labelledby="elementary-practice">
+      <div class="heading">
+        <h2 id="elementary-practice">Literacy Practice Tests</h2>
+        <p>Start with a diagnostic to get a study plan. Use the timed exam to practice pacing after you study.</p>
+      </div>
+      <div class="grid">
+        <article class="card practice-card">
+          <h3>Praxis 5205</h3>
+          <p>The full practice exam includes 90 selected-response questions and three written responses in 150 minutes.</p>
+          <div class="actions">
+            ${button("Praxis 5205 diagnostic", praxisReadingRoute + "/diagnostic")}
+            ${button("Praxis 5205 timed exam", praxisReadingRoute + "/full-exam", true)}
+          </div>
+        </article>
+        <article class="card practice-card">
+          <h3>NES 890</h3>
+          <p>The full practice exam includes 100 multiple-choice questions and two written responses in four hours.</p>
+          <div class="actions">
+            ${button("NES 890 diagnostic", nesReadingRoute + "/diagnostic")}
+            ${button("NES 890 timed exam", nesReadingRoute + "/full-exam", true)}
+          </div>
+        </article>
       </div>
     </section>
     <section class="elementary-requirement" aria-labelledby="elementary-content">
@@ -172,4 +203,46 @@ function elementaryEducationFramework(state) {
     <p class="elementary-source muted">Requirements reflect the Carson-Newman advising sheet for October 6, 2026 through August 31, 2027. Confirm your selections with your advisor before registering.
       <a href="https://comptroller.extglb.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/may-19%2C-2026-sbe-meeting/05-19-26%20VI%20A%20Professional%20Assessments%20for%20TN%20Educators%20Policy%205.105%20Clean.pdf#page=8">Tennessee assessment policy, Table 3</a>
     </p>`;
+}
+
+function elementaryExamChoice(state) {
+  const elementaryRoute = state.slug + "/elementary-education";
+  return `
+    <div class="narrow">
+      <a class="breadcrumb" href="#${elementaryRoute}">Elementary Education K–5</a>
+      <header class="page-intro">
+        <span class="kicker">Tennessee Elementary Education K–5</span>
+        <h1>Which exam should I take?</h1>
+        <p>The exam pathway has two parts. Choose one literacy assessment and one complete content knowledge route.</p>
+      </header>
+      <section class="panel" aria-labelledby="elementary-compare-literacy">
+        <h2 id="elementary-compare-literacy">Compare the Literacy Exams</h2>
+        <div class="grid">
+          <article class="card elementary-option">
+            <h3>Praxis 5205</h3>
+            <p>Teaching Reading: Elementary</p>
+            <p><strong>150 minutes</strong><br>90 selected-response questions and 3 constructed responses</p>
+            <p>Tennessee qualifying score <strong>159</strong></p>
+            ${button("Study for Praxis 5205", praxisReadingRoute, true)}
+            <a href="${praxisReadingCompanion}#page=3">ETS test format and study companion</a>
+          </article>
+          <article class="card elementary-option">
+            <h3>NES 890</h3>
+            <p>Foundations of Reading</p>
+            <p><strong>4 hours of testing</strong><br>100 multiple-choice questions and 2 open-response assignments</p>
+            <p>Tennessee qualifying score <strong>240</strong></p>
+            ${button("Study for NES 890", nesReadingRoute, true)}
+            <a href="${nesReadingFramework}">Pearson test format and framework</a>
+          </article>
+        </div>
+        <p class="subsection">If your program accepts either option, try the diagnostics and compare the writing prompts. Praxis asks you to explain instructional decisions across three responses. NES asks you to analyze evidence on foundational reading skills and reading comprehension in two responses. Check appointment availability and allow time for score reporting before you register.</p>
+      </section>
+      <section class="panel subsection" aria-labelledby="elementary-compare-content">
+        <h2 id="elementary-compare-content">Choose a Content Knowledge Route</h2>
+        <p><strong>Praxis.</strong> Complete all four Elementary Education Multiple Subjects subtests, 5002–5005. Use 5001 to book them together, or schedule them individually.</p>
+        <p><strong>NES.</strong> Complete both Elementary Education subtests, 113 and 114. The literacy component of 113 is part of the content route. You still need a separate literacy assessment.</p>
+        <p>Confirm your test codes and any program-specific requirements with your advisor before registering.</p>
+        <div class="actions">${button("View the Elementary Education exam codes and qualifying scores", elementaryRoute)}</div>
+      </section>
+    </div>`;
 }

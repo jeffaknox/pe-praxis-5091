@@ -970,6 +970,7 @@ function render() {
   const state = licensureStates.find(state => state.slug === page);
   const endorsement = state?.endorsements.find(endorsement => endorsement.slug === id);
   const literacyPage = endorsement?.slug === "elementary-education" && detail === "literacy";
+  const elementaryChoicePage = endorsement?.slug === "elementary-education" && detail === "exam-choice";
   const praxisReadingPage = endorsement?.slug === "elementary-education" && detail === "praxis-5205";
   const readingSection = praxisReadingPage ? praxisReadingSections.find(section => section.id === topic) : null;
   const nesReadingPage = endorsement?.slug === "elementary-education" && detail === "nes-890";
@@ -983,6 +984,7 @@ function render() {
   document.title = praxisReadingPage ? (readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
     nesReadingPage ? (nesReadingAssessment?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
+    elementaryChoicePage ? "Which exam should I take? | Elementary Education K–5" :
     literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
     endorsement ? endorsement.title + " | Teacher Licensure Exams" :
     directoryPage ? "Teacher Licensure Exams" : "PE Teacher Licensure Study Guide";
@@ -1013,6 +1015,7 @@ function render() {
   main.innerHTML = praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection) :
     nesReadingAssessment ? readingAssessmentPage(nesReadingAssessmentKey, activity) :
     nesReadingPage ? (topic ? (nesReadingSection ? nesReadingLesson(nesReadingSection) : notFound()) : nesReadingHome()) :
+    elementaryChoicePage ? elementaryExamChoice(state) :
     state ? (literacyPage ? elementaryLiteracyPage(state) : id ? endorsementPage(state, endorsement) : licensureHome(state)) :
     nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
