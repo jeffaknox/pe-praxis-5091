@@ -974,14 +974,15 @@ function render() {
   const readingSection = praxisReadingPage ? praxisReadingSections.find(section => section.id === topic) : null;
   const nesReadingPage = endorsement?.slug === "elementary-education" && detail === "nes-890";
   const nesReadingSection = nesReadingPage ? nesReadingSections.find(section => section.id === topic) : null;
-  const nesReadingDiagnostic = nesReadingPage && topic === "diagnostic";
+  const nesReadingAssessmentKey = "nes-890-" + topic;
+  const nesReadingAssessment = nesReadingPage && Object.hasOwn(readingAssessments, nesReadingAssessmentKey) ? readingAssessments[nesReadingAssessmentKey] : null;
   const directoryPage = page === "licensure" || Boolean(state);
   const peEndorsementPage = Boolean(endorsement?.study);
   const sharedPage = peEndorsementPage || ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
   document.title = praxisReadingPage ? (readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
-    nesReadingPage ? (nesReadingDiagnostic ? "NES 890 Diagnostic" : nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
+    nesReadingPage ? (nesReadingAssessment?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
     literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
     endorsement ? endorsement.title + " | Teacher Licensure Exams" :
     directoryPage ? "Teacher Licensure Exams" : "PE Teacher Licensure Study Guide";
@@ -1010,7 +1011,7 @@ function render() {
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
   const pages = { licensure: licensureHome, exams: peExamHome, home, study, practice, plan, account: accountPage, register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
   main.innerHTML = praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection) :
-    nesReadingDiagnostic ? readingAssessmentPage("nes-890-diagnostic", activity) :
+    nesReadingAssessment ? readingAssessmentPage(nesReadingAssessmentKey, activity) :
     nesReadingPage ? (topic ? (nesReadingSection ? nesReadingLesson(nesReadingSection) : notFound()) : nesReadingHome()) :
     state ? (literacyPage ? elementaryLiteracyPage(state) : id ? endorsementPage(state, endorsement) : licensureHome(state)) :
     nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
@@ -1027,8 +1028,10 @@ function render() {
     tick();
     if (quiz) clock = setInterval(tick, 1000);
   }
-  if (praxisReadingPage && topic === "full-exam" && activity === "session" && tickPraxisReadingExam()) {
-    clock = setInterval(tickPraxisReadingExam, 1000);
+  const timedReadingKey = praxisReadingPage && topic === "full-exam" ? "full-exam" :
+    nesReadingAssessment?.minutes ? nesReadingAssessmentKey : null;
+  if (timedReadingKey && activity === "session" && tickReadingAssessment(timedReadingKey)) {
+    clock = setInterval(() => tickReadingAssessment(timedReadingKey), 1000);
   }
 }
 function updatePlan(id, field, value) {

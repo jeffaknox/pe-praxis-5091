@@ -24,6 +24,8 @@ const nesReadingGuide = {
   writingLink: "Practice NES 890 open responses",
   writingGuide: nesReadingOpenResponseGuide,
   writingGuideLabel: "Pearson open-response scoring guidance",
+  resultsHeading: "Multiple-Choice Results by Subarea",
+  timedExamRoute: "full-exam",
   responseDirections: "Write approximately 150–300 words.",
   scoreOptions: [1, 2, 3, 4, "U"],
   topScore: 4,
@@ -55,6 +57,16 @@ const readingAssessments = {
     description: "Complete 30 untimed multiple-choice questions across Subareas I–III and two open responses for Subarea IV. After submitting, use your results to build a study plan.",
     items: nesReadingDiagnosticItems,
     written: nesReadingDiagnosticWriting
+  },
+  "nes-890-full-exam": {
+    guide: nesReadingGuide,
+    route: "full-exam",
+    title: "NES 890 Full-Length Practice Exam",
+    description: "Allow four hours for 100 multiple-choice questions and two open responses. The timer starts when you begin and keeps running if you leave or refresh.",
+    pacing: "For online-test pacing, aim to finish the multiple-choice questions in 150 minutes and leave 90 minutes for writing. This practice uses one continuous timer and lets you revisit both parts until you submit.",
+    minutes: 240,
+    items: nesReadingFullExamItems,
+    written: nesReadingFullExamWriting
   }
 };
 const readingAssessmentMemory = {};
@@ -144,6 +156,7 @@ function readingAssessmentIntro(kind, state) {
       ${intro(config.title, config.description)}
       <section class="panel">
         <p>${diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
+        ${config.pacing ? `<p>${html(config.pacing)}</p>` : ""}
         <p class="muted">Attempts and results are saved in this browser when local storage is available.</p>
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
@@ -186,6 +199,11 @@ function updateReadingAssessmentProgress(active) {
   jump.setAttribute("aria-label", label);
 }
 
+function readingWrittenEvidence(item) {
+  return `<p>${html(item.scenario)}</p>${(item.exhibits || []).map(([title, evidence]) =>
+    `<p><strong>${html(title)}.</strong> ${html(evidence)}</p>`).join("")}`;
+}
+
 function readingAssessmentSession(kind, run) {
   const config = readingAssessments[kind];
   const items = readingAssessmentItems(kind);
@@ -221,7 +239,7 @@ function readingAssessmentSession(kind, run) {
           </fieldset>` : written ? `
           <h2 id="reading-exam-item" tabindex="-1">Written Response ${writtenIndex + 1} of ${config.written.length}</h2>
           <p><strong>${html(written.title)}</strong></p>
-          <p>${html(written.scenario)}</p>
+          ${readingWrittenEvidence(written)}
           <ol class="refs">${written.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
           ${config.guide.responseDirections ? `<p class="literacy-note">${html(config.guide.responseDirections)}</p>` : ""}
           <label class="reading-draft-label" for="reading-exam-draft">Your response</label>
@@ -248,13 +266,13 @@ function readingAssessmentSession(kind, run) {
     </div>`;
 }
 
-function tickPraxisReadingExam() {
+function tickReadingAssessment(kind) {
   const timer = document.querySelector("#praxis-reading-clock");
-  const state = readReadingAssessmentState("full-exam");
+  const state = readReadingAssessmentState(kind);
   if (!timer || !state.run || !state.run.deadline) return false;
   if (readingAssessmentTimeExpired(state.run)) {
-    finishReadingAssessment("full-exam", state);
-    location.hash = praxisReadingRoute + "/full-exam/results";
+    finishReadingAssessment(kind, state);
+    location.hash = readingAssessmentPath(kind) + "/results";
     return false;
   }
   const seconds = Math.ceil((state.run.deadline - Date.now()) / 1000);
@@ -328,14 +346,14 @@ function readingAssessmentResults(kind, report) {
         (results.length - answered) + " unanswered.")}
       ${diagnostic ? readingAssessmentStudyPlan(kind, results, report) : `
         <section class="panel">
-          <h2>Selected Responses by Category</h2>
+          <h2>${config.guide.resultsHeading || "Selected Responses by Category"}</h2>
           <ul class="refs">
             ${config.guide.sections.map(section => {
               const category = results.filter(item => item.section === section.id);
               return `<li><a href="#${config.guide.route}/${section.id}">${html(section.title)}</a> · ${category.filter(item => item.right).length} of ${category.length} correct</li>`;
             }).join("")}
           </ul>
-          <p class="literacy-note">These are practice scores. ETS reports an official scaled score using its own scoring process.</p>
+          <p class="literacy-note">These results show the number of practice questions answered correctly. Official score reports use a scaled score.</p>
         </section>`}
       <section class="lesson subsection praxis-reading-written">
         <h2>Review Your Written Responses</h2>
@@ -345,7 +363,7 @@ function readingAssessmentResults(kind, report) {
           return `<h3>${html(item.title)}</h3>
             <details class="literacy-reveal">
               <summary>Review the prompt, your response, and the model</summary>
-              <p>${html(item.scenario)}</p>
+              ${readingWrittenEvidence(item)}
               <ol class="refs">${item.tasks.map(task => `<li>${html(task)}</li>`).join("")}</ol>
               <p><strong>Your response</strong></p>
               <p class="reading-response-copy">${html(response || "Unanswered")}</p>
