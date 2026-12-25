@@ -1,6 +1,10 @@
 "use strict";
 
 const literacyStudyRoutes = {
+  [praxis5004Exam]: {
+    route: praxis5004Route, name: "Praxis 5004", diagnostic: "praxis-5004-diagnostic", full: "praxis-5004-full-exam",
+    provider: "ETS", testDetails: praxis5004Details, preparation: praxis5004Companion
+  },
   [praxis5003Exam]: {
     route: praxis5003Route, name: "Praxis 5003", diagnostic: "praxis-5003-diagnostic", full: "praxis-5003-full-exam",
     provider: "ETS", testDetails: praxis5003Details, preparation: praxis5003Companion
@@ -34,6 +38,7 @@ function literacyProviderLink(exam, resource) {
 function literacyStudyCatalog(exam) {
   if (exam === praxis5002Exam) return praxis5002Catalog();
   if (exam === praxis5003Exam) return praxis5003Catalog();
+  if (exam === praxis5004Exam) return [...praxis5004TopicCatalog,...praxis5004LessonCatalog];
   if (exam === "praxis-5205") {
     const sections = [...praxisReadingSections, praxisAcrossCategories];
     return sections.flatMap(section => praxis5205CategoryTopics(section).map(([id, title, outcomes]) => ({
@@ -50,6 +55,7 @@ const literacyTopicByExam = Object.fromEntries(Object.keys(literacyStudyRoutes).
 ]));
 
 function literacyStudyEntries(exam) {
+  if (exam === praxis5004Exam) return praxis5004LessonCatalog;
   return exam === praxis5003Exam ? praxis5003SkillCatalog() : [...literacyTopicByExam[exam].values()];
 }
 
@@ -94,7 +100,7 @@ function literacySearchControls(exam) {
     <section class="panel subsection" data-literacy-search="${exam}" aria-labelledby="literacy-find-heading">
       <h2 id="literacy-find-heading">Find a study topic</h2>
       <div class="filters">
-        <label>Search by topic, skill, or code <input type="search" data-literacy-query placeholder="${exam === praxis5003Exam ? "Try fractions, slope, or III.F" : "Try fluency, vowel teams, or an objective code"}"></label>
+        <label>Search by topic, skill, or code <input type="search" data-literacy-query placeholder="${exam === praxis5003Exam ? "Try fractions, slope, or III.F" : exam === praxis5004Exam ? "Try federalism, migration, or I.F" : "Try fluency, vowel teams, or an objective code"}"></label>
         <label>${exam === "nes-890" ? "Subarea" : "Content category"}
           <select data-literacy-filter><option value="">All areas</option>
             ${groups.map(group => `<option value="${group.id}">${html(group.title)}</option>`).join("")}
@@ -108,7 +114,7 @@ function literacySearchControls(exam) {
 
 function literacySearchMatches(exam, query, group) {
   const parts = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  const entries = exam === praxis5003Exam ? [...literacyStudyEntries(exam), ...literacyTopicByExam[exam].values()] : literacyStudyEntries(exam);
+  const entries = exam === praxis5004Exam ? [...literacyTopicByExam[exam].values()] : exam === praxis5003Exam ? [...literacyStudyEntries(exam), ...literacyTopicByExam[exam].values()] : literacyStudyEntries(exam);
   return entries.filter(topic => {
     const match = (topic.id + " " + topic.title + " " + topic.terms).toLowerCase();
     return (!group || topic.section.id === group) && parts.every(part => match.includes(part));
@@ -158,17 +164,17 @@ function literacyProgressPage(exam) {
   return `
     <article class="narrow">
       <a class="breadcrumb" href="#${route}">${name} study guide</a>
-      ${intro("My " + name + " Study Plan", completed + " of " + catalog.length + (exam === praxis5003Exam ? " skills marked complete." : " topics marked complete."))}
+      ${intro("My " + name + " Study Plan", completed + " of " + catalog.length + (exam === praxis5003Exam || exam === praxis5004Exam ? " skills marked complete." : " topics marked complete."))}
       <div class="actions">
         ${resume ? button("Resume " + resume.title, resume.path, true) : button("Find a study topic", route + "/topics", true)}
         ${button("Open practice", route + "/practice")}
       </div>
       ${compare}
       ${individualDiagnosticPlan(exam)}
-      ${exam === praxis5003Exam ? praxis5003FullPlan() : ""}
+      ${exam === praxis5003Exam ? praxis5003FullPlan() : exam === praxis5004Exam ? praxis5004FullPlan() : ""}
       ${exam === praxis5002Exam && fullReport && diagnosticSignedIn() ? praxis5002StudyPriorities(full, fullReport) : ""}
       <section class="panel subsection">
-        <h2>${exam === praxis5003Exam ? "Skill Progress" : "Topic Progress"}</h2>
+        <h2>${exam === praxis5003Exam || exam === praxis5004Exam ? "Skill Progress" : "Topic Progress"}</h2>
         <p>Open a lesson to mark completion, set confidence, or choose a study date.</p>
         ${sections.map(section => {
           const members = catalog.filter(topic => topic.section === section);
@@ -218,7 +224,7 @@ function literacyAssessmentComparison(diagnosticReport, fullKey, fullReport) {
           </tr>`).join("")}</tbody>
         </table>
       </div>
-      <p class="meta">${full.guide === praxis5003Guide ? "Raw correct counts" : "Selected-response counts"} from different question sets. ${full.written.length ? "Review writing separately on each results page." : ""}</p>
+      <p class="meta">${full.guide === praxis5003Guide || full.guide === praxis5004Guide ? "Raw correct counts" : "Selected-response counts"} from different question sets. ${full.written.length ? "Review writing separately on each results page." : ""}</p>
       <div class="actions">
         ${diagnosticReport ? button("Diagnostic results", route + "/diagnostic/results") : button("Open diagnostic", route + "/diagnostic")}
         ${fullReport ? button("Full-length results", route + "/full-exam/results") : button("Open full-length exam", route + "/full-exam")}
@@ -276,7 +282,7 @@ const literacyDiagnosticTopics = {
 };
 
 function readingDiagnosticItemLink(exam, kind, item) {
-  if (exam === praxis5003Exam) return "<p>" + diagnosticStudyLink(item.path, "Study " + item.skill) + "</p>";
+  if (exam === praxis5003Exam || exam === praxis5004Exam) return "<p>" + diagnosticStudyLink(item.path, "Study " + item.skill) + "</p>";
   const topic = literacyTopicByExam[exam].get(item.topic || literacyDiagnosticTopics[kind]?.[item.number - 1]);
   return topic ? '<p>' + diagnosticStudyLink(topic.path, "Study " + topic.title) + '</p>' : "";
 }

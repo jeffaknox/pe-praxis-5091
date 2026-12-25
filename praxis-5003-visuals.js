@@ -22,7 +22,7 @@ function mathChart(title, xLabel, yLabel, xTicks, yTicks, series, interpretation
         ${xMin<0&&xMax>0?`<span class="math-internal-x" style="--x:${x(0)}%"></span>`:""}
         ${yMin<0&&yMax>0?`<span class="math-internal-y" style="--y:${y(0)}%"></span>`:""}
         ${series.map(([name,points,connect],index)=>{
-          const color=index===0?"math-primary":"math-secondary";
+          const color=["math-primary","math-secondary","math-tertiary"][index] || "math-secondary";
           return (connect ? points.slice(1).map((p,i)=>line(points[i],p,color)).join("") : "") + points.map(p=>point(p,color)).join("");
         }).join("")}
       </div>

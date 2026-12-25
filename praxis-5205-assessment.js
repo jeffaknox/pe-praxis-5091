@@ -33,6 +33,18 @@ const nesReadingGuide = {
 };
 
 const readingAssessments = {
+  "praxis-5004-diagnostic": {
+    guide:praxis5004Guide, route:"diagnostic", title:"Praxis 5004 Diagnostic",
+    description:"Answer 72 untimed original questions, four per study topic. The category totals are 32, 16, and 24.",
+    pacing:"Each topic has a small evidence sample. Treat a single miss or unanswered items as a reason to try an independent check.",
+    items:praxis5004Diagnostic,written:[]
+  },
+  "praxis-5004-full-exam": {
+    guide:praxis5004Guide, route:"full-exam", title:"Praxis 5004 Full-Length Practice Exam",
+    description:"Answer 60 original selected-response questions in 60 minutes. Categories contain 27, 18, and 15 items.",
+    pacing:"The timer continues if you leave or refresh. Flag items and review skipped questions before submitting.",
+    minutes:60,items:praxis5004Full,written:[]
+  },
   "praxis-5003-diagnostic": {
     guide: praxis5003Guide, route: "diagnostic", title: "Praxis 5003 Diagnostic",
     description: "Answer 64 untimed questions. Each of the 15 topics has four questions, with eight for rational-number operations.",
@@ -189,6 +201,9 @@ function finishReadingAssessment(kind, state) {
   if (kind === "praxis-5003-full-exam" && diagnosticSignedIn()) {
     saved.praxis5003FullPlan = praxis5003FullSummary(report);
     persist();
+  }
+  if (kind === "praxis-5004-full-exam" && diagnosticSignedIn()) {
+    updateElementaryDashboardProgress(praxis5004Exam,{fullFocus:praxis5004FullSummary(report)});
   }
   literacyQueueAssessment(kind, report);
 }
@@ -382,7 +397,7 @@ function readingAssessmentResults(kind, report) {
   return `
     <div class="narrow" data-reading-report="${kind}">
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
-      ${intro(title, (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide ?
+      ${intro(title, (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide || config.guide === praxis5004Guide ?
         " questions correct. " + (answered - right) + " incorrect. " : " selected-response questions correct. ") +
         (results.length - answered) + " unanswered.")}
       ${config.guide === praxis5003Guide ? '<p class="meta">Each practice question counts as one point. Multiple selections must match the full correct set. Numeric entry accepts equivalent numbers. Unanswered questions receive no point and are shown separately.</p>' : ""}
@@ -400,6 +415,7 @@ function readingAssessmentResults(kind, report) {
         </section>`}
       ${!diagnostic && config.guide === praxis5002Guide && diagnosticSignedIn() ? praxis5002StudyPriorities(kind, report) : ""}
       ${!diagnostic && config.guide === praxis5003Guide ? praxis5003FullPlan(praxis5003FullSummary(report)) : ""}
+      ${!diagnostic && config.guide === praxis5004Guide ? praxis5004FullPlan(praxis5004FullSummary(report)) : ""}
       ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(literacyExamForAssessment(kind).diagnostic).report, kind, report) : ""}
       <div class="actions">
         <button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>
@@ -440,7 +456,7 @@ function readingAssessmentResults(kind, report) {
             <p>${item.right ? "Correct." : item.selected == null ? "Unanswered." : "Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
             ${item.right ? "" : `<p>${item.correct ? "Correct answers." : "Correct answer."} ${html(readingAssessmentOptionText(item, item.numeric !== undefined ? undefined : item.correct || 0))}</p>`}
             <p>${html(item.explanation)}</p>
-            ${diagnostic ? readingDiagnosticItemLink(exam, kind, item) : config.guide === praxis5003Guide ?
+            ${diagnostic ? readingDiagnosticItemLink(exam, kind, item) : config.guide === praxis5004Guide ? readingDiagnosticItemLink(praxis5004Exam, kind, item) : config.guide === praxis5003Guide ?
               readingDiagnosticItemLink(praxis5003Exam, kind, item) : item.topic && config.guide === praxis5002Guide ?
               `<p>${diagnosticStudyLink(literacyTopicByExam[praxis5002Exam].get(item.topic).path, "Study " + item.skill)}</p>` : ""}
           </li>`).join("")}

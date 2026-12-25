@@ -28,7 +28,8 @@ function elementaryStudyStatus(key) {
 function elementaryStudyDashboard(exam, sections, route) {
   const praxis = exam === "praxis-5205";
   const math = exam === praxis5003Exam;
-  const foundations = exam === praxis5002Exam || math;
+  const social = exam === praxis5004Exam;
+  const foundations = exam === praxis5002Exam || math || social;
   const { diagnostic: diagnosticKey, full: timedKey } = literacyStudyRoutes[exam];
   const diagnostic = elementaryStudyStatus(diagnosticKey);
   const savedDiagnosticPlan = diagnosticSignedIn() && activeDiagnosticSummary(exam);
@@ -74,7 +75,7 @@ function elementaryStudyDashboard(exam, sections, route) {
         ${button(nextLabel, nextPath, true)}
         ${button(exam === "nes-890" ? "Browse all 11 objectives" : "Browse content categories and topics", route + "/topics")}
       </div>
-      <label class="subsection reading-progress-label" for="elementary-lesson-progress">${math ? "Skills" : foundations ? "Topics" : "Lessons"} marked complete · ${completedCount} of ${curriculum.length}</label>
+      <label class="subsection reading-progress-label" for="elementary-lesson-progress">${math || social ? "Skills" : foundations ? "Topics" : "Lessons"} marked complete · ${completedCount} of ${curriculum.length}</label>
       <progress id="elementary-lesson-progress" value="${completedCount}" max="${curriculum.length}"></progress>
       ${elementaryAccountAccess(exam)}
       <div class="actions">
@@ -97,7 +98,7 @@ function elementaryStudyDashboard(exam, sections, route) {
         </article>
         <article class="card practice-card">
           <h3>Full-Length Practice Exam</h3>
-          <p>${math ? "50 questions in 65 minutes, including numeric entry." : foundations ? "80 selected-response questions in 90 minutes." : praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
+          <p>${math ? "50 questions in 65 minutes, including numeric entry." : social ? "60 selected-response questions in 60 minutes." : foundations ? "80 selected-response questions in 90 minutes." : praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
           <div class="actions">
             ${button(timed.run ? "Resume timed exam" : "Open full-length exam", timedPath + (timed.run ? "/session" : ""))}
             ${timed.report ? button("Latest exam results", timedPath + "/results") : ""}
