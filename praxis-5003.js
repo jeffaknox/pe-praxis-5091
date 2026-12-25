@@ -95,11 +95,13 @@ function praxis5003Outline(sections, expandSkills = false) {
 function praxis5003PageContent(topic, activity, skillId) {
   if (["diagnostic", "full-exam"].includes(topic)) return readingAssessmentPage(praxis5003Exam + "-" + topic, activity);
   const base = praxis5003Route;
+  if (topic === "teaching" && !activity) return praxis5003TeachingIndex();
   if (!topic || topic === "topics") return `<article>
     <a class="breadcrumb" href="#${topic ? base : "tennessee/elementary-education"}">${topic ? "Praxis 5003 Study Guide" : "Elementary Education K–5"}</a>
     ${intro(topic ? "Praxis 5003 Study Topics" : "Praxis 5003 · Mathematics",
       "Prepare for the mathematics subtest of Elementary Education: Multiple Subjects. Browse 96 skill lessons across the 15 topics in the three ETS content categories.")}
     ${topic ? literacySearchControls(praxis5003Exam) : elementaryStudyDashboard(praxis5003Exam, praxis5003Sections, base)}
+    <div class="actions">${button("Math Misconceptions and Manipulatives", base + "/teaching")}</div>
     <div data-literacy-topic-outline>${praxis5003Outline(praxis5003Sections, topic === "topics")}</div>
     <section class="panel subsection"><h2>Exam Format</h2>
       <p>ETS lists 50 questions in 65 minutes. The computer-delivered subtest uses single-selection, multiple-selection, and numeric-entry questions and provides an on-screen scientific calculator. It may include unscored items.</p>
@@ -132,6 +134,9 @@ function praxis5003PageContent(topic, activity, skillId) {
     <div class="panel"><h2>Skills in This Topic</h2>
       <ol class="math-skill-list">${skills.map(skill => `<li><a href="#${praxis5003Path(skill.id)}">${html(skill.id + " · " + skill.title)}</a></li>`).join("")}</ol>
     </div>
+    <section class="panel subsection"><h2>Recognize and Reteach</h2>
+      <ul class="refs">${praxis5003TeachingLinks(activity)}</ul>
+    </section>
     ${praxis5003Exhibit(activity)}
     ${readingTopicQuiz(praxis5003Exam, current.id)}
     <div class="actions">
@@ -162,6 +167,7 @@ function praxis5003SkillPage(topic, skillId) {
   return `<article class="narrow">
     <a class="breadcrumb" href="#${topic.path}">${html(topic.title)}</a>
     ${intro(skill.title, "Praxis 5003 · " + skill.id)}
+    ${praxis5003TeachingCases.has(skillId) ? '<div class="actions"><button class="button" type="button" data-math-teaching-jump>Jump to Recognize and Reteach</button></div>' : ""}
     <section class="lesson subsection">
       <h2>What You Need to Learn</h2><p>${html(praxis5003WorkbookTargets[skillId])}</p>
       <h2>How It Works</h2><p>${html(skill.concept)}</p>
@@ -174,6 +180,7 @@ function praxis5003SkillPage(topic, skillId) {
       ${transfer(skill.prompt, skill.model)}
       ${praxis5003GraphTasks[skillId]?.() ?? (extra ? transfer(extra[2], extra[3]) : "")}
     </section>
+    ${praxis5003TeachingSection(skillId)}
     ${literacyTopicControls(praxis5003Exam, skillId)}
     <div class="math-skill-quiz">${readingTopicQuiz(praxis5003Exam, skillId)}</div>
     <div class="actions">
