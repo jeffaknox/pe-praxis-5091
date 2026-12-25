@@ -542,6 +542,22 @@ const praxis5003SkillApplications = {
   },
   "III.F.2": i => {
     const a=3+i,b=4+i%4;
+    if (i===5) return [
+      "The art club sold 8 cards and 5 prints. The music club sold 6 cards and 9 prints. How should a double-bar graph be organized to compare the clubs by item?",
+      "For cards, pair bars of 8 and 6. For prints, pair bars of 5 and 9.",
+      "Each item type takes one position on the category axis. Place both clubs' counts beside one another on a shared count scale.",
+      "For cards, pair bars of 8 and 5. For prints, pair bars of 6 and 9.",
+      "Plot only totals of 14 cards and 14 prints.",
+      "Connect all four counts into one line in order of size."
+    ];
+    if (i===10) return [
+      "A dot plot shows scores of 4, 4, 5, 7, 7, and 7. Where should the six dots go?",
+      "Two above 4, one above 5, and three above 7.",
+      "Place one dot per observation directly above its value on the number line. Repeated values form a stack.",
+      "One above each of 4, 5, and 7 and three above 6.",
+      "Two above 4, three above 5, and one above 7.",
+      "One dot above each integer from 4 through 9."
+    ];
     return [`A student records (1, ${a}), (2, ${b}), and (2, ${b+3}) for paired temperature and sales. What plot action correctly represents the two records at x = 2?`,
       `Place dots at (2, ${b}) and (2, ${b+3}).`,
       `Every record provides one paired point. Repeated x-values occupy the same vertical column but retain their different y-values.`,
@@ -563,7 +579,7 @@ function praxis5003SkillQuiz(id) {
   if (!praxis5003SkillQuizCache.has(id)) {
     const items = mathSequence(15).map(index => {
       const application = praxis5003SkillApplications[id];
-      const [prompt, correct, explanation, ...wrong] = application && index % 3 === 0 ? application(index) : generate(index);
+      const [prompt, correct, explanation, ...wrong] = application && index % 5 === 0 ? application(index) : generate(index);
       return {
         ...praxis5003Choice(id, prompt, correct, explanation, ...wrong.map(option => [option, "Review the worked reasoning for this problem."])),
         id: "5003-skill-" + id + "-" + (index + 1),
