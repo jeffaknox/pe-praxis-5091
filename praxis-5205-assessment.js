@@ -33,6 +33,18 @@ const nesReadingGuide = {
 };
 
 const readingAssessments = {
+  "praxis-5003-diagnostic": {
+    guide: praxis5003Guide, route: "diagnostic", title: "Praxis 5003 Diagnostic",
+    description: "Answer 64 untimed questions. Each of the 15 topics has four questions, with eight for rational-number operations.",
+    pacing: "Items use single selection, exact-set multiple selection, or numeric entry. Try every question. Skips indicate incomplete evidence.",
+    items: praxis5003Diagnostic, written: []
+  },
+  "praxis-5003-full-exam": {
+    guide: praxis5003Guide, route: "full-exam", title: "Praxis 5003 Full-Length Practice Exam",
+    description: "Answer 50 original questions in 65 minutes. The category counts are 20, 15, and 15.",
+    pacing: "Practice with single selection, exact-set multiple selection, and numeric entry. The timer continues away from this page. The practice calculator uses typed expressions and has its own controls.",
+    minutes: 65, items: praxis5003Full, written: []
+  },
   "praxis-5002-diagnostic": {
     guide: praxis5002Guide,
     route: "diagnostic",
@@ -174,6 +186,10 @@ function finishReadingAssessment(kind, state) {
     keepDiagnosticSummary(exam, readingDiagnosticSummary(kind, report));
     persist();
   }
+  if (kind === "praxis-5003-full-exam" && diagnosticSignedIn()) {
+    saved.praxis5003FullPlan = praxis5003FullSummary(report);
+    persist();
+  }
   literacyQueueAssessment(kind, report);
 }
 
@@ -194,7 +210,7 @@ function readingAssessmentIntro(kind, state) {
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
             `<button type="button" class="button primary" data-reading-start="${kind}">${state.report ? "Start another attempt" : "Begin assessment"}</button>`}
-          ${state.report ? button(diagnostic ? "Open latest study plan" : "Review latest results", planningPath + "/results") : ""}
+          ${state.report ? button("Review Latest Results", planningPath + "/results") : ""}
         </div>
       </section>
     </div>`;
@@ -210,7 +226,7 @@ function readingAssessmentProgressLabel(run, kind) {
   const items = run.order.length;
   const count = readingAssessmentPosition(run, items);
   const written = readingAssessmentWriting(kind, run).length;
-  return count.answered + " of " + items + " selected responses" +
+  return count.answered + " of " + items + (readingAssessments[kind].guide === praxis5003Guide ? " questions answered" : " selected responses") +
     (written ? " · " + count.written + " of " + written + " written responses" : "");
 }
 
@@ -264,12 +280,16 @@ function readingAssessmentSession(kind, run) {
         <span data-reading-progress>${readingAssessmentProgressLabel(run, kind)}</span>
         ${run.deadline ? '<span id="praxis-reading-clock" aria-label="Time remaining"></span>' : ""}
       </div>
+      ${question && config.guide === praxis5003Guide ? praxis5003Calculator() : ""}
       <section class="lesson" aria-labelledby="reading-exam-item">
         ${question ? `
           <h2 id="reading-exam-item" tabindex="-1">Question ${run.index + 1} of ${items.length}</h2>
           <fieldset class="literacy-question reading-exam-choices">
             <legend>${html(question.prompt)}</legend>
-            ${run.order[run.index].map(option => `<label class="choice">
+            ${question.numeric !== undefined ? `<label for="reading-numeric">Your Numeric Answer</label>
+              <input id="reading-numeric" type="text" maxlength="40" autocomplete="off" spellcheck="false" value="${html(selected ?? "")}" data-reading-numeric aria-describedby="reading-numeric-help">
+              <p id="reading-numeric-help" class="meta">Enter a number as an integer, decimal, or fraction using /. Use the unit requested by the question.</p>` :
+              run.order[run.index].map(option => `<label class="choice">
               <input name="reading-exam-answer" type="${question.correct ? "checkbox" : "radio"}" value="${option}" data-reading-answer
                 ${(question.correct ? Array.isArray(selected) && selected.includes(option) : selected === option) ? "checked" : ""}>
               <span>${html(question.options[option])}</span></label>`).join("")}
@@ -282,7 +302,7 @@ function readingAssessmentSession(kind, run) {
           <label class="reading-draft-label" for="reading-exam-draft">Your response</label>
           <textarea id="reading-exam-draft" data-reading-draft="${writtenIndex}" rows="12" maxlength="16000">${html(run.responses[writtenIndex] || "")}</textarea>` : `
           <h2 id="reading-exam-item" tabindex="-1">Review and Submit</h2>
-          <p>${items.length - count.answered} selected-response ${writing.length ? "and " + (writing.length - count.written) + " written " : ""}items unanswered.</p>
+          <p>${items.length - count.answered} ${config.guide === praxis5003Guide ? "" : "selected-response "}${writing.length ? "and " + (writing.length - count.written) + " written " : ""}items unanswered.</p>
           ${marked.length ? `<p>Flagged for review: ${marked.sort((a, b) => a - b).map(index => index < items.length ? "Question " + (index + 1) : "Written response " + (index - items.length + 1)).join(", ")}.</p>` : ""}
           <p>Submitting ends this attempt and reveals the answers and explanations${writing.length ? ", along with the writing rubrics" : ""}.</p>`}
         <div class="actions">
@@ -323,12 +343,16 @@ function readingAssessmentItemResults(kind, report) {
     const selected = report.answers[index];
     const right = item.correct
       ? Array.isArray(selected) && selected.length === item.correct.length && item.correct.every(option => selected.includes(option))
-      : selected === 0;
+      : item.numeric !== undefined ? praxis5003NumericCorrect(selected, item.numeric) : selected === 0;
     return { ...item, number: index + 1, selected, right };
   });
 }
 
 function readingAssessmentOptionText(item, selection) {
+  if (item.numeric !== undefined) {
+    if (selection === undefined) return item.numeric === 1/6 ? "1/6" : String(item.numeric);
+    return String(selection);
+  }
   return (Array.isArray(selection) ? selection : [selection]).map(option => item.options[option]).join(" · ");
 }
 
@@ -358,8 +382,10 @@ function readingAssessmentResults(kind, report) {
   return `
     <div class="narrow" data-reading-report="${kind}">
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
-      ${intro(title, (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + " selected-response questions correct. " +
+      ${intro(title, (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide ?
+        " questions correct. " + (answered - right) + " incorrect. " : " selected-response questions correct. ") +
         (results.length - answered) + " unanswered.")}
+      ${config.guide === praxis5003Guide ? '<p class="meta">Each practice question counts as one point. Multiple selections must match the full correct set. Numeric entry accepts equivalent numbers. Unanswered questions receive no point and are shown separately.</p>' : ""}
       ${diagnostic ? diagnosticResultsBySection(summary) +
         '<div data-reading-diagnostic-plan>' + individualDiagnosticPlan(exam, summary) + '</div>' : `
         <section class="panel">
@@ -373,6 +399,7 @@ function readingAssessmentResults(kind, report) {
           <p class="literacy-note">These results show the number of practice questions answered correctly. Official score reports use a scaled score.</p>
         </section>`}
       ${!diagnostic && config.guide === praxis5002Guide && diagnosticSignedIn() ? praxis5002StudyPriorities(kind, report) : ""}
+      ${!diagnostic && config.guide === praxis5003Guide ? praxis5003FullPlan(praxis5003FullSummary(report)) : ""}
       ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(literacyExamForAssessment(kind).diagnostic).report, kind, report) : ""}
       <div class="actions">
         <button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>
@@ -407,13 +434,14 @@ function readingAssessmentResults(kind, report) {
         <p class="literacy-note"><a href="${config.guide.writingGuide}">${config.guide.writingGuideLabel}</a></p>
       </section>` : ""}
       <details class="panel subsection reading-review">
-        <summary>Review all ${results.length} selected-response answers</summary>
+        <summary>Review all ${results.length} answers</summary>
         <ol class="quiz-results">
           ${results.map(item => `<li>${html(item.prompt)}
             <p>${item.right ? "Correct." : item.selected == null ? "Unanswered." : "Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
-            ${item.right ? "" : `<p>${item.correct ? "Correct answers." : "Correct answer."} ${html(readingAssessmentOptionText(item, item.correct || 0))}</p>`}
+            ${item.right ? "" : `<p>${item.correct ? "Correct answers." : "Correct answer."} ${html(readingAssessmentOptionText(item, item.numeric !== undefined ? undefined : item.correct || 0))}</p>`}
             <p>${html(item.explanation)}</p>
-            ${diagnostic ? readingDiagnosticItemLink(exam, kind, item) : item.topic && config.guide === praxis5002Guide ?
+            ${diagnostic ? readingDiagnosticItemLink(exam, kind, item) : config.guide === praxis5003Guide ?
+              readingDiagnosticItemLink(praxis5003Exam, kind, item) : item.topic && config.guide === praxis5002Guide ?
               `<p>${diagnosticStudyLink(literacyTopicByExam[praxis5002Exam].get(item.topic).path, "Study " + item.skill)}</p>` : ""}
           </li>`).join("")}
         </ol>
@@ -482,6 +510,18 @@ document.addEventListener("click", event => {
 
 document.addEventListener("input", event => {
   const field = event.target;
+  if (field.hasAttribute("data-reading-numeric")) {
+    const active = activeReadingAssessmentRun(field);
+    if (!active) return;
+    const { kind, state } = active;
+    const value = field.value.trim();
+    if (Number.isFinite(praxis5003NumericValue(value))) state.run.answers[state.run.index] = value;
+    else delete state.run.answers[state.run.index];
+    field.setAttribute("aria-invalid", String(Boolean(value && !Number.isFinite(praxis5003NumericValue(value)))));
+    saveReadingAssessmentState(kind, state);
+    updateReadingAssessmentProgress(active);
+    return;
+  }
   if (!field.hasAttribute("data-reading-draft")) return;
   const active = activeReadingAssessmentRun(field);
   if (!active) return;

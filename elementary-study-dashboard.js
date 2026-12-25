@@ -27,7 +27,8 @@ function elementaryStudyStatus(key) {
 
 function elementaryStudyDashboard(exam, sections, route) {
   const praxis = exam === "praxis-5205";
-  const foundations = exam === praxis5002Exam;
+  const math = exam === praxis5003Exam;
+  const foundations = exam === praxis5002Exam || math;
   const { diagnostic: diagnosticKey, full: timedKey } = literacyStudyRoutes[exam];
   const diagnostic = elementaryStudyStatus(diagnosticKey);
   const savedDiagnosticPlan = diagnosticSignedIn() && activeDiagnosticSummary(exam);
@@ -96,7 +97,7 @@ function elementaryStudyDashboard(exam, sections, route) {
         </article>
         <article class="card practice-card">
           <h3>Full-Length Practice Exam</h3>
-          <p>${foundations ? "80 selected-response questions in 90 minutes." : praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
+          <p>${math ? "50 questions in 65 minutes, including numeric entry." : foundations ? "80 selected-response questions in 90 minutes." : praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
           <div class="actions">
             ${button(timed.run ? "Resume timed exam" : "Open full-length exam", timedPath + (timed.run ? "/session" : ""))}
             ${timed.report ? button("Latest exam results", timedPath + "/results") : ""}
@@ -132,11 +133,12 @@ function elementaryLessonCompletion(exam, section) {
 }
 
 function focusElementaryTopic() {
+  const mathSkill = location.hash.match(/^#tennessee\/elementary-education\/praxis-5003\/[^/]+\/[^/]+\/skill\/((?:I|II|III)\.[A-G]\.\d+)$/);
   const praxisSection = location.hash.match(/^#tennessee\/elementary-education\/praxis-5002\/[^/]+\/[^/]+\/section\/([a-z0-9-]+)$/);
   const topic = location.hash.match(/^#tennessee\/elementary-education\/(praxis-5205|nes-890)\/[^/]+\/topic-([1-9]\d*)$/);
   const writingCase = location.hash.match(/^#tennessee\/elementary-education\/nes-890\/open-response\/case-([a-z0-9-]+)$/);
   const workshop = location.hash === "#" + praxisReadingRoute + "/assessment-instruction/workshop";
-  const headingId = praxisSection ? "praxis-5002-heading-" + praxisSection[1] : writingCase ? "writing-case-" + writingCase[1] : workshop ? "praxis-reading-written-practice" :
+  const headingId = mathSkill ? "praxis-5003-skill-" + mathSkill[1] : praxisSection ? "praxis-5002-heading-" + praxisSection[1] : writingCase ? "writing-case-" + writingCase[1] : workshop ? "praxis-reading-written-practice" :
     topic ? "elementary-topic-" + topic[2] : null;
   const heading = headingId && document.getElementById(headingId);
   if (!heading) return;

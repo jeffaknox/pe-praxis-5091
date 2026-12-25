@@ -915,14 +915,14 @@ function nes890TopicQuiz(id) {
 function readingTopicQuiz(exam, id) {
   const questions = literacyQuizItems(exam, id);
   const total = questions.length;
-  const keyPositions = shuffled(Array.from({ length: total }, (_, index) => index % 3));
+  const keyPositions = shuffled(Array.from({ length: total }, (_, index) => index % (questions[index].options.length)));
   return `
     <section class="subsection concept-check" aria-labelledby="nes-topic-quiz-title">
       <h2 id="nes-topic-quiz-title">Topic Practice Quiz</h2>
       <p>Answer ${total} questions. Choose one answer per question to see immediate feedback.</p>
       <form data-nes-topic-quiz="${id}" data-reading-quiz-exam="${exam}">
         ${questions.map((item, index) => {
-          const choices = shuffled([1, 2]);
+          const choices = shuffled(item.options.slice(1).map((_, index) => index + 1));
           choices.splice(keyPositions[index], 0, 0);
           return `
             <fieldset data-nes-topic-item="${index}">

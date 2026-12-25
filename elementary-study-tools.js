@@ -1,6 +1,10 @@
 "use strict";
 
 const literacyStudyRoutes = {
+  [praxis5003Exam]: {
+    route: praxis5003Route, name: "Praxis 5003", diagnostic: "praxis-5003-diagnostic", full: "praxis-5003-full-exam",
+    provider: "ETS", testDetails: praxis5003Details, preparation: praxis5003Companion
+  },
   [praxis5002Exam]: {
     route: praxis5002Route, name: "Praxis 5002", diagnostic: "praxis-5002-diagnostic", full: "praxis-5002-full-exam",
     provider: "ETS", testDetails: praxis5002Details, preparation: praxis5002Companion
@@ -29,6 +33,7 @@ function literacyProviderLink(exam, resource) {
 
 function literacyStudyCatalog(exam) {
   if (exam === praxis5002Exam) return praxis5002Catalog();
+  if (exam === praxis5003Exam) return praxis5003Catalog();
   if (exam === "praxis-5205") {
     const sections = [...praxisReadingSections, praxisAcrossCategories];
     return sections.flatMap(section => praxis5205CategoryTopics(section).map(([id, title, outcomes]) => ({
@@ -85,7 +90,7 @@ function literacySearchControls(exam) {
     <section class="panel subsection" data-literacy-search="${exam}" aria-labelledby="literacy-find-heading">
       <h2 id="literacy-find-heading">Find a study topic</h2>
       <div class="filters">
-        <label>Search by topic, skill, or code <input type="search" data-literacy-query placeholder="Try fluency, vowel teams, or an objective code"></label>
+        <label>Search by topic, skill, or code <input type="search" data-literacy-query placeholder="${exam === praxis5003Exam ? "Try fractions, slope, or III.F" : "Try fluency, vowel teams, or an objective code"}"></label>
         <label>${exam === "nes-890" ? "Subarea" : "Content category"}
           <select data-literacy-filter><option value="">All areas</option>
             ${groups.map(group => `<option value="${group.id}">${html(group.title)}</option>`).join("")}
@@ -155,6 +160,7 @@ function literacyProgressPage(exam) {
       </div>
       ${compare}
       ${individualDiagnosticPlan(exam)}
+      ${exam === praxis5003Exam ? praxis5003FullPlan() : ""}
       ${exam === praxis5002Exam && fullReport && diagnosticSignedIn() ? praxis5002StudyPriorities(full, fullReport) : ""}
       <section class="panel subsection">
         <h2>Topic Progress</h2>
@@ -207,7 +213,7 @@ function literacyAssessmentComparison(diagnosticReport, fullKey, fullReport) {
           </tr>`).join("")}</tbody>
         </table>
       </div>
-      <p class="meta">Selected-response counts from different question sets. ${full.written.length ? "Review writing separately on each results page." : ""}</p>
+      <p class="meta">${full.guide === praxis5003Guide ? "Raw correct counts" : "Selected-response counts"} from different question sets. ${full.written.length ? "Review writing separately on each results page." : ""}</p>
       <div class="actions">
         ${diagnosticReport ? button("Diagnostic results", route + "/diagnostic/results") : button("Open diagnostic", route + "/diagnostic")}
         ${fullReport ? button("Full-length results", route + "/full-exam/results") : button("Open full-length exam", route + "/full-exam")}
@@ -230,6 +236,10 @@ function literacyRegistrationPage(exam) {
         </ol>
         <div class="actions">${literacyProviderLink(exam, "details")} ${literacyProviderLink(exam, "preparation")}</div>
       </section>
+      ${exam === praxis5003Exam ? `<section class="panel subsection"><h2>Prepare for the Mathematics Subtest</h2>
+        <p>Confirm with your program whether to book only 5003 or use the combined 5001 appointment. Practice entering equivalent decimals or fractions and using a scientific calculator. In 65 minutes for 50 items, aim for roughly 75 seconds per item on the first pass.</p>
+        <div class="actions">${button("Which Exam Should I Take?", "tennessee/elementary-education/exam-choice")}</div>
+      </section>` : ""}
       <section class="panel subsection">
         <h2>Build Your Study Sequence</h2>
         <ol class="refs">
@@ -261,6 +271,7 @@ const literacyDiagnosticTopics = {
 };
 
 function readingDiagnosticItemLink(exam, kind, item) {
+  if (exam === praxis5003Exam) return "<p>" + diagnosticStudyLink(item.path, "Study " + item.skill) + "</p>";
   const topic = literacyTopicByExam[exam].get(item.topic || literacyDiagnosticTopics[kind]?.[item.number - 1]);
   return topic ? '<p>' + diagnosticStudyLink(topic.path, "Study " + topic.title) + '</p>' : "";
 }

@@ -16,7 +16,7 @@ const licensureStates = [
         title: "Elementary Education",
         grades: "K–5",
         framework: elementaryEducationFramework,
-        summary: "Praxis 5205, NES 890, and Praxis 5002 study guides and practice exams"
+        summary: "Praxis 5205, NES 890, Praxis 5002, and Praxis 5003 study guides and practice exams"
       },
       {
         slug: "integrated-early-childhood",
@@ -176,12 +176,13 @@ function elementaryEducationFramework(state) {
             <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
             <tbody>
               <tr><th scope="row"><a href="#${praxis5002Route}">5002 · Reading and Language Arts</a></th><td>157</td></tr>
-              <tr><th scope="row">5003 · Mathematics</th><td>157</td></tr>
+              <tr><th scope="row"><a href="#${praxis5003Route}">5003 · Mathematics</a></th><td>157</td></tr>
               <tr><th scope="row">5004 · Social Studies</th><td>155</td></tr>
               <tr><th scope="row">5005 · Science</th><td>159</td></tr>
             </tbody>
           </table>
           ${button("Open Praxis 5002 Study Guide", praxis5002Route, true)}
+          ${button("Open Praxis 5003 Study Guide", praxis5003Route, true)}
           ${link(praxis5002Companion, "ETS Preparation Materials (5002–5005)")}
           ${link("https://praxis.ets.org/test/elementary-education-multiple-subjects-subtests-5001.html", "ETS Test Details and Registration (5001–5005)")}
         </article>
@@ -210,7 +211,7 @@ function elementaryEducationFramework(state) {
     <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
       <h2 id="elementary-prep">Study Guides in Development</h2>
       <ul class="refs">
-        <li>Content knowledge · Study guides for mathematics, social studies, and science.</li>
+        <li>Content knowledge · Study guides for social studies and science.</li>
         <li>Practice and review · Practice and study plans for the remaining content subtests.</li>
       </ul>
     </section>

@@ -78,10 +78,16 @@ function readingDiagnosticSummary(kind, report) {
   const items = readingAssessmentItemResults(kind, report).map(item => {
     const topic = literacyTopicByExam[exam].get(item.topic || literacyDiagnosticTopics[kind]?.[item.number - 1]);
     return { section: item.section, topic: topic?.id, answered: item.selected != null, right: item.right,
-      target: topic ? { route: topic.path, title: topic.title } : null };
+      target: exam === praxis5003Exam ? { route: item.path, title: item.skill } :
+        topic ? { route: topic.path, title: topic.title } : null };
   });
   let sections;
-  if (exam === "praxis-5002") {
+  if (exam === praxis5003Exam) {
+    sections = [...literacyTopicByExam[exam].values()].map(({ id, title, path, section }) => ({
+      ...diagnosticSection(id, title, path, items.filter(item => item.topic === id), guide.route + "/practice/" + id),
+      weight: section.weight
+    }));
+  } else if (exam === "praxis-5002") {
     sections = [...literacyTopicByExam[exam].values()].map(({ id, title, path, section }) =>
       diagnosticSection(id, title, path, items.filter(item => item.topic === id), guide.route + "/practice/" + section.id));
   } else if (exam === "nes-890") {
@@ -158,6 +164,7 @@ function diagnosticGuestAction(exam) {
 
 function diagnosticEvidenceStatus(section) {
   if (section.answered < Math.max(3, Math.ceil(section.total / 2))) return "Take a fresh check";
+  if (section.weight && section.answered - section.right === 1) return "Take a fresh check";
   const rate = section.right / section.answered;
   if (rate < 0.65) return "Study first";
   if (rate < 0.8 || section.answered < section.total) return "Review";
@@ -165,9 +172,9 @@ function diagnosticEvidenceStatus(section) {
 }
 
 function diagnosticResultsBySection(summary, heading = "Results by Study Area") {
-  return depthTable([heading, ["Study Area", "Correct", "Answered", "Skipped"],
+  return depthTable([heading, ["Study Area", "Correct", "Incorrect", "Answered", "Skipped"],
     summary.sections.filter(section => section.total).map(section =>
-      [section.title, String(section.right), section.answered + " of " + section.total, String(section.total - section.answered)])]);
+      [section.title, String(section.right), String(section.answered - section.right), section.answered + " of " + section.total, String(section.total - section.answered)])]);
 }
 
 function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam)) {
@@ -180,9 +187,10 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
   const sections = summary.sections.filter(section => section.total);
   const groups = ["Study first", "Review", "Take a fresh check", "Maintain"];
   const ordered = [...sections].sort((left, right) => left.right / Math.max(1, left.answered) -
-    right.right / Math.max(1, right.answered) || right.answered - left.answered);
+    right.right / Math.max(1, right.answered) || (right.weight || 0) - (left.weight || 0) || right.answered - left.answered);
   return '<section class="panel subsection" aria-labelledby="diagnostic-plan-title">' +
     '<h2 id="diagnostic-plan-title">Your Individual Study Plan</h2>' +
+    (exam === praxis5003Exam ? '<p>These priorities come from your diagnostic. One incorrect answer is a cue to take the linked fresh check. Revisit place value and fraction operations before proportional reasoning if those skills are flagged.</p>' : '') +
     '<p>Start with the lowest scores from areas you answered. Read the suggested topics, take their lesson quizzes, and then try fresh questions in the same area. Areas with too few answers need a fresh check. These practice results estimate where to study.</p>' +
     groups.map(status => {
       const group = ordered.filter(section => diagnosticEvidenceStatus(section) === status);
@@ -192,7 +200,8 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
         ' correct out of ' + section.answered + ' answered' + (section.total > section.answered ?
           ' · ' + (section.total - section.answered) + ' skipped' : '') +
         (section.focus.length && status !== "Maintain" ? '<ul class="refs">' + section.focus.map(topic =>
-          '<li>' + diagnosticStudyLink(topic.route, topic.title) + '</li>').join("") + '</ul>' : '') +
+          '<li>' + diagnosticStudyLink(topic.route, topic.title) + (exam === praxis5003Exam ? ' · ' + topic.misses +
+          (topic.misses === 1 ? ' miss, confirm with the lesson check' : ' misses, revisit the worked example') : '') + '</li>').join("") + '</ul>' : '') +
         (section.practice && status !== "Maintain" ? '<div>' + diagnosticStudyLink(section.practice, "Practice This Area") + '</div>' : '') +
         '</li>').join("") + '</ol>';
     }).join("") +

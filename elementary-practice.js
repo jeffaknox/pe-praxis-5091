@@ -3,20 +3,30 @@
 const literacyPracticeBanks = new Map();
 const literacyPracticeMemory = new Map();
 
+function literacyPracticeSections(exam) {
+  if (exam === praxis5003Exam) return praxis5003Sections;
+  if (exam === praxis5002Exam) return praxis5002Sections;
+  return exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+}
+
+function literacyPracticeRight(item, selected) {
+  return Boolean(item) && (item.numeric === undefined ? selected === item.answer : praxis5003NumericCorrect(selected, item.numeric));
+}
+
 function literacyPracticePool(exam) {
   if (literacyPracticeBanks.has(exam)) return literacyPracticeBanks.get(exam);
   const { diagnostic, full } = literacyStudyRoutes[exam];
   const guide = readingAssessments[full].guide;
   const bank = new Map();
   const add = (key, item) => bank.set(key, { ...item, key });
-  const sections = exam === praxis5002Exam ? praxis5002Sections : exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const sections = literacyPracticeSections(exam);
   for (const section of sections) {
     (literacyChecks.get(exam + "-" + section.id + "-check") || []).forEach((item, index) =>
       add("section:" + section.id + ":" + index, { ...item, section: section.id, path: guide.route + "/" + section.id }));
   }
   for (const topic of literacyTopicByExam[exam].values()) {
     literacyQuizItems(exam, topic.id).forEach((item, index) => add("topic:" + topic.id + ":" + index, {
-      ...item, answer: 0, section: topic.section.id, path: topic.path
+      ...item, answer: 0, section: topic.section.id, topic: topic.id, path: item.path || topic.path
     }));
   }
   for (const kind of [diagnostic, full]) {
@@ -30,7 +40,7 @@ function literacyPracticePool(exam) {
       ].map(pair => readingAssessmentOptionText(item, pair)) : item.options;
       add(key, {
         ...item, options, explanations: item.correct ? undefined : item.explanations,
-        answer: 0, assessment: true, path: literacyTopicByExam[exam].get(item.topic)?.path || guide.route + "/" + item.section
+        answer: 0, assessment: true, path: item.path || literacyTopicByExam[exam].get(item.topic)?.path || guide.route + "/" + item.section
       });
     });
   }
@@ -39,6 +49,7 @@ function literacyPracticePool(exam) {
 }
 
 function literacyQuizItems(exam, id) {
+  if (exam === praxis5003Exam) return praxis5003QuizBank[id] || [];
   if (exam === praxis5002Exam) return praxis5002QuizBank[id] || [];
   if (exam === "praxis-5205") return praxis5205TopicQuizItems(id);
   const cases = nes890TopicQuizCases[id] || [];
@@ -93,8 +104,9 @@ function literacyPracticeCards(exam, selectedSection) {
   const state = readLiteracyPractice(exam);
   const bank = literacyPracticePool(exam);
   const queueCount = Object.keys(literacyReviewKeys(exam)).filter(key => bank.has(key)).length;
-  const sections = exam === praxis5002Exam ? praxis5002Sections : exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const sections = literacyPracticeSections(exam);
   const selected = sections.find(section => section.id === selectedSection);
+  const selectedTopic = exam === praxis5003Exam && literacyTopicByExam[exam].get(selectedSection);
   const start = (mode, label, section = "") => `<button type="button" class="button" data-literacy-practice-start="${mode}" data-literacy-practice-section="${section}" ${state.run ? "disabled" : ""}>${html(label)}</button>`;
   const actions = state.run
     ? `<div class="panel subsection"><p>A ${html(state.run.title.toLowerCase())} set is in progress.</p><div class="actions">
@@ -117,9 +129,13 @@ function literacyPracticeCards(exam, selectedSection) {
       </div>
       <section class="panel subsection"><h2>Practice by ${exam === "nes-890" ? "Subarea" : "Content Category"}</h2>
         ${selected ? `<p>Recommended review · ${html(selected.title)}</p>` : ""}
+        ${selectedTopic ? `<div class="actions">${start("topic", "Practice " + selectedTopic.title, selectedTopic.id)}</div>` : ""}
         <p>Answer 15 questions from one area with feedback as you go.</p>
         <div class="actions">${sections.map(section => start("section", section.title, section.id)).join("")}</div>
       </section>
+      ${exam === praxis5003Exam ? `<details class="panel subsection"><summary>Practice by Study Topic</summary>
+        <div class="actions">${[...literacyTopicByExam[exam].values()].map(topic => start("topic", topic.title, topic.id)).join("")}</div>
+      </details>` : ""}
       <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))}
         ${button("Open full-length exam", readingAssessmentPath(full))}
         ${button("Open my study plan", route + "/progress")}</div>
@@ -128,13 +144,15 @@ function literacyPracticeCards(exam, selectedSection) {
 
 function newLiteracyPractice(exam, mode, section) {
   const bank = literacyPracticePool(exam);
-  const sections = exam === praxis5002Exam ? praxis5002Sections : exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
+  const sections = literacyPracticeSections(exam);
   const selected = sections.find(item => item.id === section);
-  const titles = { mixed: "Mixed Review", timed: "Short Timed Practice", missed: "Missed-Question Review", section: selected?.title };
+  const topic = exam === praxis5003Exam && literacyTopicByExam[exam].get(section);
+  const titles = { mixed: "Mixed Review", timed: "Short Timed Practice", missed: "Missed-Question Review", section: selected?.title, topic: topic?.title };
   if (!Object.hasOwn(titles, mode) || !titles[mode]) return null;
   const candidates = mode === "missed"
     ? Object.keys(literacyReviewKeys(exam)).map(key => bank.get(key)).filter(Boolean)
     : [...bank.values()].filter(item => !item.assessment && (mode !== "section" || item.section === section) &&
+      (mode !== "topic" || item.topic === topic.id) &&
       (mode !== "timed" || sections.find(group => group.id === item.section)?.number !== "VI") &&
       (mode !== "timed" || item.section !== "open-response"));
   const bySection = new Map();
@@ -168,7 +186,7 @@ function finishLiteracyPractice(exam, state) {
   const bank = literacyPracticePool(exam);
   const timedOut = Boolean(run.deadline && run.deadline <= Date.now());
   saveLiteracyPractice(exam, { report: { ...run, timedOut } });
-  updateLiteracyReview(exam, run.questions.map((key, index) => [key, run.answers[index] === bank.get(key)?.answer]));
+  updateLiteracyReview(exam, run.questions.map((key, index) => [key, literacyPracticeRight(bank.get(key), run.answers[index])]));
 }
 
 function literacyPracticeView(exam, activity) {
@@ -194,7 +212,10 @@ function literacyPracticeView(exam, activity) {
       ${run.deadline ? '<p id="literacy-short-clock" role="timer"></p>' : ""}
       <section class="panel concept-check">
         <fieldset><legend id="literacy-practice-question" tabindex="-1">${html(item.prompt)}</legend>
-          ${run.options[run.index].map(index => `<button type="button"
+          ${item.numeric !== undefined ? `<label for="literacy-practice-numeric">Numeric Answer</label>
+            <input id="literacy-practice-numeric" type="text" maxlength="40" spellcheck="false" autocomplete="off" value="${html(selected ?? "")}" ${reveal ? "readonly" : ""}>
+            ${reveal ? "" : '<button class="button" type="button" data-literacy-practice-answer="numeric">Check Answer</button>'}` :
+            run.options[run.index].map(index => `<button type="button"
             class="choice concept-answer${reveal && index === item.answer ? " correct" : selected === index && reveal ? " missed" : ""}"
             data-literacy-practice-answer="${index}" ${reveal ? "disabled" : ""} ${run.deadline ? `aria-pressed="${selected === index}"` : ""}>${html(item.options[index])}</button>`).join("")}
         </fieldset>
@@ -210,11 +231,13 @@ function literacyPracticeView(exam, activity) {
 }
 
 function literacyAnswerFeedback(item, selected) {
-  const correct = selected === item.answer;
+  const correct = literacyPracticeRight(item, selected);
   const explanation = item.explanations?.[selected] || item.explanation || "";
-  const right = correct ? "" : `<br>Correct answer · ${html(item.options[item.answer])}`;
+  const right = correct ? "" : `<br>Correct answer · ${html(item.numeric === undefined ? item.options[item.answer] : readingAssessmentOptionText(item))}`;
+  const reasoning = !correct && selected !== undefined && item.explanations?.[item.answer] && !explanation.includes(item.explanations[item.answer])
+    ? " " + item.explanations[item.answer] : "";
   const lesson = !correct && item.path ? ` <a href="#${item.path}">Review the lesson</a>` : "";
-  return `<p class="feedback">${correct ? "Correct." : selected === undefined ? "Unanswered." : "Incorrect."} ${html(explanation || item.explanations?.[item.answer])}${right}${lesson}</p>`;
+  return `<p class="feedback">${correct ? "Correct." : selected === undefined ? "Unanswered." : "Incorrect."} ${html((explanation || item.explanations?.[item.answer] || "") + reasoning)}${right}${lesson}</p>`;
 }
 
 function literacyPracticeResults(exam, report) {
@@ -222,7 +245,7 @@ function literacyPracticeResults(exam, report) {
   if (!report) return literacyPracticeCards(exam);
   const bank = literacyPracticePool(exam);
   const questions = report.questions.map(key => bank.get(key));
-  const correct = questions.filter((item, index) => item && report.answers[index] === item.answer).length;
+  const correct = questions.filter((item, index) => literacyPracticeRight(item, report.answers[index])).length;
   return `
     <article class="narrow">
       <a class="breadcrumb" href="#${route}/practice">Practice sets</a>
@@ -230,7 +253,7 @@ function literacyPracticeResults(exam, report) {
       <div class="actions">${button("Open missed-question review", route + "/practice", true)} ${button("Open my study plan", route + "/progress")}</div>
       <section class="lesson subsection"><h2>Review Your Answers</h2>
         <ol class="quiz-results">${questions.map((item, index) => item ? `<li>${html(item.prompt)}
-          <p>Your answer · ${html(item.options[report.answers[index]] ?? "Unanswered")}</p>${literacyAnswerFeedback(item, report.answers[index])}</li>` : "").join("")}</ol>
+          <p>Your answer · ${html(item.numeric === undefined ? item.options[report.answers[index]] ?? "Unanswered" : report.answers[index] ?? "Unanswered")}</p>${literacyAnswerFeedback(item, report.answers[index])}</li>` : "").join("")}</ol>
       </section>
     </article>`;
 }
@@ -298,11 +321,24 @@ document.addEventListener("click", event => {
   if (control.dataset.literacyPracticeAnswer !== undefined) {
     if (!run.deadline && Object.hasOwn(run.answers, run.index)) return;
     const item = literacyPracticePool(exam).get(run.questions[run.index]);
-    const value = Number(control.dataset.literacyPracticeAnswer);
+    const field = item.numeric !== undefined && holder.querySelector("#literacy-practice-numeric");
+    const value = field ? field.value.trim() : Number(control.dataset.literacyPracticeAnswer);
+    if (field && !Number.isFinite(praxis5003NumericValue(value))) {
+      field.setAttribute("aria-invalid", "true");
+      field.focus();
+      holder.querySelector("[data-literacy-practice-feedback]").textContent = "Enter an integer, decimal, or fraction with a nonzero denominator.";
+      return;
+    }
     run.answers[run.index] = value;
     saveLiteracyPractice(exam, state);
     if (!run.deadline) {
-      updateLiteracyReview(exam, [[item.key, value === item.answer]]);
+      updateLiteracyReview(exam, [[item.key, literacyPracticeRight(item, value)]]);
+      if (field) {
+        render();
+        document.querySelector("#literacy-practice-feedback")?.setAttribute("tabindex", "-1");
+        document.querySelector("#literacy-practice-feedback")?.focus();
+        return;
+      }
       for (const option of holder.querySelectorAll("[data-literacy-practice-answer]")) {
         const key = Number(option.dataset.literacyPracticeAnswer);
         option.disabled = option !== control;
