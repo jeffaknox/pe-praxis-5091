@@ -180,9 +180,10 @@ Object.assign(praxis5003Visuals, {
   "III.B.2": mathTriangularNet
 });
 
-function mathGraphTask(title, prompt, exhibit, reasoning, solution = "") {
+function mathGraphTask(title, prompt, exhibit, reasoning, solution = "", check = "") {
   return `<section class="subsection math-graph-task">
     <h3>${html(title)}</h3><p>${html(prompt)}</p>${exhibit}
+    ${praxis5003GraphCheckForm(check)}
     <details class="literacy-reveal"><summary>Check Your Reasoning</summary>
       <p>${html(reasoning)}</p>${solution}
     </details>
@@ -210,25 +211,25 @@ const praxis5003GraphTasks = {
     "Read the starting amount and use two plotted points to find the rate. Write a model for the remaining water and use it to predict the amount at minute 5.",
     mathChart("Water in a Tank","Time (minutes)","Water (liters)",[0,1,2,3,4],[0,4,8,12,16,20,24],
       [["Water",[[0,24],[1,20],[2,16],[3,12],[4,8]],true]],"Each point shows the amount of water at the indicated time."),
-    "At time zero the tank holds 24 L. From minute 1 to minute 3, the change is 12 − 20 = −8 L over 2 minutes. The rate is −4 L per minute. The model is V = 24 − 4t, so V = 4 L at minute 5 if the rate continues."),
+    "At time zero the tank holds 24 L. From minute 1 to minute 3, the change is 12 − 20 = −8 L over 2 minutes. The rate is −4 L per minute. The model is V = 24 − 4t, so V = 4 L at minute 5 if the rate continues.", "", "linear-model"),
   "III.F.1": () => {
     const foods = [["Apples",8],["Pears",6],["Plums",2]];
     return mathGraphTask("Read Center and Spread From Plotted Marks",
       "Read Q1, median, and Q3 for each group. Which group has the wider middle half? Which has the greater overall range?",
       mathBoxplots("Travel Times in Minutes", [["Group A",[2,4,8,12,14]],["Group B",[0,6,8,10,16]]],""),
-      "A has Q1 = 4, median = 8, and Q3 = 12. B has Q1 = 6, median = 8, and Q3 = 10. A has the larger IQR (8 versus 4). B has the larger overall range (16 versus 12).")
+      "A has Q1 = 4, median = 8, and Q3 = 12. B has Q1 = 6, median = 8, and Q3 = 10. A has the larger IQR (8 versus 4). B has the larger overall range (16 versus 12).", "", "boxplot-reading")
     + mathGraphTask("Use the Appropriate Denominator",
       "How many more students chose apples than pears? What share chose either pears or plums?",
       `<div class="math-exhibit-pair">${mathBarChart("Fruit Votes by Category",foods.map(([name])=>name),[["Votes",foods.map(([,count])=>count)]],"",8,0,false,false)}
         ${mathCircleChart("Fruit Votes as Shares of the Whole",foods)}</div>`,
-      "The bar heights show 8 − 6 = 2 more apple votes. Pears and plums together have 6 + 2 = 8 of the 16 total votes, or one half. A share of all votes uses the whole as its denominator.")
+      "The bar heights show 8 − 6 = 2 more apple votes. Pears and plums together have 6 + 2 = 8 of the 16 total votes, or one half. A share of all votes uses the whole as its denominator.", "", "categorical-share")
     + mathGraphTask("Read Time and Paired Measurements",
       "On the line graph, how many liters per hour were added from hour 1 to hour 3? On the scatterplot, how many different page counts were recorded for 10 minutes of reading?",
       `<div class="math-exhibit-pair">${mathChart("Water Added Over Time","Time (hours)","Total water (liters)",[0,1,2,3],[0,4,8,12,16],
         [["Water",[[0,0],[1,4],[2,12],[3,16]],true]],"The line connects successive times.")}
       ${mathChart("Individual Reading Records","Time (minutes)","Pages",[0,5,10,15,20],[0,2,4,6,8,10],
         [["Readers",[[5,2],[10,4],[10,6],[15,6],[20,8]],false]],"Each point represents one person's record.")}</div>`,
-      "The line rises from 4 L to 16 L over two hours, for an average of 6 L per hour over that interval. At 10 minutes, two points appear on the scatterplot, one at 4 pages and one at 6 pages.");
+      "The line rises from 4 L to 16 L over two hours, for an average of 6 L per hour over that interval. At 10 minutes, two points appear on the scatterplot, one at 4 pages and one at 6 pages.", "", "time-and-pairs");
   },
   "III.F.2": () => {
     const votes = [["Robotics",10],["Drama",6],["Cooking",4]];
@@ -238,17 +239,17 @@ const praxis5003GraphTasks = {
       "Draw and label all three sectors. Write each share, calculate its angle, and check that your sectors close one full circle.",
       depthTable(["Club Votes",["Club","Votes"],votes.map(([name,count])=>[name,String(count)])]),
       "Divide each count by 20, then multiply by 360°. The angles are 180°, 108°, and 72°. They sum to 360°. Start at one radius and use each sector's ending radius as the next starting radius.",
-      mathCircleChart("Completed Club Vote Circle Graph",votes))
+      mathCircleChart("Completed Club Vote Circle Graph",votes), "draw-sectors")
     + mathGraphTask("Construct a Double-Bar Graph",
       "Draw two bars side by side for each supply. Start the vertical scale at zero and label both series. Why would joining each series with a line be misleading?",
       depthTable(["Supplies Collected",["Supply","Team A","Team B"],supplies]),
       "Group the bars by supply, with a consistent left-to-right team order and one scale for both. Supplies are distinct categories. A line between paper and tape would imply intermediate values along an ordered scale.",
-      mathBarChart("Completed Double-Bar Graph",supplies.map(row=>row[0]),[["Team A",[3,6,5]],["Team B",[7,4,8]]],"Counts of items collected.",8))
+      mathBarChart("Completed Double-Bar Graph",supplies.map(row=>row[0]),[["Team A",[3,6,5]],["Team B",[7,4,8]]],"Counts of items collected.",8), "draw-double-bars")
     + mathGraphTask("Complete a Histogram",
       "The recorded durations in minutes are 1, 4, 5, 7, 10, 10, 14, and 16. Fill in the missing bar. Explain where exactly 10 minutes belongs. Each interval includes its left endpoint and excludes its right endpoint.",
       mathBarChart("Durations in Minutes by Interval",bins,[["Frequency",[2,2,null,1]]],"The outlined bar marks the interval you need to complete.",5,0,true),
       "Place both values of 10 and the value 14 in [10, 15), so the missing bar height is 3. A 5 belongs in [5, 10). All eight measurements appear exactly once, and equal-width bars touch because the intervals are adjacent.",
-      mathBarChart("Completed Duration Histogram",bins,[["Frequency",[2,2,3,1]]],"",5,0,true));
+      mathBarChart("Completed Duration Histogram",bins,[["Frequency",[2,2,3,1]]],"",5,0,true), "complete-histogram");
   },
   "III.F.4": () => {
     const scatter = (title, points, text) => mathChart(title,"Distance (km)","Signal strength (units)",[0,1,2,3,4],[0,2,4,6,8,10],
@@ -258,15 +259,15 @@ const praxis5003GraphTasks = {
     + mathGraphTask("Classify an Unfamiliar Scatterplot",
       "Describe the direction, form, and strength of the association. What feature of the plot supports each part of your claim?",
       scatter("Signal Survey Along a New Route",[[0,10],[1,6],[1,7],[2,3],[2,4],[3,2],[4,1]],"Each dot represents one reading."),
-      "The association is negative because typical strength falls as distance increases. It is nonlinear because the drop is steep near the start and flattens. The association is fairly strong because the readings lie close to a common curve. The plot alone does not establish what caused the change.");
+      "The association is negative because typical strength falls as distance increases. It is nonlinear because the drop is steep near the start and flattens. The association is fairly strong because the readings lie close to a common curve. The plot alone does not establish what caused the change.", "", "scatterplot-form");
   },
   "III.F.5": () => mathGraphTask("Compare Two New Histograms",
     "Where does each group concentrate? Compare the occupied intervals and identify the group with an isolated observation at the upper end. Can you read that observation's exact value?",
     mathHistogramPair("Minutes Spent on a Puzzle",["0–4","5–9","10–14","15–19","20–24"],["Group A",[1,6,3,0,1]],["Group B",[0,1,3,6,1]],6),
-    "A peaks at 5–9 minutes and spans 0–24 in occupied endpoints. Its highest-bin observation is separated by an empty interval. B peaks at 15–19 and occupies four consecutive intervals from 5–24. The graphs reveal the intervals containing observations. An exact value within an interval cannot be recovered."),
+    "A peaks at 5–9 minutes. Its first occupied interval is 0–4 and its last is 20–24. Its highest-bin observation is separated by an empty interval. B peaks at 15–19 and occupies four consecutive intervals from 5–24. The graphs reveal the intervals containing observations. An exact value within an interval cannot be recovered.", "", "histogram-comparison"),
   "III.F.6": () => mathGraphTask("Correct an Area-Scaled Symbol",
     "The chart compares 20 with 45 records. Calculate the ratio of the counts and the ratio of the displayed square areas. If the first square keeps its side of 2 units, choose a corrected side for the second.",
     mathSymbolComparison("Draft Square-Symbol Chart",20,45,2,4.5),
     "The count ratio is 45 ÷ 20 = 2.25. The drawn area ratio is 4.5² ÷ 2² = 5.0625. To make areas proportional, multiply side length by √2.25 = 1.5, so 2 becomes 3 units.",
-    mathSymbolComparison("Corrected Square-Symbol Chart",20,45,2,3))
+    mathSymbolComparison("Corrected Square-Symbol Chart",20,45,2,3), "symbol-scale")
 };

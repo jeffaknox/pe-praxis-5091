@@ -669,6 +669,74 @@ const praxis5003VariedItems = {
   }
 };
 
+// Target the decisions that repeated calculation variants can miss.
+const praxis5003TransferItems = {
+  "I.B.1": {
+    2: ["Use the inventory table. The usable shells are divided among four trays. Which expression gives the shells per tray?",
+      "(3 × 17 + 5 − 8) ÷ 4", "Multiply to find the shells in the three bags. Add the loose shells, remove the unusable shells once, and divide the usable total by four.",
+      "3 × (17 + 5 − 8) ÷ 4", "(3 × 17 + 5) ÷ 4 − 8", "(3 × 17 − 5 + 8) ÷ 4",
+      () => depthTable(["Shell Inventory",["Record","Count"],[["Bags","3"],["Shells per Bag","17"],["Loose Shells","5"],["Unusable Shells in All","8"]]])],
+    7: ["A diver moves down 1.5 meters each minute for four minutes, then rises 2.25 meters. Which expression gives the signed change from the starting point?",
+      "4(−1.5) + 2.25", "Use a negative change for descending, multiply by the elapsed time, and then add the one upward change. The diver ends 3.75 meters below the starting point.",
+      "4(−1.5 + 2.25)", "4(1.5) − 2.25", "(−1.5 + 2.25) ÷ 4"]
+  },
+  "II.B.4": {
+    2: ["A classmate reads the table and models the remaining paint as P = −3t + 15. Which revision matches the data?",
+      "P = −3t + 18", "The paint falls by 3 L per hour. At t = 0, the table gives 18 L. The 15 L observation occurs at hour 1.",
+      "P = 3t + 18", "P = −6t + 18", "P = −3t",
+      () => depthTable(["Paint Remaining",["Hours","Liters"],[["0","18"],["1","15"],["3","9"]]])],
+    7: ["Two straight lines have the same positive slope. Line A begins at 2, and Line B begins at 5. How do their values compare for a shared input?",
+      "Line B is 3 units higher at every shared input.", "The initial values differ by 3. Equal slopes mean the lines gain the same amount for each equal input change, so the difference remains 3.",
+      "Line B gains 3 more units for each step.", "Line A catches Line B after three steps.", "Line B is always 2.5 times Line A."]
+  },
+  "III.F.1": {
+    2: ["A dot plot and histogram show the same whole-number scores. The 5–9 histogram bar has height 7. Which claim can the dot plot verify directly?",
+      "Exactly two observations were 8.", "A stack of two at exactly 8 verifies the count at 8. The 5–9 bar only retains the combined frequency for that interval.",
+      "Exactly seven observations were 8.", "The median of the full dataset was 8.", "No observations were below 5.",
+      () => mathChart("Dot Plot for Scores 5–9","Score","Stack position",[5,6,7,8,9],[0,1,2],
+        [["Records",[[5,1],[6,1],[6,2],[7,1],[8,1],[8,2],[9,1]],false]],"The plot shows only the scores in this interval.")],
+    7: ["A circle graph sector covers 90° of a survey with 48 responses. A bar graph shows 10 responses for another category. How many more responses does the circle’s 90° category represent?",
+      "2 responses", "90° is one fourth of the whole circle. One fourth of 48 is 12, which is two more than 10.",
+      "8 responses", "12 responses", "38 responses"]
+  },
+  "III.F.2": {
+    2: ["Which instruction repairs this double-line graph? At month 2 both classes have data, but the blue series jumps straight from month 1 to month 3.",
+      "Plot the missing blue point at (2, 6) and reconnect the blue series through it.", "The source record gives 6 for blue and 4 for gold at month 2. Plot both series at the same month on a common scale and connect points within their own series.",
+      "Connect the two blue endpoints through the gold point at month 2.", "Move the gold point to height 6 and leave the blue line unchanged.", "Move the missing blue value to month 3 so its line has two endpoints.",
+      () => depthTable(["Monthly Counts",["Month","Blue","Gold"],[["1","3","5"],["2","6","4"],["3","4","7"]]])],
+    7: ["A class redraws a circle graph after all three original category counts double. The total also doubles. What should change in the graphic if it represents shares?",
+      "Keep each sector angle and update the count labels.", "Each ratio doubles in the numerator and denominator, leaving the proportions and the angles unchanged.",
+      "Double each sector angle and update all labels.", "Halve each sector angle to offset the doubled counts.", "Give all three categories equal angles because they grew alike."]
+  },
+  "III.F.4": {
+    2: ["Two scatterplots both trend upward. In the first, points cluster near a straight line. In the second, points are spread widely around an upward tendency. What differs?",
+      "The first has a stronger positive linear association.", "Direction is upward in both plots. Strength describes how tightly the points cluster around the trend. It is separate from the sign of the trend.",
+      "The first has a negative association because its dots are closer.", "The second must have a larger positive slope.", "The second has no association because its points are spread out."],
+    7: ["A scatterplot connects weekly practice time with reading scores. Its upward trend is strong. What conclusion is warranted from the graph alone?",
+      "Higher scores tend to occur with more practice time in these observations.", "The graph shows an association in the observed records. Without information about other influences or a suitable experimental design, the plot does not establish cause.",
+      "Adding one hour of practice will raise every learner’s score.", "All high-scoring learners practiced longer than every low scorer.", "Higher scores caused students to practice more."]
+  },
+  "III.F.5": {
+    2: ["A school compares two wait-time boxplots. Group A has median 8 and upper quartile 12. Group B has median 10 and upper quartile 11. Can you conclude that every Group B wait exceeds every Group A wait?",
+      "No. The quartile information is compatible with overlapping waits.", "Medians compare typical positions. Group A’s upper quartile lies above Group B’s median, so the summaries do not separate the groups.",
+      "Yes. Group B has the higher median.", "Yes. Group B has the lower upper quartile.", "No. The groups must have identical ranges.",
+      () => mathBoxplots("Wait Times (Minutes)", [["Group A",[3,6,8,12,16]],["Group B",[5,7,10,11,15]]], "")],
+    7: ["A teacher wants to compare two sets of observations. One histogram uses 5-minute bins and the other uses 10-minute bins. What should the teacher do before comparing their peaks by bar heights?",
+      "Replot both using the same bin boundaries and a common vertical scale.", "Widths and boundaries affect how many records land in each bar. Using common intervals and a common scale makes the peaks directly comparable.",
+      "Double each count from the 5-minute histogram.", "Compare just the tallest bars because bin width does not affect peaks.", "Relabel the 10-minute bars without moving any observations.",
+      () => `<div class="math-exhibit-pair">${mathBarChart("Group A · Five-Minute Bins",["0–4","5–9","10–14","15–19"],[["Frequency",[2,5,4,1]]],"",10,0,true,false)}
+        ${mathBarChart("Group B · Ten-Minute Bins",["0–9","10–19"],[["Frequency",[9,3]]],"",10,0,true,false)}</div>`]
+  },
+  "III.F.6": {
+    2: ["A school uses circle symbols for 25 and 100 votes. The smaller circle has radius 3 mm. Which radius keeps the areas proportional to the counts?",
+      "6 mm", "The count ratio is 100/25 = 4. Circle area is proportional to the square of the radius. A radius twice as large gives four times the area.",
+      "12 mm", "9 mm", "4 mm"],
+    7: ["A chart compares 30 of 50 students in Class A with 42 of 70 in Class B. Which revision lets the reader compare participation fairly?",
+      "Plot 60% for both classes on the same percent scale.", "Divide each participating count by its own class total. Both produce 0.6. The class with the greater raw count also has more students.",
+      "Plot 30 and 42 on separate axes, each starting at its own minimum.", "Plot 30/70 for A and 42/50 for B.", "Combine the classes and give each class a 72/120 bar."]
+  }
+};
+
 const praxis5003SkillQuizCache = new Map();
 
 function praxis5003SkillQuiz(id) {
@@ -679,7 +747,8 @@ function praxis5003SkillQuiz(id) {
     const items = mathSequence(15).map(index => {
       const application = varied || praxis5003SkillApplications[id];
       const usesApplication = index % 5 === 0 || (id === "III.F.2" && (index === 3 || index === 8));
-      const [prompt, correct, explanation, first, second, third, exhibit] = application && usesApplication ? application(index) : generate(index);
+      const transferItem = praxis5003TransferItems[id]?.[index];
+      const [prompt, correct, explanation, first, second, third, exhibit] = transferItem ?? (application && usesApplication ? application(index) : generate(index));
       const wrong = [first, second, third];
       return {
         ...praxis5003Choice(id, prompt, correct, explanation, ...wrong.map(option => [option, "Review the worked reasoning for this problem."])),
