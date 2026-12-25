@@ -13,7 +13,7 @@ document.addEventListener("click", event => {
   const activity = choice.closest(".social-case");
   const correct = activity.querySelector('[data-social-case-answer="true"]');
   activity.querySelector("[data-social-case-feedback]").textContent = (choice===correct ? "Correct. " :
-    "Try again. The strongest answer is “"+correct.textContent+".” ") + choice.dataset.socialCaseReason;
+    "Try again. The strongest answer is “"+correct.textContent.trim().replace(/[.!?]$/, "")+".” ") + choice.dataset.socialCaseReason;
 });
 
 function praxis5004Map(title, landmarks, note, facts) {
