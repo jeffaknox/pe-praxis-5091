@@ -927,6 +927,7 @@ function readingTopicQuiz(exam, id) {
           return `
             <fieldset data-nes-topic-item="${index}">
               <legend>${index + 1}. ${html(item.prompt)}</legend>
+              ${item.exhibit?.() ?? ""}
               ${choices.map(choice => `<button type="button" class="choice concept-answer" data-nes-topic-answer="${choice}">${html(item.options[choice])}</button>`).join("")}
               <div id="nes-topic-feedback-${index + 1}" data-nes-topic-feedback aria-live="polite" aria-atomic="true"></div>
             </fieldset>`;

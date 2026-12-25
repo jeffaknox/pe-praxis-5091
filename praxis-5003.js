@@ -172,7 +172,7 @@ function praxis5003SkillPage(topic, skillId) {
     ${visual ? visual() : ""}
     <section class="lesson subsection"><h2>Try It</h2>
       ${transfer(skill.prompt, skill.model)}
-      ${extra ? transfer(extra[2], extra[3]) : ""}
+      ${praxis5003GraphTasks[skillId]?.() ?? (extra ? transfer(extra[2], extra[3]) : "")}
     </section>
     ${literacyTopicControls(praxis5003Exam, skillId)}
     <div class="math-skill-quiz">${readingTopicQuiz(praxis5003Exam, skillId)}</div>

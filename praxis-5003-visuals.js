@@ -75,40 +75,54 @@ function mathPrismNet() {
   </figure>`;
 }
 
-function mathBoxplots() {
-  const set=[["Group A",[2,5,8,12,17]],["Group B",[1,7,8,10,19]]];
-  return `<figure class="panel subsection math-figure"><figcaption>Compare Two Boxplots on One Scale</figcaption>
-    ${set.map(([name,[lo,q1,m,q3,hi]])=>`<div><h3>${name}</h3>
-    <div class="math-boxplot" aria-hidden="true" style="--lo:${lo*5}%;--left:${q1*5}%;--median:${m*5}%;--right:${q3*5}%;--hi:${hi*5}%">
+function mathBoxplots(title = "Compare Two Boxplots on One Scale", sets = [["Group A",[2,5,8,12,17]],["Group B",[1,7,8,10,19]]], explanation = "Both medians equal 8. Group A has the wider middle half (IQR 7 versus 3), while Group B has the larger range.") {
+  const scale = Math.ceil(Math.max(...sets.map(([, values]) => values[4])) / 5) * 5;
+  const pct = value => 100 * value / scale;
+  return `<figure class="panel subsection math-figure"><figcaption>${html(title)}</figcaption>
+    ${sets.map(([name,[lo,q1,m,q3,hi]])=>`<div><h3>${html(name)}</h3>
+    <div class="math-boxplot" aria-hidden="true" style="--lo:${pct(lo)}%;--left:${pct(q1)}%;--median:${pct(m)}%;--right:${pct(q3)}%;--hi:${pct(hi)}%">
       <span class="math-whisker"></span><span class="math-box"></span><span class="math-median"></span>
-      ${[0,5,10,15,20].map(n=>`<span class="math-box-tick" style="--x:${n*5}%">${n}</span>`).join("")}</div></div>`).join("")}
-    ${depthTable(["Five-Number Summaries",["Group","Minimum","Q1","Median","Q3","Maximum"],set.map(([name,row])=>[name,...row.map(String)])])}
-    <p>Both medians equal 8. Group A's box is wider (IQR 7 compared with 3), so its middle half is more spread out. Group B has the larger overall range.</p>
-    <details class="literacy-reveal"><summary>Check a New Pair</summary><p>For summaries (2, 4, 7, 8, 18) and (3, 5, 7, 11, 13), which group has the wider box and which has the longer total span?</p>
-    <details><summary>Show the Answer</summary><p>The second box is wider (6 versus 4). The first has the longer total span (16 versus 10).</p></details></details>
+      ${Array.from({length:6}, (_, i) => `<span class="math-box-tick" style="--x:${i*20}%">${i*scale/5}</span>`).join("")}</div></div>`).join("")}
+    <details class="literacy-reveal"><summary>Read the Boxplot Data</summary>
+      ${depthTable(["Five-Number Summaries",["Group","Minimum","Q1","Median","Q3","Maximum"],sets.map(([name,row])=>[name,...row.map(String)])])}
+    </details>
+    ${explanation ? `<p>${html(explanation)}</p>` : ""}
   </figure>`;
 }
 
-function mathBarChart(title, labels, groups, analysis, max = 10, baseline = 0, histogram = false) {
+function mathBarChart(title, labels, groups, analysis, max = 10, baseline = 0, histogram = false, labelHeights = true) {
+  const ticks = max-baseline <= 10 ? Array.from({length:max-baseline+1}, (_, index) => max-index) : [max,(max+baseline)/2,baseline];
   return `<figure class="panel subsection math-figure">
     <figcaption>${html(title)}</figcaption>
     <div class="math-bars ${histogram?"math-histogram":""}" aria-hidden="true">
-      <div class="math-bar-axis"><span>${max}</span><span>${(max+baseline)/2}</span><span>${baseline}</span></div>
+      <div class="math-bar-axis">${ticks.map(value => `<span style="--y:${100*(value-baseline)/(max-baseline)}%">${value}</span>`).join("")}</div>
       ${labels.map((label,index)=>`<div class="math-bar-group">
-        <div class="math-bar-pair">${groups.map(([name,values],g)=>`<span class="math-bar ${g?"math-secondary":"math-primary"}" style="--height:${100*(values[index]-baseline)/(max-baseline)}%"><span>${values[index]}</span></span>`).join("")}</div>
+        <div class="math-bar-pair">${groups.map(([,values],g)=>`<span class="math-bar ${g?"math-secondary":"math-primary"} ${values[index] === null ? "math-bar-missing" : ""}" style="--height:${100*((values[index] ?? max)-baseline)/(max-baseline)}%">${values[index] === null ? "<span>?</span>" : labelHeights && values[index] > baseline ? `<span>${values[index]}</span>` : ""}</span>`).join("")}</div>
         <span>${html(label)}</span>
       </div>`).join("")}
     </div>
-    ${depthTable([title+" Data",["Category or Interval",...groups.map(g=>g[0])],labels.map((label,i)=>[label,...groups.map(g=>String(g[1][i]))])])}
-    <p>${html(analysis)}</p>
+    ${groups.length > 1 ? `<ul class="math-legend">${groups.map(([name],index)=>`<li class="${index?"math-secondary":"math-primary"}">${html(name)}</li>`).join("")}</ul>` : ""}
+    <details class="literacy-reveal"><summary>Read the Graph Data</summary>
+      ${depthTable([title+" Data",[histogram ? "Interval" : "Category",...groups.map(g=>g[0])],labels.map((label,i)=>[label,...groups.map(g=>String(g[1][i] ?? "To complete"))])])}
+    </details>
+    ${analysis ? `<p>${html(analysis)}</p>` : ""}
   </figure>`;
 }
 
-function mathCircleChart() {
-  return `<figure class="panel subsection math-figure"><figcaption>Build a Circle Graph From 24 Votes</figcaption>
-    <div class="math-circle-chart" aria-hidden="true"></div>
-    ${depthTable(["Sector Sizes",["Choice","Votes","Share","Angle"],[["Games","12","1/2","180°"],["Art","8","1/3","120°"],["Music","4","1/6","60°"]]])}
-    <p>The blue half represents games, the gold third represents art, and the remaining green sixth represents music. The sector angles sum to 360°. The denominator includes all 24 votes.</p>
+function mathCircleChart(title = "Build a Circle Graph From 24 Votes", rows = [["Games",12],["Art",8],["Music",4]]) {
+  const colors = ["#1d697b","#c27b2e","#3b7750"];
+  const total = rows.reduce((sum,[,count]) => sum + count,0);
+  let accumulated = 0;
+  const sectors = rows.map(([,count], index) => {
+    const start = accumulated;
+    accumulated += count;
+    return `${colors[index]} ${100*start/total}% ${100*accumulated/total}%`;
+  });
+  return `<figure class="panel subsection math-figure"><figcaption>${html(title)}</figcaption>
+    <div class="math-circle-chart" aria-hidden="true" style="background:conic-gradient(${sectors.join(",")})"></div>
+    <ul class="math-legend">${rows.map(([name], index) => `<li style="--plot-color:${colors[index]}">${html(name)}</li>`).join("")}</ul>
+    ${depthTable(["Sector Sizes",["Choice","Count","Share","Angle"],rows.map(([name,count])=>[name,String(count),mathFraction(count,total),`${mathFixed(360*count/total)}°`])])}
+    <p>Each sector uses its category count divided by ${total}, the total count. The sector angles sum to 360°.</p>
   </figure>`;
 }
 
@@ -135,10 +149,12 @@ const praxis5003Visuals = {
   "III.C.3": () => mathChart("Use Coordinate Differences to Find Lengths","x","y",[-3,-2,-1,0,1,2,3],[-2,-1,0,1,2,3],[["Rectangle",[[-2,-1],[2,-1],[2,2],[-2,2],[-2,-1]],true]],"Width is 2 − (−2) = 4. Height is 2 − (−1) = 3. The perimeter is 14 units and area is 12 square units."),
   "III.E.7": mathBoxplots,
   "III.F.1": () => mathBoxplots() + mathBarChart("Read the Frequency in a Histogram",["0–4","5–9","10–14","15–19"],[["Frequency",[2,7,4,1]]],"There are 9 values below 10. The seven entries in the second interval need not be equal to one another.",8,0,true) + mathCircleChart(),
-  "III.F.2": () => mathBarChart("Compare Classes by Month",["September","October","November"],[["Class A",[4,6,8]],["Class B",[3,8,6]]],"Use the same scale for both bars in each month. Blue is Class A and gold is Class B.") + mathChart("Construct a Double-Line Graph","Month Index","Books Read",[1,2,3],[0,2,4,6,8,10],[["Class A",[[1,4],[2,6],[3,8]],true],["Class B",[[1,3],[2,8],[3,6]],true]],"Use the same table to place both series on shared axes. Connect only points from the same class to compare patterns over time.") + mathCircleChart(),
+  "III.F.2": () => mathBarChart("Compare Classes by Month",["September","October","November"],[["Class A",[4,6,8]],["Class B",[3,8,6]]],"Use the same scale for both bars in each month. Blue is Class A and gold is Class B.") + mathChart("Construct a Double-Line Graph","Month Index","Books Read",[1,2,3],[0,2,4,6,8,10],[["Class A",[[1,4],[2,6],[3,8]],true],["Class B",[[1,3],[2,8],[3,6]],true]],"Use the same table to place both series on shared axes. Connect only points from the same class to compare patterns over time.") + mathCircleChart()
+    + mathBarChart("Work a Histogram From Raw Durations",["[0, 5)","[5, 10)","[10, 15)","[15, 20)"],[["Frequency",[2,3,0,1]]],
+      "For durations 1, 3, 5, 5, 8, and 17 minutes, place both 5s in [5, 10). The third interval remains empty. The bar heights sum to six, the number of observations.",5,0,true),
   "III.F.3": () => mathChart("Keep Two Measures Paired in a Scatterplot","Reading Time in Minutes","Pages Read",[0,5,10,15,20],[0,2,4,6,8,10],[["Students",[[5,2],[5,3],[10,4],[10,5],[15,6],[20,8]],false]],"Each dot represents one student's paired measurements. Connecting the points would imply a sequence the data do not contain."),
   "III.F.4": () => mathChart("Compare a Line and a Curving Association","Input x","Output y",[0,1,2,3,4],[0,4,8,12,16],[["Linear",[[0,0],[1,4],[2,8],[3,12],[4,16]],false],["Curved",[[0,0],[1,1],[2,4],[3,9],[4,16]],false]],"The blue points rise by four at every step. The gold points rise by one, three, five, then seven. Both associations are positive. Only the blue one is linear."),
-  "III.F.5": () => mathBoxplots() + mathBarChart("Compare Histogram Counts on a Common Scale",["0–4","5–9","10–14","15–19","20–24"],[["Group A",[1,3,6,3,1]],["Group B",[0,1,10,1,2]]],"Group A is approximately symmetric. Group B concentrates most values in the middle interval and has more observations in the high tail.",10,0,true),
+  "III.F.5": () => mathBoxplots() + mathHistogramPair("Compare Histogram Counts on a Common Scale",["0–4","5–9","10–14","15–19","20–24"],["Group A",[1,3,6,3,1]],["Group B",[0,1,10,1,2]],10,"Group A is approximately symmetric. Group B concentrates most values in the middle interval and has more observations in the high tail."),
   "III.F.6": () => mathBarChart("Counts With a Zero Baseline",["A","B"],[["Counts",[40,42]]],"With a zero baseline, the difference of two units appears small compared with either full bar.",44) + mathBarChart("The Same Counts With a Truncated Baseline",["A","B"],[["Counts",[40,42]]],"From a baseline of 39, the drawn heights are one and three. The second looks three times as tall even though 42 is only 5% greater than 40.",43,39)
 };
 
@@ -163,3 +179,94 @@ Object.assign(praxis5003Visuals, {
   "I.B.5": mathRegroupChart,
   "III.B.2": mathTriangularNet
 });
+
+function mathGraphTask(title, prompt, exhibit, reasoning, solution = "") {
+  return `<section class="subsection math-graph-task">
+    <h3>${html(title)}</h3><p>${html(prompt)}</p>${exhibit}
+    <details class="literacy-reveal"><summary>Check Your Reasoning</summary>
+      <p>${html(reasoning)}</p>${solution}
+    </details>
+  </section>`;
+}
+
+function mathHistogramPair(title, labels, first, second, max, analysis = "") {
+  const charts = mathBarChart(first[0],labels,[first],"",max,0,true,false)
+    + mathBarChart(second[0],labels,[second],"",max,0,true,false);
+  return `<section class="subsection"><h3>${html(title)}</h3><div class="math-exhibit-pair">${charts}</div>
+    ${analysis ? `<p>${html(analysis)}</p>` : ""}</section>`;
+}
+
+function mathSymbolComparison(title, a, b, sideA, sideB) {
+  const base = Math.max(sideA, sideB);
+  return `<figure class="panel subsection math-figure"><figcaption>${html(title)}</figcaption>
+    <div class="math-symbol-pair" aria-hidden="true">${[[a,sideA],[b,sideB]].map(([count,side],index) =>
+      `<div><span class="${index ? "math-secondary" : "math-primary"}" style="--side:${5*side/base}rem"></span>${count} records</div>`).join("")}</div>
+    <p>The square for ${a} records has side ${sideA} units. The square for ${b} records has side ${sideB} units.</p>
+  </figure>`;
+}
+
+const praxis5003GraphTasks = {
+  "II.B.4": () => mathGraphTask("Recover a Model From a New Graph",
+    "Read the starting amount and use two plotted points to find the rate. Write a model for the remaining water and use it to predict the amount at minute 5.",
+    mathChart("Water in a Tank","Time (minutes)","Water (liters)",[0,1,2,3,4],[0,4,8,12,16,20,24],
+      [["Water",[[0,24],[1,20],[2,16],[3,12],[4,8]],true]],"Each point shows the amount of water at the indicated time."),
+    "At time zero the tank holds 24 L. From minute 1 to minute 3, the change is 12 − 20 = −8 L over 2 minutes. The rate is −4 L per minute. The model is V = 24 − 4t, so V = 4 L at minute 5 if the rate continues."),
+  "III.F.1": () => {
+    const foods = [["Apples",8],["Pears",6],["Plums",2]];
+    return mathGraphTask("Read Center and Spread From Plotted Marks",
+      "Read Q1, median, and Q3 for each group. Which group has the wider middle half? Which has the greater overall range?",
+      mathBoxplots("Travel Times in Minutes", [["Group A",[2,4,8,12,14]],["Group B",[0,6,8,10,16]]],""),
+      "A has Q1 = 4, median = 8, and Q3 = 12. B has Q1 = 6, median = 8, and Q3 = 10. A has the larger IQR (8 versus 4). B has the larger overall range (16 versus 12).")
+    + mathGraphTask("Use the Appropriate Denominator",
+      "How many more students chose apples than pears? What share chose either pears or plums?",
+      `<div class="math-exhibit-pair">${mathBarChart("Fruit Votes by Category",foods.map(([name])=>name),[["Votes",foods.map(([,count])=>count)]],"",8,0,false,false)}
+        ${mathCircleChart("Fruit Votes as Shares of the Whole",foods)}</div>`,
+      "The bar heights show 8 − 6 = 2 more apple votes. Pears and plums together have 6 + 2 = 8 of the 16 total votes, or one half. A share of all votes uses the whole as its denominator.")
+    + mathGraphTask("Read Time and Paired Measurements",
+      "On the line graph, how many liters per hour were added from hour 1 to hour 3? On the scatterplot, how many different page counts were recorded for 10 minutes of reading?",
+      `<div class="math-exhibit-pair">${mathChart("Water Added Over Time","Time (hours)","Total water (liters)",[0,1,2,3],[0,4,8,12,16],
+        [["Water",[[0,0],[1,4],[2,12],[3,16]],true]],"The line connects successive times.")}
+      ${mathChart("Individual Reading Records","Time (minutes)","Pages",[0,5,10,15,20],[0,2,4,6,8,10],
+        [["Readers",[[5,2],[10,4],[10,6],[15,6],[20,8]],false]],"Each point represents one person's record.")}</div>`,
+      "The line rises from 4 L to 16 L over two hours, for an average of 6 L per hour over that interval. At 10 minutes, two points appear on the scatterplot, one at 4 pages and one at 6 pages.");
+  },
+  "III.F.2": () => {
+    const votes = [["Robotics",10],["Drama",6],["Cooking",4]];
+    const supplies = [["Paper","3","7"],["Tape","6","4"],["Markers","5","8"]];
+    const bins = ["[0, 5)","[5, 10)","[10, 15)","[15, 20)"];
+    return mathGraphTask("Construct a Circle Graph",
+      "Draw and label all three sectors. Write each share, calculate its angle, and check that your sectors close one full circle.",
+      depthTable(["Club Votes",["Club","Votes"],votes.map(([name,count])=>[name,String(count)])]),
+      "Divide each count by 20, then multiply by 360°. The angles are 180°, 108°, and 72°. They sum to 360°. Start at one radius and use each sector's ending radius as the next starting radius.",
+      mathCircleChart("Completed Club Vote Circle Graph",votes))
+    + mathGraphTask("Construct a Double-Bar Graph",
+      "Draw two bars side by side for each supply. Start the vertical scale at zero and label both series. Why would joining each series with a line be misleading?",
+      depthTable(["Supplies Collected",["Supply","Team A","Team B"],supplies]),
+      "Group the bars by supply, with a consistent left-to-right team order and one scale for both. Supplies are distinct categories. A line between paper and tape would imply intermediate values along an ordered scale.",
+      mathBarChart("Completed Double-Bar Graph",supplies.map(row=>row[0]),[["Team A",[3,6,5]],["Team B",[7,4,8]]],"Counts of items collected.",8))
+    + mathGraphTask("Complete a Histogram",
+      "The recorded durations in minutes are 1, 4, 5, 7, 10, 10, 14, and 16. Fill in the missing bar. Explain where exactly 10 minutes belongs. Each interval includes its left endpoint and excludes its right endpoint.",
+      mathBarChart("Durations in Minutes by Interval",bins,[["Frequency",[2,2,null,1]]],"The outlined bar marks the interval you need to complete.",5,0,true),
+      "Place both values of 10 and the value 14 in [10, 15), so the missing bar height is 3. A 5 belongs in [5, 10). All eight measurements appear exactly once, and equal-width bars touch because the intervals are adjacent.",
+      mathBarChart("Completed Duration Histogram",bins,[["Frequency",[2,2,3,1]]],"",5,0,true));
+  },
+  "III.F.4": () => {
+    const scatter = (title, points, text) => mathChart(title,"Distance (km)","Signal strength (units)",[0,1,2,3,4],[0,2,4,6,8,10],
+      [["Measurements",points,false]],text);
+    return `<div class="math-exhibit-pair">${scatter("Negative Linear Pattern",[[0,10],[1,8],[2,6],[3,4],[4,2]],"A line would fit the dots closely and slope downward.")}
+      ${scatter("No Clear Direction",[[0,2],[0,8],[1,6],[2,2],[2,8],[3,4],[4,2],[4,8]],"High and low readings occur at both ends. The plot supplies little evidence of a consistent direction.")}</div>`
+    + mathGraphTask("Classify an Unfamiliar Scatterplot",
+      "Describe the direction, form, and strength of the association. What feature of the plot supports each part of your claim?",
+      scatter("Signal Survey Along a New Route",[[0,10],[1,6],[1,7],[2,3],[2,4],[3,2],[4,1]],"Each dot represents one reading."),
+      "The association is negative because typical strength falls as distance increases. It is nonlinear because the drop is steep near the start and flattens. The association is fairly strong because the readings lie close to a common curve. The plot alone does not establish what caused the change.");
+  },
+  "III.F.5": () => mathGraphTask("Compare Two New Histograms",
+    "Where does each group concentrate? Compare the occupied intervals and identify the group with an isolated observation at the upper end. Can you read that observation's exact value?",
+    mathHistogramPair("Minutes Spent on a Puzzle",["0–4","5–9","10–14","15–19","20–24"],["Group A",[1,6,3,0,1]],["Group B",[0,1,3,6,1]],6),
+    "A peaks at 5–9 minutes and spans 0–24 in occupied endpoints. Its highest-bin observation is separated by an empty interval. B peaks at 15–19 and occupies four consecutive intervals from 5–24. The graphs reveal the intervals containing observations. An exact value within an interval cannot be recovered."),
+  "III.F.6": () => mathGraphTask("Correct an Area-Scaled Symbol",
+    "The chart compares 20 with 45 records. Calculate the ratio of the counts and the ratio of the displayed square areas. If the first square keeps its side of 2 units, choose a corrected side for the second.",
+    mathSymbolComparison("Draft Square-Symbol Chart",20,45,2,4.5),
+    "The count ratio is 45 ÷ 20 = 2.25. The drawn area ratio is 4.5² ÷ 2² = 5.0625. To make areas proportional, multiply side length by √2.25 = 1.5, so 2 becomes 3 units.",
+    mathSymbolComparison("Corrected Square-Symbol Chart",20,45,2,3))
+};

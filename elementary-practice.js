@@ -217,6 +217,7 @@ function literacyPracticeView(exam, activity) {
       ${run.deadline ? '<p id="literacy-short-clock" role="timer"></p>' : ""}
       <section class="panel concept-check">
         <fieldset><legend id="literacy-practice-question" tabindex="-1">${html(item.prompt)}</legend>
+          ${item.exhibit?.() ?? ""}
           ${item.numeric !== undefined ? `<label for="literacy-practice-numeric">Numeric Answer</label>
             <input id="literacy-practice-numeric" type="text" maxlength="40" spellcheck="false" autocomplete="off" value="${html(selected ?? "")}" ${reveal ? "readonly" : ""}>
             ${reveal ? "" : '<button class="button" type="button" data-literacy-practice-answer="numeric">Check Answer</button>'}` :
@@ -258,6 +259,7 @@ function literacyPracticeResults(exam, report) {
       <div class="actions">${button("Open missed-question review", route + "/practice", true)} ${button("Open my study plan", route + "/progress")}</div>
       <section class="lesson subsection"><h2>Review Your Answers</h2>
         <ol class="quiz-results">${questions.map((item, index) => item ? `<li>${html(item.prompt)}
+          ${item.exhibit?.() ?? ""}
           <p>Your answer · ${html(item.numeric === undefined ? item.options[report.answers[index]] ?? "Unanswered" : report.answers[index] ?? "Unanswered")}</p>${literacyAnswerFeedback(item, report.answers[index])}</li>` : "").join("")}</ol>
       </section>
     </article>`;

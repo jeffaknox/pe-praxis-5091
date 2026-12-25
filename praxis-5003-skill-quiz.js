@@ -41,10 +41,6 @@ const praxis5003SkillGenerators = {
     const a=3+i,b=2+i%6,n=`${a}.${b}`;
     return [`Four measurements start with ${a}.${b}. Which value is greatest?`,n+"12",`The whole part and tenths match. In the hundredths place, 1 is greater than 0. Compare the first place where the numbers differ.`,n+"098",n+"01",n+"008"];
   },
-  "I.B.1": i => {
-    const a=18+i,b=3+i%5,c=1.25,d=2.5+i%3;
-    return [`A tub holds ${a} L. Workers remove ${b} containers of ${c} L each and add ${d} L. How much is left?`,a-b*c+d,`Multiply ${b} by ${c} first to find the amount removed. Then compute ${a} − ${b*c} + ${d}.`,a+d,a-b*c-d,a+b*c+d];
-  },
   "I.B.2": i => {
     const a=3+i,b=4+i%5,total=a*b;
     const contexts=[`share ${total} tiles among ${b} groups`,`pack ${total} tiles into groups of ${b}`,`find how many more tiles ${total} is than ${b}`];
@@ -431,10 +427,6 @@ const praxis5003SkillGenerators = {
     const options=["Positive and linear","Negative and linear","Positive and nonlinear","No discernible association"];
     return [`A scatterplot shows x = 1, 2, 3, 4 with y = ${ys.join(", ")}. Which describes the association?`,options[m],`${["The points rise at a constant rate.","The points fall at a constant rate.","Every step rises, but the size of the rise changes."][m]}`,...options.filter((_,j)=>j!==m)];
   },
-  "III.F.5": i => {
-    const a=28+i,b=3+i%4,c=b+4,m=a+12;
-    return [`Two boxplots have median ${m}. Plot A has Q1=${m-b} and Q3=${m+b}. Plot B has Q1=${m-c} and Q3=${m+c}. Which comparison is supported?`,`B's middle half is wider by ${2*(c-b)} units.`,`Their interquartile ranges are ${2*b} and ${2*c}. Equal medians describe center rather than spread.`,`A's middle half is wider by ${2*(c-b)} units.`,"Both groups have the same interquartile range.","B has the larger median."];
-  },
   "III.F.6": i => {
     const a=10+i,b=2*a,mode=i%2;
     if(mode===0) return [`A graph compares ${a} readers out of ${2*a} in group A with ${b} readers out of ${5*a} in group B. Which group has the higher relative frequency?`,"Group A by 10 percentage points",`The proportions are 1/2 = 50% and 2/5 = 40%. The larger raw count does not imply the larger rate.`,"Group B by 10 percentage points","Group B by 50 percentage points","The rates match"];
@@ -539,49 +531,159 @@ const praxis5003SkillApplications = {
     return [`Replace the last value in ${a}, ${a+1}, ${a+2}, ${a+3}, ${a+4}, ${a+5}, ${a+6} with ${n}. What happens to the median and mean?`,
       `Median stays at ${a+3}; mean increases`,`The fourth ordered value stays put. The sum rises by ${n-a-6} with the same number of observations, so the mean rises.`,
       `Median stays at ${a+3}; mean decreases`,`Median increases; mean stays unchanged`,`Median and mean both remain unchanged`];
+  }
+};
+
+// These cases retain the skill's 15 question slots while changing the work
+// candidates do across them. Exhibit functions run when a question is shown.
+const praxis5003VariedItems = {
+  "I.B.1": i => {
+    const version = Math.floor(i / 5);
+    const a = 12 + 3*version, b = 4 + version, extra = 6 + 2*version;
+    switch (i % 5) {
+      case 0:
+        return [`A school orders ${b} boxes of ${a} pencils. It sets aside ${extra} pencils for the office and splits the rest among two classes. How many pencils does each class get?`,
+          (a*b-extra)/2,`First find ${a*b} pencils. Remove ${extra} once from that total, then divide the remaining ${a*b-extra} by two.`,a*b/2-extra,(a*b+extra)/2,a*b-extra];
+      case 1:
+        return [`A garden path is ${4+version} m long. A crew lays ${3+version} tiles of length 3/4 m end to end. How much length is uncovered?`,
+          `${mathFraction(4*(4+version)-3*(3+version),4)} m`,
+          `The tiles cover ${3+version} × 3/4 m. Express the whole path in fourths of a meter and subtract the covered length.`,
+          `${mathFraction(3*(3+version),4)} m`,`${3+version} m`,`${mathFraction(4*(4+version)-3,4)} m`];
+      case 2:
+        return [`A pottery studio has $${a*b+2} for materials. Clay costs $${a} per bag and glaze costs $${extra}. Which expression gives the largest number of whole clay bags the studio can buy after paying for glaze?`,
+          `Round (${a*b+2} − ${extra}) ÷ ${a} down`,
+          "Subtract the fixed glaze cost from the total dollars. Divide by dollars per bag to obtain bags, then round down to stay within budget.",
+          `Round (${a*b+2} − ${extra}) ÷ ${a} up`,`Round (${a*b+2} + ${extra}) ÷ ${a} down`,`Round (${a*b+2} ÷ ${a}) − ${extra} down`];
+      case 3:
+        return [`A coach buys ${b} tickets for $${a} each. A $${extra} group discount applies once to the purchase. A student writes ${b} × (${a} − ${extra}). What does this expression get wrong?`,
+          "It subtracts the discount once per ticket.",
+          `Multiplying distributes to both terms, so the expression subtracts ${b} × ${extra}. The group discount should be subtracted once from ${b} × ${a}.`,
+          "It adds the discount to the payment.","It subtracts only part of the discount.","It treats the ticket count as the ticket price."];
+      default: {
+        const used = 3.5+version, added = 1.25+version, end = 8+version;
+        return [`A container held an unknown amount. After ${used} kg was used and ${added} kg was added, it held ${end} kg. What was the starting amount?`,
+          `${end-added+used} kg`,`Work backward. Undo the addition by subtracting ${added}, then undo the removal by adding ${used}.`,
+          `${end+added-used} kg`,`${end+added+used} kg`,`${end-added-used} kg`];
+      }
+    }
+  },
+  "III.F.5": i => {
+    const version = Math.floor(i/5);
+    const contexts = ["Minutes to Pack an Order","Heights of Seedlings (cm)","Minutes to Complete a Puzzle"];
+    const context = contexts[version];
+    const bins = ["0–4","5–9","10–14","15–19","20–24"];
+    const left = [2,4+version,3,0,1];
+    const right = [0,2,5+version,3,0];
+    const pair = () => mathHistogramPair(context,bins,["Group A",left],["Group B",right],7);
+    const box = () => mathBoxplots(context,[["Group A",[0,4,8+version,12,20]],["Group B",[2,6,10+version,12,18]]],"");
+    switch (i % 5) {
+      case 0:
+        return [`In the ${context.toLowerCase()} boxplots, which comparison of the middle halves is supported?`,
+          "Group A's middle half spans 2 more units.", "A's IQR is 12 − 4 = 8. B's IQR is 12 − 6 = 6. Their difference is 2 units.",
+          "Group B's middle half spans 2 more units.","Both middle halves span 8 units.","Both middle halves span 6 units.",box];
+      case 1:
+        return [`In the ${context.toLowerCase()} histograms, which display gives evidence of an isolated upper-bin observation?`,
+          "Group A, because one upper observation follows an empty bin.",
+          "Group A has a count of zero in 15–19 and one in 20–24. The gap distinguishes the upper observation from the main cluster.",
+          "Group B, because its middle bin is tallest.","Group A, because its first occupied bin is lowest.","Group B, because its highest occupied bin has three records.",pair];
+      case 2:
+        return [`What can the ${context.toLowerCase()} histograms support about the most frequent interval?`,
+          "Group A peaks in 5–9 and Group B peaks in 10–14.",
+          "Find the tallest bar in each display. A's tallest is in 5–9 and B's is in 10–14. Neither figure identifies the most frequent exact value.",
+          "Group A peaks in 10–14 and Group B peaks in 5–9.","Both groups peak in 10–14.","Both groups peak in 5–9.",pair];
+      case 3:
+        return [`Using the ${context.toLowerCase()} boxplots, how would you answer a claim that the group with the higher median has the wider overall range?`,
+          "Group B has the higher median, while Group A has the wider range.",
+          "Compare the median lines for center, then subtract the endpoints for range. A's range is 20. B's range is 18 − 2 = 16.",
+          "Group B has both the higher median and the wider range.","Group A has both the higher median and the wider range.","Group A has the higher median, while Group B has the wider range.",box];
+      default:
+        return [`On the ${context.toLowerCase()} histograms, which claim about both samples can you verify?`,
+          "The two samples have equal sizes.",
+          `Add all frequencies for each group. Each sample contains ${10+version} observations. Equal sample sizes do not establish equal means or medians.`,
+          "The two samples have the same median.","The two samples have the same minimum.","The two samples have the same mean.",pair];
+    }
+  },
+  "II.B.4": i => {
+    const rate = 2 + i/5, starting = 4 + 2*i/5;
+    const value = hour => starting + rate*hour;
+    const exhibit = () => mathChart("Equipment Rental","Time (hours)","Total cost (dollars)",[0,1,2,3,4],
+      Array.from({length:value(4)/2+1},(_,index)=>2*index),
+      [["Cost",Array.from({length:5},(_,hour)=>[hour,value(hour)]),true]],"The plotted line represents the total rental cost.");
+    return [`Use the equipment-rental graph marked Form ${i/5+1} to select a model and the cost for 5 hours.`,
+      `C = ${rate}h + ${starting}; $${value(5)}`,
+      `The vertical intercept is $${starting}. From zero to two hours the cost rises by $${2*rate}, so the rate is $${rate} per hour. Substitute 5 for h.`,
+      `C = ${starting}h + ${rate}; $${5*starting+rate}`,`C = ${rate}h; $${5*rate}`,`C = ${rate}h + ${starting}; $${value(4)}`,exhibit];
+  },
+  "III.F.1": i => {
+    if (i===0) return ["Use the two travel-time boxplots. Which group has the greater range?",
+      "Group B by 4 minutes.","Range comes from the whisker endpoints. B spans 0 to 20 and A spans 2 to 18. The boxes measure IQR.",
+      "Group A by 4 minutes.","Group B by 2 minutes.","Both span 16 minutes.",
+      () => mathBoxplots("Travel Times (Minutes)",[["Group A",[2,4,8,10,18]],["Group B",[0,6,8,14,20]]],"")];
+    if (i===5) return ["The bar graph shows students' first choices. What share chose Art or Drama?",
+      "7/20","Add 4 and 3 favorable votes. Divide by the total across all four categories: 20.","7/13","4/20","3/7",
+      () => mathBarChart("First Choices",["Art","Drama","Music","Sports"],[["Votes",[4,3,5,8]]],"",8,0,false,false)];
+    return ["Compare the two graphs. Which statement correctly connects a mark to what it measures?",
+      "The scatterplot has two different survey ratings at a wait of 10 minutes.",
+      "Two scatterplot marks share x = 10 and have ratings 2 and 4. The connected line tracks counts in sequence, and its middle point represents Day 2.",
+      "The scatterplot shows that 10 people gave a rating of 4.","The line graph has two different counts on Day 2.","The line segment represents two different measurements on one visitor.",
+      () => `<div class="math-exhibit-pair">${mathChart("Visitor Counts by Day","Day","Count",[1,2,3],[0,2,4,6,8],[["Count",[[1,4],[2,8],[3,6]],true]],"")}
+        ${mathChart("Wait and Survey Rating","Wait (minutes)","Rating",[0,5,10,15],[0,1,2,3,4,5],[["Surveys",[[5,3],[10,2],[10,4],[15,1]],false]],"")}</div>`];
   },
   "III.F.2": i => {
-    const a=3+i,b=4+i%4;
-    if (i===5) return [
-      "The art club sold 8 cards and 5 prints. The music club sold 6 cards and 9 prints. How should a double-bar graph be organized to compare the clubs by item?",
-      "For cards, pair bars of 8 and 6. For prints, pair bars of 5 and 9.",
-      "Each item type takes one position on the category axis. Place both clubs' counts beside one another on a shared count scale.",
-      "For cards, pair bars of 8 and 5. For prints, pair bars of 6 and 9.",
-      "Plot only totals of 14 cards and 14 prints.",
-      "Connect all four counts into one line in order of size."
-    ];
-    if (i===10) return [
-      "A dot plot shows scores of 4, 4, 5, 7, 7, and 7. Where should the six dots go?",
+    if (i === 3) return ["Which stack heights correctly construct a dot plot of 4, 4, 5, 7, 7, 7?",
       "Two above 4, one above 5, and three above 7.",
-      "Place one dot per observation directly above its value on the number line. Repeated values form a stack.",
-      "One above each of 4, 5, and 7 and three above 6.",
-      "Two above 4, three above 5, and one above 7.",
-      "One dot above each integer from 4 through 9."
-    ];
-    return [`A student records (1, ${a}), (2, ${b}), and (2, ${b+3}) for paired temperature and sales. What plot action correctly represents the two records at x = 2?`,
-      `Place dots at (2, ${b}) and (2, ${b+3}).`,
-      `Every record provides one paired point. Repeated x-values occupy the same vertical column but retain their different y-values.`,
-      `Place one dot at (2, ${b+b+3}).`,`Place one dot at (2, ${b+1.5}).`,`Place dots at (${b}, 2) and (${b+3}, 2).`];
+      "Each mark represents one observation at its exact value. Repeated observations stack at the same position.",
+      "Two above 4, three above 5, and one above 7.", "One above each integer from 4 to 9.", "One above 4, one above 5, and one above 7."];
+    if (i === 8) return ["Which set of points preserves the records (1 hour, 8 pages), (2 hours, 11 pages), (2 hours, 14 pages), and (3 hours, 16 pages)?",
+      "(1, 8), (2, 11), (2, 14), (3, 16)", "Each record gives one point with hours first and pages second. Both points at 2 hours belong in the plot.",
+      "(1, 8), (2, 25), (3, 16)", "(8, 1), (11, 2), (14, 2), (16, 3)", "(1, 8), (2, 11), (3, 14), (4, 16)"];
+    if (i === 0) return ["Which ordered set of sector angles correctly represents the three categories in the table?",
+      "162°, 126°, 72°", "The counts total 20. Multiply 9/20, 7/20, and 4/20 by 360°. The resulting angles total 360°.",
+      "180°, 108°, 72°", "162°, 72°, 126°", "90°, 70°, 40°",
+      () => depthTable(["Museum Visits",["Location","Visits"],[["Science","9"],["History","7"],["Art","4"]]])];
+    if (i === 5) return ["The dashed position belongs to Library B for Biographies. The source record gives B five biographies. How should you complete the graph?",
+      "Add a bar of height 5 beside the other Biographies bar.", "Keep each library's count in its own series. Put B's bar next to A's at the Biographies position on the shared count scale.",
+      "Raise A's Biographies bar by 5.", "Add a separate fourth category labeled Biographies B.", "Place a point at 5 and join it to the two library series.",
+      () => mathBarChart("Books Displayed by Library",["Fiction","Science","Biographies"],[["Library A",[7,4,3]],["Library B",[5,6,null]]],"",8,0,false,false)];
+    return ["Which count belongs in the missing histogram interval? Exactly 15 belongs to the interval beginning at 15.",
+      "3 records", "The interval [10, 15) includes 10, 12, and 14. The endpoint 15 goes into [15, 20), so each record counts once.",
+      "4 records", "2 records", "5 records",
+      () => mathBarChart("Recorded Times: 4, 5, 9, 10, 12, 14, 15, 18 Minutes",["[0, 5)","[5, 10)","[10, 15)","[15, 20)"],[["Frequency",[1,2,null,2]]],"",5,0,true)];
   },
   "III.F.4": i => {
-    const a=6+i;
-    return [`As x increases from −2, −1, 0, 1 to 2, the paired y-values are ${a+4}, ${a+1}, ${a}, ${a+1}, and ${a+4}. Which description fits?`,
-      "A nonlinear U-shaped association",`The points first fall and then rise symmetrically. The shape is systematic even though it has no one-way direction.`,
-      "A positive linear association","A negative linear association","No pattern because the two endpoints are equal"];
+    const kinds = ["negative linear","no discernible association","nonlinear U-shaped"];
+    const points = [[[0,9],[1,7],[2,5],[3,3],[4,1]],[[0,2],[0,8],[1,5],[2,2],[2,8],[3,5],[4,2],[4,8]],[[0,9],[1,4],[2,2],[3,4],[4,9]]];
+    const version = i/5;
+    const options = [...kinds,"positive linear"];
+    const contexts = ["Sensor Output","Reading Scores","Distance to a Reference Point"];
+    return [`Which association best describes the plotted ${contexts[version].toLowerCase()} data?`,kinds[version],
+      ["A straight downward line fits the points. As x increases by one, y falls by two.","High and low observations repeat across the x-range. The cloud lacks a directional or curved pattern.","The points fall toward the middle and then rise. A straight line misses this systematic pattern."][version],
+      ...options.filter((_,j)=>j!==version),
+      () => mathChart(contexts[version],"Input","Output",[0,1,2,3,4],[0,2,4,6,8,10],[["Measurements",points[version],false]],"")];
+  },
+  "III.F.6": i => {
+    const n = 8+i;
+    return [`The square-symbol chart for a ${["food drive","library","science fair"][i/5]} is meant to encode counts by area. Which corrected side preserves the ratio if the smaller side stays at 2 units?`,
+      "4 units",`The larger count is four times ${n}. Quadrupling the area requires doubling the side length. The draft's side of 8 produces 16 times the area.`,
+      "8 units","6 units","2.5 units",() => mathSymbolComparison("Draft Counts",n,4*n,2,8)];
   }
 };
 
 const praxis5003SkillQuizCache = new Map();
 
 function praxis5003SkillQuiz(id) {
-  const generate = praxis5003SkillGenerators[id];
+  const varied = praxis5003VariedItems[id];
+  const generate = praxis5003SkillGenerators[id] || varied;
   if (!generate) return [];
   if (!praxis5003SkillQuizCache.has(id)) {
     const items = mathSequence(15).map(index => {
-      const application = praxis5003SkillApplications[id];
-      const [prompt, correct, explanation, ...wrong] = application && index % 5 === 0 ? application(index) : generate(index);
+      const application = varied || praxis5003SkillApplications[id];
+      const usesApplication = index % 5 === 0 || (id === "III.F.2" && (index === 3 || index === 8));
+      const [prompt, correct, explanation, first, second, third, exhibit] = application && usesApplication ? application(index) : generate(index);
+      const wrong = [first, second, third];
       return {
         ...praxis5003Choice(id, prompt, correct, explanation, ...wrong.map(option => [option, "Review the worked reasoning for this problem."])),
+        exhibit,
         id: "5003-skill-" + id + "-" + (index + 1),
         family: "5003-skill-" + id + "-" + (index % 5)
       };

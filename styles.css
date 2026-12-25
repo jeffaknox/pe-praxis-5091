@@ -476,3 +476,17 @@ dfn {font-style:normal;font-weight:700}
 .math-histogram .math-bar {width:100%;border-inline:1px solid #fff}
 .math-index-skills {margin:.35rem 0 .65rem}
 .math-index-skills > summary {cursor:pointer;color:var(--green)}
+
+.math-exhibit-pair {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}
+.math-exhibit-pair > * {min-width:0}
+.math-graph-task + .math-graph-task {border-top:1px solid var(--border);padding-top:1rem}
+.math-bar-axis {position:relative;min-width:1.7rem}
+.math-bar-axis span {position:absolute;right:.3rem;bottom:var(--y);transform:translateY(50%);white-space:nowrap}
+.math-bar-axis span::after {content:"";position:absolute;left:100%;top:50%;width:.3rem;border-top:1px solid #243a46}
+.math-bars .math-bar-missing {background:transparent;border:2px dashed #6b8990}
+.math-legend {display:flex;flex-wrap:wrap;gap:.4rem 1rem;list-style:none;padding:0}
+.math-legend li::before {content:"";display:inline-block;width:.75em;height:.75em;margin-inline-end:.4em;background:var(--plot-color);border:1px solid #344750}
+.math-legend li.math-secondary::before {transform:rotate(45deg)}
+.math-symbol-pair {display:flex;align-items:end;gap:1rem;margin-block:1rem}
+.math-symbol-pair div {display:grid;justify-items:center;gap:.5rem}
+.math-symbol-pair span {width:var(--side);aspect-ratio:1;background:var(--plot-color)}
