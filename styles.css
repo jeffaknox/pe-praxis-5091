@@ -549,3 +549,19 @@ dfn {font-style:normal;font-weight:700}
 
 .math-tertiary {--plot-color:#70439d}
 .math-dot.math-tertiary {border-radius:0;outline:1px solid #fff}
+
+.social-atlas-map figcaption,.social-atlas-timeline figcaption {font-size:1.2rem;font-weight:750;color:var(--deep);margin-bottom:.6rem}
+.social-atlas-image {display:block;max-width:54rem}
+.social-atlas-image img {display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:.45rem;background:#e1edf0}
+.social-atlas-map .social-visual-prompt,.social-atlas-timeline .social-visual-prompt {padding:.6rem .8rem;background:var(--surface);border-inline-start:3px solid var(--green)}
+.social-atlas-timeline ol {display:block;margin:1rem 0;list-style:none;padding:0}
+.social-atlas-timeline li {display:grid;grid-template-columns:7.2rem 1fr;gap:.85rem;padding:.15rem 0 1rem;background:transparent;border:0}
+.social-atlas-timeline li > div {position:relative;border-inline-start:2px solid #83aea6;padding-inline-start:1rem}
+.social-atlas-timeline li > div::before {content:"";position:absolute;inset-inline-start:-.38rem;inset-block-start:.38rem;width:.64rem;height:.64rem;border-radius:50%;background:var(--green);border:1px solid white}
+.social-atlas-timeline li p {margin:.25rem 0 0}
+.social-atlas-timeline .social-timeline-date {align-self:start;justify-self:end;font-variant-numeric:tabular-nums;font-weight:700;color:var(--green);text-align:end}
+@media (max-width:480px) {
+  .social-atlas-timeline li {grid-template-columns:5.15rem minmax(0,1fr);gap:.6rem}
+  .social-atlas-timeline .social-timeline-date {font-size:.88rem}
+  .social-atlas-timeline li > div {padding-inline-start:.75rem}
+}

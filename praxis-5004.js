@@ -56,12 +56,17 @@ function praxis5004Outline(sections, includeLessons) {
 
 function praxis5004PageContent(category, topic, id) {
   const base = praxis5004Route;
+  if (category === "maps-timelines" && !topic) {
+    document.title = "Maps and Timelines | Praxis 5004";
+    return praxis5004AtlasIndex();
+  }
   if (["diagnostic","full-exam"].includes(category)) return readingAssessmentPage(praxis5004Exam+"-"+category,topic);
   if (!category || category === "topics") return `<article>
     <a class="breadcrumb" href="#${category ? base : "tennessee/elementary-education"}">${category ? "Praxis 5004 Study Guide" : "Elementary Education K–5"}</a>
     ${intro(category ? "Praxis 5004 Study Topics" : "Praxis 5004 · Social Studies",
       "Study 89 skills across U.S. history and civics, geography and culture, and world history and economics. The subtest uses 60 selected-response questions in 60 minutes.")}
     ${category ? literacySearchControls(praxis5004Exam) : elementaryStudyDashboard(praxis5004Exam,praxis5004Sections,base)}
+    <div class="actions">${button("Maps and Timelines",base+"/maps-timelines")}</div>
     <div data-literacy-topic-outline>${praxis5004Outline(praxis5004Sections,Boolean(category))}</div>
     <section class="panel subsection"><h2>Official Preparation and Registration</h2><div class="actions">
       ${literacyProviderLink(praxis5004Exam,"details")} ${literacyProviderLink(praxis5004Exam,"preparation")}

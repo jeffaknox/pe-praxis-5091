@@ -1,11 +1,5 @@
 "use strict";
 
-function praxis5004Timeline(title, events, interpretation) {
-  return `<figure class="panel subsection social-timeline"><figcaption>${html(title)}</figcaption>
-    <ol>${events.map(([time,label])=>`<li><strong>${html(time)}</strong><span>${html(label)}</span></li>`).join("")}</ol>
-    <p>${html(interpretation)}</p></figure>`;
-}
-
 function praxis5004Case(title, prompt, options, key, explanation, picture = "") {
   return `<section class="panel subsection social-case" aria-label="${html(title)}"><h2>${html(title)}</h2>
     ${picture}<fieldset><legend>${html(prompt)}</legend>
@@ -39,10 +33,6 @@ function praxis5004MarketChart() {
 const praxis5004Exhibits = {
   "I.A.2": ()=> depthTable(["Transatlantic Exchange",["From the Americas","To the Americas","Consequence to Investigate"],
     [["Maize and potatoes","Horses and cattle","Changes in food, farming, and mobility"],["American crops","Smallpox and other pathogens","Population and community disruption"]]]),
-  "I.A.4": ()=>praxis5004Timeline("Expansion and Federal Policy",[["1803","Louisiana Purchase"],["1830","Indian Removal Act"],["1848","Treaty of Guadalupe Hidalgo"]],"The timeline distinguishes acquisition of claims, removal policy, and war settlement. Each event had different local consequences."),
-  "I.B.1": ()=>praxis5004Timeline("From Imperial Revenue to Independence",[["1765","Stamp Act"],["1773","Boston Tea Party"],["1774","Coercive Acts and First Continental Congress"],["1775","Fighting in Massachusetts"],["1776","Declaration of Independence"]],"Connect tax disputes, organized response, parliamentary action, and military escalation. Chronology supplies the order, while evidence about participants explains why events escalated."),
-  "I.C": ()=>praxis5004Timeline("U.S. Eras and Turning Points",[["1780s","Debate and establishment of the constitutional framework"],["1861–1877","Civil War and Reconstruction"],["Late 1800s","Industrial and urban growth"],["1930s","Depression and New Deal"],["1950s–1960s","Major federal civil rights decisions and legislation"]],"Use the era map to anchor policy, rights, and economic developments, while recognizing changes overlap."),
-  "I.C.2": ()=>praxis5004Timeline("Wartime and Postwar Changes",[["1863","Emancipation Proclamation"],["1865","Thirteenth Amendment"],["1868","Fourteenth Amendment"],["1870","Fifteenth Amendment"]],"Compare each change by scope, authority, and emphasis: emancipation, abolition, citizenship and state protections, and voting rights."),
   "I.C.13": ()=>praxis5004Case("Sort a New Deal Response","A program insures qualifying bank deposits to reduce future runs. What is its primary mechanism?",["Emergency household relief","Institutional reform","Work-sharing recovery"],1,"The program revises how the banking system handles risk, so reform is the most direct classification."),
   "I.D.4": ()=>depthTable(["Different Questions About Education",["Case","Institutional Practice","What to Compare"],
     [["Brown (1954)","State-imposed segregation in public schools","Equal protection and separate public education"],["Bakke (1978)","A medical-school admissions set-aside","Historical limits on the particular admissions program"]]]),
@@ -53,7 +43,6 @@ const praxis5004Exhibits = {
   "I.F.3": ()=>depthTable(["A Law Through Three Institutions",["Institution","Example Action","Constitutional Function"],[["Congress","Passes a statute","Legislates"],["Executive Agency","Carries out its requirements","Executes"],["Court","Resolves a challenge to its application","Adjudicates"]]]),
   "I.G.3": ()=>depthTable(["Compare Two Original Paraphrases",["Document","Institutional Evidence","Inference"],
     [["Articles of Confederation","States provide funds in response to a congressional request.","Revenue depends on state action."],["U.S. Constitution","Congress has authority to impose taxes within constitutional limits.","The national legislature has an independent revenue tool."]]]),
-  "I.H.3": ()=>praxis5004Timeline("Selected Federal Voting Rights Milestones",[["1870","Fifteenth Amendment"],["1920","Nineteenth Amendment"],["1964","Twenty-Fourth Amendment"],["1965","Voting Rights Act"],["1971","Twenty-Sixth Amendment"]],"Distinguish the legal protection, who it covers, and the evidence needed to judge administration and access."),
   "II.A.1": ()=>praxis5004Case("Read an Original Community Map","Which site is east of the river and north of the school?",["Library","Clinic","Trailhead"],0,
     "North is up and east is right. Only the library lies on the east side of the river and vertically above the school.",
     praxis5004Map("Fictional Community Map",[["Trailhead",18,28],["River",49,52],["Library",75,27],["School",74,54],["Clinic",75,76]],
@@ -94,7 +83,7 @@ const praxis5004SourceActivities = {
 };
 
 function praxis5004Exhibit(id) {
-  const exhibit = praxis5004Exhibits[id]?.() ?? "";
+  const exhibit = (praxis5004Exhibits[id]?.() ?? "") + praxis5004AtlasExhibits(id);
   const source = praxis5004SourceActivities[id];
   if (!source) return exhibit;
   const [title,url,label,prompt] = source;
