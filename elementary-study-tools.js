@@ -49,6 +49,10 @@ const literacyTopicByExam = Object.fromEntries(Object.keys(literacyStudyRoutes).
   exam, new Map(literacyStudyCatalog(exam).map(topic => [topic.id, topic]))
 ]));
 
+function literacyStudyEntries(exam) {
+  return exam === praxis5003Exam ? praxis5003SkillCatalog() : [...literacyTopicByExam[exam].values()];
+}
+
 function literacyTopicRecord(exam, id) {
   return elementaryDashboardProgress(exam).topics?.[id] || {};
 }
@@ -104,7 +108,8 @@ function literacySearchControls(exam) {
 
 function literacySearchMatches(exam, query, group) {
   const parts = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
-  return [...literacyTopicByExam[exam].values()].filter(topic => {
+  const entries = exam === praxis5003Exam ? [...literacyStudyEntries(exam), ...literacyTopicByExam[exam].values()] : literacyStudyEntries(exam);
+  return entries.filter(topic => {
     const match = (topic.id + " " + topic.title + " " + topic.terms).toLowerCase();
     return (!group || topic.section.id === group) && parts.every(part => match.includes(part));
   });
@@ -136,16 +141,16 @@ document.addEventListener("change", event => {
   const form = control.closest("[data-literacy-topic-controls]");
   const exam = form.dataset.literacyTopicControls;
   const id = form.dataset.literacyTopicId;
-  if (!literacyTopicByExam[exam].has(id)) return;
+  if (!literacyTopicByExam[exam].has(id) && !(exam === praxis5003Exam && praxis5003SkillLessons.has(id))) return;
   saveLiteracyTopic(exam, id, { [field]: field === "done" ? control.checked : control.value });
 });
 
 function literacyProgressPage(exam) {
   const { route, name, diagnostic, full } = literacyStudyRoutes[exam];
-  const catalog = [...literacyTopicByExam[exam].values()];
+  const catalog = literacyStudyEntries(exam);
   const { topics = {}, lastTopic } = elementaryDashboardProgress(exam);
   const completed = catalog.filter(topic => topics[topic.id]?.done).length;
-  const resume = literacyTopicByExam[exam].get(lastTopic);
+  const resume = catalog.find(entry => entry.id === lastTopic) || literacyTopicByExam[exam].get(lastTopic);
   const sections = [...new Map(catalog.map(topic => [topic.section.id, topic.section])).values()];
   const diagnosticReport = readReadingAssessmentState(diagnostic).report;
   const fullReport = readReadingAssessmentState(full).report;
@@ -153,7 +158,7 @@ function literacyProgressPage(exam) {
   return `
     <article class="narrow">
       <a class="breadcrumb" href="#${route}">${name} study guide</a>
-      ${intro("My " + name + " Study Plan", completed + " of " + catalog.length + " topics marked complete.")}
+      ${intro("My " + name + " Study Plan", completed + " of " + catalog.length + (exam === praxis5003Exam ? " skills marked complete." : " topics marked complete."))}
       <div class="actions">
         ${resume ? button("Resume " + resume.title, resume.path, true) : button("Find a study topic", route + "/topics", true)}
         ${button("Open practice", route + "/practice")}
@@ -163,8 +168,8 @@ function literacyProgressPage(exam) {
       ${exam === praxis5003Exam ? praxis5003FullPlan() : ""}
       ${exam === praxis5002Exam && fullReport && diagnosticSignedIn() ? praxis5002StudyPriorities(full, fullReport) : ""}
       <section class="panel subsection">
-        <h2>Topic Progress</h2>
-        <p>Open a topic to mark completion, set confidence, or choose a study date.</p>
+        <h2>${exam === praxis5003Exam ? "Skill Progress" : "Topic Progress"}</h2>
+        <p>Open a lesson to mark completion, set confidence, or choose a study date.</p>
         ${sections.map(section => {
           const members = catalog.filter(topic => topic.section === section);
           const done = members.filter(topic => topics[topic.id]?.done).length;

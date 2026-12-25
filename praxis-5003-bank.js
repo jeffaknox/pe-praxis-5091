@@ -48,7 +48,8 @@ function praxis5003Path(skill) {
 }
 
 function praxis5003Skills(topic) {
-  return [...praxis5003SkillLessons.values()].filter(skill => praxis5003TopicId(skill.id) === topic);
+  return [...praxis5003SkillLessons.values()].filter(skill => praxis5003TopicId(skill.id) === topic)
+    .sort((a, b) => Number(a.id.split(".").at(-1)) - Number(b.id.split(".").at(-1)));
 }
 
 function praxis5003Catalog() {

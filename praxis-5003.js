@@ -78,26 +78,29 @@ function praxis5003Exhibit(topic) {
   return depthTable(exhibit.slice(0, 3)) + `<p class="meta">${html(exhibit[3])}</p>`;
 }
 
-function praxis5003Outline(sections) {
+function praxis5003Outline(sections, expandSkills = false) {
   const catalog = praxis5003Catalog();
   return sections.map(section => `<section class="panel subsection">
     <h2><a href="#${praxis5003Route}/${section.id}">${html(section.number + " · " + section.title)}</a></h2>
     <p>${section.weight}% of the subtest · about ${section.count} questions</p>
     <p>${html(section.summary)}</p>
     <ul class="refs">${catalog.filter(topic => topic.section === section).map(topic =>
-      `<li><a href="#${topic.path}">${html(topic.id + " · " + topic.title)}</a></li>`).join("")}</ul>
+      `<li><a href="#${topic.path}">${html(topic.id + " · " + topic.title)}</a>
+        ${expandSkills ? `<details class="math-index-skills"><summary>Show ${praxis5003Skills(topic.id).length} Skill Lessons</summary>
+          <ol class="math-skill-list">${praxis5003Skills(topic.id).map(skill => `<li><a href="#${praxis5003Path(skill.id)}">${html(skill.id + " · " + skill.title)}</a></li>`).join("")}</ol>
+        </details>` : ""}</li>`).join("")}</ul>
   </section>`).join("");
 }
 
-function praxis5003PageContent(topic, activity) {
+function praxis5003PageContent(topic, activity, skillId) {
   if (["diagnostic", "full-exam"].includes(topic)) return readingAssessmentPage(praxis5003Exam + "-" + topic, activity);
   const base = praxis5003Route;
   if (!topic || topic === "topics") return `<article>
     <a class="breadcrumb" href="#${topic ? base : "tennessee/elementary-education"}">${topic ? "Praxis 5003 Study Guide" : "Elementary Education K–5"}</a>
     ${intro(topic ? "Praxis 5003 Study Topics" : "Praxis 5003 · Mathematics",
-      "Prepare for the mathematics subtest of Elementary Education: Multiple Subjects. Study 15 topics across the three ETS content categories.")}
+      "Prepare for the mathematics subtest of Elementary Education: Multiple Subjects. Browse 96 skill lessons across the 15 topics in the three ETS content categories.")}
     ${topic ? literacySearchControls(praxis5003Exam) : elementaryStudyDashboard(praxis5003Exam, praxis5003Sections, base)}
-    <div data-literacy-topic-outline>${praxis5003Outline(praxis5003Sections)}</div>
+    <div data-literacy-topic-outline>${praxis5003Outline(praxis5003Sections, topic === "topics")}</div>
     <section class="panel subsection"><h2>Exam Format</h2>
       <p>ETS lists 50 questions in 65 minutes. The computer-delivered subtest uses single-selection, multiple-selection, and numeric-entry questions and provides an on-screen scientific calculator. It may include unscored items.</p>
       <p>This guide uses original lessons, questions, and exhibits. All 50 practice questions count toward your raw practice score.</p>
@@ -119,28 +122,64 @@ function praxis5003PageContent(topic, activity) {
   const index = catalog.findIndex(item => item.id === activity && item.section === section);
   if (index < 0) return notFound();
   const current = catalog[index];
+  if (skillId) return praxis5003SkillPage(current, skillId);
   const previous = catalog[index - 1];
   const next = catalog[index + 1];
   const skills = praxis5003Skills(activity);
-  rememberLiteracyTopic(praxis5003Exam, activity, section.id);
   return `<article class="narrow">
     <a class="breadcrumb" href="#${base}/${section.id}">${html(section.title)}</a>
     ${intro(current.title, "Praxis 5003 · " + current.id)}
     <div class="panel"><h2>Skills in This Topic</h2>
-      <ul class="refs">${skills.map(skill => `<li><a href="#${praxis5003Path(skill.id)}">${html(skill.title)}</a></li>`).join("")}</ul>
+      <ol class="math-skill-list">${skills.map(skill => `<li><a href="#${praxis5003Path(skill.id)}">${html(skill.id + " · " + skill.title)}</a></li>`).join("")}</ol>
     </div>
     ${praxis5003Exhibit(activity)}
-    ${skills.map(skill => `<section class="lesson subsection"><h2 id="praxis-5003-skill-${skill.id}" tabindex="-1">${html(skill.title)}</h2>
-      <p>${html(skill.concept)}</p><h3>Worked Example</h3><p>${html(skill.worked)}</p>
-      ${praxis5003Contrasts.has(skill.id) ? `<h3>Compare Cases</h3><p>${html(praxis5003Contrasts.get(skill.id))}</p>` : ""}
-      <h3>Try It</h3><p>${html(skill.prompt)}</p>
-      <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(skill.model)}</p></details>
-    </section>`).join("")}
-    ${literacyTopicControls(praxis5003Exam, current.id)}
     ${readingTopicQuiz(praxis5003Exam, current.id)}
     <div class="actions">
       ${previous ? button("Previous Topic · " + previous.title, previous.path) : button("All Study Topics", base + "/topics")}
       ${next ? button("Next Topic · " + next.title, next.path, true) : button("Open My Study Plan", base + "/progress", true)}
+    </div>
+  </article>`;
+}
+
+function praxis5003SkillCatalog() {
+  return praxis5003Catalog().flatMap(topic => praxis5003Skills(topic.id).map(skill => ({
+    id: skill.id, title: skill.title, section: topic.section, path: praxis5003Path(skill.id),
+    terms: [topic.title, praxis5003WorkbookTargets[skill.id], skill.concept].join(" ")
+  })));
+}
+
+function praxis5003SkillPage(topic, skillId) {
+  const skill = praxis5003SkillLessons.get(skillId);
+  if (!skill || praxis5003TopicId(skillId) !== topic.id) return notFound();
+  const list = praxis5003SkillCatalog();
+  const position = list.findIndex(entry => entry.id === skillId);
+  const previous = list[position - 1], next = list[position + 1];
+  const extra = praxis5003SkillExtensions.get(skillId);
+  const visual = praxis5003Visuals[skillId];
+  rememberLiteracyTopic(praxis5003Exam, skillId, topic.section.id);
+  const transfer = (prompt, model) => `<div class="subsection"><p>${html(prompt)}</p>
+    <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(model)}</p></details></div>`;
+  return `<article class="narrow">
+    <a class="breadcrumb" href="#${topic.path}">${html(topic.title)}</a>
+    ${intro(skill.title, "Praxis 5003 · " + skill.id)}
+    <section class="lesson subsection">
+      <h2>What You Need to Learn</h2><p>${html(praxis5003WorkbookTargets[skillId])}</p>
+      <h2>How It Works</h2><p>${html(skill.concept)}</p>
+      <h2>Worked Example</h2><p>${html(skill.worked)}</p>
+      ${praxis5003Contrasts.has(skillId) ? `<h2>Compare Cases</h2><p>${html(praxis5003Contrasts.get(skillId))}</p>` : ""}
+      ${extra ? `<h2>${html(extra[0])}</h2><p>${html(extra[1])}</p>` : ""}
+    </section>
+    ${visual ? visual() : ""}
+    <section class="lesson subsection"><h2>Try It</h2>
+      ${transfer(skill.prompt, skill.model)}
+      ${extra ? transfer(extra[2], extra[3]) : ""}
+    </section>
+    ${literacyTopicControls(praxis5003Exam, skillId)}
+    <div class="math-skill-quiz">${readingTopicQuiz(praxis5003Exam, skillId)}</div>
+    <div class="actions">
+      ${previous ? button("Previous Skill · " + previous.title, previous.path) : ""}
+      ${button("Back to Topic", topic.path)}
+      ${next ? button("Next Skill · " + next.title, next.path, true) : button("Open My Study Plan", praxis5003Route + "/progress", true)}
     </div>
   </article>`;
 }

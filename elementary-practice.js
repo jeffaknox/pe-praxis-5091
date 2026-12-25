@@ -29,6 +29,11 @@ function literacyPracticePool(exam) {
       ...item, answer: 0, section: topic.section.id, topic: topic.id, path: item.path || topic.path
     }));
   }
+  if (exam === praxis5003Exam) {
+    for (const [skillId] of praxis5003SkillLessons) {
+      praxis5003SkillQuiz(skillId).forEach((item, index) => add("topic:" + skillId + ":" + index, { ...item, answer: 0 }));
+    }
+  }
   for (const kind of [diagnostic, full]) {
     readingAssessmentItems(kind).forEach((item, index) => {
       const key = "exam:" + kind + ":" + index;
@@ -49,7 +54,7 @@ function literacyPracticePool(exam) {
 }
 
 function literacyQuizItems(exam, id) {
-  if (exam === praxis5003Exam) return praxis5003QuizBank[id] || [];
+  if (exam === praxis5003Exam) return praxis5003QuizBank[id] || praxis5003SkillQuiz(id);
   if (exam === praxis5002Exam) return praxis5002QuizBank[id] || [];
   if (exam === "praxis-5205") return praxis5205TopicQuizItems(id);
   const cases = nes890TopicQuizCases[id] || [];
