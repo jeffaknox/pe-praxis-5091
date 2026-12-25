@@ -5,59 +5,138 @@ const praxis5004Route = "tennessee/elementary-education/" + praxis5004Exam;
 const praxis5004Details = "https://praxis.ets.org/test/elementary-education-social-studies-subtest-5004.html";
 const praxis5004Companion = "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5001.pdf#page=18";
 const praxis5004Resources = "https://www.etsu.edu/coe/educator-preparation/residency/documents/study-resources-5004.pdf";
-const praxis5004SupplementalLinks = [
-  [["I.A"], "Motives for European Conquest", "https://www.khanacademy.org/humanities/us-history/precontact-and-early-colonial-era/old-and-new-worlds-collide/a/motivations-for-conquest-of-the-new-world"],
-  [["I.A"], "Spanish Colonization", "https://www.khanacademy.org/humanities/us-history/precontact-and-early-colonial-era/spanish-colonization/v/spanish-colonization"],
-  [["I.A"], "Colonial America", "https://www.khanacademy.org/humanities/us-history/colonial-america"],
-  [["I.B"], "The Seven Years’ War", "https://www.khanacademy.org/humanities/us-history/road-to-revolution/the-american-revolution/v/the-seven-years-war-part-1"],
-  [["I.B"], "The Articles of Confederation", "https://www.khanacademy.org/humanities/us-history/road-to-revolution/creating-a-nation/v/the-articles-of-confederation"],
-  [["I.C"], "The Economy of Slavery", "https://www.khanacademy.org/humanities/us-history/civil-war-era/sectional-tension-1850s/a/the-slave-economy"],
-  [["I.C"], "Slavery and the Missouri Compromise", "https://www.khanacademy.org/humanities/us-history/civil-war-era/slavery-and-the-civil-war/v/slavery-and-missouri-compromise-in-early-1800s"],
-  [["I.C"], "Reconstruction", "https://www.khanacademy.org/humanities/us-history/civil-war-era/reconstruction/v/the-reconstruction-amendments-overview-and-13th-amendment"],
-  [["I.C", "I.D"], "The Gilded Age", "https://www.khanacademy.org/humanities/us-history/the-gilded-age/gilded-age/v/the-gilded-age-part-1"],
-  [["I.C"], "Life After Emancipation", "https://www.khanacademy.org/humanities/us-history/the-gilded-age/south-after-civil-war/a/life-after-slavery"],
-  [["I.C"], "The California Gold Rush", "https://www.khanacademy.org/humanities/us-history/the-gilded-age/american-west/a/the-gold-rush"],
-  [["I.C"], "The Homestead Act and the Exodusters", "https://www.khanacademy.org/humanities/ap-us-history/period-6/apush-westward-expansion-social-and-cultural-development-lesson/a/the-homestead-act-and-the-exodusters"],
-  [["I.C"], "Woodrow Wilson’s Presidency", "https://www.khanacademy.org/humanities/us-history/rise-to-world-power/us-in-wwi/a/the-presidency-of-woodrow-wilson"],
-  [["I.C"], "Herbert Hoover’s Presidency", "https://www.khanacademy.org/humanities/us-history/rise-to-world-power/great-depression/a/the-presidency-of-herbert-hoover"],
-  [["I.C"], "Franklin Roosevelt and the Great Depression", "https://www.khanacademy.org/humanities/ap-us-history/period-7/apush-the-new-deal-lesson/a/franklin-delano-roosevelt-as-president"],
-  [["I.C"], "World War II", "https://www.khanacademy.org/humanities/us-history/rise-to-world-power/us-wwii/v/beginning-of-world-war-ii"],
-  [["I.D", "I.G"], "Industrial Change During the Gilded Age", "https://www.khanacademy.org/humanities/ap-us-history/period-6/apush-technological-innovation-lesson/v/the-gilded-age-part-1"],
-  [["I.E"], "Comparison in the Period from 1844 to 1877", "https://www.khanacademy.org/humanities/ap-us-history/period-5/apush-comparison-in-the-period-from-1844-to-1877-lesson/v/big-takeaways-from-the-civil-war"],
-  [["I.E"], "Continuity and change over time in the period from 1865 to 1898", "https://www.khanacademy.org/humanities/ap-us-history/period-6/apush-continuity-and-change-over-time-in-the-period-from-1865-to-1898-lesson/v/continuity-and-change-in-the-gilded-age"],
-  [["I.E"], "Comparison in the period from 1890 to 1945", "https://www.khanacademy.org/humanities/ap-us-history/period-7/apush-comparison-in-the-period-from-1890-to-1945-lesson/v/shaping-american-national-identity-from-1890-to-1945"],
-  [["I.E"], "Continuity and change over time in the period from 1945 to 1980", "https://www.khanacademy.org/humanities/ap-us-history/period-8/continuity-and-change-over-time-in-1945-to-1980/v/continuity-and-change-in-the-postwar-era"],
-  [["I.F", "I.H"], "Federalist No. 10", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-foundations/us-gov-government-power-and-individual-rights/v/federalist-papers-10-part-1"],
-  [["I.F", "I.H"], "Separation of Powers and Checks and Balances", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-foundations/us-gov-principles-of-american-government/v/separation-of-powers-and-checks-and-balances"],
-  [["I.F"], "The relationship between the states and the federal government", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-foundations/us-gov-relationship-between-the-states-and-the-federal-government/v/federalism-in-the-united-states"],
-  [["I.G"], "Articles of Confederation", "https://www.khanacademy.org/humanities/ap-us-history/period-3/articles-of-confederation-ush-lesson/v/the-articles-of-confederation"],
-  [["I.G"], "The Constitutional Convention and Debates Over Ratification", "https://www.khanacademy.org/humanities/ap-us-history/period-3/apush-the-constitutional-convention-and-debates-over-ratification/v/the-constitutional-convention"],
-  [["I.G"], "The Constitution", "https://www.khanacademy.org/humanities/ap-us-history/period-3/apush-constitution/v/the-us-constitution"],
-  [["I.G"], "The Emancipation Proclamation", "https://www.khanacademy.org/humanities/ap-us-history/period-5/apush-government-policies-during-the-civil-war-lesson/a/the-emancipation-proclamation"],
-  [["I.H"], "Voting rights and models of voter behavior", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-political-participation/us-gov-voting-rights-and-models-of-voter-behavior/v/voting-rights"],
-  [["I.H"], "Ideals of democracy", "https://www.khanacademy.org/humanities/ap-us-government-and-politics/foundations-of-american-democracy/ideals-of-democracy/v/thomas-hobbes-and-social-contract"],
-  [["II.D"], "Human migration", "https://www.khanacademy.org/humanities/ap-world-history/600-1450-regional-and-interregional-interactions/copy-of-human-migration/v/causes-and-effects-of-human-migration"],
-  [["III.A"], "Ancient Mesopotamia", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/ap-ancient-mesopotamia/v/ancient-mesopotamia"],
-  [["III.A"], "Ancient Egypt", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/ap-ancient-egypt-hittites/v/overview-of-ancient-egypt"],
-  [["III.A"], "Shang China", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/ap-shang-dynasty-china/v/shang-dynasty-in-ancient-china"],
-  [["III.A"], "Reading the Standard of Ur", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/supplemental-materials/v/standard-of-ur-c-2600-2400-b-c-e"],
-  [["III.A"], "Classical Greece", "https://www.khanacademy.org/humanities/ap-world-history/ap-ancient-medieval/ap-classical-greece/v/overview-of-ancient-greece"],
-  [["III.A"], "The rise and fall of Rome", "https://www.khanacademy.org/humanities/ap-world-history/ap-ancient-medieval/rise-of-rome/v/overview-of-the-roman-empire"],
-  [["III.A"], "Ancient and Imperial China", "https://www.khanacademy.org/humanities/ap-world-history/ap-ancient-medieval/ap-zhou-qin-han-china/v/zhou-qin-and-han-dynasties"],
-  [["III.B"], "Western and Eastern fronts of WWI", "https://www.khanacademy.org/humanities/world-history/euro-hist/world-war-i-fighting/v/schlieffen-plan-and-the-first-battle-of-the-marne"],
-  [["III.B"], "Other fronts of WWI", "https://www.khanacademy.org/humanities/world-history/euro-hist/other-fronts-ww1/v/serbian-and-macedonian-fronts"],
-  [["III.B"], "Overview of WWII", "https://www.khanacademy.org/humanities/world-history/euro-hist/wo/v/beginning-of-world-war-ii"],
-  [["III.B"], "An Introduction to Communism", "https://www.khanacademy.org/humanities/world-history/euro-hist/cold-war/v/communism"],
-  [["III.D"], "Scarcity and Economic Choices", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-scarcity/v/introduction-to-economics"],
-  [["III.D"], "Opportunity cost and the production possibilities curve", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-opportunity-cost-and-the-production-possibilities-curve/v/production-possibilities-frontier"],
-  [["III.D"], "Demand", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-demand/v/law-of-demand"],
-  [["III.D"], "Supply", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-supply/v/law-of-supply"],
-  [["III.D"], "Markets", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-market-equilibrium-disequilibrium-and-changes-in-equilibrium/v/market-equilibrium"],
-  [["III.E", "III.F"], "Long-run consequences of stabilization policies", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-long-run-consequences-of-stabilization-policies"],
-  [["III.E"], "The business cycle", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-economic-indicators-and-the-business-cycle/macro-business-cycles/v/the-business-cycle?modal=1"],
-  [["III.E"], "Natural, cyclical, structural, and frictional unemployment rates", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-economic-indicators-and-the-business-cycle/macro-unemployment/v/natural-cyclical-structural-and-frictional-unemployment-rates-khan-academy?modal=1"],
-  [["III.F"], "Open economy: open trade and finance", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/forex-trade-topic"]
-];
+const praxis5004SupplementalLinks = {
+  "I.A.2": [
+    ["Motives for European Conquest", "https://www.khanacademy.org/humanities/us-history/precontact-and-early-colonial-era/old-and-new-worlds-collide/a/motivations-for-conquest-of-the-new-world"]
+  ],
+  "I.A.3": [
+    ["Colonial America", "https://www.khanacademy.org/humanities/us-history/colonial-america"]
+  ],
+  "I.A.5": [
+    ["Spanish Colonization", "https://www.khanacademy.org/humanities/us-history/precontact-and-early-colonial-era/spanish-colonization/v/spanish-colonization"]
+  ],
+  "I.B.1": [
+    ["The Seven Years’ War", "https://www.khanacademy.org/humanities/us-history/road-to-revolution/the-american-revolution/v/the-seven-years-war-part-1"]
+  ],
+  "I.B.3": [
+    ["The Articles of Confederation", "https://www.khanacademy.org/humanities/us-history/road-to-revolution/creating-a-nation/v/the-articles-of-confederation"]
+  ],
+  "I.C.5": [
+    ["Herbert Hoover’s Presidency", "https://www.khanacademy.org/humanities/us-history/rise-to-world-power/great-depression/a/the-presidency-of-herbert-hoover"]
+  ],
+  "I.C.7": [
+    ["The Economy of Slavery", "https://www.khanacademy.org/humanities/us-history/civil-war-era/sectional-tension-1850s/a/the-slave-economy"],
+    ["Slavery and the Missouri Compromise", "https://www.khanacademy.org/humanities/us-history/civil-war-era/slavery-and-the-civil-war/v/slavery-and-missouri-compromise-in-early-1800s"]
+  ],
+  "I.C.8": [
+    ["Reconstruction", "https://www.khanacademy.org/humanities/us-history/civil-war-era/reconstruction/v/the-reconstruction-amendments-overview-and-13th-amendment"]
+  ],
+  "I.C.9": [
+    ["Life After Emancipation", "https://www.khanacademy.org/humanities/us-history/the-gilded-age/south-after-civil-war/a/life-after-slavery"]
+  ],
+  "I.C.10": [
+    ["The Gilded Age", "https://www.khanacademy.org/humanities/us-history/the-gilded-age/gilded-age/v/the-gilded-age-part-1"]
+  ],
+  "I.C.11": [
+    ["The California Gold Rush", "https://www.khanacademy.org/humanities/us-history/the-gilded-age/american-west/a/the-gold-rush"],
+    ["The Homestead Act and the Exodusters", "https://www.khanacademy.org/humanities/ap-us-history/period-6/apush-westward-expansion-social-and-cultural-development-lesson/a/the-homestead-act-and-the-exodusters"]
+  ],
+  "I.C.12": [
+    ["Woodrow Wilson’s Presidency", "https://www.khanacademy.org/humanities/us-history/rise-to-world-power/us-in-wwi/a/the-presidency-of-woodrow-wilson"],
+    ["World War II", "https://www.khanacademy.org/humanities/us-history/rise-to-world-power/us-wwii/v/beginning-of-world-war-ii"]
+  ],
+  "I.C.13": [
+    ["Franklin Roosevelt and the Great Depression", "https://www.khanacademy.org/humanities/ap-us-history/period-7/apush-the-new-deal-lesson/a/franklin-delano-roosevelt-as-president"]
+  ],
+  "I.D.5": [
+    ["Industrial Change During the Gilded Age", "https://www.khanacademy.org/humanities/ap-us-history/period-6/apush-technological-innovation-lesson/v/the-gilded-age-part-1"]
+  ],
+  "I.E.3": [
+    ["Comparison in the Period from 1844 to 1877", "https://www.khanacademy.org/humanities/ap-us-history/period-5/apush-comparison-in-the-period-from-1844-to-1877-lesson/v/big-takeaways-from-the-civil-war"],
+    ["Continuity and change over time in the period from 1865 to 1898", "https://www.khanacademy.org/humanities/ap-us-history/period-6/apush-continuity-and-change-over-time-in-the-period-from-1865-to-1898-lesson/v/continuity-and-change-in-the-gilded-age"]
+  ],
+  "I.E.4": [
+    ["Comparison in the period from 1890 to 1945", "https://www.khanacademy.org/humanities/ap-us-history/period-7/apush-comparison-in-the-period-from-1890-to-1945-lesson/v/shaping-american-national-identity-from-1890-to-1945"],
+    ["Continuity and change over time in the period from 1945 to 1980", "https://www.khanacademy.org/humanities/ap-us-history/period-8/continuity-and-change-over-time-in-1945-to-1980/v/continuity-and-change-in-the-postwar-era"]
+  ],
+  "I.F.1": [
+    ["Ideals of democracy", "https://www.khanacademy.org/humanities/ap-us-government-and-politics/foundations-of-american-democracy/ideals-of-democracy/v/thomas-hobbes-and-social-contract"]
+  ],
+  "I.F.2": [
+    ["Separation of Powers and Checks and Balances", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-foundations/us-gov-principles-of-american-government/v/separation-of-powers-and-checks-and-balances"]
+  ],
+  "I.F.4": [
+    ["The relationship between the states and the federal government", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-foundations/us-gov-relationship-between-the-states-and-the-federal-government/v/federalism-in-the-united-states"]
+  ],
+  "I.G.1": [
+    ["Articles of Confederation", "https://www.khanacademy.org/humanities/ap-us-history/period-3/articles-of-confederation-ush-lesson/v/the-articles-of-confederation"],
+    ["The Constitution", "https://www.khanacademy.org/humanities/ap-us-history/period-3/apush-constitution/v/the-us-constitution"],
+    ["America’s Founding Documents", "https://www.archives.gov/founding-docs", "National Archives"]
+  ],
+  "I.G.3": [
+    ["Federalist No. 10", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-foundations/us-gov-government-power-and-individual-rights/v/federalist-papers-10-part-1"],
+    ["The Constitutional Convention and Debates Over Ratification", "https://www.khanacademy.org/humanities/ap-us-history/period-3/apush-the-constitutional-convention-and-debates-over-ratification/v/the-constitutional-convention"]
+  ],
+  "I.G.4": [
+    ["The Emancipation Proclamation", "https://www.khanacademy.org/humanities/ap-us-history/period-5/apush-government-policies-during-the-civil-war-lesson/a/the-emancipation-proclamation"]
+  ],
+  "I.H.3": [
+    ["Voting rights and models of voter behavior", "https://www.khanacademy.org/humanities/us-government-and-civics/us-gov-political-participation/us-gov-voting-rights-and-models-of-voter-behavior/v/voting-rights"]
+  ],
+  "II.D.4": [
+    ["Human migration", "https://www.khanacademy.org/humanities/ap-world-history/600-1450-regional-and-interregional-interactions/copy-of-human-migration/v/causes-and-effects-of-human-migration"]
+  ],
+  "III.A.1": [
+    ["Ancient Egypt", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/ap-ancient-egypt-hittites/v/overview-of-ancient-egypt"]
+  ],
+  "III.A.2": [
+    ["Classical Greece", "https://www.khanacademy.org/humanities/ap-world-history/ap-ancient-medieval/ap-classical-greece/v/overview-of-ancient-greece"]
+  ],
+  "III.A.3": [
+    ["The rise and fall of Rome", "https://www.khanacademy.org/humanities/ap-world-history/ap-ancient-medieval/rise-of-rome/v/overview-of-the-roman-empire"]
+  ],
+  "III.A.5": [
+    ["Ancient Mesopotamia", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/ap-ancient-mesopotamia/v/ancient-mesopotamia"]
+  ],
+  "III.A.6": [
+    ["Shang China", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/ap-shang-dynasty-china/v/shang-dynasty-in-ancient-china"],
+    ["Ancient and Imperial China", "https://www.khanacademy.org/humanities/ap-world-history/ap-ancient-medieval/ap-zhou-qin-han-china/v/zhou-qin-and-han-dynasties"]
+  ],
+  "III.A.7": [
+    ["Reading the Standard of Ur", "https://www.khanacademy.org/humanities/ap-world-history/ap-world-history-beginnings/supplemental-materials/v/standard-of-ur-c-2600-2400-b-c-e"]
+  ],
+  "III.B.4": [
+    ["Western and Eastern fronts of WWI", "https://www.khanacademy.org/humanities/world-history/euro-hist/world-war-i-fighting/v/schlieffen-plan-and-the-first-battle-of-the-marne"],
+    ["Other fronts of WWI", "https://www.khanacademy.org/humanities/world-history/euro-hist/other-fronts-ww1/v/serbian-and-macedonian-fronts"],
+    ["Overview of WWII", "https://www.khanacademy.org/humanities/world-history/euro-hist/wo/v/beginning-of-world-war-ii"]
+  ],
+  "III.B.5": [
+    ["An Introduction to Communism", "https://www.khanacademy.org/humanities/world-history/euro-hist/cold-war/v/communism"]
+  ],
+  "III.D.1": [
+    ["Scarcity and Economic Choices", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-scarcity/v/introduction-to-economics"]
+  ],
+  "III.D.3": [
+    ["Demand", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-demand/v/law-of-demand"],
+    ["Supply", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-supply/v/law-of-supply"],
+    ["Markets", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-market-equilibrium-disequilibrium-and-changes-in-equilibrium/v/market-equilibrium"]
+  ],
+  "III.D.6": [
+    ["Opportunity cost and the production possibilities curve", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-basic-economics-concepts/macro-opportunity-cost-and-the-production-possibilities-curve/v/production-possibilities-frontier"]
+  ],
+  "III.E.3": [
+    ["The business cycle", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-economic-indicators-and-the-business-cycle/macro-business-cycles/v/the-business-cycle?modal=1"]
+  ],
+  "III.E.4": [
+    ["Natural, cyclical, structural, and frictional unemployment rates", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-economic-indicators-and-the-business-cycle/macro-unemployment/v/natural-cyclical-structural-and-frictional-unemployment-rates-khan-academy?modal=1"]
+  ],
+  "III.F.3": [
+    ["Long-run consequences of stabilization policies", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/macro-long-run-consequences-of-stabilization-policies"]
+  ],
+  "III.F.4": [
+    ["Open economy: open trade and finance", "https://www.khanacademy.org/economics-finance-domain/macroeconomics/forex-trade-topic"]
+  ]
+};
 const praxis5004Sections = [
   {id:"us-history-civics",number:"I",title:"United States History, Government, and Citizenship",weight:45,count:27,
     summary:"Explain historical developments, connect founding principles to institutions, and evaluate civic choices using evidence."},
@@ -107,21 +186,20 @@ function praxis5004Outline(sections, includeLessons) {
     </li>`).join("")}</ul></section>`).join("");
 }
 
-function praxis5004ResourceList(topic) {
-  const resources = praxis5004SupplementalLinks.filter(([topics]) => topics.includes(topic));
-  const notes = topic === "I.G" ? `<p>The PDF’s primary-documents entry opens the Gilded Age lesson listed below. For the actual founding documents, use ${link("https://www.archives.gov/founding-docs","America’s Founding Documents (National Archives)")}.</p>` : "";
-  if (!resources.length) return "";
-  return notes + `<ul class="refs">${resources.map(([,title,url]) => `<li>${link(url,title)}${topic === "I.G" && title === "Industrial Change During the Gilded Age" ? " (PDF link mismatch)" : ""}</li>`).join("")}</ul>`;
+function praxis5004ResourceList(resources) {
+  return `<ul class="refs">${resources.map(([title,url,publisher = "Khan Academy"]) =>
+    `<li>${link(url,title+" · "+publisher)}</li>`).join("")}</ul>`;
 }
 
 function praxis5004ResourceIndex() {
   return `<article class="narrow">
     <a class="breadcrumb" href="#${praxis5004Route}">Praxis 5004 Study Guide</a>
-    ${intro("Praxis 5004 Study Resources","Find the Khan Academy activities listed in the ETS study resources, organized by our study topics.")}
-    <p>${link(praxis5004Resources,"Open the ETS Study Resources PDF")}</p>
+    ${intro("Praxis 5004 Study Resources","Find the resources from the ETS study guide on the individual lessons where they apply.")}
+    <p>${link(praxis5004Resources,"Study Resources PDF · ETS")}</p>
+    <p>The PDF’s primary-documents entry points to a video on the Gilded Age. The video appears under ${diagnosticStudyLink(praxis5004Path("I.D.5"),praxis5004Lessons.get("I.D.5").title)}. The National Archives resource appears under ${diagnosticStudyLink(praxis5004Path("I.G.1"),praxis5004Lessons.get("I.G.1").title)}.</p>
     ${praxis5004Sections.map(section=>`<section class="panel subsection"><h2>${html(section.title)}</h2>
-      ${praxis5004TopicCatalog.filter(topic=>topic.section===section && praxis5004SupplementalLinks.some(([topics])=>topics.includes(topic.id))).map(topic=>
-        `<h3><a href="#${topic.path}">${html(topic.title)}</a></h3>${praxis5004ResourceList(topic.id)}`).join("")}
+      <ul class="refs">${praxis5004LessonCatalog.filter(lesson=>lesson.section===section && praxis5004SupplementalLinks[lesson.id]).map(lesson=>
+        `<li><a href="#${lesson.path}">${html(lesson.title)}</a></li>`).join("")}</ul>
     </section>`).join("")}
   </article>`;
 }
@@ -157,15 +235,14 @@ function praxis5004PageContent(category, topic, id) {
   const cluster = praxis5004TopicCatalog.find(candidate=>candidate.id===topic && candidate.section===section);
   if (!cluster) return notFound();
   const lessons = praxis5004LessonCatalog.filter(item=>praxis5004TopicId(item.id)===topic);
-  const resources = !id && praxis5004ResourceList(topic);
   if (!id) return `<article class="narrow"><a class="breadcrumb" href="#${base}/${category}">${html(section.title)}</a>
     ${intro(cluster.title,"Praxis 5004 · "+topic)}
     <ol class="math-skill-list">${lessons.map(item=>`<li><a href="#${item.path}">${html(item.id+" · "+item.title)}</a></li>`).join("")}</ol>
     ${praxis5004Exhibit(topic)}
-    ${resources ? `<section class="panel subsection"><h2>Supplemental Study Resources</h2>${resources}</section>` : ""}
     ${button("Practice This Topic",base+"/practice/"+topic,true)}</article>`;
   const lesson = praxis5004Lessons.get(id);
   if (!lesson || praxis5004TopicId(id)!==topic) return notFound();
+  const resources = praxis5004SupplementalLinks[id];
   rememberLiteracyTopic(praxis5004Exam,id,category);
   const index = praxis5004LessonCatalog.findIndex(item=>item.id===id);
   const previous = praxis5004LessonCatalog[index-1], next = praxis5004LessonCatalog[index+1];
@@ -174,6 +251,7 @@ function praxis5004PageContent(category, topic, id) {
     <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(lesson.concept)}</p>
       <h2>Distinguish the Evidence</h2>${depthTable(["Concepts and Examples",["Concept","How to Recognize It"],lesson.cards])}
       <h2>Worked Example</h2><p>${html(lesson.worked)}</p>
+      ${resources ? `<h2>Supplemental Study Resources</h2>${praxis5004ResourceList(resources)}` : ""}
     </section>
     ${praxis5004Exhibit(id)}
     <section class="lesson subsection"><h2>Try It</h2><p>${html(lesson.tryIt)}</p>
