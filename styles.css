@@ -550,6 +550,7 @@ dfn {font-style:normal;font-weight:700}
 .math-tertiary {--plot-color:#70439d}
 .math-dot.math-tertiary {border-radius:0;outline:1px solid #fff}
 
+.social-atlas-map,.social-atlas-timeline {margin-inline:0}
 .social-atlas-map figcaption,.social-atlas-timeline figcaption {font-size:1.2rem;font-weight:750;color:var(--deep);margin-bottom:.6rem}
 .social-atlas-image {display:block;max-width:54rem}
 .social-atlas-image img {display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:.45rem;background:#e1edf0}
