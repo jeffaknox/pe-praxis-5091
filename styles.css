@@ -566,3 +566,14 @@ dfn {font-style:normal;font-weight:700}
   .social-atlas-timeline .social-timeline-date {font-size:.88rem}
   .social-atlas-timeline li > div {padding-inline-start:.75rem}
 }
+
+.science-exam-bar {position:sticky;top:0;z-index:3;flex-wrap:wrap}
+.science-exam-item-title {display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.5rem 1rem}
+.science-exam-item-title h2,.science-exam-item-title h3 {scroll-margin-top:8rem}
+.science-exam nav .reading-jump-list {scroll-margin-top:8rem}
+.science-exam-flag[aria-pressed="true"] {background:#fff4d5;border-color:#8f6220;color:#65400b}
+.science-exam-dialog {width:min(36rem,calc(100% - 2rem));max-height:calc(100% - 2rem);overflow:auto;color:var(--ink);box-sizing:border-box}
+.science-exam-dialog::backdrop {background:#13282bae}
+.science-exam-dialog textarea {display:block;width:100%;padding:.65rem;margin:.4rem 0;font:inherit}
+.science-exam-result-item + .science-exam-result-item {border-top:1px solid #a9bfbd;margin-top:1.4rem;padding-top:1.4rem}
+.science-study-priorities > li {margin:1rem 0}

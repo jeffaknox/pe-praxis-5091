@@ -103,7 +103,7 @@ const praxis5005Resources = {
   ],
   "I.C.2": [
     [
-      "Fossils rocking the earth",
+      "Fossils: Rocking the Earth",
       "https://www.khanacademy.org/science/high-school-biology/hs-evolution/hs-evidence-of-evolution/v/fossils-rocking-the-earth"
     ]
   ],
@@ -165,6 +165,10 @@ const praxis5005Resources = {
     [
       "The scientific method",
       "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/the-scientific-method"
+    ],
+    [
+      "Introduction to experimental design",
+      "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/introduction-to-experimental-design"
     ]
   ],
   "II.I.2": [
@@ -177,6 +181,10 @@ const praxis5005Resources = {
     [
       "Introduction to experimental design",
       "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/introduction-to-experimental-design"
+    ],
+    [
+      "The scientific method",
+      "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/the-scientific-method"
     ]
   ],
   "II.A.1": [
@@ -271,6 +279,10 @@ const praxis5005Resources = {
     [
       "Mitosis",
       "https://www.khanacademy.org/science/high-school-biology/hs-reproduction-and-cell-division/hs-the-cell-cycle-and-mitosis/v/mitosis"
+    ],
+    [
+      "Cancer",
+      "https://www.khanacademy.org/science/high-school-biology/hs-reproduction-and-cell-division/hs-the-cell-cycle-and-mitosis/v/cancer"
     ]
   ],
   "II.B.4": [
@@ -329,6 +341,10 @@ const praxis5005Resources = {
     [
       "Introduction to evolution and natural selection",
       "https://www.khanacademy.org/science/high-school-biology/hs-evolution/hs-evolution-and-natural-selection/v/introduction-to-evolution-and-natural-selection"
+    ],
+    [
+      "Biodiversity and natural selection",
+      "https://www.khanacademy.org/science/high-school-biology/hs-evolution/hs-phylogeny/v/biodiversity-and-natural-selection-two"
     ]
   ],
   "II.C.4": [
@@ -361,7 +377,7 @@ const praxis5005Resources = {
   ],
   "II.E.4": [
     [
-      "Biodiversity and natural selection two",
+      "Biodiversity and natural selection",
       "https://www.khanacademy.org/science/high-school-biology/hs-evolution/hs-phylogeny/v/biodiversity-and-natural-selection-two"
     ],
     [
@@ -581,6 +597,50 @@ const praxis5005Resources = {
     [
       "Mass and weight clarification",
       "https://www.khanacademy.org/science/physics/centripetal-force-and-gravitation/gravity-newtonian/v/mass-and-weight-clarification"
+    ]
+  ],
+  "I.E.1": [
+    [
+      "The water cycle",
+      "https://www.khanacademy.org/science/high-school-biology/hs-ecology/hs-biogeochemical-cycles/v/the-water-cycle"
+    ],
+    [
+      "Biogeochemical cycles",
+      "https://www.khanacademy.org/science/high-school-biology/hs-ecology/hs-biogeochemical-cycles/v/biogeochemical-cycles"
+    ]
+  ],
+  "I.G.2": [
+    [
+      "Data to justify experimental claims examples",
+      "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/data-to-justify-experimental-claims-examples"
+    ]
+  ],
+  "II.E.1": [
+    [
+      "Fossils: Rocking the Earth",
+      "https://www.khanacademy.org/science/high-school-biology/hs-evolution/hs-evidence-of-evolution/v/fossils-rocking-the-earth"
+    ]
+  ],
+  "II.E.2": [
+    [
+      "Variation in a species",
+      "https://www.khanacademy.org/science/high-school-biology/hs-evolution/hs-evolution-and-natural-selection/v/variation-in-a-species"
+    ]
+  ],
+  "II.I.1": [
+    [
+      "The scientific method",
+      "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/the-scientific-method"
+    ],
+    [
+      "Introduction to experimental design",
+      "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/introduction-to-experimental-design"
+    ]
+  ],
+  "III.F.2": [
+    [
+      "Data to justify experimental claims examples",
+      "https://www.khanacademy.org/science/high-school-biology/hs-biology-foundations/hs-biology-and-the-scientific-method/v/data-to-justify-experimental-claims-examples"
     ]
   ]
 };

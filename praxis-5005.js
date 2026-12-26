@@ -67,7 +67,7 @@ function praxis5005PageContent(category, topic, id) {
   const base = praxis5005Route;
   if (category === "study-resources" && !topic) return `<article class="narrow">
     <a class="breadcrumb" href="#${base}">Praxis 5005 Study Guide</a>
-    ${intro("Praxis 5005 Study Resources","Each lesson below links to related Khan Academy activities from the ETS study resources.")}
+    ${intro("Praxis 5005 Study Resources","Find the Khan Academy resources listed by ETS on the lessons where you can use them.")}
     ${praxis5005Sections.map(section=>`<section class="panel subsection"><h2>${html(section.title)}</h2>
       ${praxis5005LessonList(praxis5005LessonCatalog.filter(lesson=>lesson.section===section && praxis5005Resources[lesson.id]))}</section>`).join("")}
     </article>`;
@@ -142,8 +142,10 @@ function praxis5005FullSummary(report) {
 
 function praxis5005FullPlan(summary) {
   const latest = summary ?? elementaryDashboardProgress(praxis5005Exam).fullFocus;
-  if (!latest || !diagnosticSignedIn()) return "";
+  if (!latest || (!summary && !diagnosticSignedIn())) return "";
   return `<section class="panel subsection"><h2>Full-Length Follow-Up</h2>
     ${depthTable(["Results by Content Category",["Category","Correct","Incorrect","Unanswered"],latest.map(row=>[row.title,String(row.correct),String(row.answered-row.correct),String(row.total-row.answered)])])}
-    <ul class="refs">${latest.flatMap(row=>row.paths).map(path=>`<li>${diagnosticStudyLink(path,praxis5005Lessons.get(path.split("/").at(-1)).title)}</li>`).join("")}</ul></section>`;
+    </section>` + (!summary && Array.isArray(elementaryDashboardProgress(praxis5005Exam).fullStudy)
+      ? praxis5005PersonalStudyGuide(elementaryDashboardProgress(praxis5005Exam).fullStudy)
+      : !summary ? `<ul class="refs">${latest.flatMap(row=>row.paths).map(path=>`<li>${diagnosticStudyLink(path,praxis5005Lessons.get(path.split("/").at(-1)).title)}</li>`).join("")}</ul>` : "");
 }

@@ -202,7 +202,9 @@ function newReadingAssessmentRun(kind) {
 function finishReadingAssessment(kind, state) {
   if (!state.run) return;
   const { answers, responses, order } = state.run;
-  const report = { answers, responses, order, writtenCount: readingAssessmentWriting(kind, state.run).length,
+  const report = { answers, responses, order,
+    ...(kind === praxis5005FullKind ? { id: state.run.id, flags: state.run.flags || {}, notes: state.run.notes || {} } : {}),
+    writtenCount: readingAssessmentWriting(kind, state.run).length,
     completedAt: Date.now(), selfScores: {}, timedOut: readingAssessmentTimeExpired(state.run) };
   saveReadingAssessmentState(kind, { report });
   const exam = readingDiagnosticExam(kind);
@@ -218,7 +220,7 @@ function finishReadingAssessment(kind, state) {
     updateElementaryDashboardProgress(praxis5004Exam,{fullFocus:praxis5004FullSummary(report)});
   }
   if (kind === "praxis-5005-full-exam" && diagnosticSignedIn()) {
-    updateElementaryDashboardProgress(praxis5005Exam,{fullFocus:praxis5005FullSummary(report)});
+    updateElementaryDashboardProgress(praxis5005Exam,{fullFocus:praxis5005FullSummary(report),fullStudy:praxis5005StudyItems(report)});
   }
   literacyQueueAssessment(kind, report);
 }
@@ -232,11 +234,12 @@ function readingAssessmentIntro(kind, state) {
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
       ${intro(config.title, config.description)}
       <section class="panel">
-        <p>${!config.written.length ? "Flag questions and review your choices before submitting. Explanations are available after submission." : diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
+        <p>${kind === praxis5005FullKind ? "All 55 questions appear on one page. Flag items to revisit. After submission, review each answer and get a study guide based on what you missed." : !config.written.length ? "Flag questions and review your choices before submitting. Explanations are available after submission." : diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
         ${diagnostic ? diagnosticAccess(readingDiagnosticExam(kind)) : ""}
         ${diagnostic ? '<p>For the clearest baseline, take the diagnostic before the topic quizzes and work without notes. Try every question so each study area has enough evidence.</p>' : ""}
         ${config.pacing ? `<p>${html(config.pacing)}</p>` : ""}
         <p class="muted">Attempts and written drafts save in this browser for the active profile.</p>
+        ${kind === praxis5005FullKind ? praxis5005IssueOverview() : ""}
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
             `<button type="button" class="button primary" data-reading-start="${kind}">${state.report ? "Start another attempt" : "Begin assessment"}</button>`}
@@ -285,6 +288,7 @@ function readingWrittenEvidence(item) {
 }
 
 function readingAssessmentSession(kind, run) {
+  if (kind === praxis5005FullKind) return praxis5005ExamSession(run);
   const config = readingAssessments[kind];
   const items = readingAssessmentItems(kind).slice(0, run.order.length);
   const writing = readingAssessmentWriting(kind, run);
@@ -399,6 +403,7 @@ function nesReadingRevisionPicker(index, report) {
 }
 
 function readingAssessmentResults(kind, report) {
+  if (kind === praxis5005FullKind) return praxis5005ExamResults(report);
   const config = readingAssessments[kind];
   const diagnostic = config.route === "diagnostic";
   const title = diagnostic ? "Diagnostic Results" : "Full-Length Practice Exam Results";
@@ -431,7 +436,6 @@ function readingAssessmentResults(kind, report) {
         </section>`}
       ${!diagnostic && config.guide === praxis5002Guide && diagnosticSignedIn() ? praxis5002StudyPriorities(kind, report) : ""}
       ${!diagnostic && config.guide === praxis5003Guide ? praxis5003FullPlan(praxis5003FullSummary(report)) : ""}
-      ${!diagnostic && config.guide === praxis5005Guide ? praxis5005FullPlan(praxis5005FullSummary(report)) : ""}
       ${!diagnostic && config.guide === praxis5004Guide ? praxis5004FullPlan(praxis5004FullSummary(report)) : ""}
       ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(literacyExamForAssessment(kind).diagnostic).report, kind, report) : ""}
       <div class="actions">

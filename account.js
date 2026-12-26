@@ -189,5 +189,11 @@ window.createPraxisAccount = function ({ readProgress, guestProgress, switchProg
     }
   }
 
-  return { connect, changed, submit, action, state: () => ({ configured, ready, status, user, username: user?.email?.split("@")[0], publicRegistration: config.publicRegistration === true, conflict: current?.conflict, canImport: current?.loaded && current.revision === 0 && !current.dirty && Boolean(guestProgress()) }) };
+  async function sendScienceQuestionReport(args) {
+    if (!client || !user) throw new Error("Sign In");
+    const { error } = await client.rpc("report_praxis5005_question", args);
+    if (error) throw error;
+  }
+
+  return { connect, changed, submit, action, sendScienceQuestionReport, state: () => ({ configured, ready, status, user, username: user?.email?.split("@")[0], publicRegistration: config.publicRegistration === true, conflict: current?.conflict, canImport: current?.loaded && current.revision === 0 && !current.dirty && Boolean(guestProgress()) }) };
 };

@@ -70,9 +70,10 @@ const praxis5005DiagnosticClusters = [
 
 function praxis5005ReadBank(kind,data) {
   return data.trim().split("\n").map((line,index)=>{
-    const [skill,prompt,correct,a,b,c,reason] = line.split("|");
+    const [skill,prompt,correct,a,b,c,reason,...distractors] = line.split("|");
     const exhibit = kind === "full" && skill === "III.B.6" ? ()=>scienceCartItemGraph("test") : undefined;
     const question = exhibit ? "From 2 s to 5 s, what is the cart’s velocity on the position–time graph?" : prompt;
-    return praxis5005Question(skill,"5005-"+kind+"-"+(index+1),question,[correct,a,b,c],reason,undefined,exhibit);
+    const feedback = distractors.length ? [reason,...distractors] : undefined;
+    return praxis5005Question(skill,"5005-"+kind+"-"+(index+1),question,[correct,a,b,c],reason,feedback,exhibit);
   });
 }
