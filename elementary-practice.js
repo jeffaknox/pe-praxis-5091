@@ -6,6 +6,7 @@ const literacyPracticeMemory = new Map();
 function literacyPracticeSections(exam) {
   if (exam === praxis5003Exam) return praxis5003Sections;
   if (exam === praxis5004Exam) return praxis5004Sections;
+  if (exam === praxis5005Exam) return praxis5005Sections;
   if (exam === praxis5002Exam) return praxis5002Sections;
   return exam === "praxis-5205" ? praxisReadingSections : nesReadingSections;
 }
@@ -57,6 +58,7 @@ function literacyPracticePool(exam) {
 function literacyQuizItems(exam, id) {
   if (exam === praxis5003Exam) return praxis5003QuizBank[id] || praxis5003SkillQuiz(id);
   if (exam === praxis5004Exam) return praxis5004SkillQuiz(id);
+  if (exam === praxis5005Exam) return praxis5005SkillQuiz(id);
   if (exam === praxis5002Exam) return praxis5002QuizBank[id] || [];
   if (exam === "praxis-5205") return praxis5205TopicQuizItems(id);
   const cases = nes890TopicQuizCases[id] || [];
@@ -113,7 +115,7 @@ function literacyPracticeCards(exam, selectedSection) {
   const queueCount = Object.keys(literacyReviewKeys(exam)).filter(key => bank.has(key)).length;
   const sections = literacyPracticeSections(exam);
   const selected = sections.find(section => section.id === selectedSection);
-  const selectedTopic = (exam === praxis5003Exam || exam === praxis5004Exam) && literacyTopicByExam[exam].get(selectedSection);
+  const selectedTopic = (exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) && literacyTopicByExam[exam].get(selectedSection);
   const start = (mode, label, section = "") => `<button type="button" class="button" data-literacy-practice-start="${mode}" data-literacy-practice-section="${section}" ${state.run ? "disabled" : ""}>${html(label)}</button>`;
   const actions = state.run
     ? `<div class="panel subsection"><p>A ${html(state.run.title.toLowerCase())} set is in progress.</p><div class="actions">
@@ -140,8 +142,8 @@ function literacyPracticeCards(exam, selectedSection) {
         <p>Answer 15 questions from one area with feedback as you go.</p>
         <div class="actions">${sections.map(section => start("section", section.title, section.id)).join("")}</div>
       </section>
-      ${exam === praxis5003Exam || exam === praxis5004Exam ? `<details class="panel subsection"><summary>Practice by Study Topic</summary>
-        <div class="actions">${(exam === praxis5004Exam ? praxis5004TopicCatalog : [...literacyTopicByExam[exam].values()]).map(topic => start("topic", topic.title, topic.id)).join("")}</div>
+      ${exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam ? `<details class="panel subsection"><summary>Practice by Study Topic</summary>
+        <div class="actions">${(exam === praxis5004Exam ? praxis5004TopicCatalog : exam === praxis5005Exam ? praxis5005TopicCatalog : [...literacyTopicByExam[exam].values()]).map(topic => start("topic", topic.title, topic.id)).join("")}</div>
       </details>` : ""}
       <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))}
         ${button("Open full-length exam", readingAssessmentPath(full))}
@@ -153,13 +155,13 @@ function newLiteracyPractice(exam, mode, section) {
   const bank = literacyPracticePool(exam);
   const sections = literacyPracticeSections(exam);
   const selected = sections.find(item => item.id === section);
-  const topic = (exam === praxis5003Exam || exam === praxis5004Exam) && literacyTopicByExam[exam].get(section);
+  const topic = (exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) && literacyTopicByExam[exam].get(section);
   const titles = { mixed: "Mixed Review", timed: "Short Timed Practice", missed: "Missed-Question Review", section: selected?.title, topic: topic?.title };
   if (!Object.hasOwn(titles, mode) || !titles[mode]) return null;
   const candidates = mode === "missed"
     ? Object.keys(literacyReviewKeys(exam)).map(key => bank.get(key)).filter(Boolean)
     : [...bank.values()].filter(item => !item.assessment && (mode !== "section" || item.section === section) &&
-      (mode !== "topic" || item.topic === topic.id || (exam === praxis5004Exam && praxis5004TopicId(item.topic||"") === topic.id)) &&
+      (mode !== "topic" || item.topic === topic.id || (exam === praxis5004Exam && praxis5004TopicId(item.topic||"") === topic.id) || (exam === praxis5005Exam && praxis5005TopicId(item.topic||"") === topic.id)) &&
       (mode !== "timed" || sections.find(group => group.id === item.section)?.number !== "VI") &&
       (mode !== "timed" || item.section !== "open-response"));
   const bySection = new Map();

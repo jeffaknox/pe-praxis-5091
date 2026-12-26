@@ -78,11 +78,16 @@ function readingDiagnosticSummary(kind, report) {
   const items = readingAssessmentItemResults(kind, report).map(item => {
     const topic = literacyTopicByExam[exam].get(item.topic || literacyDiagnosticTopics[kind]?.[item.number - 1]);
     return { section: item.section, topic: topic?.id, answered: item.selected != null, right: item.right,
-      target: exam === praxis5003Exam || exam === praxis5004Exam ? { route: item.path, title: item.skill } :
+      target: exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam ? { route: item.path, title: item.skill } :
         topic ? { route: topic.path, title: topic.title } : null };
   });
   let sections;
-  if (exam === praxis5003Exam || exam === praxis5004Exam) {
+  if (exam === praxis5005Exam) {
+    sections = praxis5005DiagnosticClusters.map(({id,title,topics,section}) => ({
+      ...diagnosticSection(id,title,praxis5005Route+"/"+section.id,items.filter(item=>topics.includes(item.topic)),guide.route+"/practice/"+section.id),
+      weight:section.weight
+    }));
+  } else if (exam === praxis5003Exam || exam === praxis5004Exam) {
     sections = (exam === praxis5004Exam ? praxis5004TopicCatalog : [...literacyTopicByExam[exam].values()]).map(({ id, title, path, section }) => ({
       ...diagnosticSection(id, title, path, items.filter(item => item.topic === id), guide.route + "/practice/" + id),
       weight: section.weight
@@ -200,7 +205,7 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
         ' correct out of ' + section.answered + ' answered' + (section.total > section.answered ?
           ' · ' + (section.total - section.answered) + ' skipped' : '') +
         (section.focus.length && status !== "Maintain" ? '<ul class="refs">' + section.focus.map(topic =>
-          '<li>' + diagnosticStudyLink(topic.route, topic.title) + ((exam === praxis5003Exam || exam === praxis5004Exam) ? ' · ' + topic.misses +
+          '<li>' + diagnosticStudyLink(topic.route, topic.title) + ((exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) ? ' · ' + topic.misses +
           (topic.misses === 1 ? ' miss, confirm with the lesson check' : ' misses, revisit the worked example') : '') + '</li>').join("") + '</ul>' : '') +
         (section.practice && status !== "Maintain" ? '<div>' + diagnosticStudyLink(section.practice, "Practice This Area") + '</div>' : '') +
         '</li>').join("") + '</ol>';
