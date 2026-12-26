@@ -447,7 +447,7 @@ function readingAssessmentResults(kind, report) {
             </details>
             ${config.guide === nesReadingGuide && !diagnostic ? `<div data-reading-recommendation="${index}">${nesWritingNextCase(index, report)}</div>` : ""}`;
         }).join("")}
-        <p class="literacy-note"><a href="${config.guide.writingGuide}">${config.guide.writingGuideLabel}</a></p>
+        <p class="literacy-note">${link(config.guide.writingGuide, config.guide.writingGuideLabel)}</p>
       </section>` : ""}
       <details class="panel subsection reading-review">
         <summary>Review all ${results.length} answers</summary>

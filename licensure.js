@@ -217,7 +217,7 @@ function elementaryEducationFramework(state) {
       </ul>
     </section>
     <p class="elementary-source muted">Requirements reflect the Carson-Newman advising sheet for October 6, 2026 through August 31, 2027. Confirm your selections with your advisor before registering.
-      <a href="https://comptroller.extglb.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/may-19%2C-2026-sbe-meeting/05-19-26%20VI%20A%20Professional%20Assessments%20for%20TN%20Educators%20Policy%205.105%20Clean.pdf#page=8">Tennessee assessment policy, Table 3</a>
+      ${link("https://comptroller.extglb.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/may-19%2C-2026-sbe-meeting/05-19-26%20VI%20A%20Professional%20Assessments%20for%20TN%20Educators%20Policy%205.105%20Clean.pdf#page=8", "Tennessee assessment policy, Table 3")}
     </p>`;
 }
 

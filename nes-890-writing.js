@@ -222,8 +222,8 @@ function nesReadingResponsePractice() {
         <p>The revision supplies evidence for each claim, tells Dev what to do with the organizer, and explains the reasoning the routine develops. Expand it to a full response during practice.</p>
       </details>
       <ul class="refs subsection">
-        <li><a href="${nesReadingOpenResponseGuide}">Pearson’s sample directions, response, and scoring scale</a></li>
-        <li><a href="https://docs.nesinc.com/SA/NT890_FOR_PT.pdf#page=61">Pearson’s practice test with both written assignments and scored responses</a></li>
+        <li>${link(nesReadingOpenResponseGuide, "Pearson’s sample directions, response, and scoring scale")}</li>
+        <li>${link("https://docs.nesinc.com/SA/NT890_FOR_PT.pdf#page=61", "Pearson’s practice test with both written assignments and scored responses")}</li>
       </ul>
     </section>
     ${nesReadingWriting.map((item, index) => `

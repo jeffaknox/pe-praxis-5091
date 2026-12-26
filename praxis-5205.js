@@ -184,7 +184,7 @@ function praxisReadingSection(section) {
       </section>
       ${literacyKnowledgeCheck("praxis-5205-" + section.id + "-check")}
       <ul class="refs subsection">
-        <li><a href="${praxisReadingCompanion}#page=${section.sourcePage}">ETS content outline for Category ${section.number}</a></li>
+        <li>${link(praxisReadingCompanion + "#page=" + section.sourcePage, "ETS content outline for Category " + section.number)}</li>
         ${sharedPractice ? '<li><a href="#tennessee/elementary-education/literacy">Shared phonics lesson and Praxis writing exercise</a></li>' : ""}
       </ul>
       ${elementaryLessonCompletion("praxis-5205", section.id)}

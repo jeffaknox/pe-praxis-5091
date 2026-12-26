@@ -214,7 +214,7 @@ function nesReadingLesson(section) {
           </details>
         </section>` : nesReadingResponsePractice()}
       ${literacyKnowledgeCheck("nes-890-" + section.id + "-check")}
-      <p class="elementary-source"><a href="${nesReadingFramework}">Pearson framework and objectives</a></p>
+      <p class="elementary-source">${link(nesReadingFramework, "Pearson framework and objectives")}</p>
       ${elementaryLessonCompletion("nes-890", section.id)}
       <nav aria-label="NES 890 study sections" class="actions">
         ${button("All four subareas", nesReadingRoute)}

@@ -7683,19 +7683,19 @@ window.PraxisCurriculum = {
             ],
             [
               "McGraw Hill muscular anatomy labeling exercises (legacy link)",
-              "http://highered.mheducation.com/sites/0072907932/student_view0/chapter_9/labeling_exercises.html#"
+              "https://highered.mheducation.com/sites/0072907932/student_view0/chapter_9/labeling_exercises.html"
             ],
             [
-              "Loyola University Medical Education Network muscle actions (legacy link)",
-              "http://webanatomy.net/anatomy/muscle_actions.htm"
+              "OpenStax: How Skeletal Muscles Work Together",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems"
             ],
             [
               "ExRx Exercise and Muscle Directory",
               "https://exrx.net/Lists/Directory"
             ],
             [
-              "University of Michigan HyperMuscle (legacy link)",
-              "http://www.med.umich.edu/lrc/hypermuscle/hyper.html"
+              "OpenStax: Muscular System Review Questions",
+              "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-review-questions"
             ]
           ]
         },
@@ -7926,7 +7926,7 @@ window.PraxisCurriculum = {
           "links": [
             [
               "Human Anatomy, 6/e by Kent Van De Graaff: skeletal anatomy quiz (legacy link)",
-              "http://highered.mheducation.com/sites/0072907932/student_view0/chapter_7/multiple_choice_quiz.html"
+              "https://highered.mheducation.com/sites/0072907932/student_view0/chapter_7/multiple_choice_quiz.html"
             ],
             [
               "WTCS Medical Terminology: skeletal system",
@@ -8140,7 +8140,7 @@ window.PraxisCurriculum = {
           "links": [
             [
               "HHS history of the President’s Council",
-              "https://odphp.health.gov/presidents-council/about-pcsfn/history-council"
+              "https://odphp.health.gov/pcsfn/history-council"
             ],
             [
               "U.S. Department of Education Title IX overview",
@@ -16258,8 +16258,8 @@ window.PraxisCurriculum = {
       "https://www.education.vic.gov.au/documents/school/teachers/teachingresources/social/physed/phasefms.pdf"
     ],
     "open": [
-      "OPEN Phys Ed instructional guide and rubric examples",
-      "https://openphysed.org/wp-content/uploads/2015/10/OPEN-Guide-V1.pdf"
+      "OPEN Phys Ed Curriculum and Teaching Resources",
+      "https://open.varsityuniversity.org/physical-education/"
     ],
     "motor": [
       "How Do We Learn Skilled Movements?",
@@ -16330,8 +16330,8 @@ window.PraxisCurriculum = {
       "https://www.cdc.gov/assessing-improving-school-health/pecat/"
     ],
     "pyfp": [
-      "Presidential Youth Fitness Program Teacher’s Guide",
-      "https://www.shapevt.org/PYFP%20teacher-guide.pdf"
+      "FitnessGram Resources for Teachers and School Administrators",
+      "https://help.fitnessgram.net/teachers/"
     ],
     "fitness": [
       "FitnessGram Student Reports",
@@ -16363,7 +16363,7 @@ window.PraxisCurriculum = {
     ],
     "openGym": [
       "OPEN educational gymnastics module: floor-level tasks and assessment",
-      "https://openphysed.org/wp-content/uploads/2022/02/E-08-00-EdGymnastics-FullModule.pdf"
+      "https://open.varsityuniversity.org/educational-gymnastics-k-5/"
     ],
     "pecatSkills": [
       "CDC PECAT teacher preparation guide: movement skill definitions",
@@ -16379,11 +16379,11 @@ window.PraxisCurriculum = {
     ],
     "fiba": [
       "FIBA official basketball rules",
-      "https://www.fiba.basketball/en/landing/official-basketball-rules"
+      "https://about.fiba.basketball/en/our-sport/official-basketball-rules"
     ],
     "nfhs": [
       "NFHS sports resources",
-      "https://www.nfhs.org/sports-resource-content/"
+      "https://www.nfhs.org/sports"
     ],
     "nfl": [
       "NFL football rulebook",

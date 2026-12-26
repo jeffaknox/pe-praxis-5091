@@ -132,8 +132,8 @@ function elementaryLiteracyPage(state) {
         </div>
         <p class="literacy-note">This lesson focuses on speech sounds and beginning phonics, and gives you practice making instructional decisions for both exams.</p>
         <ul class="refs">
-          <li><a href="https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf">ETS study companion for Praxis 5205</a></li>
-          <li><a href="https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_OBJ_890.htm">Pearson test design and framework for NES 890</a></li>
+          <li>${link("https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5205.pdf", "ETS study companion for Praxis 5205")}</li>
+          <li>${link("https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_OBJ_890.htm", "Pearson test design and framework for NES 890")}</li>
         </ul>
       </section>
 
@@ -154,7 +154,7 @@ function elementaryLiteracyPage(state) {
           <li>Have students apply the pattern in a short decodable sentence, then discuss its meaning. Use a fresh word to check independent application.</li>
         </ol>
         <p class="literacy-note">Teach patterns in a planned sequence, review earlier patterns, and use student errors to decide what to model again. When a frequent word has an unexpected spelling, map the regular parts and explicitly teach the unexpected part.</p>
-        <ul class="refs"><li><a href="https://ies.ed.gov/ncee/wwc/PracticeGuide/21">What Works Clearinghouse foundational reading skills practice guide</a></li></ul>
+        <ul class="refs"><li>${link("https://ies.ed.gov/ncee/wwc/PracticeGuide/21", "What Works Clearinghouse foundational reading skills practice guide")}</li></ul>
       </section>
 
       <section class="lesson subsection" aria-labelledby="literacy-case-title">
@@ -209,7 +209,7 @@ function elementaryLiteracyPage(state) {
           <p>I would model the correspondence with sound boxes. After saying “shop,” I would have Luis move three counters for the sounds he already hears. I would replace the first counter with a tile printed sh and have him blend the whole word. We would repeat the routine with <em>fish</em> to practice the digraph in final position. He would then read and spell new examples with known letters, such as <em>shut</em> and <em>dish</em>. This routine uses his oral segmentation strength to connect one phoneme to its two-letter spelling. Practicing in both positions helps him look for the letters together wherever the digraph appears.</p>
           <p>Self-score. Use Pearson’s four criteria. Check that you fulfilled the prompt, applied foundational reading knowledge accurately, supported your claims with evidence, and explained how your routine addresses the need.</p>
         </details>
-        <ul class="refs"><li><a href="https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_CRI_890.htm">Pearson open-response directions and scoring information</a></li></ul>
+        <ul class="refs"><li>${link("https://www.ut.nesinc.com/Content/StudyGuide/SA_SG_CRI_890.htm", "Pearson open-response directions and scoring information")}</li></ul>
       </section>
     </div>`;
 }

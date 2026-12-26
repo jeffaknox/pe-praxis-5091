@@ -250,7 +250,7 @@ function praxis5205AssessmentOverview() {
       <a class="breadcrumb" href="#${praxisReadingRoute}/topics">Praxis 5205 content index</a>
       ${intro(praxisAcrossCategories.title, praxisAcrossCategories.summary)}
       ${praxis5205TopicLinks(praxisAcrossCategories)}
-      <p class="elementary-source"><a href="${praxisReadingCompanion}#page=8">ETS cross-category assessment outline</a></p>
+      <p class="elementary-source">${link(praxisReadingCompanion + "#page=8", "ETS cross-category assessment outline")}</p>
     </article>`;
 }
 
@@ -285,7 +285,7 @@ function praxis5205TopicPage(section, topic) {
             <summary>Review the reasoning</summary>
             <p>${html(check)}</p>
           </details>
-          <p class="elementary-source"><a href="${praxisReadingCompanion}#page=${html(pages.match(/^\d+/)[0])}">ETS Study Companion · pp. ${html(pages)}</a></p>
+          <p class="elementary-source">${link(praxisReadingCompanion + "#page=" + pages.match(/^\d+/)[0], "ETS Study Companion · pp. " + pages)}</p>
         </section>`).join("")}
       ${auditDepthPractice(code)}
       ${literacyVideoStudy("praxis-5205", code)}

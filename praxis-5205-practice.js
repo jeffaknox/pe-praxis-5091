@@ -583,7 +583,7 @@ function praxisReadingWrittenPractice() {
         <li>1 · Limited understanding. Addresses some parts at a basic level. Crucial details, relevant evidence, or rationale may be missing and terminology may be inaccurate. Replace broad advice with a case-specific action.</li>
         <li>0 · No demonstrated understanding. The answer has no appropriate response, contains serious conceptual errors, is blank or completely off-topic, or is written in a language other than English. Apply your relevant literacy knowledge directly to the case.</li>
       </ul>
-      <p><a href="${praxisReadingCompanion}#page=23">ETS constructed-response scoring guide and sample responses</a></p>
+      <p>${link(praxisReadingCompanion + "#page=23", "ETS constructed-response scoring guide and sample responses")}</p>
     </section>
     ${praxisReadingWrittenCases.map((worked, index) => `
       <section class="lesson subsection">

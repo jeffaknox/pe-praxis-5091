@@ -42,7 +42,7 @@ function elementaryReadingDepth(exam, id, topicOffset = null) {
       <ul class="refs subsection">
         ${depth.sources.map(key => {
           const [label, url] = readingInstructionSources[key];
-          return `<li><a href="${url}">${html(label)}</a></li>`;
+          return `<li>${link(url, label)}</li>`;
         }).join("")}
       </ul>
     </section>`;

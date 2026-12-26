@@ -210,6 +210,6 @@ function nes890ObjectivePage(objective, topic) {
         ${button(objective.section.id === "open-response" ? "Open Response Preparation" : "Subarea review and quiz", sectionPath)}
         ${next ? button("Next objective · " + next.id, nes890ObjectivePath(next.id), true) : ""}
       </nav>
-      <p class="elementary-source"><a href="${nesReadingFramework}">Pearson framework and objectives</a></p>
+      <p class="elementary-source">${link(nesReadingFramework, "Pearson framework and objectives")}</p>
     </article>`;
 }

@@ -315,7 +315,7 @@ function literacyVideoStudy(exam, id) {
   return `
     <section class="panel subsection">
       <h2>Watch and Apply</h2>
-      <p>${link(url, title)} · Institute of Education Sciences</p>
+      <p>${link(url, title)}</p>
       <p>Focus question. ${html(prompt)}</p>
     </section>`;
 }

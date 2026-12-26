@@ -90,7 +90,22 @@ const html = value => String(value ?? "").replace(/[&<>"']/g, char => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;",
 })[char]);
 const sentence = value => html(/[.!?]$/.test(value) ? value : value + ".");
-const link = (url, label) => '<a href="' + html(url) + '" target="_blank" rel="noopener noreferrer">' + html(label) + '</a>';
+function resourceLink(url, content, publisher, className = "") {
+  const attributes = className ? ' class="' + html(className) + '"' : "";
+  const credit = publisher ? ' data-publisher="' + html(publisher) + '"' : "";
+  return '<a' + attributes + credit + ' href="' + html(url) + '" target="_blank" rel="noopener noreferrer">' + content + '</a>';
+}
+
+function resourceLinkLabel(label, publisher) {
+  if (!publisher) return label;
+  const words = text => " " + text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim() + " ";
+  return words(label).includes(words(publisher)) ? label : label + " · " + publisher;
+}
+
+function link(url, label, className) {
+  const publisher = /^https?:\/\//i.test(url) ? externalResourcePublisher(url) : "";
+  return resourceLink(url, html(resourceLinkLabel(label, publisher)), publisher, className);
+}
 const button = (label, target, primary = false) =>
   '<a class="button' + (primary ? " primary" : "") + '" href="#' + target + '">' + html(label) + '</a>';
 const intro = (title, description) => '<div class="page-intro"><h1>' + html(title) +
@@ -230,7 +245,8 @@ function study() {
 }
 function videoEntry(key) {
   const [title, creator, id, prompt, start] = videoCatalog[key];
-  return '<div class="video"><h3>' + html(title) + '</h3>' + (creator ? '<p class="meta">' + html(creator) + '</p>' : '') + '<p>' + html(prompt) +
+  const publisher = resourceVideoPublishers[id];
+  return '<div class="video"><h3>' + html(title) + '</h3>' + (publisher ? '<p class="meta">' + html(publisher) + '</p>' : '') + '<p>' + html(prompt) +
     '</p>' + (creator === "Jeff Knox" ?
       '<details data-video="' + html(key) + '"><summary>Play video</summary><div class="video-player"></div></details>' : '') +
     link("https://www.youtube.com/watch?v=" + id + (start ? "&t=" + start + "s" : ""), "Open on YouTube") + '</div>';
@@ -322,9 +338,10 @@ function referenceTable(headers, rows, caption) {
 function anatomyAtlas(plates) {
   return '<div class="anatomy-atlas">' + plates.map(plate =>
     '<figure class="atlas-plate"><h3>' + html(plate.title) + '</h3><p>' + html(plate.hint) + '</p>' +
-    '<a class="atlas-image" href="' + html(plate.image) + '" target="_blank" rel="noopener noreferrer">' +
-    '<img loading="lazy" src="' + html(plate.image) + '" alt="' + html(plate.title + ' anatomy plate with labels') + '">' +
-    '<span>Open full-size ' + html(plate.title.toLowerCase()) + ' ↗</span></a><figcaption>' +
+    resourceLink(plate.source, '<img loading="lazy" src="' + html(plate.image) +
+      '" alt="' + html(plate.title + ' anatomy plate with labels') + '">' +
+      '<span>View source for ' + html(plate.title.toLowerCase()) + ' · ' + html(plate.credit) + ' ↗</span>',
+      externalResourcePublisher(plate.source), "atlas-image") + '<figcaption>' +
     link(plate.source, plate.credit) + ' · ' +
     link("https://creativecommons.org/licenses/" + (plate.shareAlike ? "by-sa/" : "by/") + plate.license + "/",
       (plate.shareAlike ? "CC BY-SA " : "CC BY ") + plate.license) +
@@ -792,7 +809,7 @@ function registrationPage() {
     '<p>Subscribe when you are ready to start. The subscription bills when you enroll and renews monthly until you cancel. Review the renewal date and cancellation instructions when signing up.</p>' +
     '<p>Take the diagnostic and use the personalized study plan. Work through the lessons in the recommended order before jumping into flashcards and quizzes. Use the three included practice-test attempts to check readiness after working through the material.</p>' +
     '<p>Refund terms. The provider requires at least 90% on one of the three matching practice-test attempts before the official exam. If you fail the matching official exam, you may qualify for a refund of up to two months of subscription payments. The provider also requires you to take the exam within 30 days after the qualifying subscription ends and submit an unaltered official score report and request within three months of the failed attempt. Read the full terms before relying on the offer.</p>' +
-    '<div class="actions"><a class="button primary" href="' + html(examResources.cnu) + '" target="_blank" rel="noopener noreferrer">Open the CNU discount</a></div>' +
+    '<div class="actions">' + link(examResources.cnu, "Open the CNU discount", "button primary") + '</div>' +
     '<p>' + link(examResources.guide240,"240 Tutoring 5091 guide") + ' · ' + link(examResources.price240,"Billing and cancellation") + ' · ' + link(examResources.terms240,"Full refund terms") + '</p></section>' +
     '<section class="subsection reading-block"><h2>Other commercial prep options</h2><ul class="refs"><li>' +
     link(examResources.studyCom,"Study.com Praxis Physical Education 5091 course") + '</li><li>' +
@@ -812,7 +829,7 @@ function sourcesPage() {
 function contentCredits() {
   return '<div class="narrow">' + intro("Content and Media Credits", "Study lessons, case exhibits, and practice questions were written for Teacher Licensure Exams.") +
     '<section class="panel"><h2>Publisher Materials and Videos</h2>' +
-    '<p>Exam outlines, registration details, and publisher samples are available through the ETS and Pearson links in each guide. Third-party videos open on their source sites. Illustrated classroom and gym scenes were generated for the study guides.</p></section>' +
+    '<p>Exam outlines, registration details, and publisher samples are available through the ETS and Pearson links in each guide. External links identify the publisher or official uploader and open on its site. Some resources require a subscription, account, or course access. Third-party video and document links use the provider’s own pages. Illustrated classroom and gym scenes were generated for the study guides.</p></section>' +
     '<section class="panel subsection"><h2>Anatomy Diagram Credits</h2><ul class="refs"><li>' +
     link("https://commons.wikimedia.org/wiki/File:701_Axial_Skeleton-01.jpg", "Axial Skeleton by OpenStax College") + ' · ' +
     link("https://creativecommons.org/licenses/by/3.0/", "CC BY 3.0") + '</li><li>' +
