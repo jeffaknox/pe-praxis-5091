@@ -107,6 +107,7 @@ function praxis5005PageContent(category, topic, id) {
     <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(motion ?
       "Describe a trip from a chosen observer’s point of view. Use a route sketch or data table to calculate distance, displacement, average speed, and average velocity. Explain how the measurements can differ when the observer moves." : lesson.concept)}</p>
     </section>
+    ${id === "I.A.4" ? praxis5005TeachAuroras() : ""}
     ${motion ? praxis5005TeachMotion() : `<section class="lesson subsection">
       ${praxis5005DepthInstruction(id)}
       <details class="literacy-reveal"><summary>Review the Key Ideas</summary>

@@ -32,9 +32,13 @@ function literacyPracticePool(exam) {
     }));
   }
   if (exam === praxis5005Exam) {
-    // Preserve previously missed motion questions and in-progress practice sets.
-    praxis5005DefinitionQuiz("III.B.1").forEach((item, index) =>
-      add("topic:III.B.1:" + index, { ...item, topic: "III.B.1", answer: 0, assessment: true }));
+    // Keep older questions available for previously saved misses and practice sets.
+    for (const id of ["III.B.1", "I.A.4"]) {
+      praxis5005DefinitionQuiz(id).forEach((item, index) => {
+        const key = "topic:" + id + ":" + index;
+        if (!bank.has(key)) add(key, { ...item, topic: id, answer: 0, assessment: true });
+      });
+    }
   }
   if (exam === praxis5003Exam) {
     for (const [skillId] of praxis5003SkillLessons) {
