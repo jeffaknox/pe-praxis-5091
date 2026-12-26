@@ -100,16 +100,28 @@ function praxis5005PageContent(category, topic, id) {
   const index = praxis5005LessonCatalog.findIndex(item=>item.id===id);
   const previous = praxis5005LessonCatalog[index-1], next = praxis5005LessonCatalog[index+1];
   const visual = praxis5005Exhibits[id];
+  const motion = id === "III.B.1";
+  const depthVisual = praxis5005DepthVisuals[id];
   return `<article class="narrow"><a class="breadcrumb" href="#${cluster.path}">${html(cluster.title)}</a>
     ${intro(lesson.title,"Praxis 5005 · "+id)}
-    <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(lesson.concept)}</p>
-      <h2>How It Works</h2>${depthTable(["Key Ideas",["Concept","How to Recognize It"],lesson.cards])}
-      <h2>Worked Example</h2><p>${html(lesson.worked)}</p>
+    <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(motion ?
+      "Describe a trip from a chosen observer’s point of view. Use a route sketch or data table to calculate distance, displacement, average speed, and average velocity. Explain how the measurements can differ when the observer moves." : lesson.concept)}</p>
+    </section>
+    ${motion ? praxis5005TeachMotion() : `<section class="lesson subsection">
+      ${praxis5005DepthInstruction(id)}
+      <details class="literacy-reveal"><summary>Review the Key Ideas</summary>
+        ${depthTable(["Key Ideas",["Concept","How to Recognize It"],lesson.cards])}
+      </details>
+    </section>`}
+    ${depthVisual ? depthVisual() : ""}
+    ${visual ? visual() : ""}
+    ${motion ? "" : praxis5005DepthCheck(id)}
+    <section class="lesson subsection"><h2>Try It</h2><p>${html(motion ?
+      "A robot starts at +4 m, travels to −5 m, waits, then finishes at −2 m. The entire trip takes 8 s. Using east as positive, sketch its path and find its distance, displacement, average speed, and average velocity." : lesson.tryIt)}</p>
+      <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(motion ?
+        "Distance is 9 + 3 = 12 m. Displacement is −2 − 4 = −6 m, or 6 m west. Average speed is 12 ÷ 8 = 1.5 m/s. Average velocity is −6 ÷ 8 = −0.75 m/s, or 0.75 m/s west. The robot finished west of its start even though the last leg ran east." : lesson.answer)}</p></details>
       ${praxis5005ResourceList(id)}
     </section>
-    ${visual ? visual() : ""}
-    <section class="lesson subsection"><h2>Try It</h2><p>${html(lesson.tryIt)}</p>
-      <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.answer)}</p></details></section>
     ${literacyTopicControls(praxis5005Exam,id)}
     ${readingTopicQuiz(praxis5005Exam,id)}
     <div class="actions">${previous ? button("Previous Skill · "+previous.title,previous.path) : ""}

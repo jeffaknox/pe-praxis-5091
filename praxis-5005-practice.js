@@ -9,6 +9,12 @@ const praxis5005QuizCache = new Map();
 
 function praxis5005SkillQuiz(id) {
   if (praxis5005QuizCache.has(id)) return praxis5005QuizCache.get(id);
+  const items = id === "III.B.1" ? praxis5005MotionQuiz() : praxis5005DefinitionQuiz(id);
+  praxis5005QuizCache.set(id,items);
+  return items;
+}
+
+function praxis5005DefinitionQuiz(id) {
   const lesson = praxis5005Lessons.get(id);
   if (!lesson) return [];
   const items = [];
@@ -36,7 +42,6 @@ function praxis5005SkillQuiz(id) {
       ["0–2 s","2–4 s","4–6 s","All segments have equal speed."],
       "The slope magnitudes are 4, 0 and 1 m/s. The first segment is steepest.",undefined,()=>scienceCartItemGraph("practice"));
   }
-  praxis5005QuizCache.set(id,items);
   return items;
 }
 

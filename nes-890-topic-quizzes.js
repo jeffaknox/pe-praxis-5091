@@ -967,7 +967,7 @@ document.addEventListener("click", event => {
         <br>Correct answer · ${html(item.options[0])}</p>`;
   const answered = form.querySelectorAll("[data-answered]").length;
   const count = questions.length;
-  updateLiteracyReview(exam, [["topic:" + id + ":" + index, correct]]);
+  updateLiteracyReview(exam, [[item.reviewKey ?? ("topic:" + id + ":" + index), correct]]);
   const score = form.querySelector("[data-nes-topic-score]");
   if (answered === count) {
     const right = form.querySelectorAll('[data-answered="correct"]').length;

@@ -27,9 +27,14 @@ function literacyPracticePool(exam) {
       add("section:" + section.id + ":" + index, { ...item, section: section.id, path: guide.route + "/" + section.id }));
   }
   for (const topic of literacyTopicByExam[exam].values()) {
-    literacyQuizItems(exam, topic.id).forEach((item, index) => add("topic:" + topic.id + ":" + index, {
+    literacyQuizItems(exam, topic.id).forEach((item, index) => add(item.reviewKey ?? ("topic:" + topic.id + ":" + index), {
       ...item, answer: 0, section: topic.section.id, topic: topic.id, path: item.path || topic.path
     }));
+  }
+  if (exam === praxis5005Exam) {
+    // Preserve previously missed motion questions and in-progress practice sets.
+    praxis5005DefinitionQuiz("III.B.1").forEach((item, index) =>
+      add("topic:III.B.1:" + index, { ...item, topic: "III.B.1", answer: 0, assessment: true }));
   }
   if (exam === praxis5003Exam) {
     for (const [skillId] of praxis5003SkillLessons) {
