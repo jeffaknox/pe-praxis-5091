@@ -38,6 +38,7 @@ function startNesAssessment(mode) {
       order = candidates;
     }
     state.sessions[mode] = {
+      id: globalThis.crypto?.randomUUID?.()||String(Date.now()),
       order: shuffled(order),
       choices: order.map(() => shuffled([0, 1, 2, 3])),
       answers: {},
@@ -55,7 +56,8 @@ function finishNesAssessment(mode) {
   if (!session) return;
   const queue = nesMissedQueue();
   session.order.forEach((key, index) => recordNesReview(queue, mode, key, session.answers[index]));
-  state.results[mode] = { order: session.order, answers: session.answers, completedAt: Date.now() };
+  state.results[mode] = { order: session.order, answers: session.answers, completedAt: Date.now(),
+    ...(mode==="exam"?{id:session.id||String(session.deadline),flags:session.flags,timedOut:session.deadline<=Date.now()}:{} ) };
   if (mode === "diagnostic") keepDiagnosticSummary("nes-516", nesPeDiagnosticSummary(state.results[mode]));
   delete state.sessions[mode];
   persist();
@@ -78,16 +80,17 @@ function nesAssessmentMenu() {
     '<div class="grid">' +
     nesSetCard("mixed", "Draw 19 questions from a 100-question bank. Get an explanation after each answer.") +
     nesSetCard("diagnostic", "Answer 60 untimed questions, with seven or eight per competency. Sign in to build your study plan.") +
-    nesSetCard("exam", "Work through 100 different questions. The two-hour timer starts when you begin and continues if you leave the page. Review your results after submission.") +
+    nesSetCard("exam", "Answer 100 questions in any order and flag items to revisit. The two-hour timer continues if you leave the page. Review explanations and study priorities after submitting.") +
     '<section class="card"><h2>Study checkpoint</h2><p>Use the shorter 16-question checkpoint for a quick review across all eight competencies.</p>' +
     '<div class="actions">' + button("Open checkpoint", "nes/checkpoint") + '</div></section></div>' +
-    '<div class="actions">' + button("My NES Progress", "nes/progress") + nesMissedLink() + button("Find a lesson quiz", "nes/study") + '</div>';
+    '<div class="actions">' + button("My NES Progress", "nes/progress") + nesMissedLink() + button("Find a lesson quiz", "nes/study") + '</div>' + fullExamIssueOverview("nes-516");
 }
 
 function nesAssessmentPage(mode) {
   const session = nesAssessmentState().sessions[mode];
   const config = nesModes[mode];
   if (!session || !config) return nesAssessmentMenu();
+  if (mode==="exam") return fullExamSession("nes-516",session);
   const index = session.index;
   const [code, ...question] = config.items[session.order[index]];
   const [prompt, options] = question;
@@ -122,6 +125,7 @@ function nesAssessmentPage(mode) {
 function nesAssessmentReview(mode) {
   const result = nesAssessmentState().results[mode];
   if (!result || !nesModes[mode]) return nesAssessmentMenu();
+  if (mode==="exam") return fullPhysicalExamResults("nes-516",result);
   const summary = mode === "diagnostic" ? nesPeDiagnosticSummary(result) : null;
   return nesCheckpointResults(result.order.map((_, index) => result.answers[index] ?? -1),
     result.order.map(key => nesModes[mode].items[key]), nesModes[mode].title + " Results",

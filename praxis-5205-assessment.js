@@ -203,7 +203,7 @@ function finishReadingAssessment(kind, state) {
   if (!state.run) return;
   const { answers, responses, order } = state.run;
   const report = { answers, responses, order,
-    ...(kind === praxis5005FullKind ? { id: state.run.id, flags: state.run.flags || {}, notes: state.run.notes || {} } : {}),
+    ...(readingAssessments[kind].route === "full-exam" ? { id: state.run.id, flags: state.run.flags || {}, notes: state.run.notes || {} } : {}),
     writtenCount: readingAssessmentWriting(kind, state.run).length,
     completedAt: Date.now(), selfScores: {}, timedOut: readingAssessmentTimeExpired(state.run) };
   saveReadingAssessmentState(kind, { report });
@@ -234,12 +234,12 @@ function readingAssessmentIntro(kind, state) {
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
       ${intro(config.title, config.description)}
       <section class="panel">
-        <p>${kind === praxis5005FullKind ? "All 55 questions appear on one page. Flag items to revisit. After submission, review each answer and get a study guide based on what you missed." : !config.written.length ? "Flag questions and review your choices before submitting. Explanations are available after submission." : diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
+        <p>${!diagnostic ? "All questions appear on one page. Flag items to revisit. After submission, review each answer and get a study guide based on what you missed." : !config.written.length ? "Flag questions and review your choices before submitting. Explanations are available after submission." : diagnostic ? "After submission, compare your writing with the model and record a self-score. The plan also gives you practice recommendations for skipped written items." : "The practice questions in this version use single-answer choices. You can flag items and review your answers before submitting. After submission, score your written responses against the included criteria."}</p>
         ${diagnostic ? diagnosticAccess(readingDiagnosticExam(kind)) : ""}
         ${diagnostic ? '<p>For the clearest baseline, take the diagnostic before the topic quizzes and work without notes. Try every question so each study area has enough evidence.</p>' : ""}
         ${config.pacing ? `<p>${html(config.pacing)}</p>` : ""}
         <p class="muted">Attempts and written drafts save in this browser for the active profile.</p>
-        ${kind === praxis5005FullKind ? praxis5005IssueOverview() : ""}
+        ${!diagnostic?fullExamIssueOverview(kind):""}
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
             `<button type="button" class="button primary" data-reading-start="${kind}">${state.report ? "Start another attempt" : "Begin assessment"}</button>`}
@@ -288,7 +288,7 @@ function readingWrittenEvidence(item) {
 }
 
 function readingAssessmentSession(kind, run) {
-  if (kind === praxis5005FullKind) return praxis5005ExamSession(run);
+  if (readingAssessments[kind].route === "full-exam") return fullExamSession(kind,run);
   const config = readingAssessments[kind];
   const items = readingAssessmentItems(kind).slice(0, run.order.length);
   const writing = readingAssessmentWriting(kind, run);
@@ -403,22 +403,23 @@ function nesReadingRevisionPicker(index, report) {
 }
 
 function readingAssessmentResults(kind, report) {
-  if (kind === praxis5005FullKind) return praxis5005ExamResults(report);
   const config = readingAssessments[kind];
   const diagnostic = config.route === "diagnostic";
   const title = diagnostic ? "Diagnostic Results" : "Full-Length Practice Exam Results";
   const exam = diagnostic ? readingDiagnosticExam(kind) : null;
   const overview = readingAssessmentPath(kind);
   if (!report) return `<div class="narrow">${intro(title, "Complete the assessment to see your results.")}${button("Open assessment", overview, true)}</div>`;
+  const model = !diagnostic && fullExamModel(kind, report, true);
+  const outcomes = model && fullExamOutcomes(model);
   const results = readingAssessmentItemResults(kind, report);
   const writing = readingAssessmentWriting(kind, report);
   const summary = diagnostic ? readingDiagnosticSummary(kind, report) : null;
   const right = results.filter(item => item.right).length;
   const answered = results.filter(item => item.selected != null).length;
   return `
-    <div class="narrow" data-reading-report="${kind}">
+    <div class="narrow${model?" science-exam":""}" data-reading-report="${kind}" ${model?`data-full-kind="${kind}" data-full-review="${fullExamIdentity(model,true)}"`:""}>
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
-      ${intro(title, (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide || config.guide === praxis5004Guide || config.guide === praxis5005Guide ?
+      ${intro(model ? model.names+" "+title : title, model ? fullExamTotals(model,outcomes) : (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide || config.guide === praxis5004Guide || config.guide === praxis5005Guide ?
         " questions correct. " + (answered - right) + " incorrect. " : " selected-response questions correct. ") +
         (results.length - answered) + " unanswered.")}
       ${config.guide === praxis5003Guide ? '<p class="meta">Each practice question counts as one point. Multiple selections must match the full correct set. Numeric entry accepts equivalent numbers. Unanswered questions receive no point and are shown separately.</p>' : ""}
@@ -442,12 +443,16 @@ function readingAssessmentResults(kind, report) {
         <button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>
         ${button("Open my study plan", config.guide.route + "/progress")}
       </div>
+      ${model?`<nav class="subsection" data-full-flagged aria-label="Flagged exam questions">${fullExamFlaggedLinks(model)}</nav>
+        ${fullExamStudyGuide(model,outcomes)}`:""}
       ${writing.length ? `<section class="lesson subsection praxis-reading-written">
         <h2>Review Your Written Responses</h2>
         <p>${config.guide.rubric} Review the model and scoring points before choosing.</p>
         ${writing.map((item, index) => {
           const response = report.responses[index]?.trim();
-          return `<h3>${html(item.title)}</h3>
+          const questionIndex = results.length + index;
+          return `${model?`<div class="science-exam-item-title"><h3 id="full-exam-heading-${questionIndex}" tabindex="-1">
+              Written Response ${index+1} · ${html(item.title)}</h3>${fullExamFlag(model,questionIndex,true)}</div>`:`<h3>${html(item.title)}</h3>`}
             <details class="literacy-reveal">
               <summary>Review the prompt, your response, and the model</summary>
               ${readingWrittenEvidence(item)}
@@ -470,7 +475,7 @@ function readingAssessmentResults(kind, report) {
         }).join("")}
         <p class="literacy-note">${link(config.guide.writingGuide, config.guide.writingGuideLabel)}</p>
       </section>` : ""}
-      <details class="panel subsection reading-review">
+      ${model ? fullExamSelectedReview(model,outcomes)+fullExamIssueOverview(kind)+fullExamDialog() : `<details class="panel subsection reading-review">
         <summary>Review all ${results.length} answers</summary>
         <ol class="quiz-results">
           ${results.map(item => `<li>${html(item.prompt)}
@@ -483,7 +488,7 @@ function readingAssessmentResults(kind, report) {
               `<p>${diagnosticStudyLink(literacyTopicByExam[praxis5002Exam].get(item.topic).path, "Study " + item.skill)}</p>` : ""}
           </li>`).join("")}
         </ol>
-      </details>
+      </details>`}
       <div class="actions">${button("Assessment overview", overview)}</div>
     </div>`;
 }

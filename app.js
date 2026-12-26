@@ -584,8 +584,9 @@ function practiceCard(title, description, mode, disabled = false) {
       startButton("Start " + title.toLowerCase(), mode, mode === "diagnostic")) + '</div></section>';
 }
 function examPractice() {
-  return intro("Full-length practice exam", "This 120-question, two-hour practice exam uses a separate question pool matched to the four ETS category weights. Review explanations after submitting.") +
-    '<div class="actions">' + startButton("Start full-length exam", "full", true) + button("See other practice options", "practice") + '</div>';
+  return intro("Full-length practice exam", "This 120-question, two-hour practice exam uses a separate question pool matched to the four ETS category weights. Answer in any order, flag questions, and get an updated study guide after submitting.") +
+    '<div class="actions">' + startButton("Start full-length exam", "full", true) + button("See other practice options", "practice") +
+    (saved.lastAssessmentResult?.mode === "full" ? button("Latest Full-Length Results", "assessment-results") : "") + '</div>' + fullExamIssueOverview("praxis-5091");
 }
 function practice() {
   return intro("Practice", "Use original selected-response questions to test both recall and classroom decisions. The full-length exam uses a separate question pool. Scores are raw practice results, not ETS scaled scores.") +
@@ -911,7 +912,7 @@ function begin(mode) {
   }
   if (!chosen.length) return;
   quiz = {
-    ...settings, mode, questions: chosen.map(q => ({ ...q, options: shuffled(q.choices) })),
+    ...settings, mode, id:globalThis.crypto?.randomUUID?.()||String(Date.now()), questions: chosen.map(q => ({ ...q, options: shuffled(q.choices) })),
     index: 0, answers: [], selected: null, flags: {},
     deadline: settings.minutes ? Date.now() + settings.minutes * 60_000 : null,
   };
@@ -922,6 +923,7 @@ function begin(mode) {
 }
 function quizPage() {
   if (!quiz) return intro("Practice session", "Choose a practice set to begin or resume from the practice page.") + button("Choose practice", "practice", true);
+  if (quiz.mode === "full") return fullExamSession("praxis-5091",quiz);
   const item = quiz.questions[quiz.index];
   const response = quiz.answers[quiz.index];
   const reviewed = !quiz.full && typeof response === "string";
@@ -991,11 +993,12 @@ function finish() {
   results = {
     title: quiz.title,
     mode: quiz.mode,
+    ...(quiz.mode==="full"?{id:quiz.id||String(quiz.deadline),flags:quiz.flags}:{}),
     completedAt: Date.now(),
     items: scored,
     right: scored.filter(item => item.correct).length,
     total: scored.length,
-    timedOut: quiz.deadline !== null && Date.now() >= quiz.deadline && quiz.answers.filter(value => typeof value === "string").length < scored.length,
+    timedOut: quiz.deadline !== null && Date.now() >= quiz.deadline,
   };
   if (quiz.mode === "diagnostic") keepDiagnosticSummary("praxis-5091", praxisPeDiagnosticSummary(results));
   if (quiz.mode === "diagnostic" || quiz.mode === "full") {
@@ -1025,6 +1028,7 @@ function finish() {
 }
 function resultPage(report = results || saved.lastAssessmentResult) {
   if (!report) return notFound();
+  if (report.mode==="full") return fullPhysicalExamResults("praxis-5091",report);
   const sections = categories.map(category => {
     const subset = report.items.filter(item => item.category === category.id);
     if (!subset.length) return "";

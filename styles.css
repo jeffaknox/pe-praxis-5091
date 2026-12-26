@@ -577,3 +577,6 @@ dfn {font-style:normal;font-weight:700}
 .science-exam-dialog textarea {display:block;width:100%;padding:.65rem;margin:.4rem 0;font:inherit}
 .science-exam-result-item + .science-exam-result-item {border-top:1px solid #a9bfbd;margin-top:1.4rem;padding-top:1.4rem}
 .science-study-priorities > li {margin:1rem 0}
+.full-written-draft {display:block;width:100%;max-width:100%;margin:.4rem 0 .65rem;padding:.65rem;font:inherit;border:1px solid #a9bfbd;border-radius:.5rem}
+.science-exam nav h2 {scroll-margin-top:8rem}
+.science-study-priorities .button {margin:.2rem .25rem .2rem 0;padding:.2rem .4rem;min-height:2rem}
