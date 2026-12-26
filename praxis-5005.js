@@ -63,13 +63,13 @@ function praxis5005ResourceList(id) {
   return resources ? '<h2>Supplemental Study Resources</h2><ul class="refs">'+resources.map(([label,url])=>'<li>'+link(url,label)+'</li>').join("")+'</ul>' : "";
 }
 
-function praxis5005PageContent(category, topic, id) {
+function praxis5005PageContent(category, topic, id, activity) {
   const base = praxis5005Route;
   if (category === "study-resources" && !topic) return `<article class="narrow">
     <a class="breadcrumb" href="#${base}">Praxis 5005 Study Guide</a>
-    ${intro("Praxis 5005 Study Resources","Find the Khan Academy resources listed by ETS on the lessons where you can use them.")}
+    ${intro("Praxis 5005 Study Resources","Find Khan Academy resources listed by ETS and additional videos and visual labs on the lessons where you can use them.")}
     ${praxis5005Sections.map(section=>`<section class="panel subsection"><h2>${html(section.title)}</h2>
-      ${praxis5005LessonList(praxis5005LessonCatalog.filter(lesson=>lesson.section===section && praxis5005Resources[lesson.id]))}</section>`).join("")}
+      ${praxis5005LessonList(praxis5005LessonCatalog.filter(lesson=>lesson.section===section && (praxis5005Resources[lesson.id] || praxis5005NewMedia[lesson.id])))}</section>`).join("")}
     </article>`;
   if (["diagnostic","full-exam"].includes(category)) return readingAssessmentPage(praxis5005Exam+"-"+category,topic);
   if (!category || category === "topics") return `<article>
@@ -96,6 +96,7 @@ function praxis5005PageContent(category, topic, id) {
     ${button("Practice This Topic",base+"/practice/"+topic,true)}</article>`;
   const lesson = praxis5005Lessons.get(id);
   if (!lesson || praxis5005TopicId(id)!==topic) return notFound();
+  if (activity) return activity === "visual-lab" && Object.hasOwn(praxis5005MediaLabs,id) ? praxis5005MediaLab(id) : notFound();
   rememberLiteracyTopic(praxis5005Exam,id,category);
   const index = praxis5005LessonCatalog.findIndex(item=>item.id===id);
   const previous = praxis5005LessonCatalog[index-1], next = praxis5005LessonCatalog[index+1];
@@ -107,7 +108,8 @@ function praxis5005PageContent(category, topic, id) {
     <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(motion ?
       "Describe a trip from a chosen observer’s point of view. Use a route sketch or data table to calculate distance, displacement, average speed, and average velocity. Explain how the measurements can differ when the observer moves." : lesson.concept)}</p>
     </section>
-    ${id === "I.A.4" ? praxis5005TeachAuroras() : ""}
+    ${id === "I.A.4" ? praxis5005TeachAuroras() : praxis5005TeachFoundations(id)}
+    ${praxis5005FoundationSupport(id)}
     ${motion ? praxis5005TeachMotion() : `<section class="lesson subsection">
       ${praxis5005DepthInstruction(id)}
       <details class="literacy-reveal"><summary>Review the Key Ideas</summary>

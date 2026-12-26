@@ -1058,7 +1058,7 @@ function tick() {
 function render() {
   clearInterval(clock);
   const route = location.hash.slice(1) || "licensure";
-  const [page, id, detail, topic, activity, subpage, subId] = route.split("/");
+  const [page, id, detail, topic, activity, subpage, subId, child] = route.split("/");
   const state = licensureStates.find(state => state.slug === page);
   const endorsement = state?.endorsements.find(endorsement => endorsement.slug === id);
   const literacyPage = endorsement?.slug === "elementary-education" && detail === "literacy";
@@ -1096,7 +1096,7 @@ function render() {
   const nesPage = page === "nes";
   document.title = literacyTool ? literacyStudyRoutes[literacyExam].name + " " + ({practice: "Practice", progress: "Study Plan", registration: "Registration and Study"})[literacyTool] + " | Teacher Licensure Exams" : praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
-    praxis5005Page ? (readingAssessments[praxis5005Exam + "-" + topic]?.title || (subpage === "skill" && praxis5005Lessons.get(subId)?.title) || praxis5005Topics[activity] ||
+    praxis5005Page ? ((child === "visual-lab" && praxis5005MediaLabs[subId]?.[0]) || readingAssessments[praxis5005Exam + "-" + topic]?.title || (subpage === "skill" && praxis5005Lessons.get(subId)?.title) || praxis5005Topics[activity] ||
       praxis5005Category?.title || (topic === "topics" ? "Praxis 5005 Study Topics" : "Praxis 5005 Science Guide")) + " | Teacher Licensure Exams" :
     praxis5004Page ? (readingAssessments[praxis5004Exam + "-" + topic]?.title || (subpage === "skill" && praxis5004Lessons.get(subId)?.title) || praxis5004Topics[activity] ||
       praxis5004Category?.title || (topic === "topics" ? "Praxis 5004 Study Topics" : "Praxis 5004 Social Studies Guide")) + " | Teacher Licensure Exams" :
@@ -1152,7 +1152,7 @@ function render() {
   main.innerHTML = literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
-    praxis5005Page ? praxis5005PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined) :
+    praxis5005Page ? praxis5005PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
     praxis5004Page ? praxis5004PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined) :
     praxis5003Page ? praxis5003PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined) :
     praxis5002Page ? praxis5002TopicPage(topic, activity) :

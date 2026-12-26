@@ -580,3 +580,14 @@ dfn {font-style:normal;font-weight:700}
 .full-written-draft {display:block;width:100%;max-width:100%;margin:.4rem 0 .65rem;padding:.65rem;font:inherit;border:1px solid #a9bfbd;border-radius:.5rem}
 .science-exam nav h2 {scroll-margin-top:8rem}
 .science-study-priorities .button {margin:.2rem .25rem .2rem 0;padding:.2rem .4rem;min-height:2rem}
+
+.science-foundations {border-left:.28rem solid #5b9aac;padding-left:clamp(.85rem,3vw,1.4rem)}
+.science-foundations h3 {margin-top:.45rem}
+.science-foundation-figure {margin-inline:0}
+.science-foundation-figure figcaption {font-size:1.1rem;font-weight:750;margin-bottom:.65rem}
+.science-foundation-figure img,.science-foundation-figure svg {display:block;width:auto;max-width:100%;height:auto;margin:.65rem auto;border-radius:.6rem}
+.science-foundation-figure img {max-height:36rem;object-fit:contain}
+.science-foundation-figure svg {width:100%}
+.science-foundation-figure td,.science-foundation-figure th {overflow-wrap:anywhere}
+.science-foundation-media li+li {margin-top:.9rem}
+.science-foundation-media li p {margin-bottom:.25rem}
