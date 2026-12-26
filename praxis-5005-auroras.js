@@ -95,7 +95,19 @@ const praxis5005AuroraQuizRows = [
     "The model needs both a particle route and an energy-transfer step. Gas cannot emit auroral light through this process if collisions do not excite it."],
   [13,"A class maps a compass needle’s direction at several places around a magnet. What can this model help explain about an aurora?",
     ["A magnetic field has a direction that varies by location.","The magnet creates colored light in the nearby air.","A compass needle copies the path of each electron exactly.","The magnet recreates collisions between electrons and oxygen."],
-    "A compass helps map the field’s direction. To explain auroral light, you still need energetic electrons, collisions, and gases releasing light."]
+    "A compass helps map the field’s direction. To explain auroral light, you still need energetic electrons, collisions, and gases releasing light."],
+  [15,"A camera detects an aurora on the daylit side of Earth, but an observer there cannot see it. What best explains the difference?",
+    ["The aurora can emit light while the bright background makes it hard to see.","The aurora forms in sunlight but begins emitting light at sunset.","The atmosphere loses its oxygen on the daylit side of Earth.","The magnetic field guides charged particles only after dark."],
+    "The conditions that make an aurora and the conditions that make it easy to see are different. Daylight can hide the glow from a ground observer even if the gases are emitting light."],
+  [16,"A satellite measures green light high above a region where rain clouds are forming. Which explanation distinguishes the two observations?",
+    ["The clouds form in the troposphere, while the glow comes from excited gases much higher up.","The clouds rise into the glow and supply most of its excited oxygen.","The green light forms in the troposphere and triggers condensation.","The green light and rain clouds are both signs of convection in the lower atmosphere."],
+    "Cloud formation involves water vapor condensing in the lower atmosphere. An aurora is produced much higher up when energetic particles collide with gases and the gases emit light."],
+  [17,"On a polar map, the center of an auroral oval is offset from the pole marked by Earth’s axis of rotation. Why does that fit the model?",
+    ["Its position is tied to the magnetic pole, which can differ from the geographic pole.","Its position follows the coldest air rather than either kind of pole.","The oval shows where the vertical rays of the Sun reach the atmosphere.","The offset marks the edge of the regular weather layer near the pole."],
+    "The geographic pole marks the rotation axis. The auroral oval is approximately centered on a magnetic pole because the field guides the charged particles into that region."],
+  [18,"In a model, an electron passes energy to an oxygen atom. When can that atom emit light?",
+    ["When it drops from a higher-energy state to a lower-energy state.","Only when it gains all the kinetic energy of the incoming electron.","Only when it changes into a nitrogen molecule after the collision.","When the incoming electron has yet to reach the atom."],
+    "A collision can temporarily raise the atom’s energy. As the atom returns to a lower-energy state, it can release the energy difference as a photon, a tiny packet of light."]
 ];
 
 function praxis5005AuroraQuiz() {

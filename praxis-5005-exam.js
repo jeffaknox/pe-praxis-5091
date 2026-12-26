@@ -30,7 +30,7 @@ function praxis5005PersonalStudyGuide(missed) {
         <ul>${results.map(({number, selected, item}) => `<li>Question ${number}. ${html(
           selected == null ? item.explanation : item.explanations[selected] + " " + item.explanation
         )}</li>`).join("")}</ul>
-        <p><a href="#${path}">Study ${html(lesson.title)} and take its 15-question quiz</a></p>
+        <p><a href="#${path}">Study ${html(lesson.title)} and take the lesson quiz</a></p>
       </li>`;
     }).join("")}</ol>` : "<p>You answered every question correctly on this attempt.</p>"}
     ${missed.length ? `<div class="actions">${button("Retry Missed Questions",praxis5005Route+"/practice",true)}</div>` : ""}
