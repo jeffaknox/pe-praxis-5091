@@ -194,17 +194,17 @@ function praxis5004ResourceList(resources) {
 function praxis5004ResourceIndex() {
   return `<article class="narrow">
     <a class="breadcrumb" href="#${praxis5004Route}">Praxis 5004 Study Guide</a>
-    ${intro("Praxis 5004 Study Resources","Find the resources from the ETS study guide on the individual lessons where they apply.")}
+    ${intro("Praxis 5004 Study Resources","Find the resources from the ETS study guide and additional videos and primary-source labs on the individual lessons where they apply.")}
     <p>${link(praxis5004Resources,"Study Resources PDF · ETS")}</p>
     <p>The PDF’s primary-documents entry points to a video on the Gilded Age. The video appears under ${diagnosticStudyLink(praxis5004Path("I.D.5"),praxis5004Lessons.get("I.D.5").title)}. The National Archives resource appears under ${diagnosticStudyLink(praxis5004Path("I.G.1"),praxis5004Lessons.get("I.G.1").title)}.</p>
     ${praxis5004Sections.map(section=>`<section class="panel subsection"><h2>${html(section.title)}</h2>
-      <ul class="refs">${praxis5004LessonCatalog.filter(lesson=>lesson.section===section && praxis5004SupplementalLinks[lesson.id]).map(lesson=>
+      <ul class="refs">${praxis5004LessonCatalog.filter(lesson=>lesson.section===section && (praxis5004SupplementalLinks[lesson.id] || praxis5004NewMedia[lesson.id] || praxis5004FoundationImages[lesson.id])).map(lesson=>
         `<li><a href="#${lesson.path}">${html(lesson.title)}</a></li>`).join("")}</ul>
     </section>`).join("")}
   </article>`;
 }
 
-function praxis5004PageContent(category, topic, id) {
+function praxis5004PageContent(category, topic, id, activity) {
   const base = praxis5004Route;
   if (category === "study-resources" && !topic) {
     document.title = "Study Resources | Praxis 5004";
@@ -242,14 +242,20 @@ function praxis5004PageContent(category, topic, id) {
     ${button("Practice This Topic",base+"/practice/"+topic,true)}</article>`;
   const lesson = praxis5004Lessons.get(id);
   if (!lesson || praxis5004TopicId(id)!==topic) return notFound();
+  if (activity) return activity === "study-lab" && Object.hasOwn(praxis5004StudyLabs,id) ? praxis5004StudyLab(id) : notFound();
   const resources = praxis5004SupplementalLinks[id];
   rememberLiteracyTopic(praxis5004Exam,id,category);
   const index = praxis5004LessonCatalog.findIndex(item=>item.id===id);
   const previous = praxis5004LessonCatalog[index-1], next = praxis5004LessonCatalog[index+1];
   return `<article class="narrow"><a class="breadcrumb" href="#${cluster.path}">${html(cluster.title)}</a>
     ${intro(lesson.title,"Praxis 5004 · "+id)}
-    <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(lesson.concept)}</p>
-      <h2>Distinguish the Evidence</h2>${depthTable(["Concepts and Examples",["Concept","How to Recognize It"],lesson.cards])}
+    <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(lesson.concept)}</p></section>
+    ${praxis5004TeachFoundations(id)}
+    ${praxis5004FoundationSupport(id)}
+    <section class="lesson subsection">
+      <details class="literacy-reveal"><summary>Review the Concepts and Evidence</summary>
+        ${depthTable(["Concepts and Examples",["Concept","How to Recognize It"],lesson.cards])}
+      </details>
       <h2>Worked Example</h2><p>${html(lesson.worked)}</p>
       ${resources ? `<h2>Supplemental Study Resources</h2>${praxis5004ResourceList(resources)}` : ""}
     </section>

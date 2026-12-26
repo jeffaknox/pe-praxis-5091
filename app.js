@@ -1098,7 +1098,7 @@ function render() {
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
     praxis5005Page ? ((child === "visual-lab" && praxis5005MediaLabs[subId]?.[0]) || readingAssessments[praxis5005Exam + "-" + topic]?.title || (subpage === "skill" && praxis5005Lessons.get(subId)?.title) || praxis5005Topics[activity] ||
       praxis5005Category?.title || (topic === "topics" ? "Praxis 5005 Study Topics" : "Praxis 5005 Science Guide")) + " | Teacher Licensure Exams" :
-    praxis5004Page ? (readingAssessments[praxis5004Exam + "-" + topic]?.title || (subpage === "skill" && praxis5004Lessons.get(subId)?.title) || praxis5004Topics[activity] ||
+    praxis5004Page ? ((child === "study-lab" && praxis5004StudyLabs[subId]?.title) || readingAssessments[praxis5004Exam + "-" + topic]?.title || (subpage === "skill" && praxis5004Lessons.get(subId)?.title) || praxis5004Topics[activity] ||
       praxis5004Category?.title || (topic === "topics" ? "Praxis 5004 Study Topics" : "Praxis 5004 Social Studies Guide")) + " | Teacher Licensure Exams" :
     praxis5003Page ? (readingAssessments[praxis5003Exam + "-" + topic]?.title || praxis5003Skill?.title || praxis5003Topics[activity] ||
       praxis5003Category?.title || (topic === "topics" ? "Praxis 5003 Study Topics" : "Praxis 5003 Mathematics Study Guide")) + " | Teacher Licensure Exams" :
@@ -1153,7 +1153,7 @@ function render() {
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
     praxis5005Page ? praxis5005PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
-    praxis5004Page ? praxis5004PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined) :
+    praxis5004Page ? praxis5004PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
     praxis5003Page ? praxis5003PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined) :
     praxis5002Page ? praxis5002TopicPage(topic, activity) :
     praxisReadingPage && topic === "topics" ? praxis5205TopicIndex() :

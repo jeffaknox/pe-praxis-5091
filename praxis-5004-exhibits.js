@@ -27,7 +27,7 @@ function praxis5004Map(title, landmarks, note, facts) {
 function praxis5004MarketChart() {
   return mathChart("One Market After Demand Increases","Quantity (units)","Price (dollars)",[0,2,4,6,8,10],[0,2,4,6,8,10],
     [["Supply",[[0,0],[10,10]],true],["Original demand",[[0,8],[8,0]],true],["New demand",[[2,10],[10,2]],true]],
-    "Supply rises. The original demand line runs through quantity 4 and price 4. The new demand line intersects supply at 6 and 6. The increase shifts the demand relationship, then the market moves along unchanged supply.");
+    "The supply curve slopes upward and stays in the same place. The original demand curve intersects it at quantity 4 and price $4. The new demand curve intersects it at quantity 6 and price $6. Demand shifts, while the market moves along the unchanged supply curve.");
 }
 
 const praxis5004Exhibits = {
