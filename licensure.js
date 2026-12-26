@@ -175,16 +175,12 @@ function elementaryEducationFramework(state) {
             <caption>Tennessee qualifying scores</caption>
             <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><a href="#${praxis5002Route}">5002 · Reading and Language Arts</a></th><td>157</td></tr>
-              <tr><th scope="row"><a href="#${praxis5003Route}">5003 · Mathematics</a></th><td>157</td></tr>
-              <tr><th scope="row"><a href="#${praxis5004Route}">5004 · Social Studies</a></th><td>155</td></tr>
-              <tr><th scope="row"><a href="#${praxis5005Route}">5005 · Science</a></th><td>159</td></tr>
+              <tr><th scope="row"><a href="#${praxis5002Route}">5002 · Reading and Language Arts Study Guide</a></th><td>157</td></tr>
+              <tr><th scope="row"><a href="#${praxis5003Route}">5003 · Mathematics Study Guide</a></th><td>157</td></tr>
+              <tr><th scope="row"><a href="#${praxis5004Route}">5004 · Social Studies Study Guide</a></th><td>155</td></tr>
+              <tr><th scope="row"><a href="#${praxis5005Route}">5005 · Science Study Guide</a></th><td>159</td></tr>
             </tbody>
           </table>
-          ${button("Open Praxis 5002 Study Guide", praxis5002Route, true)}
-          ${button("Open Praxis 5003 Study Guide", praxis5003Route, true)}
-          ${button("Open Praxis 5004 Study Guide", praxis5004Route, true)}
-          ${button("Open Praxis 5005 Study Guide", praxis5005Route, true)}
           ${link(praxis5002Companion, "ETS Preparation Materials (5002–5005)")}
           ${link("https://praxis.ets.org/test/elementary-education-multiple-subjects-subtests-5001.html", "ETS Test Details and Registration (5001–5005)")}
         </article>
