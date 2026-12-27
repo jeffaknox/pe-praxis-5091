@@ -71,7 +71,8 @@ const account = window.createPraxisAccount?.({
       location.hash === "#" + praxis5003Route || location.hash.startsWith("#" + praxis5003Route + "/") ||
       location.hash === "#" + praxis5004Route || location.hash.startsWith("#" + praxis5004Route + "/") ||
       location.hash === "#" + praxis5005Route || location.hash.startsWith("#" + praxis5005Route + "/") ||
-      location.hash === "#" + nes113Route || location.hash.startsWith("#" + nes113Route + "/")) render();
+      location.hash === "#" + nes113Route || location.hash === "#" + nes113Route + "/progress") render();
+    // NES 113 lesson quizzes keep their answers in the page. Account switches render separately.
   },
 });
 

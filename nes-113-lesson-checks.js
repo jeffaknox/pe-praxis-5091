@@ -53,7 +53,8 @@ const nes113TransferItems = new Map(nes113TransferRows.trim().split("\n").map(ro
 function nes113QuizEvidence(title, headers, rows) {
   return `<figure class="panel nes113-quiz-evidence">
     <figcaption>${html(title)}</figcaption>
-    <div class="literacy-table-wrap"><table class="literacy-table" aria-label="${html(title)}">
+    <div class="literacy-table-wrap" tabindex="0" role="region" aria-label="${html(title + " data")}">
+      <table class="literacy-table" aria-label="${html(title)}">
       <thead><tr>${headers.map(header => `<th scope="col">${html(header)}</th>`).join("")}</tr></thead>
       <tbody>${rows.map(([label, ...cells]) => `<tr><th scope="row">${html(label)}</th>
         ${cells.map(value => `<td>${html(value)}</td>`).join("")}</tr>`).join("")}</tbody>
