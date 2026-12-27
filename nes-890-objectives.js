@@ -141,9 +141,10 @@ function nes890ObjectiveIndex() {
     </article>`;
 }
 
-function nes890ObjectivePage(objective, topic) {
+function nes890ObjectivePage(objective, topic, subpage) {
   const path = nes890ObjectivePath(objective.id);
   const sectionPath = nesReadingRoute + "/" + objective.section.id;
+  if (subpage) return subpage === "study-lab" && topic ? nes890FoundationLabPage(topic) : notFound();
   if (topic) {
     const [id, title, explanation, example, check, target, prompt] = topic;
     const index = objective.topics.indexOf(topic);
@@ -161,6 +162,7 @@ function nes890ObjectivePage(objective, topic) {
           <h2>What to Know</h2>
           <p>${html(explanation)}</p>
         </section>
+        ${nes890BeginnerSection(id)}
         <section class="lesson subsection">
           <h2>Study the Skill</h2>
           ${readingTopicSections(nesReadingTopicLessons[id])}
@@ -195,6 +197,7 @@ function nes890ObjectivePage(objective, topic) {
         <h1>${html(objective.title)}</h1>
         ${objective.overview.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
       </header>
+      ${nes890ObjectiveBridge(objective)}
       <section class="lesson subsection">
         <h2>How to Study This Objective</h2>
         ${nesReadingObjectiveRoadmaps[objective.id].map(paragraph => `<p>${html(paragraph)}</p>`).join("")}

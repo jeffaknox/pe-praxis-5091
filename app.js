@@ -1106,7 +1106,8 @@ function render() {
     praxis5002Page ? (readingAssessments[praxis5002Exam + "-" + topic]?.title ||
       (praxis5002Section && subpage === "study-lab" && praxis5002FoundationsLabs[activity]?.title) || (praxis5002Section && praxis5002Lessons[activity]?.[0]) ||
       praxis5002Section?.title || (topic === "topics" ? "Praxis 5002 Study Topics" : "Praxis 5002 Study Guide")) + " | Teacher Licensure Exams" :
-    nesReadingPage ? (nesReadingAssessment?.title || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
+    nesReadingPage ? (nesReadingAssessment?.title ||
+      (nes890Topic && subpage === "study-lab" && nes890FoundationLabs[nes890Topic[0]]?.title) || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
     elementaryChoicePage ? "Which Exam Should I Take? | Elementary Education K–5" :
     literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
     page === "account" ? "Account | Teacher Licensure Exams" :
@@ -1160,7 +1161,7 @@ function render() {
     praxis5002Page ? praxis5002TopicPage(topic, activity, subpage) :
     praxisReadingPage && topic === "topics" ? praxis5205TopicIndex() :
     nesReadingPage && topic === "topics" ? nes890ObjectiveIndex() :
-    nes890Objective && (!activity || nes890Topic) ? nes890ObjectivePage(nes890Objective, nes890Topic) :
+    nes890Objective && (!activity || nes890Topic) ? nes890ObjectivePage(nes890Objective, nes890Topic, subpage) :
     praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection, praxisContentTopic) :
     nesReadingAssessment ? readingAssessmentPage(nesReadingAssessmentKey, activity) :
     nesReadingPage ? (topic ? (nesReadingSection ? nesReadingLesson(nesReadingSection) : notFound()) : nesReadingHome()) :
