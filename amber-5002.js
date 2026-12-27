@@ -66,7 +66,7 @@ function amber5002Extensions(id) {
     <h3 tabindex="-1" id="praxis-5002-heading-${key}">${html(title)}</h3>
     ${key === "performance-comparison" ? `<figure class="study-figure depth-photo">
       <img src="./reading-stage-rehearsal.jpg" alt="Onstage, one student offers a bent arm to another. Blue tape marks a position on the floor, and a small card sits on a stool." width="1440" height="810" loading="lazy">
-      <figcaption>Original AI-generated still from the alternate staging. Locate Nora’s gesture, the stage mark, and the cue card. Which clue can you cite from the still? What would require hearing the line or observing the pause?</figcaption>
+      <figcaption>Illustration of the alternate staging. Locate Nora’s gesture, the stage mark, and the cue card. Which clue can you cite from the still? What would require hearing the line or observing the pause?</figcaption>
     </figure>` : ""}
     ${entries.map(([label, paragraph]) => `<h4>${html(label)}</h4><p>${html(paragraph)}</p>`).join("")}
     <h4>Try It</h4><p>${html(task)}</p>

@@ -50,7 +50,7 @@ function nes890AriFigure() {
     <p><strong>Original practice sentence.</strong> Ari waited at the station.</p>
     <img src="./nes-890-station-evidence.jpg" alt="Ari sits alone at a covered station bench, with a closed umbrella and reflective, wet pavement nearby."
       width="1200" height="800" loading="lazy" decoding="async">
-    <p>Original AI-generated illustration. The picture adds details the sentence leaves out. Name one visible detail, one reasonable inference, and one question about Ari that the image leaves open.</p>
+    <p>The illustration adds details the sentence leaves out. Name one visible detail, one reasonable inference, and one question about Ari that the image leaves open.</p>
     ${nes890FoundationCheck("What can the wet pavement and the umbrella tell you?",
       "They make earlier rain plausible. The image shows wet pavement and a closed umbrella. It does not tell us why Ari is waiting or when a train will arrive.")}
   </figure>`;

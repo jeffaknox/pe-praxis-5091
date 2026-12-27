@@ -124,12 +124,12 @@ function deepStudyLesson(id) {
 
 function depthPhoto(key) {
   const photos = {
-    pe: ["A PE teacher observes children practicing foam-ball rolls at activity stations in a school gym.", "Use the photo to identify how equipment placement and teacher position influence which students the teacher can see."],
+    pe: ["A PE teacher observes children practicing foam-ball rolls at activity stations in a school gym.", "Use the scene to identify how equipment placement and teacher position influence which students the teacher can see."],
     reading: ["A teacher listens as two elementary learners examine a reading and writing sample at a classroom table.", "Use the exhibits below to distinguish what a student can explain orally from what the student writes independently."]
   };
   const [alt, caption] = photos[key];
   return `<figure class="study-figure depth-photo"><img src="./depth-${key}.jpg" alt="${alt}" loading="lazy" width="1200" height="675">
-    <figcaption>${caption} AI-generated illustration.</figcaption></figure>`;
+    <figcaption>Illustrated classroom scene. ${caption}</figcaption></figure>`;
 }
 
 document.addEventListener("click", event => {

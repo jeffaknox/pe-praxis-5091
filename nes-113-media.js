@@ -39,7 +39,7 @@ function nes113AdFigure() {
     <figcaption>How a Fictional Advertisement Directs Attention</figcaption>
     <img src="./nes-113-ad-evidence.jpg" width="1200" height="800" loading="lazy" decoding="async"
       alt="A bright yellow reusable bottle fills the foreground. Two gray bottles appear smaller behind it against a blue-gray studio backdrop.">
-    <p>Original AI-generated practice image. The foreground placement, color contrast, and scale draw attention to the yellow bottle. An advertisement could use that emphasis without offering evidence about capacity, price, or performance.</p>
+    <p>The foreground placement, color contrast, and scale draw attention to the yellow bottle. An advertisement could use that emphasis without offering evidence about capacity, price, or performance.</p>
   </figure>`;
 }
 

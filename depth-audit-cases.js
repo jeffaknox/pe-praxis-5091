@@ -33,7 +33,7 @@ const auditMediaByLesson = new Map([
 ]);
 
 const auditPhotos = {
-  "landing-photo": ["audit-landing.jpg", "A student lands from a small floor-level jump while a physical education teacher observes from the side.", "Study the landing position and teacher sight line. A still image cannot establish the movement sequence or prove control across repeated attempts."],
+  "landing-photo": ["audit-landing.jpg", "A student lands from a small floor-level jump while a physical education teacher observes from the side.", "In this practice illustration, study the landing position and teacher sight line. A still image cannot establish the movement sequence or prove control across repeated attempts."],
   "book-illustration": ["audit-literary.jpg", "A child with a closed umbrella crouches near a dog beneath a bakery bench. A second child stands back with an open red umbrella.", "Compare the visible setting, actions, and objects with the bakery passage. Which detail is available only in the illustration?"]
 };
 
@@ -44,7 +44,7 @@ function auditLearningMedia(id, keys) {
   return photos.map(key => {
     const [src, alt, caption] = auditPhotos[key];
     return `<figure class="study-figure depth-photo"><img src="./${src}" alt="${html(alt)}" width="1200" height="675" loading="lazy">
-      <figcaption>${html(caption)} AI-generated illustration.</figcaption></figure>`;
+      <figcaption>${html(caption)}</figcaption></figure>`;
   }).join("") + (resources.length ? `<div class="depth-block"><h3>Study Resources</h3><ul class="depth-watch">
     ${resources.map(key => {
       const [label, url, focus] = auditMedia[key] || depthMedia[key];

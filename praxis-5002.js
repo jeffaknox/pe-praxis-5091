@@ -122,7 +122,7 @@ function praxis5002TopicPage(topic, activity, subpage) {
     </section>
     ${id === "I.B.4" ? `<figure class="panel subsection">
       <img src="./audit-literary.jpg" alt="Two children outside a bakery, one holding an umbrella near a dog" width="850" height="480" style="max-width:100%;height:auto">
-      <figcaption>Compare Words and Image. Original AI-generated illustration. “A dog waited while the children stood outside the bakery.” Identify what expressions, weather, and umbrellas add. Which motive would still require evidence from the story?</figcaption>
+      <figcaption>Compare Words and Image. “A dog waited while the children stood outside the bakery.” Identify what expressions, weather, and umbrellas add. Which motive would still require evidence from the story?</figcaption>
     </figure>` : ""}
     ${lab ? praxis5002LabMarkup(lab) : ""}
     ${video ? `<section class="panel subsection">
