@@ -1,10 +1,10 @@
 "use strict";
 
 const praxis5002Videos = {
-  "I.A.1": ["https://www.youtube.com/watch?v=-_LgkT9lyZU", "IES Foundational Skills to Support Reading for Understanding", "Identify a spoken-only task. Explain what changes when the teacher introduces a printed letter."],
-  "I.A.2": ["https://www.youtube.com/watch?v=-_LgkT9lyZU", "IES Foundational Skills to Support Reading for Understanding", "Find an explicit decoding example and describe an independent check with a fresh word."],
-  "I.B.1": ["https://oregoninstructionalframeworks.org/resource/video-6-narrative-language-main-idea-rel-southeast/", "REL Southeast Main Idea Video", "Which details did the teacher keep or leave out when building the main idea? How would you check for transfer?"],
-  "II.A.2": ["https://ies.ed.gov/use-work/resource-library/resource/video/instructional-strategies-teaching-writing-elementary-students", "IES Instructional Strategies for Teaching Writing", "Identify a move that develops draft content. Explain how feedback about punctuation would target a different need."]
+  "I.A.1": ["https://www.youtube.com/watch?v=-_LgkT9lyZU", "IES Foundational Skills to Support Reading for Understanding", "Identify a spoken-only task. Explain what changes when the teacher introduces a printed letter.", "Institute of Education Sciences"],
+  "I.A.2": ["https://www.youtube.com/watch?v=-_LgkT9lyZU", "IES Foundational Skills to Support Reading for Understanding", "Find an explicit decoding example and describe an independent check with a fresh word.", "Institute of Education Sciences"],
+  "I.B.1": ["https://oregoninstructionalframeworks.org/resource/video-6-narrative-language-main-idea-rel-southeast/", "REL Southeast Main Idea Video", "Which details did the teacher keep or leave out when building the main idea? How would you check for transfer?", "Oregon Instructional Frameworks (REL Southeast video)"],
+  "II.A.2": ["https://ies.ed.gov/use-work/resource-library/resource/video/instructional-strategies-teaching-writing-elementary-students", "IES Instructional Strategies for Teaching Writing", "Identify a move that develops draft content. Explain how feedback about punctuation would target a different need.", "Institute of Education Sciences"]
 };
 
 const praxis5002Lab = {
@@ -80,7 +80,7 @@ function praxis5002Home(showTopics) {
     </article>`;
 }
 
-function praxis5002TopicPage(topic, activity) {
+function praxis5002TopicPage(topic, activity, subpage) {
   if (!topic) return praxis5002Home(false);
   if (topic === "topics" && !activity) return praxis5002Home(true);
   if (["diagnostic", "full-exam"].includes(topic)) return readingAssessmentPage(praxis5002Exam + "-" + topic, activity);
@@ -95,6 +95,7 @@ function praxis5002TopicPage(topic, activity) {
   </article>`;
   const current = catalog.find(item => item.id === activity && item.section === section);
   if (!current) return notFound();
+  if (subpage) return subpage === "study-lab" ? praxis5002FoundationLab(current) : notFound();
   const { id, title } = current;
   const [ , explanation, worked, transfer ] = praxis5002Lessons[id];
   const [target, task, model] = praxis5002TransferCases[id];
@@ -110,6 +111,9 @@ function praxis5002TopicPage(topic, activity) {
     <section class="lesson">
       <h2>Learning Target</h2><p>${html(target)}</p>
       <h2>Core Concepts</h2><p>${html(explanation)}</p>
+    </section>
+    ${praxis5002FoundationMarkup(current)}
+    <section class="lesson subsection">
       <h2>Worked Example</h2><p>${html(worked)}</p>
       <h2>Apply the Skill</h2><p>${html(transfer)}</p>
       <h2>Skills to Practice</h2>
@@ -122,7 +126,7 @@ function praxis5002TopicPage(topic, activity) {
     </figure>` : ""}
     ${lab ? praxis5002LabMarkup(lab) : ""}
     ${video ? `<section class="panel subsection">
-      <h2>Watch and Apply</h2><p>${link(video[0], video[1])}</p><p>${html(video[2])}</p>
+      <h2>Watch and Apply</h2><p>${resourceLink(video[0], html(resourceLinkLabel(video[1], video[3])), video[3])}</p><p>${html(video[2])}</p>
     </section>` : ""}
     <section class="panel subsection">
       <h2>Independent Transfer</h2><p>${html(task)}</p>
