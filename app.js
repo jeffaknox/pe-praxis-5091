@@ -69,7 +69,8 @@ const account = window.createPraxisAccount?.({
       location.hash === "#account" || location.hash.startsWith("#account/") ||
       location.hash === "#" + praxis5003Route || location.hash.startsWith("#" + praxis5003Route + "/") ||
       location.hash === "#" + praxis5004Route || location.hash.startsWith("#" + praxis5004Route + "/") ||
-      location.hash === "#" + praxis5005Route || location.hash.startsWith("#" + praxis5005Route + "/")) render();
+      location.hash === "#" + praxis5005Route || location.hash.startsWith("#" + praxis5005Route + "/") ||
+      location.hash === "#" + nes113Route || location.hash.startsWith("#" + nes113Route + "/")) render();
   },
 });
 
@@ -668,7 +669,8 @@ const studyAccountAreas = [
       { id: praxis5003Exam, name: "Praxis 5003", route: praxis5003Route, progress: praxis5003Route + "/progress", label: "Praxis 5003 Study Plan" },
       { id: praxis5002Exam, name: "Praxis 5002", route: praxis5002Route, progress: praxis5002Route + "/progress", label: "Praxis 5002 Study Plan" },
       { id: "praxis-5205", name: "Praxis 5205", route: praxisReadingRoute, progress: praxisReadingRoute + "/progress", label: "Praxis 5205 Study Plan" },
-      { id: "nes-890", name: "NES 890", route: nesReadingRoute, progress: nesReadingRoute + "/progress", label: "NES 890 Study Plan" }
+      { id: "nes-890", name: "NES 890", route: nesReadingRoute, progress: nesReadingRoute + "/progress", label: "NES 890 Study Plan" },
+      { id: nes113Exam, name: "NES 113", route: nes113Route, progress: nes113Route, label: "NES 113 Study Progress" }
     ]
   }
 ];
@@ -1066,6 +1068,7 @@ function render() {
   const praxisReadingPage = endorsement?.slug === "elementary-education" && detail === "praxis-5205";
   const readingSection = praxisReadingPage ? [...praxisReadingSections, praxisAcrossCategories].find(section => section.id === topic) : null;
   const praxisContentTopic = praxis5205TopicFor(readingSection, activity);
+  const nes113Page = endorsement?.slug === "elementary-education" && detail === nes113Exam;
   const nesReadingPage = endorsement?.slug === "elementary-education" && detail === "nes-890";
   const nesReadingSection = nesReadingPage ? nesReadingSections.find(section => section.id === topic) : null;
   const nes890Objective = nesReadingPage && topic?.startsWith("objective-")
@@ -1106,6 +1109,7 @@ function render() {
     praxis5002Page ? (readingAssessments[praxis5002Exam + "-" + topic]?.title ||
       (praxis5002Section && subpage === "study-lab" && praxis5002FoundationsLabs[activity]?.title) || (praxis5002Section && praxis5002Lessons[activity]?.[0]) ||
       praxis5002Section?.title || (topic === "topics" ? "Praxis 5002 Study Topics" : "Praxis 5002 Study Guide")) + " | Teacher Licensure Exams" :
+    nes113Page ? nes113Title(topic, activity, subpage) + " | Teacher Licensure Exams" :
     nesReadingPage ? (nesReadingAssessment?.title ||
       (nes890Topic && subpage === "study-lab" && nes890FoundationLabs[nes890Topic[0]]?.title) || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
     elementaryChoicePage ? "Which Exam Should I Take? | Elementary Education K–5" :
@@ -1144,7 +1148,7 @@ function render() {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
     if (a.dataset.nav === "account") {
-      const context = literacyExam || (endorsement?.slug === "elementary-education" ? "elementary" :
+      const context = literacyExam || (nes113Page ? nes113Exam : null) || (endorsement?.slug === "elementary-education" ? "elementary" :
         peEndorsementPage || page === "exams" || page === "register" ? "physical-education" :
         nesPage ? "nes-516" : !directoryPage ? "praxis-5091" : "");
       a.href = page === "account" ? "#" + route : "#account" + (context ? "/" + context : "");
@@ -1152,7 +1156,8 @@ function render() {
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
   const pages = { licensure: licensureHome, exams: peExamHome, home, study, diagnostic: praxisPeDiagnosticPage, "pe-workbook": () => peWorkbookCrosswalk(false), practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, credits: contentCredits, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
-  main.innerHTML = literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
+  main.innerHTML = nes113Page ? nes113PageContent(topic, activity, subpage) :
+    literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
     praxis5005Page ? praxis5005PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :

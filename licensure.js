@@ -191,7 +191,7 @@ function elementaryEducationFramework(state) {
             <caption>Tennessee qualifying scores</caption>
             <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
             <tbody>
-              <tr><th scope="row">113 · Subtest I with Literacy</th><td>220</td></tr>
+              <tr><th scope="row"><a href="#${nes113Route}">113 · Subtest I with Literacy Study Guide</a></th><td>220</td></tr>
               <tr><th scope="row">114 · Subtest II with Numeracy</th><td>220</td></tr>
             </tbody>
           </table>
@@ -209,7 +209,7 @@ function elementaryEducationFramework(state) {
     <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
       <h2 id="elementary-prep">Study Guides in Development</h2>
       <ul class="refs">
-        <li>Content knowledge · Study guides for the NES elementary content subtests.</li>
+        <li>Content knowledge · Study guide for NES 114 Subtest II with Numeracy.</li>
         <li>Practice and review · Practice and study plans for the remaining content subtests.</li>
       </ul>
     </section>

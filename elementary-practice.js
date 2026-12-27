@@ -65,6 +65,7 @@ function literacyPracticePool(exam) {
 }
 
 function literacyQuizItems(exam, id) {
+  if (exam === nes113Exam) return nes113QuizItems(id);
   if (exam === praxis5003Exam) return praxis5003QuizBank[id] || praxis5003SkillQuiz(id);
   if (exam === praxis5004Exam) return praxis5004SkillQuiz(id);
   if (exam === praxis5005Exam) return praxis5005SkillQuiz(id);
