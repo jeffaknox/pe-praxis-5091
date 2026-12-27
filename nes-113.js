@@ -46,7 +46,10 @@ const nes113ReviewAlignment = {
 
 function nes113LessonQuestion(entry) {
   const lesson = nes113LessonData.get(entry.id);
-  const explanation = lesson.example;
+  const explanation = {
+    "0001.15": "The conventional split is rab/bit, between the two written b’s. Rab is a closed first syllable, which cues the short a. The spelling split does not mean you pronounce two separate /b/ sounds.",
+    "0004.11": "Set is the singular subject, so use is. Of folders describes the set and does not control agreement. If folders were the subject, use the plural verb: The folders are on the shelf.",
+  }[entry.id] ?? lesson.example;
   return { prompt:lesson.prompt, options:lesson.options,
     explanations:[explanation,...lesson.options.slice(1).map(() => explanation)] };
 }
@@ -101,6 +104,7 @@ function nes113QuizItems(id) {
 
 function nes113Title(topic, activity, child) {
   if (topic === "topics") return "NES 113 Study Topics";
+  if (topic === "diagnostic") return activity === "results" ? "NES 113 Diagnostic Results" : "NES 113 Diagnostic";
   const competency = nes113Competencies.find(entry => "competency-"+entry.id === topic);
   const lesson = nes113TopicById.get(activity);
   if (child === "study-lab" && lesson) return nes113Labs[lesson.id]?.title ?? lesson.title;
@@ -128,6 +132,14 @@ function nes113Home(topics) {
       <progress max="${nes113Catalog.length}" value="${completed}" aria-label="NES 113 study topics completed"></progress>
       <div class="actions">${recent ? button("Resume · "+recent.title,recent.path,true) :
         button("Start With Literacy",nes113Competencies[0].path,true)}</div>
+    </section>`}
+    ${topics ? "" : `<section class="panel subsection"><h2>Diagnostic and Review</h2>
+      <p>Find which of the seven competencies to study first. After you submit, open the lessons linked to your results or retry missed questions.</p>
+      <div class="actions">
+        ${button("Open Diagnostic",nes113Route+"/diagnostic",true)}
+        ${button("My Study Plan",nes113Route+"/progress")}
+        ${button("Missed-Question Review",nes113Route+"/practice")}
+      </div>
     </section>`}
     ${nes113Outline()}
     <section class="panel subsection"><h2>Official Test Resources</h2>
@@ -190,6 +202,7 @@ function nes113TopicPage(entry) {
 
 function nes113PageContent(topic, activity, child) {
   if (!topic || topic === "topics") return nes113Home(topic === "topics");
+  if (topic === "diagnostic" && !child) return readingAssessmentPage(nes113DiagnosticKey, activity);
   const competency = nes113Competencies.find(entry => "competency-"+entry.id === topic);
   if (!competency) return notFound();
   if (!activity) return child ? notFound() : nes113CompetencyPage(competency);

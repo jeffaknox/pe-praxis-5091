@@ -33,6 +33,12 @@ const nesReadingGuide = {
 };
 
 const readingAssessments = {
+  [nes113DiagnosticKey]: {
+    guide: nes113Guide, route: "diagnostic", title: "NES 113 Diagnostic",
+    description: "Answer 42 untimed questions, with six per competency across Literacy, English Language Arts, and Social Studies.",
+    pacing: "Afterward, use the competency results and lesson links to plan what to study. A six-question sample can guide review and does not predict a licensure score.",
+    items: nes113Diagnostic, written: []
+  },
   "praxis-5005-diagnostic": {
     guide:praxis5005Guide, route:"diagnostic", title:"Praxis 5005 Diagnostic",
     description:"Answer 58 untimed questions across 14 reporting clusters. Anyone can review results. Sign in to create and save an individual study plan.",
@@ -440,7 +446,8 @@ function readingAssessmentResults(kind, report) {
       ${!diagnostic && config.guide === praxis5004Guide ? praxis5004FullPlan(praxis5004FullSummary(report)) : ""}
       ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(literacyExamForAssessment(kind).diagnostic).report, kind, report) : ""}
       <div class="actions">
-        <button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>
+         ${exam === nes113Exam ? button("Open Missed-Question Review", config.guide.route + "/practice") :
+          `<button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>`}
         ${button("Open my study plan", config.guide.route + "/progress")}
       </div>
       ${model?`<nav class="subsection" data-full-flagged aria-label="Flagged exam questions">${fullExamFlaggedLinks(model)}</nav>

@@ -4,6 +4,7 @@ const literacyPracticeBanks = new Map();
 const literacyPracticeMemory = new Map();
 
 function literacyPracticeSections(exam) {
+  if (exam === nes113Exam) return nes113Sections;
   if (exam === praxis5003Exam) return praxis5003Sections;
   if (exam === praxis5004Exam) return praxis5004Sections;
   if (exam === praxis5005Exam) return praxis5005Sections;
@@ -18,7 +19,7 @@ function literacyPracticeRight(item, selected) {
 function literacyPracticePool(exam) {
   if (literacyPracticeBanks.has(exam)) return literacyPracticeBanks.get(exam);
   const { diagnostic, full } = literacyStudyRoutes[exam];
-  const guide = readingAssessments[full].guide;
+  const guide = readingAssessments[diagnostic].guide;
   const bank = new Map();
   const add = (key, item) => bank.set(key, { ...item, key });
   const sections = literacyPracticeSections(exam);
@@ -28,7 +29,7 @@ function literacyPracticePool(exam) {
   }
   for (const topic of literacyTopicByExam[exam].values()) {
     literacyQuizItems(exam, topic.id).forEach((item, index) => add(item.reviewKey ?? ("topic:" + topic.id + ":" + index), {
-      ...item, answer: 0, section: topic.section.id, topic: topic.id, path: item.path || topic.path
+      ...item, answer: 0, section: topic.section.id, topic: topic.id, path: exam === nes113Exam ? topic.path : item.path || topic.path
     }));
   }
   if (exam === praxis5005Exam) {
@@ -45,7 +46,18 @@ function literacyPracticePool(exam) {
       praxis5003SkillQuiz(skillId).forEach((item, index) => add("topic:" + skillId + ":" + index, { ...item, answer: 0 }));
     }
   }
-  for (const kind of [diagnostic, full]) {
+  if (exam === nes113Exam) {
+    for (const competency of nes113Competencies) {
+      literacyQuizItems(exam, competency.id).forEach((item, index) => {
+        const topic = nes113Catalog.find(entry => entry.competency === competency &&
+          nes113LessonData.get(entry.id).prompt === item.prompt);
+        add("topic:" + competency.id + ":" + index, {
+          ...item, answer: 0, section: competency.section.id, topic: topic?.id, path: topic?.path || competency.path
+        });
+      });
+    }
+  }
+  for (const kind of [diagnostic, full].filter(Boolean)) {
     readingAssessmentItems(kind).forEach((item, index) => {
       const key = "exam:" + kind + ":" + index;
       const wrong = item.correct && item.options.map((_, option) => option).filter(option => !item.correct.includes(option));
@@ -135,7 +147,7 @@ function literacyPracticeCards(exam, selectedSection) {
   return `
     <article class="narrow" data-literacy-practice="${exam}">
       <a class="breadcrumb" href="#${route}">${name} study guide</a>
-      ${intro(name + " Practice", "Use short sets between the diagnostic and full-length exam.")}
+      ${intro(name + " Practice", full ? "Use short sets between the diagnostic and full-length exam." : "Retry missed questions or practice with fresh questions from the study guide.")}
       ${actions}
       ${state.report ? `<div class="actions">${button("Latest short-set results", route + "/practice/results")}</div>` : ""}
       <div class="grid subsection">
@@ -156,7 +168,7 @@ function literacyPracticeCards(exam, selectedSection) {
         <div class="actions">${(exam === praxis5004Exam ? praxis5004TopicCatalog : exam === praxis5005Exam ? praxis5005TopicCatalog : [...literacyTopicByExam[exam].values()]).map(topic => start("topic", topic.title, topic.id)).join("")}</div>
       </details>` : ""}
       <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))}
-        ${button("Open full-length exam", readingAssessmentPath(full))}
+        ${full ? button("Open full-length exam", readingAssessmentPath(full)) : ""}
         ${button("Open my study plan", route + "/progress")}</div>
     </article>`;
 }

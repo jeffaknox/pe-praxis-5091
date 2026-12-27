@@ -1,6 +1,10 @@
 "use strict";
 
 const literacyStudyRoutes = {
+  [nes113Exam]: {
+    route: nes113Route, name: "NES 113", diagnostic: nes113DiagnosticKey,
+    provider: "Pearson", testDetails: "https://www.nestest.com/test/113", preparation: "https://www.nestest.com/prepare/113"
+  },
   [praxis5005Exam]: {
     route:praxis5005Route, name:"Praxis 5005", diagnostic:"praxis-5005-diagnostic", full:"praxis-5005-full-exam",
     provider:"ETS", testDetails:praxis5005Details, preparation:praxis5005Companion
@@ -40,6 +44,7 @@ function literacyProviderLink(exam, resource) {
 }
 
 function literacyStudyCatalog(exam) {
+  if (exam === nes113Exam) return nes113Catalog.map(entry => ({ ...entry, section: entry.competency.section, terms: entry.target }));
   if (exam === praxis5002Exam) return praxis5002Catalog();
   if (exam === praxis5003Exam) return praxis5003Catalog();
   if (exam === praxis5005Exam) return [...praxis5005TopicCatalog,...praxis5005LessonCatalog];
@@ -165,8 +170,8 @@ function literacyProgressPage(exam) {
   const resume = catalog.find(entry => entry.id === lastTopic) || literacyTopicByExam[exam].get(lastTopic);
   const sections = [...new Map(catalog.map(topic => [topic.section.id, topic.section])).values()];
   const diagnosticReport = readReadingAssessmentState(diagnostic).report;
-  const fullReport = readReadingAssessmentState(full).report;
-  const compare = literacyAssessmentComparison(diagnosticReport, full, fullReport);
+  const fullReport = full ? readReadingAssessmentState(full).report : null;
+  const compare = full ? literacyAssessmentComparison(diagnosticReport, full, fullReport) : "";
   return `
     <article class="narrow">
       <a class="breadcrumb" href="#${route}">${name} study guide</a>
@@ -174,6 +179,7 @@ function literacyProgressPage(exam) {
       <div class="actions">
         ${resume ? button("Resume " + resume.title, resume.path, true) : button("Find a study topic", route + "/topics", true)}
         ${button("Open practice", route + "/practice")}
+        ${!full && diagnosticReport ? button("Review Diagnostic Results", readingAssessmentPath(diagnostic) + "/results") : ""}
       </div>
       ${compare}
       ${individualDiagnosticPlan(exam)}
@@ -262,10 +268,10 @@ function literacyRegistrationPage(exam) {
         <ol class="refs">
           <li>Take the diagnostic without notes. Review priority areas and open a topic that addresses each missed skill.</li>
           <li>Study the example, answer the topic quiz, and use short practice sets to see whether you can transfer the skill to a new case.</li>
-          ${readingAssessments[full].written.length ? "<li>Draft a written response, self-score against the provider’s criteria, and revise the part that needs stronger evidence or rationale.</li>" : "<li>Retry missed questions without notes. Explain why each answer fits the evidence before moving on.</li>"}
-          <li>Use the full-length attempt to rehearse pacing. Compare section results and choose the next area to practice.</li>
+          ${readingAssessments[full]?.written.length ? "<li>Draft a written response, self-score against the provider’s criteria, and revise the part that needs stronger evidence or rationale.</li>" : "<li>Retry missed questions without notes. Explain why each answer fits the evidence before moving on.</li>"}
+          ${full ? "<li>Use the full-length attempt to rehearse pacing. Compare section results and choose the next area to practice.</li>" : ""}
         </ol>
-        <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))} ${button("Open my study plan", route + "/progress")} ${button("Open full-length exam", readingAssessmentPath(full))}</div>
+        <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))} ${button("Open my study plan", route + "/progress")} ${full ? button("Open full-length exam", readingAssessmentPath(full)) : ""}</div>
       </section>
     </article>`;
 }
