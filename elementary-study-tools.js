@@ -2,7 +2,7 @@
 
 const literacyStudyRoutes = {
   [nes113Exam]: {
-    route: nes113Route, name: "NES 113", diagnostic: nes113DiagnosticKey,
+    route: nes113Route, name: "NES 113", diagnostic: nes113DiagnosticKey, full: nes113FullKey,
     provider: "Pearson", testDetails: "https://www.nestest.com/test/113", preparation: "https://www.nestest.com/prepare/113"
   },
   [praxis5005Exam]: {

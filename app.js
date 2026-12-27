@@ -1197,6 +1197,7 @@ function render() {
     praxis5003Page && topic === "full-exam" ? "praxis-5003-full-exam" :
     praxis5005Page && topic === "full-exam" ? "praxis-5005-full-exam" :
     praxis5004Page && topic === "full-exam" ? "praxis-5004-full-exam" :
+    nes113Page && topic === "full-exam" ? nes113FullKey :
     nesReadingAssessment?.minutes ? nesReadingAssessmentKey : null;
   if (timedReadingKey && activity === "session" && tickReadingAssessment(timedReadingKey)) {
     clock = setInterval(() => tickReadingAssessment(timedReadingKey), 1000);

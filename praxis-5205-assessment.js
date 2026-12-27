@@ -39,6 +39,12 @@ const readingAssessments = {
     pacing: "Afterward, use the competency results and lesson links to plan what to study. A six-question sample can guide review and does not predict a licensure score.",
     items: nes113Diagnostic, written: []
   },
+  [nes113FullKey]: {
+    guide: nes113Guide, route: "full-exam", title: "NES 113 Full-Length Practice Exam",
+    description: "Work through 80 multiple-choice questions in 150 minutes across all seven competencies.",
+    pacing: "This practice form uses Pearson’s blueprint: 24 Literacy, 24 English Language Arts, and 32 Social Studies questions. Work without notes and leave time to revisit flags. The practice score is a raw count.",
+    minutes: 150, items: nes113FullItems, written: []
+  },
   "praxis-5005-diagnostic": {
     guide:praxis5005Guide, route:"diagnostic", title:"Praxis 5005 Diagnostic",
     description:"Answer 58 untimed questions across 14 reporting clusters. Anyone can review results. Sign in to create and save an individual study plan.",
@@ -441,6 +447,7 @@ function readingAssessmentResults(kind, report) {
           </ul>
           <p class="literacy-note">These results show the number of practice questions answered correctly. Official score reports use a scaled score.</p>
         </section>`}
+      ${kind === nes113FullKey ? nes113FullCompetencyResults(results) : ""}
       ${!diagnostic && config.guide === praxis5002Guide && diagnosticSignedIn() ? praxis5002StudyPriorities(kind, report) : ""}
       ${!diagnostic && config.guide === praxis5003Guide ? praxis5003FullPlan(praxis5003FullSummary(report)) : ""}
       ${!diagnostic && config.guide === praxis5004Guide ? praxis5004FullPlan(praxis5004FullSummary(report)) : ""}

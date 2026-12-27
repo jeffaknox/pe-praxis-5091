@@ -223,7 +223,9 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
           item.score !== item.max ? 'Revise the response, then apply the scoring criteria to another case.' :
           'Confirm your reasoning with a fresh case.') +
         (item.focus ? ' Revision focus: ' + html(item.focus) + '.' : '') + '</li>').join("") + '</ul>' : '') +
-    '<div class="actions">' + button(exam === nes113Exam ? "Open Missed-Question Review" : "Open Full-Length Practice", routes.next) + '</div>' + panels + '</section>';
+    '<div class="actions">' + button("Open Full-Length Practice", routes.next) +
+    (exam === nes113Exam ? button("Open Missed-Question Review", nes113Route + "/practice") : "") +
+    '</div>' + panels + '</section>';
 }
 
 function praxisPeDiagnosticPage() {

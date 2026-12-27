@@ -104,6 +104,9 @@ function nes113QuizItems(id) {
 
 function nes113Title(topic, activity, child) {
   if (topic === "topics") return "NES 113 Study Topics";
+  if (topic === "full-exam") return activity === "results" ? "NES 113 Full-Length Practice Exam Results" : "NES 113 Full-Length Practice Exam";
+  const section = nes113Sections.find(entry => entry.id === topic);
+  if (section) return "NES 113 · " + section.title;
   if (topic === "diagnostic") return activity === "results" ? "NES 113 Diagnostic Results" : "NES 113 Diagnostic";
   const competency = nes113Competencies.find(entry => "competency-"+entry.id === topic);
   const lesson = nes113TopicById.get(activity);
@@ -133,10 +136,11 @@ function nes113Home(topics) {
       <div class="actions">${recent ? button("Resume · "+recent.title,recent.path,true) :
         button("Start With Literacy",nes113Competencies[0].path,true)}</div>
     </section>`}
-    ${topics ? "" : `<section class="panel subsection"><h2>Diagnostic and Review</h2>
-      <p>Find which of the seven competencies to study first. After you submit, open the lessons linked to your results or retry missed questions.</p>
+    ${topics ? "" : `<section class="panel subsection"><h2>Diagnostic and Practice Exams</h2>
+      <p>Use the diagnostic to decide what to study first. When you're ready, take the timed full-length exam and use your results to plan your next study session.</p>
       <div class="actions">
         ${button("Open Diagnostic",nes113Route+"/diagnostic",true)}
+        ${button("Full-Length Practice Exam",nes113Route+"/full-exam")}
         ${button("My Study Plan",nes113Route+"/progress")}
         ${button("Missed-Question Review",nes113Route+"/practice")}
       </div>
@@ -203,6 +207,16 @@ function nes113TopicPage(entry) {
 function nes113PageContent(topic, activity, child) {
   if (!topic || topic === "topics") return nes113Home(topic === "topics");
   if (topic === "diagnostic" && !child) return readingAssessmentPage(nes113DiagnosticKey, activity);
+  if (topic === "full-exam" && !child) return readingAssessmentPage(nes113FullKey, activity);
+  const section = nes113Sections.find(entry => entry.id === topic);
+  if (section && !activity && !child) return `<article class="narrow">
+    <a class="breadcrumb" href="#${nes113Route}">NES 113 Study Guide</a>
+    ${intro(section.title, "About " + section.weight + "% of the test score.")}
+    <section class="panel subsection"><h2>Study by Competency</h2>
+      <ul class="refs">${nes113Competencies.filter(entry => entry.section === section).map(entry =>
+        `<li><a href="#${entry.path}">${html(entry.id + " · " + entry.title)}</a></li>`).join("")}</ul>
+    </section>
+  </article>`;
   const competency = nes113Competencies.find(entry => "competency-"+entry.id === topic);
   if (!competency) return notFound();
   if (!activity) return child ? notFound() : nes113CompetencyPage(competency);
