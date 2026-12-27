@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Explore Tennessee licensure exam pathways and study guides for Physical Education and Elementary Education.">
 <title>Teacher Licensure Exams</title>
-<link rel="stylesheet" href="./styles.css?v=nes113-riverfront-interactive-1">
+<link rel="stylesheet" href="./styles.css?v=site-search-1">
 <script src="./curriculum.js?v=publisher-credits-1" defer></script>
 <script src="./account-config.js?v=5005-reports-1" defer></script>
 <script src="./account.js?v=full-exams-1" defer></script>
@@ -121,6 +121,7 @@
 <script src="./diagnostic-plans.js?v=nes113-full-1" defer></script>
 <script src="./resource-publishers.js?v=1" defer></script>
 <script src="./app.js?v=study-topic-navigation-1" defer></script>
+<script src="./site-search.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -129,6 +130,7 @@
     <a href="#licensure" class="brand"><span>Teacher Licensure Exams<small>Study Guide</small></span></a>
     <nav aria-label="Main navigation">
       <a class="site-home" data-nav="licensure" href="#licensure">Home</a>
+      <button type="button" id="site-search-trigger" aria-haspopup="dialog" aria-controls="site-search">Search</button>
       <a data-pe-nav data-nav="home" href="#home">Praxis 5091</a>
       <a data-pe-nav data-nav="nes" href="#nes">NES 516</a>
       <a data-pe-nav data-nav="register" href="#register">Registration &amp; Study</a>
@@ -148,6 +150,23 @@
 </header>
 <main class="wrap" id="main" tabindex="-1"></main>
 <footer class="wrap footer"><span>Teacher Licensure Exams</span><a id="exam-sources" href="#sources">Sources and Exam Information</a><a href="#credits">Content and Media Credits</a></footer>
+<dialog id="site-search" aria-labelledby="site-search-heading">
+  <div class="site-search-title">
+    <h2 id="site-search-heading">Search the Site</h2>
+    <button type="button" class="button" data-site-search-close>Close</button>
+  </div>
+  <form role="search" aria-label="Search the study guides">
+    <label>Search topics or exams
+      <input type="search" placeholder="e.g., fractions or NES 113" maxlength="120" autocomplete="off">
+    </label>
+    <label>Exam or section
+      <select><option value="">All exams and pages</option></select>
+    </label>
+  </form>
+  <p role="status" class="meta" data-site-search-status></p>
+  <ol class="site-search-results" aria-label="Search results"></ol>
+  <button type="button" class="button" data-site-search-more hidden>Show More Results</button>
+</dialog>
 <noscript>This study guide requires JavaScript to display lessons and practice questions.</noscript>
 </body>
 </html>
