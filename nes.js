@@ -136,7 +136,7 @@ function nesSharedReading(topic, showOpen = false, includeCase = false) {
 }
 
 function peExamHome() {
-  return '<a class="breadcrumb" href="#licensure">Tennessee endorsements</a>' +
+  return '<a class="breadcrumb" href="#licensure">Tennessee Endorsements</a>' +
     '<section class="hero"><div class="hero-copy"><h1>PE Teacher Licensure Study Guide</h1>' +
     '<p>Choose your exam to study its topics and practice applying them in K–12 physical education.</p></div>' +
     '<div class="hero-image" role="img" aria-label="Physical education class in a school gym"></div></section>' +
