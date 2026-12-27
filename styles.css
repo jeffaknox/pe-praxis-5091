@@ -624,3 +624,41 @@ dfn {font-style:normal;font-weight:700}
 .nes113-quiz-evidence {margin: .4rem 0 .8rem}
 .nes113-quiz-evidence figcaption {font-weight: 750; margin-bottom: .4rem}
 .nes113-quiz-evidence .literacy-table {width: 100%}
+
+.nes113-riverfront-map { position: relative; }
+.nes113-riverfront-marker {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #174a45;
+  box-shadow: 0 0 0 2px #174a45;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 750;
+}
+.nes113-riverfront-marker:hover { background: #255d56; }
+.nes113-riverfront-marker[aria-pressed="true"] {
+  z-index: 1;
+  background: #ffe5a2;
+  box-shadow: 0 0 0 3px #754619;
+  color: #2b281a;
+}
+.nes113-riverfront-marker:focus-visible { z-index: 2; outline: 3px solid #fff; outline-offset: 5px; }
+.nes113-riverfront-choices { margin-block: .85rem .6rem; }
+.nes113-riverfront-choices [aria-pressed="true"] { background: #174a45; color: #fff; }
+.nes113-riverfront-explanation:not(:empty) {
+  margin-top: .75rem;
+  padding: .8rem 1rem;
+  border-inline-start: .25rem solid #267466;
+  border-radius: .3rem;
+  background: #edf6f3;
+  color: #173932;
+}
+.nes113-riverfront-explanation p { margin: .15rem 0 .35rem; }

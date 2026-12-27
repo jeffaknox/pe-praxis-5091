@@ -138,6 +138,49 @@ function nes113DepthImage(file, title, width, height, alt, caption, credit = "")
   </figure>`;
 }
 
+const nes113RiverfrontFeatures = [
+  { label: "Physical Feature", x: 31, y: 73,
+    explanation: "The river channel is a physical feature. The water follows the low ground between the banks. Follow the channel toward the bridge to see how it shapes the landscape." },
+  { label: "Human Feature", x: 65, y: 48,
+    explanation: "The bridge is a human feature. Its deck, railings, and supports are visible evidence that people built a crossing." },
+  { label: "Mixed Landscape", x: 83, y: 59,
+    explanation: "Near the bridge entrance, the paved path follows the bank and the crossing connects it to the other side. The natural waterway and the built route work together in this landscape." },
+  { label: "Check an Inference", x: 12, y: 61,
+    explanation: "The image shows the water level and bank at one moment. To test a claim that the bridge reduced flooding, compare flood records from before and after it was built." }
+];
+
+function nes113RiverfrontFigure() {
+  return `<figure class="panel subsection science-foundation-figure nes113-study-figure" data-nes113-riverfront>
+    <figcaption>Explore the Features of a Riverfront</figcaption>
+    <p id="nes113-riverfront-directions">Fictional riverfront. Choose a numbered marker or a feature below the image to explore it.</p>
+    <div class="nes113-riverfront-map" role="group" aria-label="Riverfront image markers" aria-describedby="nes113-riverfront-directions">
+      <img src="./nes-113-riverfront.jpg" width="1536" height="1024" loading="lazy" decoding="async"
+        alt="A curving river and wooded banks sit beside a paved path. A timber footbridge crosses the river downstream.">
+      ${nes113RiverfrontFeatures.map(({label, x, y}, index) => `<button
+        class="nes113-riverfront-marker" type="button" data-riverfront-feature="${index}"
+        style="left:${x}%;top:${y}%" aria-pressed="false" aria-controls="nes113-riverfront-explanation"
+        aria-label="${index + 1}. ${html(label)}">${index + 1}</button>`).join("")}
+    </div>
+    <div class="actions nes113-riverfront-choices" role="group" aria-label="Explore the riverfront by concept">
+      ${nes113RiverfrontFeatures.map(({label}, index) => `<button class="button" type="button"
+        data-riverfront-feature="${index}" aria-pressed="false" aria-controls="nes113-riverfront-explanation">${index + 1}. ${html(label)}</button>`).join("")}
+    </div>
+    <div id="nes113-riverfront-explanation" class="nes113-riverfront-explanation" role="status" aria-atomic="true"></div>
+  </figure>`;
+}
+
+document.addEventListener("click", event => {
+  const control = event.target.closest("[data-riverfront-feature]");
+  if (!control) return;
+  const figure = control.closest("[data-nes113-riverfront]");
+  const feature = nes113RiverfrontFeatures[Number(control.dataset.riverfrontFeature)];
+  figure.querySelectorAll("[data-riverfront-feature]").forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.riverfrontFeature === control.dataset.riverfrontFeature));
+  });
+  figure.querySelector("#nes113-riverfront-explanation").innerHTML =
+    `<p><strong>${html(feature.label)}</strong></p><p>${html(feature.explanation)}</p>`;
+});
+
 const nes113DepthVisuals = {
   "0001.1": () => nes890ReadingFigure("One Letter, Four Independent Checks",
     [["Recognize","Point to m.","Find it among visually similar letters."],
@@ -151,9 +194,7 @@ const nes113DepthVisuals = {
   "0003.12": () => nes113DepthImage("chart-baselines.webp", "How a Cropped Baseline Changes Apparent Bar Length", 1320, 670,
     "Both panels show Monday at 40 and Tuesday at 48. The left scale starts at zero. The right scale starts at 36, so Tuesday’s bar appears three times as tall as Monday’s even though the values are unchanged.",
     "Use the labels to calculate the actual increase of eight checkouts. A bar chart beginning at zero makes lengths proportional to the values they encode."),
-  "0007.2": () => nes113DepthImage("riverfront.jpg", "Read the Features of a Riverfront", 1536, 1024,
-    "A curving river and wooded banks sit beside a paved path. A timber footbridge crosses the river downstream.",
-    "Fictional riverfront. Point to one physical feature and one built feature, then explain what the image leaves unknown."),
+  "0007.2": nes113RiverfrontFigure,
   "0007.5": () => nes113DepthImage("population-distribution.webp", "Equal Density, Different Settlement Patterns", 1320, 760,
     "Both districts have twelve dots and cover the same area. River District's dots cluster along a valley. Plain District's dots are scattered.",
     "Each dot stands for 200 people. The same population in the same area gives equal average density. The dot positions reveal different population distributions."),
