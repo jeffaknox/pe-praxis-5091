@@ -99,7 +99,12 @@ function nes113QuizItems(id) {
     add(workbookQuestions);
     add(localItems);
   }
-  return selected;
+  if (!entry) return selected;
+  // Keep stored review and in-progress practice IDs attached to their original prompts.
+  const previous = selected.map((item, position) => ({
+    ...item, reviewKey: item.reviewKey ?? ("topic:" + id + ":" + position)
+  }));
+  return [previous[0], ...nes113ExactLessonChecks(id), ...previous.slice(1)];
 }
 
 function nes113Title(topic, activity, child) {
@@ -188,13 +193,15 @@ function nes113TopicPage(entry) {
       <p>${html(lesson.explanation)}</p>
       <h3>Worked Example</h3><p>${html(lesson.example)}</p>
       ${nes113TopicVisual(entry.id)}
+      ${nes113LessonDepth.has(entry.id) ? "" : nes113DepthVisuals[entry.id]?.() ?? ""}
       <h3>Check Your Understanding</h3><p>${html(entry.prompt)}</p>
       <details class="literacy-reveal"><summary>Reveal the Explanation</summary><p>${html(lesson.model)}</p></details>
       ${nes113Video(entry.id)}
       ${nes113LabLink(entry.id)}
     </section>
+    ${nes113DepthSection(entry.id)}
     ${literacyTopicControls(nes113Exam,entry.id)}
-    <p class="meta">Practice starts with this topic and continues with related questions from the competency.</p>
+    <p class="meta">Start with practice on this lesson, then use the remaining questions to review related concepts in the competency.</p>
     ${readingTopicQuiz(nes113Exam,entry.id)}
     <nav class="actions subsection" aria-label="Study topic navigation">
       ${previous ? button("Previous Topic",previous.path) : ""}
