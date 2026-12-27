@@ -180,6 +180,7 @@ function praxis5003SkillPage(topic, skillId, child) {
       ${extra ? `<h2>${html(extra[0])}</h2><p>${html(extra[1])}</p>` : ""}
     </section>
     ${visual ? visual() : ""}
+    ${skillId === "II.A.7" ? praxis5003FormulaMedia() : ""}
     <section class="lesson subsection"><h2>Try It</h2>
       ${transfer(skill.prompt, skill.model)}
       ${praxis5003GraphTasks[skillId]?.() ?? (extra ? transfer(extra[2], extra[3]) : "")}

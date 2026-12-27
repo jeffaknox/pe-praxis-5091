@@ -94,6 +94,71 @@ const praxis5003ModelFigures = {
     <text x="214" y="95">2 of 4 sectors</text><text x="214" y="124">P(A) = 2/4 = 1/2</text>`),
 };
 
+function praxis5003FormulaMedia() {
+  const areaFigure = praxis5003ModelFigure(
+    "Area Covers the Inside. Perimeter Measures the Edge.",
+    "The same garden is shown twice. Six columns of four unit tiles cover 24 square meters. Its boundary measures 6 + 4 + 6 + 4, or 20 meters.",
+    480, 218,
+    `<g text-anchor="middle" font-weight="700">
+      <text x="122" y="34">Area</text><text x="358" y="34">Perimeter</text>
+      <text x="122" y="201">24 m² = 6 m × w</text><text x="358" y="201">20 m = 12 m + 2w</text>
+    </g>
+    <g stroke="#286579">
+      ${Array.from({length: 24}, (_, index) => {
+        const x = 47 + 25 * (index % 6);
+        const y = 70 + 25 * Math.floor(index / 6);
+        const fill = index % 6 === 0 ? "#6db4c8" : "#bfe2eb";
+        return `<rect x="${x}" y="${y}" width="25" height="25" fill="${fill}"/>`;
+      }).join("")}
+    </g>
+    <rect x="283" y="70" width="150" height="100" fill="#fff6e6" stroke="#995b25" stroke-width="4"/>
+    <g text-anchor="middle" font-size="16" font-weight="620">
+      <text x="122" y="61">6 m</text><text x="19" y="126">w</text>
+      <text x="358" y="61">6 m</text><text x="358" y="159">6 m</text>
+      <text x="264" y="126">w</text><text x="453" y="126">w</text>
+    </g>`
+  );
+  const tripFigure = praxis5003ModelFigure(
+    "Distance Divided by Rate Gives Time",
+    "At 40 miles per hour, each one-hour segment accounts for 40 miles. Three equal segments cover 120 miles, so the trip takes 3 hours.",
+    480, 166,
+    `<g text-anchor="middle" font-size="16">
+      <text x="24" y="41">0 mi</text><text x="168" y="41">40 mi</text>
+      <text x="312" y="41">80 mi</text><text x="456" y="41">120 mi</text>
+      ${[0, 1, 2].map(index => {
+        const x = 24 + 144 * index;
+        return `<rect x="${x}" y="54" width="144" height="44"
+          fill="${index === 1 ? "#bfe2eb" : "#a6d3df"}" stroke="#286579" stroke-width="2"/>
+          <text x="${x + 72}" y="81" font-weight="700">1 hour</text>`;
+      }).join("")}
+      <text x="240" y="136" font-size="22" font-weight="700">120 mi ÷ (40 mi/h) = 3 h</text>
+    </g>`
+  );
+  const videos = [
+    ["https://www.khanacademy.org/kmap/measurement-and-data-d/area/multiply-to-find-area/v/finding-missing-side-when-given-area-math-3rd-grade-khan-academy",
+      "Finding a Missing Side When Given Area", "Pause after the area and one side are identified. Write a multiplication equation, then divide to find the missing factor."],
+    ["https://www.youtube.com/watch?v=NQLhy5DbqQc",
+      "Finding Rectangle Side Lengths When Given Perimeter", "Mark the two known edges. Once you subtract their total from the perimeter, explain why you divide the remaining length by two."],
+    ["https://www.khanacademy.org/v/solving-for-time",
+      "Solving for Time", "Use the opening example to identify distance and rate. Pause before the calculation and predict which unit remains after dividing."],
+  ];
+  const watch = index => {
+    const [url, title, prompt] = videos[index];
+    return `<p>${resourceLink(url, html(title + " · Khan Academy"), "Khan Academy")}</p><p>${html(prompt)}</p>`;
+  };
+  return `<section class="lesson subsection">
+    <h2>See the Formulas in Action</h2>
+    ${areaFigure}
+    <p><strong>Area.</strong> Six equal columns cover 24 square meters. Divide 24 by 6 to find the width, 4 meters. The units confirm the result because square meters divided by meters gives meters.</p>
+    ${watch(0)}
+    <p><strong>Perimeter.</strong> The two known edges use 12 of the 20 meters. The other two edges share the remaining 8 meters equally, so each is 4 meters. Check by adding 6 + 4 + 6 + 4.</p>
+    ${watch(1)}
+    ${tripFigure}
+    <p><strong>Time.</strong> Start with distance = rate × time. Divide both sides by the rate. Miles cancel, leaving hours. Check by multiplying 40 miles per hour by 3 hours.</p>
+    ${watch(2)}
+  </section>`;
+}
+
 const praxis5003FoundationLabs = {
   "I.B.19": {
     title: "Fraction Operations Model Lab",
