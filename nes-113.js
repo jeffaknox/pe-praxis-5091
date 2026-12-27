@@ -193,7 +193,6 @@ function nes113TopicPage(entry) {
       <p>${html(lesson.explanation)}</p>
       <h3>Worked Example</h3><p>${html(lesson.example)}</p>
       ${nes113TopicVisual(entry.id)}
-      ${nes113LessonDepth.has(entry.id) ? "" : nes113DepthVisuals[entry.id]?.() ?? ""}
       <h3>Check Your Understanding</h3><p>${html(entry.prompt)}</p>
       <details class="literacy-reveal"><summary>Reveal the Explanation</summary><p>${html(lesson.model)}</p></details>
       ${nes113Video(entry.id)}

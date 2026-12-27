@@ -343,16 +343,20 @@ const nes113MisconceptionFeedback = {
 };
 
 function nes113ExactLessonChecks(id) {
-  const primary = nes113LessonDepth.get(id)?.question ?? nes113TransferItems.get(id);
+  const transfer = nes113TransferItems.get(id);
+  const depth = nes113LessonDepth.get(id).question;
+  const primary = transfer ?? depth;
   const feedback = nes113MisconceptionFeedback[id];
   const check = feedback ? {
     ...primary,
     explanations: [primary.explanations[0], ...feedback.map(note => note + " " + primary.explanations[0])]
   } : primary;
+  const questions = transfer ? [check, depth] : [check];
   const visual = nes113QuizExhibits[id];
-  return visual ? [check, {
+  if (visual) questions.push({
     ...visual,
     reviewKey: "nes113-exhibit:" + id,
     exhibit: visual.exhibit ?? (() => nes113QuizEvidence(visual.title, visual.headers, visual.rows))
-  }] : [check];
+  });
+  return questions;
 }

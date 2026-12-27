@@ -99,6 +99,55 @@ function nes113TopicVisual(id) {
 }
 
 const nes113Labs = {
+  "0001.12": {
+    title:"Decoding and Spelling Transfer Lab",
+    summary:"Use a reading sample and a new dictation to see which parts of a spelling pattern transfer.",
+    figure:() => nes890ReadingFigure("Build It, Read It, Spell Something New",
+      [["Build","sip → ship","Replace s with sh. Keep the vowel and ending."],
+       ["Read","The ship is at the dock.","Read the new sentence without previewing the picture."],
+       ["Spell","shop","Hear the word first. Map each sound and read back what you wrote."]],
+      "Check that a learner can use the pattern in both directions before introducing a harder pattern."),
+    steps:[
+      "Give a student cards for s, sh, i, and p. Ask the student to build sip, say its first sound, and then exchange the first card to read ship.",
+      "Cover the cards. Ask the student to read the new sentence. If ship becomes sip, ask them to point to and say the first spelling and then blend the whole word.",
+      "Remove the printed model. Say shop and ask the student to write it. If they read sh accurately but write sop, check whether they can orally isolate /sh/ before prompting the missing spelling.",
+      "On a later day use a new sentence and a new dictated word. Record the exact response so that automatic reading and spelling retrieval can be considered separately."
+    ],
+    prompt:"A student reads a new sh word correctly, but spells a dictated sh word with s. What further check would distinguish hearing from spelling retrieval?",
+    answer:"Ask for the first sound in the spoken word without showing any print. If the student says /sh/, the next teaching step is retrieving sh in an independent spelling task."
+  },
+  "0006.8": {
+    title:"Territorial Maps and Competing Removal Accounts",
+    summary:"Compare what a locator map, a federal message, and a Cherokee protest can establish.",
+    figure:() => praxis5004AtlasMap("expansion-locator"),
+    resources:true,
+    steps:[
+      "Find the Louisiana Purchase and a later territorial change. Identify the geographical claim conveyed by each label. Write down one question about actual control or consent that the labels cannot answer.",
+      "Open the National Archives presentation of Andrew Jackson’s 1830 congressional message. Record one argument the president made for removal. Identify his office and audience before interpreting the argument.",
+      "Open the Smithsonian presentation of Cherokee resistance and read the linked protest material. Record what the petitioners disputed and whose authority they challenged.",
+      "Make three notes titled Map, Federal Message, and Cherokee Protest. Write one claim supported by each. Compare what the sources say about consent with what can actually be learned from the shaded map or locator dots."
+    ],
+    prompt:"Which evidence would best explain whether the agreement represented the Cherokee Nation's position?",
+    answer:"Read the protest alongside the treaty and records of how it was negotiated. The petition records the objections of Cherokee leaders and signers, while the map cannot resolve questions about representation or consent."
+  },
+  "0007.11": {
+    title:"Primary, Secondary, or Tertiary? A Source Analysis Lab",
+    summary:"Classify each source twice by changing the research question.",
+    figure:() => nes890ReadingFigure("Begin With the Question",
+      [["Source A","Fictional 1908 editorial","The writer advocates expanded service and repeats a crash account from another publication."],
+       ["Source B","Fictional 1975 history chapter","The author compares records of several towns and explains transit growth."],
+       ["Source C","Fictional transit encyclopedia","An entry compiles names, starting dates, and brief definitions."]],
+      "A source classification describes how information serves a particular inquiry."),
+    resources:true,
+    steps:[
+      "Ask how the 1908 editor argued for expansion. Use Source A to identify attitude and audience. It is direct evidence of that editor's views.",
+      "Ask what caused the crash. Source A now passes on a secondhand account. Identify a firsthand witness statement or contemporaneous investigation as a better source for the event itself.",
+      "Ask why transit networks grew regionally. Source B provides a later, secondary analysis. Source C is a starting point for names and dates, and typically tertiary in this inquiry.",
+      "Ask how historians in the 1970s understood urban growth. Source B now provides direct evidence of a historian's reasoning in that period. Classify it for the question you actually asked."
+    ],
+    prompt:"Would the 1975 history chapter be primary or secondary in a study of how historians in the 1970s explained transportation?",
+    answer:"It is primary for that specific inquiry because the chapter is itself a 1970s interpretation. It remains a later secondary account when the question concerns what happened in 1908."
+  },
   "0001.10": {
     title:"Sound-to-Print Mapping Lab", summary:"Separate spoken sounds from printed spellings, then check decoding and encoding independently.", figure:nes113SoundFigure,
     steps:[
@@ -199,6 +248,7 @@ function nes113LabPage(entry) {
     ${lab.figure()}
     <section class="lesson subsection"><h2>Work Through the Example</h2>
       <ol>${lab.steps.map(step=>`<li><p>${html(step)}</p></li>`).join("")}</ol>
+      ${lab.resources ? nes113DepthResources(entry.id) : ""}
       <h2>Check Your Understanding</h2><p>${html(lab.prompt)}</p>
       <details class="literacy-reveal"><summary>Reveal the Explanation</summary><p>${html(lab.answer)}</p></details>
     </section>
