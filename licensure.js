@@ -189,15 +189,20 @@ function elementaryEducationFramework(state) {
           <p>Complete both subtests.</p>
           <table>
             <caption>Tennessee qualifying scores</caption>
-            <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th><th scope="col">Pearson Resources</th></tr></thead>
+            <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
             <tbody>
-              ${[[113, "Subtest I with Literacy"], [114, "Subtest II with Numeracy"]].map(([code, name]) => `
-                <tr><th scope="row">${code} · ${name}</th><td>220</td><td>
-                  <div>${link("https://www.nestest.com/prepare/" + code, "Pearson Preparation Materials (" + code + ")")}</div>
-                  <div>${link("https://www.nestest.com/test/" + code, "Pearson Test Details and Registration (" + code + ")")}</div>
-                </td></tr>`).join("")}
+              <tr><th scope="row">113 · Subtest I with Literacy</th><td>220</td></tr>
+              <tr><th scope="row">114 · Subtest II with Numeracy</th><td>220</td></tr>
             </tbody>
           </table>
+          <div class="actions">
+            ${link("https://www.nestest.com/prepare/113", "Pearson Preparation Materials (113)")}
+            ${link("https://www.nestest.com/prepare/114", "Pearson Preparation Materials (114)")}
+          </div>
+          <div class="actions">
+            ${link("https://www.nestest.com/test/113", "Pearson Test Details and Registration (113)")}
+            ${link("https://www.nestest.com/test/114", "Pearson Test Details and Registration (114)")}
+          </div>
         </article>
       </div>
     </section>
