@@ -920,6 +920,7 @@ function readingTopicQuiz(exam, id) {
     <section class="subsection concept-check" aria-labelledby="nes-topic-quiz-title">
       <h2 id="nes-topic-quiz-title">${(exam === praxis5003Exam && praxis5003SkillLessons.has(id)) || exam === praxis5004Exam || exam === praxis5005Exam ? "Skill Practice Quiz" : "Topic Practice Quiz"}</h2>
       <p>Answer ${total} questions. Choose one answer per question to see immediate feedback.</p>
+      ${exam === praxis5005Exam ? `<div class="science-calculator-tools">${praxis5005CalculatorButton()}</div>` : ""}
       <form data-nes-topic-quiz="${id}" data-reading-quiz-exam="${exam}">
         ${questions.map((item, index) => {
           const choices = shuffled(item.options.slice(1).map((_, index) => index + 1));

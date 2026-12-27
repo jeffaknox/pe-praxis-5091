@@ -108,6 +108,7 @@ function fullExamSession(kind,attempt) {
     <div class="quizbar science-exam-bar">
       <span data-full-count aria-live="polite">${fullExamCount(model)}</span>
       <span id="${model.clock}" role="timer" aria-label="Time remaining"></span>
+      ${kind === praxis5005FullKind ? praxis5005CalculatorButton() : ""}
       <button type="button" class="button primary" data-full-submit>Submit Exam</button>
     </div>
     <nav class="panel subsection" aria-label="Exam questions"><h2>Jump to a Question</h2>
@@ -115,7 +116,7 @@ function fullExamSession(kind,attempt) {
         class="button reading-jump${fullExamQuestionAnswered(model,index)?" reading-answered":""}" data-full-jump="${index}"
         aria-label="${fullExamNavigationLabel(model,index)}">${index<model.items.length?index+1:"W"+(index-model.items.length+1)}${model.flags[index]?" ⚑":""}</button></li>`).join("")}</ol>
     </nav>
-    ${["praxis-5003-full-exam",praxis5005FullKind].includes(kind)?praxis5003Calculator():""}
+    ${kind === "praxis-5003-full-exam" ? praxis5003Calculator() : ""}
     ${model.items.map((item,index)=>`<section class="lesson subsection science-exam-item" aria-labelledby="full-exam-heading-${index}">
       <div class="science-exam-item-title"><h2 id="full-exam-heading-${index}" tabindex="-1">${fullExamLabel(model,index)}</h2>${fullExamFlag(model,index)}</div>
       <fieldset class="literacy-question reading-exam-choices"><legend>${html(item.prompt)}</legend>${item.exhibit?.()??""}

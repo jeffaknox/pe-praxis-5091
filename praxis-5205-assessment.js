@@ -54,7 +54,7 @@ const readingAssessments = {
   "praxis-5005-full-exam": {
     guide:praxis5005Guide, route:"full-exam", title:"Praxis 5005 Full-Length Practice Exam",
     description:"Practice 55 selected-response questions in 60 minutes. Allow roughly one minute per question and reserve time to review flagged items.",
-    pacing:"This practice includes ^ for powers, square root and basic trigonometric functions. The official ETS calculator’s display and controls may differ.",
+    pacing:"Open Scientific Calculator from the exam toolbar as needed. The timer keeps running while you use it. The official ETS calculator may use different controls.",
     minutes:60,items:praxis5005Full,written:[]
   },
   "praxis-5004-diagnostic": {
@@ -326,7 +326,8 @@ function readingAssessmentSession(kind, run) {
         <span data-reading-progress>${readingAssessmentProgressLabel(run, kind)}</span>
         ${run.deadline ? '<span id="praxis-reading-clock" aria-label="Time remaining"></span>' : ""}
       </div>
-      ${question && (config.guide === praxis5003Guide || config.guide === praxis5005Guide) ? praxis5003Calculator() : ""}
+      ${question && config.guide === praxis5003Guide ? praxis5003Calculator() : ""}
+      ${question && config.guide === praxis5005Guide ? `<div class="actions subsection">${praxis5005CalculatorButton()}</div>` : ""}
       <section class="lesson" aria-labelledby="reading-exam-item">
         ${question ? `
           <h2 id="reading-exam-item" tabindex="-1">Question ${run.index + 1} of ${items.length}</h2>

@@ -241,6 +241,7 @@ function literacyPracticeView(exam, activity) {
       <a class="breadcrumb" href="#${route}/practice">Practice sets</a>
       ${intro(run.title, "Question " + (run.index + 1) + " of " + run.questions.length + " · " + Object.keys(run.answers).length + " answered")}
       ${run.deadline ? '<p id="literacy-short-clock" role="timer"></p>' : ""}
+      ${exam === praxis5005Exam ? `<div class="actions subsection">${praxis5005CalculatorButton()}</div>` : ""}
       <section class="panel concept-check">
         <fieldset><legend id="literacy-practice-question" tabindex="-1">${html(item.prompt)}</legend>
           ${item.exhibit?.() ?? ""}

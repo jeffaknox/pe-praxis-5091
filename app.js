@@ -1139,6 +1139,7 @@ function render() {
   document.querySelectorAll("[data-nes-nav]").forEach(item => {
     item.hidden = !nesPage;
   });
+  document.querySelectorAll("[data-science-calculator-nav]").forEach(item => { item.hidden = !praxis5005Page; });
   document.querySelectorAll("[data-literacy-nav]").forEach(item => {
     const target = item.dataset.literacyNav;
     item.hidden = !literacyExam;

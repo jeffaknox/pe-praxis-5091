@@ -22,24 +22,31 @@ function praxis5003Calculator() {
   </details>`;
 }
 
-function praxis5003Calculate(expression) {
+function praxis5003Calculate(expression, answer = NaN) {
   const input = expression.toLowerCase().replaceAll("−", "-").replaceAll("×", "*").replaceAll("÷", "/").replaceAll("π", "pi").replace(/\s/g, "");
-  const tokens = input.match(/\d+\.?\d*|\.\d+|[a-z]+|[-+*/^()]/g) || [];
+  const tokens = input.match(/(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?|[a-z]+|[-+*/^()]/g) || [];
   if (tokens.join("") !== input || !tokens.length || tokens.length > 100) return NaN;
-  const functions = { sqrt: Math.sqrt, sin: x => Math.sin(x * Math.PI / 180), cos: x => Math.cos(x * Math.PI / 180), tan: x => Math.tan(x * Math.PI / 180) };
+  const toRadians = value => (value % 360) * Math.PI / 180;
+  const functions = {
+    sqrt: Math.sqrt, log: Math.log10, ln: Math.log, abs: Math.abs, exp: Math.exp,
+    sin: value => Math.sin(toRadians(value)), cos: value => Math.cos(toRadians(value)),
+    tan: value => Math.abs(Math.cos(toRadians(value))) < 1e-15 ? NaN : Math.tan(toRadians(value))
+  };
+  const constants = { pi: Math.PI, e: Math.E, ans: answer };
   const priorities = { "+": 1, "-": 1, "*": 2, "/": 2, "^": 3 };
   let position = 0;
   function evaluate(minimum) {
     const token = tokens[position++];
     let value;
     if (token === "-" || token === "+") value = (token === "-" ? -1 : 1) * evaluate(3);
-    else if (token === "pi") value = Math.PI;
+    else if (Object.hasOwn(constants, token)) value = constants[token];
     else if (token === "(" || Object.hasOwn(functions, token)) {
       if (token !== "(" && tokens[position++] !== "(") return NaN;
       value = evaluate(1);
       if (tokens[position++] !== ")") return NaN;
       if (token !== "(") value = functions[token](value);
     } else value = Number(token);
+    if (!Number.isFinite(value)) return NaN;
     while (priorities[tokens[position]] >= minimum) {
       const operator = tokens[position++];
       const next = evaluate(priorities[operator] + (operator === "^" ? 0 : 1));
@@ -48,6 +55,7 @@ function praxis5003Calculate(expression) {
       else if (operator === "*") value *= next;
       else if (operator === "/") value /= next;
       else value **= next;
+      if (!Number.isFinite(value)) return NaN;
     }
     return value;
   }
