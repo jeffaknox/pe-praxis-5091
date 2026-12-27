@@ -1100,7 +1100,8 @@ function render() {
       praxis5005Category?.title || (topic === "topics" ? "Praxis 5005 Study Topics" : "Praxis 5005 Science Guide")) + " | Teacher Licensure Exams" :
     praxis5004Page ? ((child === "study-lab" && praxis5004StudyLabs[subId]?.title) || readingAssessments[praxis5004Exam + "-" + topic]?.title || (subpage === "skill" && praxis5004Lessons.get(subId)?.title) || praxis5004Topics[activity] ||
       praxis5004Category?.title || (topic === "topics" ? "Praxis 5004 Study Topics" : "Praxis 5004 Social Studies Guide")) + " | Teacher Licensure Exams" :
-    praxis5003Page ? (readingAssessments[praxis5003Exam + "-" + topic]?.title || praxis5003Skill?.title || praxis5003Topics[activity] ||
+    praxis5003Page ? (readingAssessments[praxis5003Exam + "-" + topic]?.title ||
+      (praxis5003Skill && child === "model-lab" && praxis5003FoundationLabs[subId]?.title) || praxis5003Skill?.title || praxis5003Topics[activity] ||
       praxis5003Category?.title || (topic === "topics" ? "Praxis 5003 Study Topics" : "Praxis 5003 Mathematics Study Guide")) + " | Teacher Licensure Exams" :
     praxis5002Page ? (readingAssessments[praxis5002Exam + "-" + topic]?.title || (praxis5002Section && praxis5002Lessons[activity]?.[0]) ||
       praxis5002Section?.title || (topic === "topics" ? "Praxis 5002 Study Topics" : "Praxis 5002 Study Guide")) + " | Teacher Licensure Exams" :
@@ -1154,7 +1155,7 @@ function render() {
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
     praxis5005Page ? praxis5005PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
     praxis5004Page ? praxis5004PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
-    praxis5003Page ? praxis5003PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined) :
+    praxis5003Page ? praxis5003PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
     praxis5002Page ? praxis5002TopicPage(topic, activity) :
     praxisReadingPage && topic === "topics" ? praxis5205TopicIndex() :
     nesReadingPage && topic === "topics" ? nes890ObjectiveIndex() :

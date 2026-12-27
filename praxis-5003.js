@@ -92,7 +92,7 @@ function praxis5003Outline(sections, expandSkills = false) {
   </section>`).join("");
 }
 
-function praxis5003PageContent(topic, activity, skillId) {
+function praxis5003PageContent(topic, activity, skillId, child) {
   if (["diagnostic", "full-exam"].includes(topic)) return readingAssessmentPage(praxis5003Exam + "-" + topic, activity);
   const base = praxis5003Route;
   if (topic === "teaching" && !activity) return praxis5003TeachingIndex();
@@ -124,7 +124,7 @@ function praxis5003PageContent(topic, activity, skillId) {
   const index = catalog.findIndex(item => item.id === activity && item.section === section);
   if (index < 0) return notFound();
   const current = catalog[index];
-  if (skillId) return praxis5003SkillPage(current, skillId);
+  if (skillId) return praxis5003SkillPage(current, skillId, child);
   const previous = catalog[index - 1];
   const next = catalog[index + 1];
   const skills = praxis5003Skills(activity);
@@ -153,9 +153,10 @@ function praxis5003SkillCatalog() {
   })));
 }
 
-function praxis5003SkillPage(topic, skillId) {
+function praxis5003SkillPage(topic, skillId, child) {
   const skill = praxis5003SkillLessons.get(skillId);
   if (!skill || praxis5003TopicId(skillId) !== topic.id) return notFound();
+  if (child) return child === "model-lab" ? praxis5003FoundationLab(skillId) : notFound();
   const list = praxis5003SkillCatalog();
   const position = list.findIndex(entry => entry.id === skillId);
   const previous = list[position - 1], next = list[position + 1];
@@ -170,6 +171,9 @@ function praxis5003SkillPage(topic, skillId) {
     ${praxis5003TeachingCases.has(skillId) ? '<div class="actions"><button class="button" type="button" data-math-teaching-jump>Jump to Recognize and Reteach</button></div>' : ""}
     <section class="lesson subsection">
       <h2>What You Need to Learn</h2><p>${html(praxis5003WorkbookTargets[skillId])}</p>
+    </section>
+    ${praxis5003FoundationSection(skillId)}
+    <section class="lesson subsection">
       <h2>How It Works</h2><p>${html(skill.concept)}</p>
       <h2>Worked Example</h2><p>${html(skill.worked)}</p>
       ${praxis5003Contrasts.has(skillId) ? `<h2>Compare Cases</h2><p>${html(praxis5003Contrasts.get(skillId))}</p>` : ""}
