@@ -138,11 +138,10 @@ function praxis5002TopicPage(topic, activity, subpage) {
     ${praxis5002SkillPractice(id)}
     ${literacyTopicControls(praxis5002Exam, id)}
     ${readingTopicQuiz(praxis5002Exam, id)}
-    <nav class="actions subsection" aria-label="Study topic navigation">
-      ${next ? button("Next Topic · " + next.title, next.path, true) : button("Open My Study Plan", praxis5002Route + "/progress", true)}
-      ${previous ? button("Previous Topic · " + previous.title, previous.path) : ""}
-      ${button("All Study Topics", praxis5002Route + "/topics")}
-    </nav>
+    ${studyTopicNavigation(previous, next, {
+      back: {title: "All Study Topics", path: praxis5002Route + "/topics"},
+      finish: {title: "Open My Study Plan", path: praxis5002Route + "/progress"}
+    })}
   </article>`;
 }
 

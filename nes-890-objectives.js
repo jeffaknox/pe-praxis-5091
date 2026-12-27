@@ -147,9 +147,10 @@ function nes890ObjectivePage(objective, topic, subpage) {
   if (subpage) return subpage === "study-lab" && topic ? nes890FoundationLabPage(topic) : notFound();
   if (topic) {
     const [id, title, explanation, example, check, target, prompt] = topic;
-    const index = objective.topics.indexOf(topic);
-    const previous = objective.topics[index - 1];
-    const next = objective.topics[index + 1];
+    const catalog = literacyStudyCatalog("nes-890");
+    const index = catalog.findIndex(entry => entry.path === path + "/" + id);
+    const previous = catalog[index - 1];
+    const next = catalog[index + 1];
     return `
       <article class="narrow">
         <a class="breadcrumb" href="#${path}">Objective ${objective.id} · ${html(objective.title)}</a>
@@ -182,13 +183,15 @@ function nes890ObjectivePage(objective, topic, subpage) {
         ${literacyVideoStudy("nes-890", id)}
         ${literacyTopicControls("nes-890", id)}
         ${nes890TopicQuiz(id)}
-        <nav class="actions subsection" aria-label="Study topic navigation">
-          ${previous ? button("Previous topic", path + "/" + previous[0]) : button("Objective overview", path)}
-          ${next ? button("Next topic · " + next[1], path + "/" + next[0], true) : button("Back to objective overview", path, true)}
-        </nav>
+        ${studyTopicNavigation(previous, next, {
+          back: next && {title: "Objective Overview", path},
+          finish: {title: "Back to Objective Overview", path}
+        })}
       </article>`;
   }
-  const next = nes890Objectives[nes890Objectives.indexOf(objective) + 1];
+  const index = nes890Objectives.indexOf(objective);
+  const previous = nes890Objectives[index - 1];
+  const next = nes890Objectives[index + 1];
   return `
     <article class="narrow">
       <a class="breadcrumb" href="#${nesReadingRoute}/topics">All NES 890 objectives</a>
@@ -209,10 +212,10 @@ function nes890ObjectivePage(objective, topic, subpage) {
           <li><a href="#${path}/${id}">${id} · ${html(title)}</a><div class="meta">${html(target)}</div></li>`).join("")}
         </ul>
       </section>
-      <nav class="actions subsection" aria-label="Study objective navigation">
-        ${button(objective.section.id === "open-response" ? "Open Response Preparation" : "Subarea review and quiz", sectionPath)}
-        ${next ? button("Next objective · " + next.id, nes890ObjectivePath(next.id), true) : ""}
-      </nav>
+      ${studyTopicNavigation(previous && {title: previous.title, path: nes890ObjectivePath(previous.id)},
+        next && {title: next.title, path: nes890ObjectivePath(next.id)}, {
+          back: {title: objective.section.id === "open-response" ? "Open Response Preparation" : "Subarea Review and Quiz", path: sectionPath}
+        })}
       <p class="elementary-source">${link(nesReadingFramework, "Pearson framework and objectives")}</p>
     </article>`;
 }

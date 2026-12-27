@@ -113,6 +113,16 @@ function link(url, label, className) {
 }
 const button = (label, target, primary = false) =>
   '<a class="button' + (primary ? " primary" : "") + '" href="#' + target + '">' + html(label) + '</a>';
+function studyTopicNavigation(previous, next, { back, finish } = {}) {
+  const primary = next
+    ? button("Next Topic · " + next.title, next.path, true)
+    : finish ? button(finish.title, finish.path, true) : "";
+  return `<nav class="actions subsection" aria-label="Study topic navigation">
+    ${primary}
+    ${previous ? button("Previous Topic · " + previous.title, previous.path) : ""}
+    ${back ? button(back.title, back.path) : ""}
+  </nav>`;
+}
 const intro = (title, description) => '<div class="page-intro"><h1>' + html(title) +
   '</h1><p>' + html(description) + '</p></div>';
 const startButton = (label, mode, primary = false) => '<button type="button" class="button' +
@@ -505,9 +515,10 @@ function conceptPage(concept) {
         '<div data-answer-feedback aria-live="polite"></div></fieldset>';
     }).join("") +
     '<div id="check-feedback" aria-live="polite"></div></form></section>' +
-    '<div class="actions">' + completeButton(concept) +
-    (previous ? button("Previous concept", topicRoute(previous)) : '') +
-    (next ? button("Next concept", topicRoute(next)) : '') + '</div></article></div>';
+    '<div class="actions">' + completeButton(concept) + '</div>' +
+    studyTopicNavigation(previous && {title: previous.title, path: topicRoute(previous)},
+      next && {title: next.title, path: topicRoute(next)},
+      {finish: {title: "All Study Topics", path: "study"}}) + '</article></div>';
 }
 function explainAnswer(question, correct) {
   return '' + (correct ? 'Correct.' : 'Correct answer: ' + sentence(question.choices[0])) +

@@ -90,10 +90,17 @@ function praxis5005PageContent(category, topic, id, activity) {
     ${button("Practice This Category",base+"/practice/"+category,true)}</article>`;
   const cluster = praxis5005TopicCatalog.find(candidate=>candidate.id===topic && candidate.section===section);
   if (!cluster) return notFound();
-  if (!id) return `<article class="narrow"><a class="breadcrumb" href="#${base}/${category}">${html(section.title)}</a>
-    ${intro(cluster.title,"Praxis 5005 · "+topic)}
-    ${praxis5005LessonList(praxis5005LessonCatalog.filter(item=>praxis5005TopicId(item.id)===topic))}
-    ${button("Practice This Topic",base+"/practice/"+topic,true)}</article>`;
+  if (!id) {
+    const position = praxis5005TopicCatalog.indexOf(cluster);
+    return `<article class="narrow"><a class="breadcrumb" href="#${base}/${category}">${html(section.title)}</a>
+      ${intro(cluster.title,"Praxis 5005 · "+topic)}
+      ${praxis5005LessonList(praxis5005LessonCatalog.filter(item=>praxis5005TopicId(item.id)===topic))}
+      ${button("Practice This Topic",base+"/practice/"+topic,true)}
+      ${studyTopicNavigation(praxis5005TopicCatalog[position - 1], praxis5005TopicCatalog[position + 1], {
+        back: {title: "Back to Content Category", path: base + "/" + category},
+        finish: {title: "All Study Topics", path: base + "/topics"}
+      })}</article>`;
+  }
   const lesson = praxis5005Lessons.get(id);
   if (!lesson || praxis5005TopicId(id)!==topic) return notFound();
   if (activity) return activity === "visual-lab" && Object.hasOwn(praxis5005MediaLabs,id) ? praxis5005MediaLab(id) : notFound();
@@ -127,10 +134,10 @@ function praxis5005PageContent(category, topic, id, activity) {
     </section>
     ${literacyTopicControls(praxis5005Exam,id)}
     ${readingTopicQuiz(praxis5005Exam,id)}
-    <div class="actions">${previous ? button("Previous Skill · "+previous.title,previous.path) : ""}
-      ${button("Back to Topic",cluster.path)}
-      ${next ? button("Next Skill · "+next.title,next.path,true) : button("Open My Study Plan",base+"/progress",true)}
-    </div></article>`;
+    ${studyTopicNavigation(previous, next, {
+      back: {title: "Back to Topic", path: cluster.path},
+      finish: {title: "Open My Study Plan", path: base + "/progress"}
+    })}</article>`;
 }
 
 function praxis5005FullSummary(report) {

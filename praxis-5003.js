@@ -139,10 +139,10 @@ function praxis5003PageContent(topic, activity, skillId, child) {
     </section>
     ${praxis5003Exhibit(activity)}
     ${readingTopicQuiz(praxis5003Exam, current.id)}
-    <div class="actions">
-      ${previous ? button("Previous Topic · " + previous.title, previous.path) : button("All Study Topics", base + "/topics")}
-      ${next ? button("Next Topic · " + next.title, next.path, true) : button("Open My Study Plan", base + "/progress", true)}
-    </div>
+    ${studyTopicNavigation(previous, next, {
+      back: !previous && {title: "All Study Topics", path: base + "/topics"},
+      finish: {title: "Open My Study Plan", path: base + "/progress"}
+    })}
   </article>`;
 }
 
@@ -188,11 +188,10 @@ function praxis5003SkillPage(topic, skillId, child) {
     ${praxis5003TeachingSection(skillId)}
     ${literacyTopicControls(praxis5003Exam, skillId)}
     <div class="math-skill-quiz">${readingTopicQuiz(praxis5003Exam, skillId)}</div>
-    <div class="actions">
-      ${previous ? button("Previous Skill · " + previous.title, previous.path) : ""}
-      ${button("Back to Topic", topic.path)}
-      ${next ? button("Next Skill · " + next.title, next.path, true) : button("Open My Study Plan", praxis5003Route + "/progress", true)}
-    </div>
+    ${studyTopicNavigation(previous, next, {
+      back: {title: "Back to Topic", path: topic.path},
+      finish: {title: "Open My Study Plan", path: praxis5003Route + "/progress"}
+    })}
   </article>`;
 }
 

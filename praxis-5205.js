@@ -188,10 +188,9 @@ function praxisReadingSection(section) {
         ${sharedPractice ? '<li><a href="#tennessee/elementary-education/literacy">Shared phonics lesson and Praxis writing exercise</a></li>' : ""}
       </ul>
       ${elementaryLessonCompletion("praxis-5205", section.id)}
-      <nav aria-label="Praxis 5205 study sections" class="actions">
-        ${previous ? button("Previous section", praxisReadingRoute + "/" + previous.id) : ""}
-        ${next ? button("Next section", praxisReadingRoute + "/" + next.id, true) : button("All six sections", praxisReadingRoute, true)}
-      </nav>
+      ${studyTopicNavigation(previous && {title: previous.title, path: praxisReadingRoute + "/" + previous.id},
+        next && {title: next.title, path: praxisReadingRoute + "/" + next.id},
+        {finish: {title: "All Six Sections", path: praxisReadingRoute}})}
     </article>`;
 }
 

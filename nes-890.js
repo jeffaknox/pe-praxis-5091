@@ -187,6 +187,7 @@ function nesReadingHome() {
 
 function nesReadingLesson(section) {
   const index = nesReadingSections.indexOf(section);
+  const previous = nesReadingSections[index - 1];
   const next = nesReadingSections[index + 1];
   return `
     <article class="narrow">
@@ -216,10 +217,9 @@ function nesReadingLesson(section) {
       ${literacyKnowledgeCheck("nes-890-" + section.id + "-check")}
       <p class="elementary-source">${link(nesReadingFramework, "Pearson framework and objectives")}</p>
       ${elementaryLessonCompletion("nes-890", section.id)}
-      <nav aria-label="NES 890 study sections" class="actions">
-        ${button("All four subareas", nesReadingRoute)}
-        ${next ? button("Next subarea", nesReadingRoute + "/" + next.id, true) : ""}
-      </nav>
+      ${studyTopicNavigation(previous && {title: previous.title, path: nesReadingRoute + "/" + previous.id},
+        next && {title: next.title, path: nesReadingRoute + "/" + next.id},
+        {back: {title: "All Four Subareas", path: nesReadingRoute}})}
     </article>`;
 }
 

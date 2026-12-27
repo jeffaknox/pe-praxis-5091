@@ -257,8 +257,8 @@ function praxis5205AssessmentOverview() {
 function praxis5205TopicPage(section, topic) {
   const [code, title, outcomes] = topic;
   const parent = praxisReadingRoute + "/" + section.id;
-  const orderedTopics = praxis5205CategoryTopics(section);
-  const index = orderedTopics.indexOf(topic);
+  const orderedTopics = literacyStudyCatalog("praxis-5205");
+  const index = orderedTopics.findIndex(entry => entry.path === praxis5205TopicPath(section, code));
   const previous = orderedTopics[index - 1];
   const next = orderedTopics[index + 1];
   return `
@@ -291,11 +291,10 @@ function praxis5205TopicPage(section, topic) {
       ${literacyVideoStudy("praxis-5205", code)}
       ${literacyTopicControls("praxis-5205", code)}
       ${readingTopicQuiz("praxis-5205", code)}
-      <nav class="actions subsection" aria-label="Praxis 5205 topic navigation">
-        ${button("Back to content category", parent)}
-        ${previous ? button("Previous topic · " + previous[0], praxis5205TopicPath(section, previous[0])) : ""}
-        ${next ? button("Next topic · " + next[0], praxis5205TopicPath(section, next[0]), true) : ""}
-        ${section.number === "VI" ? button("Open Response Preparation", parent + "/workshop") : ""}
-      </nav>
+      ${studyTopicNavigation(previous, next, {
+        back: {title: "Back to Content Category", path: parent},
+        finish: {title: "All Study Topics", path: praxisReadingRoute + "/topics"}
+      })}
+      ${section.number === "VI" ? `<div class="actions">${button("Open Response Preparation", parent + "/workshop")}</div>` : ""}
     </article>`;
 }

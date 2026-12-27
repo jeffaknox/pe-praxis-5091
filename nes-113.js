@@ -203,11 +203,10 @@ function nes113TopicPage(entry) {
     ${literacyTopicControls(nes113Exam,entry.id)}
     <p class="meta">Start with practice on this lesson, then use the remaining questions to review related concepts in the competency.</p>
     ${readingTopicQuiz(nes113Exam,entry.id)}
-    <nav class="actions subsection" aria-label="Study topic navigation">
-      ${previous ? button("Previous Topic",previous.path) : ""}
-      ${button("Competency Overview",entry.competency.path)}
-      ${next ? button("Next Topic · "+next.title,next.path,true) : button("All Study Topics",nes113Route+"/topics",true)}
-    </nav>
+    ${studyTopicNavigation(previous, next, {
+      back: {title: "Competency Overview", path: entry.competency.path},
+      finish: {title: "All Study Topics", path: nes113Route + "/topics"}
+    })}
   </article>`;
 }
 

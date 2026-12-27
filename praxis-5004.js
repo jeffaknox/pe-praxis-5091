@@ -235,11 +235,18 @@ function praxis5004PageContent(category, topic, id, activity) {
   const cluster = praxis5004TopicCatalog.find(candidate=>candidate.id===topic && candidate.section===section);
   if (!cluster) return notFound();
   const lessons = praxis5004LessonCatalog.filter(item=>praxis5004TopicId(item.id)===topic);
-  if (!id) return `<article class="narrow"><a class="breadcrumb" href="#${base}/${category}">${html(section.title)}</a>
-    ${intro(cluster.title,"Praxis 5004 · "+topic)}
-    <ol class="math-skill-list">${lessons.map(item=>`<li><a href="#${item.path}">${html(item.id+" · "+item.title)}</a></li>`).join("")}</ol>
-    ${praxis5004Exhibit(topic)}
-    ${button("Practice This Topic",base+"/practice/"+topic,true)}</article>`;
+  if (!id) {
+    const position = praxis5004TopicCatalog.indexOf(cluster);
+    return `<article class="narrow"><a class="breadcrumb" href="#${base}/${category}">${html(section.title)}</a>
+      ${intro(cluster.title,"Praxis 5004 · "+topic)}
+      <ol class="math-skill-list">${lessons.map(item=>`<li><a href="#${item.path}">${html(item.id+" · "+item.title)}</a></li>`).join("")}</ol>
+      ${praxis5004Exhibit(topic)}
+      ${button("Practice This Topic",base+"/practice/"+topic,true)}
+      ${studyTopicNavigation(praxis5004TopicCatalog[position - 1], praxis5004TopicCatalog[position + 1], {
+        back: {title: "Back to Content Category", path: base + "/" + category},
+        finish: {title: "All Study Topics", path: base + "/topics"}
+      })}</article>`;
+  }
   const lesson = praxis5004Lessons.get(id);
   if (!lesson || praxis5004TopicId(id)!==topic) return notFound();
   if (activity) return activity === "study-lab" && Object.hasOwn(praxis5004StudyLabs,id) ? praxis5004StudyLab(id) : notFound();
@@ -264,10 +271,10 @@ function praxis5004PageContent(category, topic, id, activity) {
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.answer)}</p></details></section>
     ${literacyTopicControls(praxis5004Exam,id)}
     ${readingTopicQuiz(praxis5004Exam,id)}
-    <div class="actions">${previous ? button("Previous Skill · "+previous.title,previous.path) : ""}
-      ${button("Back to Topic",cluster.path)}
-      ${next ? button("Next Skill · "+next.title,next.path,true) : button("Open My Study Plan",base+"/progress",true)}
-    </div></article>`;
+    ${studyTopicNavigation(previous, next, {
+      back: {title: "Back to Topic", path: cluster.path},
+      finish: {title: "Open My Study Plan", path: base + "/progress"}
+    })}</article>`;
 }
 
 function praxis5004FullSummary(report) {

@@ -261,10 +261,9 @@ function nesReading(sections) {
 function nesLessonPage(lesson) {
   const [, domainId, competencyTitle] = nesCompetencies.find(([code]) => lesson.code === code);
   const domain = nesDomains.find(item => item.id === domainId);
-  const lessons = allNesLessons.filter(item => item.code === lesson.code);
-  const position = lessons.indexOf(lesson);
-  const previous = lessons[position - 1];
-  const next = lessons[position + 1];
+  const position = allNesLessons.indexOf(lesson);
+  const previous = allNesLessons[position - 1];
+  const next = allNesLessons[position + 1];
   const support = nesSharedStudy.lessons[lesson.id];
   const readings = [...new Set([...support.topics, ...(lesson.shared ?? []), ...(lesson.appliedReading ?? [])])].map(id => topicById.get(id));
   const questions = nesLessonQuestions(lesson);
@@ -317,9 +316,10 @@ function nesLessonPage(lesson) {
     (referenceLinks.size ? '<details class="subsection extra-reading"><summary>References</summary><ul class="refs">' +
       [...referenceLinks].map(([label, url]) => '<li>' + link(url, label) + '</li>').join("") + '</ul></details>' : '') +
     '<p class="meta">Alignment: ' + link(nesFramework, "Pearson NES 516 framework") + '</p>' +
-    '<div class="actions">' + (previous ? button("Previous lesson", "nes/lesson/" + previous.id) : '') +
-    (next ? button("Next lesson", "nes/lesson/" + next.id, true) : button("Back to competency " + lesson.code, "nes/competency/" + lesson.code, true)) +
-    '</div></article></div>';
+    studyTopicNavigation(previous && {title: previous.title, path: "nes/lesson/" + previous.id},
+      next && {title: next.title, path: "nes/lesson/" + next.id}, {
+        finish: {title: "Back to Competency " + lesson.code, path: "nes/competency/" + lesson.code}
+      }) + '</article></div>';
 }
 
 function nesRoute(kind, id) {
