@@ -4,7 +4,7 @@ const praxis5004FoundationImages = {
   "I.C.5": ["Migrant Mother, Nipomo, California, 1936","social-migrant-mother.jpg",721,900,
     "Dorothea Lange’s black-and-white photograph of Florence Owens Thompson with three children.",
     "Start by describing what you can see and identifying the photographer, place and date. Then ask what other evidence you would need to connect this household’s situation with a national pattern or a particular New Deal program.",
-    "https://hdl.loc.gov/loc.pnp/fsa.8b29516","Dorothea Lange · Library of Congress"],
+    "https://hdl.loc.gov/loc.pnp/fsa.8b29516","Dorothea Lange · Library of Congress · No known restrictions"],
   "I.G.1": ["The First Page of the U.S. Constitution","social-constitution-page-one.jpg",500,605,
     "The first page of the signed U.S. Constitution, beginning with the Preamble and Article I.",
     "The Preamble states purposes. Article I begins the institutional framework by establishing the legislative branch. Use the National Archives transcription to distinguish statements of purpose from grants of power.",

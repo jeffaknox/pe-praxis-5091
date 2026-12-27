@@ -30,7 +30,7 @@ const resourcePublishers = {
   "open.varsityuniversity.org": "OPEN Phys Ed",
   "openstax.org": "OpenStax",
   "operations.nfl.com": "NFL",
-  "oregoninstructionalframeworks.org": "Regional Educational Laboratory Southeast",
+  "oregoninstructionalframeworks.org": "Regional Educational Laboratory Southeast via Oregon Instructional Frameworks",
   "orienteering.sport": "International Orienteering Federation",
   "praxis.ets.org": "ETS",
   "pressbooks.bccampus.ca": "BCcampus",

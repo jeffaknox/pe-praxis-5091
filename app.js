@@ -845,20 +845,6 @@ function sourcesPage() {
     Object.entries(sources).filter(([key]) => key !== "ets").map(([, entry]) => '<li>' + link(entry[1], entry[0]) + '</li>').join("") +
     '</ul></section></div>';
 }
-function contentCredits() {
-  return '<div class="narrow">' + intro("Content and Media Credits", "Study lessons, case exhibits, and practice questions were written for Teacher Licensure Exams.") +
-    '<section class="panel"><h2>Publisher Materials and Videos</h2>' +
-    '<p>Exam outlines, registration details, and publisher samples are available through the ETS and Pearson links in each guide. External links identify the publisher or official uploader and open on its site. Some resources require a subscription, account, or course access. Third-party video and document links use the provider’s own pages. Illustrated classroom and gym scenes were generated for the study guides.</p></section>' +
-    '<section class="panel subsection"><h2>Anatomy Diagram Credits</h2><ul class="refs"><li>' +
-    link("https://commons.wikimedia.org/wiki/File:701_Axial_Skeleton-01.jpg", "Axial Skeleton by OpenStax College") + ' · ' +
-    link("https://creativecommons.org/licenses/by/3.0/", "CC BY 3.0") + '</li><li>' +
-    link("https://commons.wikimedia.org/wiki/File:808_Hip_Bone.jpg", "Hip Bone by OpenStax College") + ' · ' +
-    link("https://creativecommons.org/licenses/by/3.0/", "CC BY 3.0") + '</li><li>' +
-    link("https://commons.wikimedia.org/wiki/File:Anterior_View_of_Muscles.jpg", "Anterior View of Muscles") + ' and ' +
-    link("https://commons.wikimedia.org/wiki/File:Posterior_View_of_Muscles.jpg", "Posterior View of Muscles") +
-    ', OpenStax illustrations cropped by CFCF · ' + link("https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 4.0") +
-    '</li></ul><p>The identification exercises display cropped views and practice markers. The diagram portions retain their listed licenses.</p></section></div>';
-}
 function notFound() {
   return intro("Page unavailable", "Choose a lesson from the study guide.") + button("Browse lessons", "study", true);
 }

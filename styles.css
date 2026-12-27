@@ -776,3 +776,9 @@ dfn {font-style:normal;font-weight:700}
 .science-calculator-keys button.primary { background: var(--green); color: white; }
 .science-calculator-keys button.primary:hover { background: var(--deep); }
 #science-calculator-note { margin-top: .65rem; }
+
+.credits-assets li + li { margin-top: .75rem; }
+.credits-assets li p { margin: .15rem 0 0; }
+.credits-publisher { margin-top: .65rem; }
+.credits-filter { display: grid; gap: .3rem; font-weight: 650; margin-block: .95rem .55rem; }
+.credits-filter input { width: 100%; }

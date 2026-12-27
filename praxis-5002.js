@@ -3,7 +3,7 @@
 const praxis5002Videos = {
   "I.A.1": ["https://www.youtube.com/watch?v=-_LgkT9lyZU", "IES Foundational Skills to Support Reading for Understanding", "Identify a spoken-only task. Explain what changes when the teacher introduces a printed letter.", "Institute of Education Sciences"],
   "I.A.2": ["https://www.youtube.com/watch?v=-_LgkT9lyZU", "IES Foundational Skills to Support Reading for Understanding", "Find an explicit decoding example and describe an independent check with a fresh word.", "Institute of Education Sciences"],
-  "I.B.1": ["https://oregoninstructionalframeworks.org/resource/video-6-narrative-language-main-idea-rel-southeast/", "REL Southeast Main Idea Video", "Which details did the teacher keep or leave out when building the main idea? How would you check for transfer?", "Oregon Instructional Frameworks (REL Southeast video)"],
+  "I.B.1": ["https://oregoninstructionalframeworks.org/resource/video-6-narrative-language-main-idea-rel-southeast/", "REL Southeast Main Idea Video", "Which details did the teacher keep or leave out when building the main idea? How would you check for transfer?", "Regional Educational Laboratory Southeast via Oregon Instructional Frameworks"],
   "II.A.2": ["https://ies.ed.gov/use-work/resource-library/resource/video/instructional-strategies-teaching-writing-elementary-students", "IES Instructional Strategies for Teaching Writing", "Identify a move that develops draft content. Explain how feedback about punctuation would target a different need.", "Institute of Education Sciences"]
 };
 
