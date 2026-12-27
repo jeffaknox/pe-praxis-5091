@@ -144,7 +144,7 @@ function contentCredits() {
     <section class="panel subsection" id="image-credits" tabindex="-1">
       <h2>Third-Party Images and Diagrams</h2>
       <ul class="refs credits-assets">${thirdPartyImageCredits.map(item => `<li data-credited-image="${html(item.file)}">
-        <strong>${html(item.title)}</strong><p>${html(item.credit)}.</p>
+        <strong>${html(item.title)}</strong><p>${sentence(item.credit)}</p>
         ${item.note ? `<p>${html(item.note)}</p>` : ""}
         <p>${[creditsSourceLink(item.source), creditsSourceLink(item.rights), `<a href="#${html(item.path)}">View in the Study Guide</a>`].filter(Boolean).join(" · ")}</p>
       </li>`).join("")}</ul>
