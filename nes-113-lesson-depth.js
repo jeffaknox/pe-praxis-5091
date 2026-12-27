@@ -153,7 +153,7 @@ const nes113DepthVisuals = {
     "Use the labels to calculate the actual increase of eight checkouts. A bar chart beginning at zero makes lengths proportional to the values they encode."),
   "0007.2": () => nes113DepthImage("riverfront.jpg", "Read the Features of a Riverfront", 1536, 1024,
     "A curving river and wooded banks sit beside a paved path. A timber footbridge crosses the river downstream.",
-    "Fictional riverfront, illustrated with an original AI-generated image. Point to one physical feature and one built feature, then explain what the image leaves unknown."),
+    "Fictional riverfront. Point to one physical feature and one built feature, then explain what the image leaves unknown."),
   "0007.5": () => nes113DepthImage("population-distribution.webp", "Equal Density, Different Settlement Patterns", 1320, 760,
     "Both districts have twelve dots and cover the same area. River District's dots cluster along a valley. Plain District's dots are scattered.",
     "Each dot stands for 200 people. The same population in the same area gives equal average density. The dot positions reveal different population distributions."),
