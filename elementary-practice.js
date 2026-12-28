@@ -4,6 +4,7 @@ const literacyPracticeBanks = new Map();
 const literacyPracticeMemory = new Map();
 
 function literacyPracticeSections(exam) {
+  if (exam === nes114Exam) return nes114Sections;
   if (exam === nes113Exam) return nes113Sections;
   if (exam === praxis5003Exam) return praxis5003Sections;
   if (exam === praxis5004Exam) return praxis5004Sections;
@@ -77,6 +78,7 @@ function literacyPracticePool(exam) {
 }
 
 function literacyQuizItems(exam, id) {
+  if (exam === nes114Exam) return nes114QuizItems(id);
   if (exam === nes113Exam) return nes113QuizItems(id);
   if (exam === praxis5003Exam) return praxis5003QuizBank[id] || praxis5003SkillQuiz(id);
   if (exam === praxis5004Exam) return praxis5004SkillQuiz(id);
@@ -137,7 +139,8 @@ function literacyPracticeCards(exam, selectedSection) {
   const queueCount = Object.keys(literacyReviewKeys(exam)).filter(key => bank.has(key)).length;
   const sections = literacyPracticeSections(exam);
   const selected = sections.find(section => section.id === selectedSection);
-  const selectedTopic = (exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) && literacyTopicByExam[exam].get(selectedSection);
+  const selectedTopic = (exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam || exam === nes114Exam) &&
+    literacyTopicByExam[exam].get(selectedSection);
   const start = (mode, label, section = "") => `<button type="button" class="button" data-literacy-practice-start="${mode}" data-literacy-practice-section="${section}" ${state.run ? "disabled" : ""}>${html(label)}</button>`;
   const actions = state.run
     ? `<div class="panel subsection"><p>A ${html(state.run.title.toLowerCase())} set is in progress.</p><div class="actions">
@@ -164,7 +167,7 @@ function literacyPracticeCards(exam, selectedSection) {
         <p>Answer 15 questions from one area with feedback as you go.</p>
         <div class="actions">${sections.map(section => start("section", section.title, section.id)).join("")}</div>
       </section>
-      ${exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam ? `<details class="panel subsection"><summary>Practice by Study Topic</summary>
+      ${exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam || exam === nes114Exam ? `<details class="panel subsection"><summary>Practice by Study Topic</summary>
         <div class="actions">${(exam === praxis5004Exam ? praxis5004TopicCatalog : exam === praxis5005Exam ? praxis5005TopicCatalog : [...literacyTopicByExam[exam].values()]).map(topic => start("topic", topic.title, topic.id)).join("")}</div>
       </details>` : ""}
       <div class="actions">${button("Open diagnostic", readingAssessmentPath(diagnostic))}
@@ -177,7 +180,8 @@ function newLiteracyPractice(exam, mode, section) {
   const bank = literacyPracticePool(exam);
   const sections = literacyPracticeSections(exam);
   const selected = sections.find(item => item.id === section);
-  const topic = (exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) && literacyTopicByExam[exam].get(section);
+  const topic = (exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam || exam === nes114Exam) &&
+    literacyTopicByExam[exam].get(section);
   const titles = { mixed: "Mixed Review", timed: "Short Timed Practice", missed: "Missed-Question Review", section: selected?.title, topic: topic?.title };
   if (!Object.hasOwn(titles, mode) || !titles[mode]) return null;
   const candidates = mode === "missed"
@@ -190,7 +194,7 @@ function newLiteracyPractice(exam, mode, section) {
   const families = new Set();
   for (const item of shuffled(candidates)) {
     const family = item.family || item.prompt;
-    if (mode !== "missed" && !(exam === praxis5004Exam && mode === "topic") && families.has(family)) continue;
+    if (mode !== "missed" && !([praxis5004Exam, nes114Exam].includes(exam) && mode === "topic") && families.has(family)) continue;
     families.add(family);
     if (!bySection.has(item.section)) bySection.set(item.section, []);
     bySection.get(item.section).push(item);

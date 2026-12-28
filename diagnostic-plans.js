@@ -95,8 +95,9 @@ function readingDiagnosticSummary(kind, report) {
   } else if (exam === "praxis-5002") {
     sections = [...literacyTopicByExam[exam].values()].map(({ id, title, path, section }) =>
       diagnosticSection(id, title, path, items.filter(item => item.topic === id), guide.route + "/practice/" + section.id));
-  } else if (exam === nes113Exam) {
-    sections = nes113Competencies.map(({ id, title, path, section }) => ({
+  } else if (exam === nes113Exam || exam === nes114Exam) {
+    const competencies = exam === nes114Exam ? nes114Competencies : nes113Competencies;
+    sections = competencies.map(({ id, title, path, section }) => ({
       ...diagnosticSection(id, title, path, items.filter(item => item.topic?.startsWith(id + ".")),
         guide.route + "/practice/" + section.id, 6),
       weight: section.weight
@@ -224,7 +225,7 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
           'Confirm your reasoning with a fresh case.') +
         (item.focus ? ' Revision focus: ' + html(item.focus) + '.' : '') + '</li>').join("") + '</ul>' : '') +
     '<div class="actions">' + button("Open Full-Length Practice", routes.next) +
-    (exam === nes113Exam ? button("Open Missed-Question Review", nes113Route + "/practice") : "") +
+    ([nes113Exam, nes114Exam].includes(exam) ? button("Open Missed-Question Review", literacyStudyRoutes[exam].route + "/practice") : "") +
     '</div>' + panels + '</section>';
 }
 
@@ -252,13 +253,14 @@ document.addEventListener("click", event => {
   const candidate = guestDiagnosticToUse(exam);
   if (!candidate || !window.confirm("Use the guest diagnostic you completed on this device to create your account study plan?")) return;
   keepDiagnosticSummary(exam, candidate);
-  if (exam === nes113Exam) {
-    const config = readingAssessments[nes113DiagnosticKey];
+  if (exam === nes113Exam || exam === nes114Exam) {
+    const {diagnostic} = literacyStudyRoutes[exam];
+    const config = readingAssessments[diagnostic];
     const guestReport = stored(config.guide.storagePrefix + config.route)?.report;
     if (guestReport?.completedAt === candidate.completedAt) {
-      const misses = readingAssessmentItemResults(nes113DiagnosticKey, guestReport)
+      const misses = readingAssessmentItemResults(diagnostic, guestReport)
         .filter(item => !item.right)
-        .map(item => ["exam:" + nes113DiagnosticKey + ":" + (item.number - 1), false]);
+        .map(item => ["exam:" + diagnostic + ":" + (item.number - 1), false]);
       updateLiteracyReview(exam, misses);
     }
   }

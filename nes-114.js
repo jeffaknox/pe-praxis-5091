@@ -1,0 +1,268 @@
+"use strict";
+
+const nes114Exam = "nes-114";
+const nes114Route = "tennessee/elementary-education/" + nes114Exam;
+const nes114DiagnosticKey = nes114Exam + "-diagnostic";
+const nes114FullKey = nes114Exam + "-full-exam";
+const nes114Preparation = "https://www.nestest.com/prepare/114";
+const nes114Details = "https://www.nestest.com/test/114";
+
+const nes114Sections = [
+  {id:"numeracy", title:"Numeracy", weight:25, questions:20, competencies:[
+    ["0001", "Counting and Whole-Number Operations"], ["0002", "Fractions, Decimals, Percents, Ratios, and Proportions"]
+  ]},
+  {id:"algebra-geometry-data", title:"Algebra, Geometry, Measurement, and Data Analysis", weight:25, questions:20, competencies:[
+    ["0003", "Operations, Patterns, Algebra, and Functions"], ["0004", "Geometry, Measurement, Data, and Probability"]
+  ]},
+  {id:"science", title:"Science", weight:30, questions:24, competencies:[
+    ["0005", "Life Sciences"], ["0006", "Earth and Space Sciences"], ["0007", "Physical Sciences"]
+  ]},
+  {id:"arts-health-fitness", title:"The Arts, Health, and Fitness", weight:20, questions:16, competencies:[
+    ["0008", "The Arts, Health, and Fitness"]
+  ]}
+];
+const nes114Competencies = nes114Sections.flatMap(section => section.competencies.map(([id,title]) => ({
+  id, title, section, path: nes114Route + "/competency-" + id
+})));
+const nes114ByCompetency = new Map(nes114Competencies.map(entry => [entry.id, entry]));
+const nes114Catalog = nes114Rows.map(([id, row, title, related, basics, worked, reteach, caseRow, sourcePages, target]) => {
+  const competency = nes114ByCompetency.get(id.split(".")[0]);
+  return {id, row, title, related, basics, worked, reteach, caseRow, sourcePages, target, competency, section:competency.section,
+    path:competency.path + "/" + id, terms:basics};
+});
+const nes114TopicById = new Map(nes114Catalog.map(entry => [entry.id, entry]));
+const nes114Guide = {
+  route:nes114Route, title:"NES 114 Study Guide", sections:nes114Sections,
+  storagePrefix:"nes-114-assessment-v1-", resultsHeading:"Results by Domain", timedExamRoute:"full-exam"
+};
+
+function nes114AssessmentItem(entry, id, row) {
+  const [prompt, correct, first, second, third, explanation] = row;
+  return {id, topic:entry.id, section:entry.section.id, path:entry.path, skill:entry.title,
+    prompt, options:[correct, first, second, third], explanation};
+}
+
+function nes114CaseKey(entry) {
+  if (nes114CaseData[entry.id]) return entry.id;
+  if (["0001.1","0001.2"].includes(entry.id)) return "counting";
+  if (entry.competency.id === "0001" && Number(entry.id.split(".")[1]) >= 10) return "whole-teaching";
+  if (entry.competency.id === "0002" && Number(entry.id.split(".")[1]) >= 10) return "rational-teaching";
+  return "";
+}
+
+function nes114CaseQuestions(entry) {
+  const scenarios = nes114CaseData[nes114CaseKey(entry)] ?? [];
+  return scenarios.flatMap(([label, scene], index) => {
+    const rotated = [...scenarios.slice(index + 1), ...scenarios.slice(0, index)];
+    const overlapping = entry.id === "0008.14" ? ["Spatial Awareness", "Levels", "Directionality"] : [];
+    const alternatives = rotated.filter(([term]) =>
+      term !== label && !(overlapping.includes(term) && overlapping.includes(label)));
+    const wrongCases = [...new Map(alternatives)].slice(0, 3);
+    const direct = {prompt:scene + " Which concept best applies?", options:[label, ...wrongCases.map(([term]) => term)],
+      explanation:label + " fits the observed action or evidence. " + entry.basics, key:"recognize-" + index};
+    direct.explanations = [direct.explanation, ...wrongCases.map(([term, example]) =>
+      term + " would fit this different example: " + example + " In this case, look for " + label.toLowerCase() + ".")];
+    if (scenarios.findIndex(([term]) => term === label) !== index) return [direct];
+    return [direct, {prompt:"Which classroom example best illustrates " + label.toLowerCase() + "?",
+      options:[scene, ...wrongCases.map(([,example]) => example)],
+      explanation:scene + " " + label + " is the idea that accounts for this evidence. " + entry.basics, key:"apply-" + index}];
+  });
+}
+
+function nes114RelatedQuiz(entry) {
+  const source = Number(entry.competency.id) <= 4 ? praxis5003SkillQuiz : praxis5005SkillQuiz;
+  const lists = entry.related.map(code => source(code).filter(item =>
+    item.numeric === undefined && item.options?.length >= 3 && new Set(item.options).size === item.options.length
+    && item.prompt && (item.explanation || item.explanations?.[0])));
+  return Array.from({length: Math.max(0, ...lists.map(list => list.length))}, (_, index) =>
+    lists.map((list, code) => list[index] && {...list[index], key:"model-" + entry.related[code] + "-" + index})).flat().filter(Boolean);
+}
+
+const nes114FullTopics = [
+  ["0001", [1,2,3,4,5,6,7,9,11,13]], ["0002", [1,2,3,4,5,6,7,8,11,15]],
+  ["0003", [1,2,3,4,5,6,7,8,9,10]], ["0004", [1,2,3,4,5,6,7,8,11,12]],
+  ["0005", [1,2,3,4,5,6,8,9]], ["0006", [1,2,3,4,5,6,7,8]], ["0007", [1,2,3,4,5,6,7,9]],
+  ["0008", Array.from({length:16}, (_, index) => index + 1)]
+];
+const nes114FullItems = nes114FullTopics.flatMap(([id, positions]) => positions.map(position => {
+  const entry = nes114TopicById.get(id + "." + position);
+  return nes114AssessmentItem(entry, "114-full-" + entry.id, entry.caseRow);
+}));
+const nes114FullPrompts = new Set(nes114FullItems.map(item => item.prompt));
+let nes114DiagnosticCache;
+
+function nes114DiagnosticItems() {
+  if (nes114DiagnosticCache) return nes114DiagnosticCache;
+  const workbook = nes114WorkbookItems.map(([id,...row], index) =>
+    nes114AssessmentItem(nes114TopicById.get(id), "114-diagnostic-workbook-" + (index + 1), row));
+  nes114DiagnosticCache = nes114Competencies.flatMap(({id}) => {
+    const entries = nes114Catalog.filter(entry => entry.competency.id === id);
+    const questions = workbook.filter(item => item.topic.startsWith(id + "."));
+    const seenTopics = new Set(questions.map(item => item.topic));
+    for (const entry of entries) {
+      if (questions.length >= 6) break;
+      if (seenTopics.has(entry.id)) continue;
+      const [prompt] = entry.caseRow;
+      if (!nes114FullPrompts.has(prompt)) {
+        questions.push(nes114AssessmentItem(entry, "114-diagnostic-" + entry.id, entry.caseRow));
+        seenTopics.add(entry.id);
+      }
+    }
+    for (const entry of entries) {
+      if (questions.length >= 6) break;
+      if (seenTopics.has(entry.id)) continue;
+      const source = [...nes114CaseQuestions(entry), ...nes114RelatedQuiz(entry)].find(item =>
+        item.options.length === 4 && !item.exhibit && !nes114FullPrompts.has(item.prompt) && !questions.some(q => q.prompt === item.prompt));
+      if (!source) continue;
+      questions.push(nes114AssessmentItem(entry, "114-diagnostic-" + entry.id,
+        [source.prompt, ...source.options, source.explanation || source.explanations[0]]));
+      seenTopics.add(entry.id);
+    }
+    return questions;
+  });
+  return nes114DiagnosticCache;
+}
+
+const nes114PracticeCache = new Map();
+function nes114PracticeMaterial(entry) {
+  if (nes114PracticeCache.has(entry.id)) return nes114PracticeCache.get(entry.id);
+  const excluded = new Set([...nes114FullPrompts, ...nes114DiagnosticItems().map(item => item.prompt)]);
+  const cases = nes114CaseQuestions(entry);
+  const related = nes114RelatedQuiz(entry);
+  const alternateCases = Number(entry.competency.id) === 8 ? [] : [
+    // Within-competency model practice stays available when a directly related bank is narrow.
+    ...nes114Catalog.filter(peer => peer.competency === entry.competency && peer !== entry && peer.related.some(code => entry.related.includes(code)))
+      .flatMap(peer => nes114CaseQuestions(peer).slice(0, 2))
+  ];
+  const ordered = cases.length ? [...cases, ...related, ...alternateCases] : [...related];
+  const candidates = ordered.filter(item => {
+    if (excluded.has(item.prompt)) return false;
+    excluded.add(item.prompt);
+    return true;
+  }).map(item => {
+    const explanation = item.explanation || item.explanations[0];
+    return {...item, path:entry.path, section:entry.section.id, topic:entry.id, skill:entry.title, explanation,
+      reviewKey:"nes114:" + entry.id + ":" + item.key,
+      explanations:item.explanations ?? item.options.map(() => explanation)};
+  });
+  const movementCheck = {
+    prompt:"A learner slides sideways to a marker, bends to pick up a beanbag, then tosses it into a hoop. Classify each movement and explain the deciding feature.",
+    options:["Slide: locomotor. Bend: nonlocomotor. Toss: manipulative."],
+    explanation:"The slide travels through space, the bend changes body position around a stable base, and the toss controls an object."
+  };
+  const result = {check: entry.id === "0008.13" ? movementCheck : candidates[15], questions:candidates.slice(0, 15)};
+  nes114PracticeCache.set(entry.id, result);
+  return result;
+}
+
+function nes114QuizItems(id) {
+  const entry = nes114TopicById.get(id);
+  return entry ? nes114PracticeMaterial(entry).questions : [];
+}
+
+function nes114Title(topic, activity) {
+  if (topic === "topics") return "NES 114 Study Topics";
+  if (topic === "diagnostic") return activity === "results" ? "NES 114 Diagnostic Results" : "NES 114 Diagnostic";
+  if (topic === "full-exam") return activity === "results" ? "NES 114 Full-Length Practice Exam Results" : "NES 114 Full-Length Practice Exam";
+  return nes114TopicById.get(activity)?.title ?? nes114ByCompetency.get(topic?.replace(/^competency-/, ""))?.title ??
+    nes114Sections.find(section => section.id === topic)?.title ?? "NES 114 · Subtest II with Numeracy Study Guide";
+}
+
+function nes114Home(topics) {
+  const {lastTopic,topics:records={}} = elementaryDashboardProgress(nes114Exam);
+  const recent = nes114TopicById.get(lastTopic);
+  const completed = nes114Catalog.filter(entry => records[entry.id]?.done).length;
+  return `<article class="narrow">
+    <a class="breadcrumb" href="#${topics ? nes114Route : "tennessee/elementary-education"}">${topics ? "NES 114 Study Guide" : "Elementary Education K–5"}</a>
+    ${intro(nes114Title(topics ? "topics" : ""), "Study 95 lessons in Numeracy, Algebra and Geometry, Science, and The Arts, Health, and Fitness.")}
+    ${topics ? "" : `<section class="panel subsection">
+      <h2>Diagnostic and Practice</h2>
+      <p>Pearson lists 80 multiple-choice questions, 150 minutes of testing time, and no reference materials. The timed practice exam uses the same question count and time limit.</p>
+      <div class="actions">${button("Open Diagnostic", nes114Route + "/diagnostic", true)}
+        ${button("Full-Length Practice Exam", nes114Route + "/full-exam")}
+        ${button("Practice Sets", nes114Route + "/practice")}
+        ${button("My Study Plan", nes114Route + "/progress")}${button("Account", "account/" + nes114Exam)}</div>
+    </section><section class="panel subsection">
+      <h2>My Study Progress</h2><p>${completed} of ${nes114Catalog.length} lessons marked complete.</p>
+      <progress max="${nes114Catalog.length}" value="${completed}" aria-label="NES 114 lessons completed"></progress>
+      <div class="actions">${recent ? button("Resume · " + recent.title, recent.path, true) : button("Browse Study Topics", nes114Route + "/topics", true)}</div>
+    </section>`}
+    ${nes114Sections.map(section => `<section class="panel subsection"><h2><a href="#${nes114Route}/${section.id}">${html(section.title)}</a></h2>
+      <p>About ${section.weight}% of the official test score.</p><ol class="refs">${nes114Competencies.filter(entry => entry.section === section).map(entry =>
+        `<li><a href="#${entry.path}">${html(entry.id + " · " + entry.title)}</a></li>`).join("")}</ol></section>`).join("")}
+    <section class="panel subsection"><h2>Official Test Resources</h2><div class="actions">
+      ${resourceLink(nes114Preparation,"Pearson Preparation Materials and Competencies","Pearson")}
+      ${resourceLink(nes114Details,"Pearson Test Details and Registration","Pearson")}
+    </div></section></article>`;
+}
+
+function nes114LessonMedia(entry) {
+  if (Number(entry.competency.id) <= 4) return entry.related.map(code =>
+    (praxis5003ModelFigures[code] ?? praxis5003Visuals[code])?.() ?? "").filter(Boolean).slice(0, 1).join("") +
+    entry.related.map(praxis5003FoundationVideo).filter(Boolean).slice(0, 1).join("");
+  const handwashing = entry.id === "0008.8" ? `<p class="meta">${resourceLink(
+    "https://www.cdc.gov/clean-hands/prevention/about-hand-hygiene-in-schools-and-early-care-and-education-settings.html",
+    "Hand Hygiene in Schools · CDC","CDC")} Identify two routines a class can practice before an illness occurs.</p>` : "";
+  return handwashing + entry.related.map(praxis5005FoundationImage).filter(Boolean).slice(0, 1).join("") +
+    entry.related.map(praxis5005FoundationMedia).filter(Boolean).slice(0, 1).join("");
+}
+
+function nes114ArtsModel(id) {
+  if (id === "0008.1") return depthTable(["Beat and Rhythm Across Four Counts", ["Count","1","2","3","4"],
+    [["Steady beat","Tap","Tap","Tap","Tap"],["One rhythm","Clap","Rest","Clap","Clap"]]]) +
+    '<p>Tap the top row and clap the second row over the same four counts. Notice that the beat continues during the rest.</p>';
+  if (id === "0008.3") return depthTable(["Change One Movement Element", ["Trial","Path","Levels","Count"],
+    [["First","Curved","Low","Four beats"],["Second","Straight","Low","Four beats"],["Third","Straight","High","Four beats"]]]) +
+    '<p>Try the three versions in a safe space. Name the one change between each pair.</p>';
+  const caseRows = nes114CaseData[id];
+  return caseRows ? depthTable(["Examples to Compare", ["Concept","Classroom Evidence"],caseRows.slice(0, 4)]) : "";
+}
+
+function nes114LessonPage(entry) {
+  const index = nes114Catalog.indexOf(entry);
+  const check = nes114PracticeMaterial(entry).check;
+  rememberLiteracyTopic(nes114Exam, entry.id, entry.section.id);
+  return `<article class="narrow">
+    <a class="breadcrumb" href="#${entry.competency.path}">${html(entry.competency.title)}</a>
+    ${intro(entry.title, "NES 114 · Study Topic " + entry.id)}
+    <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(entry.target)}</p></section>
+    <section class="lesson subsection"><h2>Start With the Basics</h2><p>${html(entry.basics)}</p>
+      <h3>Worked Example</h3><p>${html(entry.worked)}</p>${nes114ArtsModel(entry.id)}${nes114LessonMedia(entry)}</section>
+    <section class="lesson subsection"><h2>Recognize and Reteach</h2><p>${html(entry.reteach)}</p></section>
+    ${check ? `<section class="lesson subsection"><h2>Try It</h2><p>${html(check.prompt)}</p>${check.exhibit?.() ?? ""}
+      <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(check.options[0])}</p><p>${html(check.explanation)}</p></details>
+    </section>` : ""}
+    ${literacyTopicControls(nes114Exam,entry.id)}
+    ${readingTopicQuiz(nes114Exam,entry.id)}
+    <div class="actions">${button("Practice This Topic", nes114Route + "/practice/" + entry.id)}</div>
+    ${studyTopicNavigation(nes114Catalog[index-1],nes114Catalog[index+1],{
+      back:{title:"Competency Overview",path:entry.competency.path},
+      finish:{title:"Open My Study Plan",path:nes114Route + "/progress"}
+    })}
+  </article>`;
+}
+
+function nes114PageContent(topic, activity, child) {
+  if (child) return notFound();
+  if ((!topic || topic === "topics") && !activity) return nes114Home(topic === "topics");
+  if (topic === "diagnostic") return readingAssessmentPage(nes114DiagnosticKey, activity);
+  if (topic === "full-exam") return readingAssessmentPage(nes114FullKey, activity);
+  const section = nes114Sections.find(entry => entry.id === topic);
+  if (section && !activity) return `<article class="narrow"><a class="breadcrumb" href="#${nes114Route}/topics">NES 114 Study Topics</a>
+    ${intro(section.title,"About " + section.weight + "% of the official test score.")}
+    <section class="panel subsection"><h2>Study by Competency</h2><ol class="refs">${nes114Competencies.filter(entry => entry.section === section).map(entry =>
+      `<li><a href="#${entry.path}">${html(entry.id + " · " + entry.title)}</a></li>`).join("")}</ol>
+      ${button("Practice This Domain", nes114Route + "/practice/" + section.id)}
+    </section></article>`;
+  const competency = topic?.startsWith("competency-") && nes114ByCompetency.get(topic.slice("competency-".length));
+  if (!competency) return notFound();
+  if (activity) {
+    const entry = nes114TopicById.get(activity);
+    return entry?.competency === competency ? nes114LessonPage(entry) : notFound();
+  }
+  const entries = nes114Catalog.filter(entry => entry.competency === competency);
+  return `<article class="narrow"><a class="breadcrumb" href="#${nes114Route}/${competency.section.id}">${html(competency.section.title)}</a>
+    ${intro(competency.title,"NES 114 · Competency " + competency.id)}
+    <section class="panel subsection"><h2>Study Topics</h2><ol class="refs">${entries.map(entry =>
+      `<li><a href="#${entry.path}">${html(entry.id + " · " + entry.title)}</a></li>`).join("")}</ol></section></article>`;
+}

@@ -106,6 +106,7 @@ function buildSiteSearchIndex() {
   add(praxis5005Route + "/study-resources", "Science Study Resources", praxis5005Exam);
   for (const objective of nes890Objectives) add(nes890ObjectivePath(objective.id), objective.title, "nes-890", objective.id);
   for (const competency of nes113Competencies) add(competency.path, competency.title, nes113Exam, competency.id);
+  for (const competency of nes114Competencies) add(competency.path, competency.title, nes114Exam, competency.id);
   return { entries: [...entries.values()], scopes };
 }
 

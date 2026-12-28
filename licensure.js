@@ -192,7 +192,7 @@ function elementaryEducationFramework(state) {
             <thead><tr><th scope="col">Subtest</th><th scope="col">Score</th></tr></thead>
             <tbody>
               <tr><th scope="row"><a href="#${nes113Route}">113 · Subtest I with Literacy Study Guide</a></th><td>220</td></tr>
-              <tr><th scope="row">114 · Subtest II with Numeracy</th><td>220</td></tr>
+              <tr><th scope="row"><a href="#${nes114Route}">114 · Subtest II with Numeracy Study Guide</a></th><td>220</td></tr>
             </tbody>
           </table>
           <div class="actions">
@@ -205,13 +205,6 @@ function elementaryEducationFramework(state) {
           </div>
         </article>
       </div>
-    </section>
-    <section class="elementary-requirement panel" aria-labelledby="elementary-prep">
-      <h2 id="elementary-prep">Study Guides in Development</h2>
-      <ul class="refs">
-        <li>Content knowledge · Study guide for NES 114 Subtest II with Numeracy.</li>
-        <li>Practice and review · Practice and study plans for the remaining content subtests.</li>
-      </ul>
     </section>
     <p class="elementary-source muted">Requirements reflect the Carson-Newman advising sheet for October 6, 2026 through August 31, 2027. Confirm your selections with your advisor before registering.
       ${link("https://comptroller.extglb.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/may-19%2C-2026-sbe-meeting/05-19-26%20VI%20A%20Professional%20Assessments%20for%20TN%20Educators%20Policy%205.105%20Clean.pdf#page=8", "Tennessee assessment policy, Table 3")}

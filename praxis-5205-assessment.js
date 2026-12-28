@@ -33,6 +33,18 @@ const nesReadingGuide = {
 };
 
 const readingAssessments = {
+  [nes114DiagnosticKey]: {
+    guide:nes114Guide, route:"diagnostic", title:"NES 114 Diagnostic",
+    description:"Answer 48 untimed multiple-choice questions, with six in each of the eight competencies.",
+    pacing:"Review exact lesson links after submitting. Sign in to create and save a study plan. A six-question sample can identify areas to check further.",
+    get items() { return nes114DiagnosticItems(); }, written:[]
+  },
+  [nes114FullKey]: {
+    guide:nes114Guide, route:"full-exam", title:"NES 114 Full-Length Practice Exam",
+    description:"Answer 80 multiple-choice questions in 150 minutes.",
+    pacing:"Practice with 20 Numeracy, 20 Algebra, Geometry, Measurement, and Data Analysis, 24 Science, and 16 Arts, Health, and Fitness questions. Work without reference materials and leave time to revisit flagged items. Your result is a practice raw score.",
+    minutes:150, items:nes114FullItems, written:[]
+  },
   [nes113DiagnosticKey]: {
     guide: nes113Guide, route: "diagnostic", title: "NES 113 Diagnostic",
     description: "Answer 42 untimed questions, with six per competency across Literacy, English Language Arts, and Social Studies.",
