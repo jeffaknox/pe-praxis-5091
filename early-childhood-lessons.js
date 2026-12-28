@@ -2,7 +2,7 @@
 
 const earlyChildhoodLessons = [
   {
-    id: "counting-collections", exam: "praxis-5025", category: "mathematics", code: "II · Mathematics", also: "NES 109 · Competency 0005",
+    id: "counting-collections", exam: "praxis-5025", category: "mathematics", code: "II.A.1b, e, h", also: "NES 109 · Competency 0005",
     title: "Count Collections and Explain How Many",
     target: "Distinguish saying number words, matching words to objects, and knowing how many objects are in a set. Use what a child does to select a short reteaching task.",
     sections: [
@@ -151,7 +151,101 @@ const earlyChildhoodQuizBank = {
 
 function earlyChildhoodQuizItems(exam,id) {
   if (!earlyChildhoodLessons.some(lesson=>lesson.exam===exam && lesson.id===id)) return [];
-  return (earlyChildhoodQuizBank[id] || []).map(([prompt,options,why],index) => ({
-    prompt, options, explanations: Array(options.length).fill(why), reviewKey: id + ":q" + (index + 1)
+  return (earlyChildhoodQuizBank[id] || []).map(([prompt,options,why,...details],index) => ({
+    prompt, options, explanations: details.length ? [why,...details] : Array(options.length).fill(why), reviewKey: id + ":q" + (index + 1)
   }));
 }
+
+earlyChildhoodLessons.push({
+  id:"phonological-awareness", exam:"praxis-5025", category:"language-literacy", code:"I.A.4a–c",
+  title:"Hear, Count, and Change Sounds in Words",
+  target:"Tell syllables, onset and rime, and individual phonemes apart. Blend, segment, substitute, and delete phonemes, then use a child’s response to choose the next teaching step.",
+  sections:[
+    ["Start With the Basics","Phonological awareness is the ability to notice and work with units of spoken language. A syllable is a spoken beat built around a vowel sound. In sunset, sun and set are two syllables. An onset is the consonant sound or sounds before the vowel within a syllable. The rime is the vowel sound and any sounds after it. In slip, /s/ and /l/ together form the onset, and /ɪ/ and /p/ form the rime. A syllable such as at begins with a vowel and has no onset."],
+    ["Listen for Sounds Before Showing Print","A phoneme is the smallest sound unit that can change a word’s meaning. Changing the first sound in fan gives van. Phonemic awareness is the part of phonological awareness that focuses on individual sounds. In ship, listen for /ʃ/ (the sh sound), /ɪ/ (the vowel in sit), and /p/. There are three sounds. Once you add printed sh, i, and p to connect those sounds to spelling, you are also teaching phonics. The spoken task makes the sound sequence available for reading and spelling."],
+    ["Tell the Four Sound Tasks Apart","For blending, say /s/ /ɪ/ /t/ separately and put them together to say sit. For segmentation, start with sit and take it apart into /s/ /ɪ/ /t/. For substitution, change /s/ to /f/ to get fit and keep the other sounds. For deletion, take /s/ out of slip to get lip. Say stop consonants like /t/ and /p/ briefly without adding an extra ‘uh’ sound."],
+    ["Model With Counters and Letter Tiles","Use a row of empty sound boxes and one movable counter per sound. Say the whole word, slide one counter per sound as you say it, then sweep left to right to blend the word again. Start with the spoken task and plain counters. For a phonics extension, replace each counter with the letter or letter group that spells its sound. Put sh together in one box. Change only one sound in a substitution task so children can hear exactly what stays the same."],
+    ["Check the Learner’s Speech and the Task","Use a familiar word and say it naturally first. If a learner’s pronunciation differs from yours, listen to the sounds in the pronunciation they actually use. A single mismatch is a reason to check with a fresh example and another response mode, such as moving counters, before drawing a conclusion about a child’s sound awareness."]
+  ],
+  worked:"A teacher says fish without showing the spelling. Slide three counters for /f/, /ɪ/, and /ʃ/. Say the sounds in sequence, then blend them into fish. For the print link, replace the third counter with the letters sh together. Then change /f/ to /d/ while keeping the last two sounds. The result is dish, still with three phonemes. Only the first box changed.",
+  contrast:"A child uses four counters for ship while looking at its four letters. Cover the spelling, say a fresh word such as chat, and ask the child to move a counter for each sound heard. Model /tʃ/ as the single first sound before the vowel and test with a new word. Another child says /s/ followed by lip when asked for all the sounds in slip. A response in chunks shows the child may hear larger parts without separating each sound. Stretch the initial /s/ and /l/ just enough to hear them individually, then check with a new initial cluster such as flag.",
+  task:"Say stick naturally. Segment it using counters. Then remove just /s/. How many sounds remain, and why does the ck spelling belong in one box if you later show the print?",
+  solution:"Stick contains four sounds, /s/ /t/ /ɪ/ /k/. Deleting just /s/ leaves tick, with /t/ /ɪ/ /k/. The letters ck together spell the final /k/ sound, so they share a box when you connect the spoken sounds to print.",
+  resources:[
+    ["https://www.readingrockets.org/videos/classroom/elkonin-sound-boxes","Elkonin Sound Boxes","Reading Rockets (WETA), video by Rollins Center for Language and Literacy","Watch when the adult models a response and when the children move the counters themselves. Identify evidence that a child is matching the counter to a sound."],
+    ["https://www.readingrockets.org/classroom/classroom-strategies/elkonin-boxes","Elkonin Boxes Classroom Strategy","Reading Rockets (WETA)","Compare the counter-only activity with the print extension. Explain when learners are working with sounds and when they are also learning spelling."]
+  ],
+  lab:{
+    title:"Build a Word in Sound Boxes", label:"Example word",
+    choices:[
+      ["Ship","Ship has three phonemes: /ʃ/, /ɪ/, /p/. The letters sh together spell the first sound.",[["/ʃ/","sh"],["/ɪ/","i"],["/p/","p"]]],
+      ["Slip","Slip has four phonemes: /s/, /l/, /ɪ/, /p/. The first two sounds form one onset but use two sound boxes.",[["/s/","s"],["/l/","l"],["/ɪ/","i"],["/p/","p"]]],
+      ["Chat","Chat has three phonemes: /tʃ/, /æ/, /t/. The letters ch spell one consonant sound in this word.",[["/tʃ/","ch"],["/æ/","a"],["/t/","t"]]],
+      ["Box","In this pronunciation, box has four phonemes: /b/, /ɑ/, /k/, /s/. The letter x represents the final two sounds, /k/ and /s/.",[["/b/","b"],["/ɑ/","o"],["/k/","x"],["/s/",""]]],
+      ["Dish","Dish has three phonemes: /d/, /ɪ/, /ʃ/. Compare fish and dish to hear substitution of the first sound.",[["/d/","d"],["/ɪ/","i"],["/ʃ/","sh"]]]
+    ]
+  }
+});
+
+earlyChildhoodQuizBank["phonological-awareness"] = [
+  ["A teacher asks learners to find two spoken words that rhyme. What does the task assess most directly?",
+    ["Attention to shared sound patterns","Recall of common letter patterns","Segmentation of each phoneme","Recognition of printed whole words"],
+    "Rhyming asks about a larger sound pattern within spoken words. It does not require isolating each phoneme or seeing print.",
+    "Spelling patterns require visible letters.", "The task compares ends of words as units.", "There is no printed word to recognize."],
+  ["In the spoken word frog, which sounds form the onset?",
+    ["The /f/ and /r/ sounds together","The /f/ sound by itself","The vowel and final /g/","The first consonant and the vowel"],
+    "The onset contains all consonant sounds before the syllable’s vowel. Here /f/ and /r/ both precede the vowel.",
+    "Stopping after /f/ leaves out /r/.", "The vowel and final sound form the rime.", "The onset ends just before the vowel."],
+  ["Which part of clap is its rime?",
+    ["/æ/ followed by /p/","/k/ followed by /l/","/l/ followed by /æ/","/p/ alone at the end"],
+    "The rime starts at the vowel and includes the rest of the syllable. In clap that is /æ/ plus /p/.",
+    "Those sounds come before the vowel.", "This pair crosses from onset to rime.", "A final consonant alone leaves out the vowel."],
+  ["What is the onset of the spoken word eat?",
+    ["There is no onset","Its initial vowel sound","Its final /t/ sound","The letter pair ea"],
+    "A syllable beginning with a vowel sound has no consonant before the vowel, so its onset is empty.",
+    "The initial vowel begins the rime.", "The final consonant is part of the rime.", "The printed spelling represents a vowel and is not an onset."],
+  ["For the spoken word sunset, which task tests syllable awareness?",
+    ["Tap once for sun and once for set","Say /s/ at the start of the word","Replace the last /t/ with /p/","Match the first sound to a letter"],
+    "Sunset has two beats organized around two vowel sounds. Tapping once per beat measures awareness of syllables.",
+    "Naming one sound is phoneme isolation.", "Changing one sound is phoneme substitution.", "Matching to a letter adds a phonics demand."],
+  ["The teacher says /m/ /æ/ /p/ and the learner says map. Which skill did the learner demonstrate?",
+    ["Blending three phonemes","Segmenting three phonemes","Deleting a final phoneme","Substituting an initial phoneme"],
+    "Blending combines separate sounds in order into one spoken word. Map combines the three sounds the teacher supplied.",
+    "Segmenting starts with a whole word.", "Every sound was kept in the response.", "The learner did not replace a sound."],
+  ["Which prompt asks for segmentation of a complete spoken word?",
+    ["Say each sound you hear in hand","Say hand after hearing its separate sounds","Say hand again without the last sound","Say hand with /l/ instead of /h/"],
+    "Segmenting takes one spoken whole and separates it into all of its phonemes, in this case /h/ /æ/ /n/ /d/.",
+    "Putting separate sounds together is blending.", "Removing /d/ is deletion.", "Replacing /h/ is substitution."],
+  ["Replace the final phoneme in wish with /t/. What spoken word results?",
+    ["Wit","Wet","Win","Witch"],
+    "Wish ends in /ʃ/. Replace it with /t/ and save /w/ and /ɪ/ to produce wit.",
+    "Wet changes the vowel too.", "Win finishes with /n/.", "Witch ends with the single /tʃ/ sound."],
+  ["When /l/ is removed from the spoken word plant, what remains?",
+    ["Pant","Plan","Ant","Paint"],
+    "Separate the initial sounds /p/ and /l/. Removing only /l/ leaves /p/ /æ/ /n/ /t/, or pant.",
+    "Plan removes the last sound instead.", "Ant removes both initial consonants.", "Paint also changes the vowel."],
+  ["A child moves only two counters for clap, one for /kl/ and one for /æp/. What should the teacher check next?",
+    ["Whether the child can split each chunk into sounds","Whether the child can see the four printed letters","Whether the child can identify a second syllable","Whether the child can generate a word that rhymes"],
+    "The two counters align with onset and rime. Ask for a counter per individual sound to see whether the child can move from chunks to phonemes.",
+    "Printed letters could mask what the child hears.", "Clap is a one-syllable word.", "Rhyming does not test the ability to separate all sounds."],
+  ["In a sound-box activity the word chat has already been segmented orally. Which placement accurately adds print?",
+    ["Put ch in one box, then a and t in separate boxes","Put c and h in two boxes, followed by a and t","Put c in one box, ha in the next, then t in the last","Put cha in one box and t in a second box"],
+    "Chat has three phonemes. The two letters ch work together for /tʃ/, so that spelling belongs in the first sound box.",
+    "Two boxes would suggest the letters ch represent two sounds.", "The first sound uses both c and h.", "The vowel is a distinct sound and needs its own box."],
+  ["A learner assigns three counters to box, one per letter. Which response best addresses the error?",
+    ["Stretch the end and separate /k/ from /s/","Pair o and x as a single vowel spelling","Have the learner mark the first two letters","Count the spoken beats in the printed word"],
+    "Box ends in two phonemes, /k/ and /s/, spelled with one letter. Model those two sounds separately with a counter for each.",
+    "O represents a vowel and x represents the two final consonants.", "The error is at the end of the word.", "A syllable count does not expose the two final phonemes."],
+  ["A teacher wants to check phonemic awareness before introducing a grapheme. Which task is the best match?",
+    ["Say sun and ask for its first sound","Show the letter s and ask for its sound","Ask learners to copy sun from a card","Ask learners to match sun with its picture"],
+    "The learner isolates /s/ from a spoken word. Letters can be introduced later when the aim is to connect the sound with print.",
+    "Naming a sound from a printed letter tests a letter–sound link.", "Copying does not show how the child hears the word.", "Matching print to a picture adds word recognition and vocabulary demands."],
+  ["A learner says two sounds correctly, then says /puh/ for the last sound in tip. Which model is most useful for blending?",
+    ["Say /p/ briefly and blend with the existing vowel","Hold /p/ longer to emphasize its new vowel","Have the learner repeat the letter name P","Ask the learner to clap another spoken beat"],
+    "Model the stop sound /p/ cleanly without adding a vowel. The word has one vowel sound and three phonemes.",
+    "An extra ‘uh’ sound interferes with blending tip.", "A letter name does not isolate its phoneme.", "An extra beat would misrepresent the syllable."],
+  ["A learner correctly segments fish immediately after copying the teacher. Which fresh task best shows independent transfer?",
+    ["Say thin and have the child place counters before any model","Repeat the teacher’s model with fish and ask the child to copy","Give the learner the printed spelling of fish and the completed boxes","Tell the learner how many sounds are in thin before counting"],
+    "A new, familiar spoken word with a two-letter spelling for one sound checks whether the child can locate each phoneme without copying the demonstration or counting letters.",
+    "Copying the same model only shows immediate imitation.", "Completed boxes remove the segmentation decision.", "Giving the sound total reduces the evidence of independent analysis."]
+];

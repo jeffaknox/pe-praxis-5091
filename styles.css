@@ -998,3 +998,27 @@ dfn {font-style:normal;font-weight:700}
 .early-counters > i { height: 1.45rem; border-radius: 50%; background: #19736c; border: 1px solid #125d5a; }
 .early-counters.arrangement-1 { column-gap: clamp(.4rem, 3vw, 1.15rem); }
 .early-counters.arrangement-2 { grid-template-columns: repeat(3, 1.45rem); gap: .45rem; }
+
+.early-sound-boxes {
+  display: grid;
+  grid-template-columns: repeat(var(--sound-columns), minmax(0, 1fr));
+  gap: .4rem;
+  max-width: 23rem;
+}
+.early-sound-cell,
+.early-sound-tile {
+  display: grid;
+  place-items: center;
+  gap: .35rem;
+  min-height: 3.2rem;
+  padding: .35rem .2rem;
+  border: 1px solid #648985;
+  border-radius: .45rem;
+  color: #143435;
+  background: #f7fbfa;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+.early-sound-cell i { width: 1.1rem; height: 1.1rem; border-radius: 50%; background: #196d66; }
+.early-sound-tile { min-height: 2.4rem; background: #f1e4c9; }
+.early-sound-tile.spans-two { grid-column: span 2; }

@@ -9,11 +9,11 @@ const earlyChildhoodExams = {
     prep:"https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/dwfc7c590f/pdfs/5025.pdf",
     format:"120 selected-response questions in 120 minutes. ETS does not permit a calculator.",
     domains:[
-      ["Language and Literacy","30%","Oral language, print and sounds, word reading, fluency, comprehension, and writing."],
-      ["Mathematics","25%","Counting, operations, algebraic reasoning, geometry, measurement, and data."],
-      ["Social Studies","14%","History, geography, economics, and civic life in contexts young children can investigate."],
-      ["Science","14%","Investigation and evidence in life, physical, and Earth and space science."],
-      ["Health, Physical Education, and the Arts","17%","Movement, health concepts, and the tools and elements of the visual and performing arts."]
+      ["Language and Literacy","30%","Oral language, print and sounds, word reading, fluency, comprehension, and writing.","language-literacy"],
+      ["Mathematics","25%","Counting, operations, algebraic reasoning, geometry, measurement, and data.","mathematics"],
+      ["Social Studies","14%","History, geography, economics, and civic life in contexts young children can investigate.","social-studies"],
+      ["Science","14%","Investigation and evidence in life, physical, and Earth and space science.","science"],
+      ["Health, Physical Education, and the Arts","17%","Movement, health concepts, and the tools and elements of the visual and performing arts.","health-physical-education-and-arts"]
     ]
   },
   "nes-109": {
@@ -120,6 +120,24 @@ function earlyChildhoodExamChoice() {
     </section></div>`;
 }
 
+function praxis5025TopicOutline() {
+  const exam = earlyChildhoodExams["praxis-5025"];
+  return exam.domains.map(([title,weight,summary,category],index) => {
+    const entries = praxis5025StudyTopics[category];
+    const ready = new Map(earlyChildhoodLessons.filter(lesson=>lesson.exam==="praxis-5025" && lesson.category===category)
+      .map(lesson=>[lesson.id,lesson]));
+    const rows = entries.map(([code,name,id]) => {
+      const lesson = ready.get(id);
+      const destination = lesson ? '<a href="#'+earlyChildhoodLessonRoute(lesson)+'">'+html(name)+'</a>' : html(name);
+      return '<li>'+destination+' <span class="muted">· '+html(code)+(lesson ? '' : ' · Planned')+'</span></li>';
+    }).join("");
+    return `<details class="literacy-reveal"${index===0 ? " open" : ""}>
+      <summary>${html(title)} · ${html(weight)} of Exam</summary>
+      <p>${html(summary)}</p><ul class="refs">${rows}</ul>
+    </details>`;
+  }).join("");
+}
+
 function earlyChildhoodGuide(id) {
   const exam = earlyChildhoodExams[id];
   const available = earlyChildhoodLessons.filter(lesson=>lesson.exam===id || id==="nes-109" && lesson.also);
@@ -130,11 +148,24 @@ function earlyChildhoodGuide(id) {
     <section class="panel subsection"><h2>Start Studying</h2><p>The lessons below are the first practice topics for this guide.</p><ul class="refs">
       ${available.map(lesson=>'<li><a href="#'+earlyChildhoodLessonRoute(lesson)+'">'+html(lesson.title)+'</a><p>'+html(lesson.target)+'</p></li>').join("")}
     </ul></section>
-    <section class="panel subsection"><h2>Exam Content</h2><div class="grid">${topicCards}</div></section>
+    <section class="panel subsection"><h2>Exam Content</h2>
+      ${id==="praxis-5025" ? praxis5025TopicOutline() : '<div class="grid">'+topicCards+'</div>'}
+    </section>
     <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
 }
 
-function earlyChildhoodLabArt(lesson, choice) {
+function earlyChildhoodSoundBoxes(boxes, showPrint) {
+  return '<div class="early-sound-boxes" style="--sound-columns:'+boxes.length+'">' +
+    boxes.map(([sound,spelling])=>'<div class="early-sound-cell"><span>'+html(sound)+'</span>'+
+      (showPrint ? '' : '<i></i>')+'</div>').join("") +
+    (showPrint ? boxes.map(([,spelling],index)=>spelling ?
+      '<span class="early-sound-tile'+ (boxes[index+1]?.[1]==="" ? ' spans-two' : '') +'">'+html(spelling)+'</span>' :
+      '').join("") : '') +
+    '</div>';
+}
+
+function earlyChildhoodLabArt(lesson, choice, showPrint = false) {
+  if (lesson.id === "phonological-awareness") return earlyChildhoodSoundBoxes(lesson.lab.choices[choice][2],showPrint);
   if (lesson.id === "counting-collections") {
     return '<div class="early-counters arrangement-' + choice + '">' + '<i></i>'.repeat(6) + '</div>';
   }
@@ -152,7 +183,9 @@ function earlyChildhoodLab(lesson) {
   return `<section class="panel subsection" data-early-childhood-lab="${id}"><h2>${html(lab.title)}</h2>
     <div class="nes114-lab-controls"><label>${html(lab.label)}<select data-early-childhood-choice>
       ${lab.choices.map(([label],index)=>'<option value="'+index+'">'+html(label)+'</option>').join("")}
-    </select></label></div>
+    </select></label>
+      ${id==="phonological-awareness" ? '<label>Representation<select data-early-childhood-print><option value="sounds">Sounds and counters</option><option value="print">Sounds and spelling</option></select></label>' : ""}
+    </div>
     <div class="nes114-lab-graphic" aria-hidden="true">${earlyChildhoodLabArt(lesson,0)}</div>
     <p class="nes114-lab-result" role="status" aria-live="polite" aria-atomic="true">${html(lab.choices[0][1])}</p>
   </section>`;
@@ -161,7 +194,13 @@ function earlyChildhoodLab(lesson) {
 function earlyChildhoodLessonPage(lesson) {
   const exam = earlyChildhoodExams[lesson.exam];
   const base = earlyChildhoodRoute + "/" + lesson.exam;
-  const [url,title,publisher,task] = lesson.resource;
+  const resources = lesson.resources || [lesson.resource];
+  const available = earlyChildhoodLessons.filter(item=>item.exam===lesson.exam);
+  const sequence = lesson.exam==="praxis-5025"
+    ? Object.values(praxis5025StudyTopics).flat().map(([, ,id])=>available.find(item=>item.id===id)).filter(Boolean)
+    : available;
+  const index = sequence.indexOf(lesson);
+  const navigation = item => item && {title:item.title,path:earlyChildhoodLessonRoute(item)};
   return `<div class="narrow">
     <a class="breadcrumb" href="#${base}">${html(exam.name + " Study Guide")}</a>
     ${intro(lesson.title,exam.name + " · " + lesson.code + (lesson.also ? " · Also supports " + lesson.also : ""))}
@@ -175,12 +214,12 @@ function earlyChildhoodLessonPage(lesson) {
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.solution)}</p></details>
     </section>
     <section class="panel subsection"><h2>Watch or Explore</h2>
-      <p>${resourceLink(url,html(title + " · " + publisher),publisher)}</p><p>${html(task)}</p>
+      <ul class="refs">${resources.map(([url,title,publisher,task])=>'<li>'+resourceLink(url,html(title + " · " + publisher),publisher)+'<p>'+html(task)+'</p></li>').join("")}</ul>
       ${button("Content and Media Credits","credits")}
     </section>
     ${literacyTopicControls(lesson.exam,lesson.id)}
     ${readingTopicQuiz(lesson.exam,lesson.id)}
-    ${studyTopicNavigation(null,null,{back:{path:base,title:"Back to " + exam.name + " Study Guide"}})}
+    ${studyTopicNavigation(navigation(sequence[index-1]),navigation(sequence[index+1]),{back:{path:base,title:"Back to " + exam.name + " Study Guide"}})}
   </div>`;
 }
 
@@ -204,10 +243,13 @@ function earlyChildhoodTitle(detail,category,id) {
 }
 
 document.addEventListener("change", ({target}) => {
-  if (!target.matches("[data-early-childhood-choice]")) return;
+  if (!target.matches("[data-early-childhood-choice], [data-early-childhood-print]")) return;
   const root = target.closest("[data-early-childhood-lab]");
   const lesson = earlyChildhoodLessons.find(item=>item.id===root.dataset.earlyChildhoodLab);
-  const index = Number(target.value);
-  root.querySelector(".nes114-lab-graphic").innerHTML = earlyChildhoodLabArt(lesson,index);
-  root.querySelector(".nes114-lab-result").textContent = lesson.lab.choices[index][1];
+  const index = Number(root.querySelector("[data-early-childhood-choice]").value);
+  const showPrint = root.querySelector("[data-early-childhood-print]")?.value === "print";
+  const [, explanation, boxes] = lesson.lab.choices[index];
+  const mapping = showPrint ? " Spelling from left to right: " + boxes.filter(([,spelling])=>spelling).map(([,spelling])=>spelling).join(", ") + "." : "";
+  root.querySelector(".nes114-lab-graphic").innerHTML = earlyChildhoodLabArt(lesson,index,showPrint);
+  root.querySelector(".nes114-lab-result").textContent = explanation + mapping;
 });
