@@ -19,6 +19,8 @@ button {cursor:pointer}
 .masthead {background:var(--white);border-bottom:1px solid var(--rule)}
 .top {min-height:78px;display:flex;gap:1.5rem;justify-content:space-between;align-items:center}
 .brand {display:flex;align-items:center;gap:.75rem;color:var(--ink);text-decoration:none;font-weight:550;line-height:1.15}
+.brand:has(img) {width:min(17.5rem,100%);min-width:0}
+.brand img {display:block;width:100%;height:auto}
 .brand small {display:block;margin-top:.25rem;color:var(--sub);font-weight:550;font-size:.8rem}
 .mark {display:grid;place-items:center;width:42px;height:42px;background:var(--deep);color:white;border-radius:12px;letter-spacing:-.06em}
 nav {display:flex;gap:.35rem;flex-wrap:wrap}

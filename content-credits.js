@@ -103,6 +103,7 @@ const teachingMapCredits = [
 ];
 
 const originalVisualCredits = [
+  ["teacher-licensure-exams-logo.webp", "Teacher Licensure Exams Logo", "licensure"],
   ["audit-landing.jpg", "Landing and Teacher Observation", "concept/concept-3-a-11"],
   ["audit-literary.jpg", "Children and a Dog Outside a Bakery", creditsLiteraryMedia],
   ["depth-pe.jpg", "Gym Activity Stations and Teacher Sight Lines", "lesson/routines-active-supervision-and-equitable-practice"],
