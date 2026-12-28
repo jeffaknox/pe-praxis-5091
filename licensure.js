@@ -16,6 +16,7 @@ const licensureStates = [
         title: "Elementary Education",
         grades: "K–5",
         framework: elementaryEducationFramework,
+        studyGuideAvailable: true,
         summary: "Praxis 5205, NES 890, and Praxis 5002–5005 study guides and practice exams"
       },
       {
@@ -50,13 +51,12 @@ const licensureStates = [
 
 function endorsementStatus(endorsement) {
   if (endorsement.status) return '<span class="licensure-status available">' + html(endorsement.status) + '</span>';
-  if (endorsement.study) return '<span class="licensure-status available">Study guide available</span>';
-  if (endorsement.framework) return '<span class="licensure-status available">Literacy guides available</span>';
+  if (endorsement.study || endorsement.studyGuideAvailable) return '<span class="licensure-status available">Study guide available</span>';
   return '<span class="licensure-status">Planned</span>';
 }
 
 function endorsementCard(state, endorsement) {
-  return '<li><a class="licensure-card' + (endorsement.study ? ' available' : '') +
+  return '<li><a class="licensure-card' + (endorsement.study || endorsement.studyGuideAvailable ? ' available' : '') +
     '" href="#' + state.slug + '/' + endorsement.slug + '">' +
     '<div class="licensure-card-meta"><span class="licensure-grades">Grades ' + html(endorsement.grades) +
     '</span>' + endorsementStatus(endorsement) + '</div>' +
