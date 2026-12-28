@@ -873,3 +873,123 @@ dfn {font-style:normal;font-weight:700}
 .nes114-value-example { display:flex; gap:.65rem; flex-wrap:wrap; margin:.65rem 0; }
 .nes114-value-example span { width:2rem; height:2rem; border-radius:25%; background:#b6cccd; border:1px solid #718d90; }
 .nes114-value-example span:last-child { background:#123d47; }
+
+/* NES 114 lesson labs */
+.nes114-lab {
+  margin-block: 1rem;
+  border: 1px solid #9ebcb8;
+  border-radius: .85rem;
+  background: #f7fbfa;
+  color: #153436;
+}
+.nes114-lab > summary { padding: .8rem 1rem; font-weight: 700; cursor: pointer; }
+.nes114-lab-body { padding: 0 1rem 1rem; }
+.nes114-lab-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: .75rem;
+  margin-block: .8rem;
+}
+.nes114-lab-controls label { display: grid; gap: .3rem; min-width: 0; font-weight: 600; }
+.nes114-lab-controls select {
+  width: 100%; min-width: 0; font: inherit; color: #143435; background: #fff;
+  border: 1px solid #658c88; border-radius: .375rem; padding: .55rem .42rem;
+}
+.nes114-lab summary:focus-visible, .nes114-lab select:focus-visible, .nes114-lab button:focus-visible {
+  outline: 3px solid #2057a3; outline-offset: 3px;
+}
+.nes114-lab-graphic { margin-block: 1rem; }
+.nes114-lab-result {
+  margin: .7rem 0 0; padding: .65rem .8rem; border-inline-start: 4px solid #167770; background: #e8f3f1;
+}
+.nes114-lab-audio:empty { display: none; }
+.nes114-lab-cards, .nes114-lab-path, .nes114-lab-groups {
+  display: flex; flex-wrap: wrap; align-items: stretch; gap: .45rem;
+}
+.nes114-lab-cards > div, .nes114-lab-path > span {
+  display: grid; align-content: center; gap: .15rem; border: 1px solid #a7c5c0;
+  border-radius: .5rem; background: #fff; padding: .48rem .65rem; overflow-wrap: anywhere;
+}
+.nes114-lab-cards > div { flex: 1 1 6rem; }
+.nes114-lab-cards span { font-size: .87rem; }
+.nes114-lab-cards strong, .nes114-lab-path span { color: #144e4d; }
+.nes114-lab-compare { display: grid; gap: .45rem; max-width: 26rem; }
+.nes114-lab-cells {
+  display: grid; grid-template-columns: repeat(var(--lab-columns), minmax(0, 1fr)); gap: 1px;
+  width: 100%; max-width: 19rem;
+}
+.nes114-lab-cells:not(:empty) { margin: .28rem 0; }
+.nes114-lab-cells > span { min-width: 0; aspect-ratio: 1; border: 1px solid #a1b9b6; background: #fff; }
+.nes114-lab-compare .nes114-lab-cells > span { aspect-ratio: auto; min-height: 1.15rem; }
+.nes114-lab-cells .cell-marked { background: #19736c; border-color: #125d5a; }
+.nes114-lab-cells .cell-contrast { background: #dba64e; border-color: #805a12; }
+.nes114-lab-cells .cell-overlap {
+  background: repeating-linear-gradient(135deg, #124e4d 0 4px, #f2c475 4px 8px); border-color: #124e4d;
+}
+.nes114-lab-groups { align-items: end; margin-bottom: .5rem; }
+.nes114-lab-groups .nes114-lab-cells { width: calc(var(--lab-columns) * .83rem); }
+.nes114-lab-bars { display: grid; gap: .45rem; max-width: 42rem; }
+.nes114-lab-bars > div {
+  display: grid; grid-template-columns: minmax(4rem, 1fr) minmax(2.5rem, 2fr) minmax(2.4rem, auto);
+  gap: .5rem; align-items: center; overflow-wrap: anywhere;
+}
+.nes114-lab-bar-track { height: .8rem; background: #d1e1de; border-radius: 1rem; }
+.nes114-lab-bar-track i { display: block; height: 100%; background: #186d66; border-radius: inherit; }
+.nes114-lab-angle { height: 6rem; width: 11rem; position: relative; }
+.nes114-lab-angle .angle-ray {
+  position: absolute; left: 50%; bottom: 1.6rem; width: var(--length); height: .25rem;
+  background: #186d66; transform-origin: left center; transform: rotate(var(--ray));
+}
+.nes114-lab-angle span { position: absolute; left: 50%; bottom: 0; transform: translateX(-50%); }
+.nes114-lab-rectangles { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; }
+.nes114-lab-rectangles > div { max-width: 100%; }
+.nes114-lab-rectangles i {
+  display: block; max-width: 100%; margin-top: .28rem; border: 2px solid #15615d; background: #c4e0da;
+}
+.nes114-lab-grid {
+  width: min(calc(100% - 1.3rem), 18rem); aspect-ratio: 1; margin: .85rem .65rem; position: relative;
+  border: 1px solid #809f9c;
+  background:
+    linear-gradient(90deg, transparent calc(50% - 1px), #557975 50%, transparent calc(50% + 1px)),
+    linear-gradient(transparent calc(50% - 1px), #557975 50%, transparent calc(50% + 1px)),
+    repeating-linear-gradient(90deg, transparent 0 calc(10% - 1px), #c1d5d2 calc(10% - 1px) 10%),
+    repeating-linear-gradient(0deg, transparent 0 calc(10% - 1px), #c1d5d2 calc(10% - 1px) 10%);
+}
+.nes114-lab-grid i, .nes114-lab-counter-set span {
+  display: grid; place-items: center; min-width: 1.55rem; height: 1.55rem; border-radius: 50%;
+  background: #165e59; color: white; font-style: normal; font-weight: 700;
+}
+.nes114-lab-grid i { position: absolute; transform: translate(-50%,50%); }
+.nes114-lab-grid .image-point { background: #7b450b; }
+.nes114-lab-counter-set { display: flex; flex-wrap: wrap; gap: .22rem; max-width: 22rem; }
+.nes114-lab-counter-set.is-spaced { gap: clamp(.35rem, 2vw, .7rem); }
+.nes114-lab-counter-set .picked { outline: 2px solid #93571c; outline-offset: 1px; }
+.nes114-lab-measure {
+  max-width: 27rem; height: 2rem; margin-bottom: .45rem; border: 1px solid #7a9895;
+  background: repeating-linear-gradient(90deg,#7a9895 0 1px,#f2f6f5 1px calc(100% / 15));
+}
+.nes114-lab-measure i { display: block; height: .9rem; background: #187971; }
+.nes114-lab-moon {
+  margin-inline: auto; width: min(100%, 8rem); aspect-ratio: 1; border: 2px solid #263e45;
+  border-radius: 50%; background: #23313a; overflow: hidden;
+}
+.nes114-lab-moon i { display: block; width: 100%; height: 100%; background: #f3e9cd; }
+.nes114-lab-particle-box, .nes114-lab-wave, .nes114-lab-dance {
+  position: relative; width: min(100%,25rem); aspect-ratio: 3; overflow: hidden;
+  background: #e3efec; border: 1px solid #789c96; border-radius: .55rem; margin-bottom: .6rem;
+}
+.nes114-lab-particle-box i {
+  position: absolute; width: .6rem; height: .6rem; transform: translate(-50%,-50%);
+  border-radius: 50%; background: #186e67;
+}
+.nes114-lab-wave { background: linear-gradient(transparent 49%, #4f7975 50%, transparent 51%), #e3efec; }
+.nes114-lab-wave i, .nes114-lab-dance i { position: absolute; inset: 0; background: #186e67; }
+.nes114-lab-dance i { clip-path: polygon(11% 47%,80% 47%,80% 34%,90% 50%,80% 66%,80% 53%,11% 53%); }
+.nes114-lab-dance.route-1 i { clip-path: polygon(7% 78%,28% 33%,47% 22%,67% 33%,83% 65%,84% 54%,90% 83%,78% 77%,80% 69%,64% 40%,47% 30%,30% 40%,10% 83%); }
+.nes114-lab-dance.route-2 i { clip-path: polygon(7% 74%,31% 24%,53% 66%,74% 28%,85% 49%,85% 38%,92% 66%,79% 62%,81% 53%,74% 38%,53% 76%,31% 35%,9% 80%); }
+.nes114-lab-art { display: flex; align-items: center; gap: 1rem; min-height: 4rem; }
+.nes114-lab-art i { width: 2.55rem; height: 2.55rem; background: #97b0ac; border-radius: .4rem; }
+.nes114-lab-art .accent-0 { background: #9aaead; }
+.nes114-lab-art .accent-1 { background: #1d3e63; }
+.nes114-lab-art .accent-2 { background: #c98042; }
+.nes114-lab-art .enlarged { width: 3.6rem; height: 3.6rem; }

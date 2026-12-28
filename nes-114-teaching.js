@@ -17,6 +17,12 @@ const nes114TeachingPhotos = {
     "Use the ramp to set the release point and the strip to measure. Compare surfaces in a separate trial while keeping the starting height fixed."],
   art: ["Art Tools and Sample Marks", "Brushes, a pencil, and paper with lines, stippling, and a paint wash.",
     "Point to one visible mark, identify a tool that could make it, and describe the action that produces the effect."],
+  seedling: ["Seedlings for a Growth Investigation", "Three seedlings of different sizes in individual cups, each with space for a label, beside a ruler.",
+    "Give each cup a label. Record height from the same reference point each time. The illustration shows equipment and observations a class could record; it does not establish why one plant is taller."],
+  sound: ["Ruler and Tuning Fork for a Vibration Demonstration", "A ruler held at a desk edge by a book, with a tuning fork and soft striker nearby.",
+    "Compare the sound from different overhanging lengths of the same ruler. Keep the material and how gently you release it similar. Use the fork as another visible or audible example of a vibrating object."],
+  space: ["Lamp, Globe, and Moon Model", "A lamp beside a tilted globe and a small foam ball mounted on a stand.",
+    "Use the lamp as the Sun. For Moon phases, move the ball around the observer and track how much of its sunlit half is visible. For seasons, carry the globe around the lamp while keeping its axis pointed in a fixed direction. These sizes and distances are for demonstration."],
   movement: ["Equipment for Movement Practice", "Floor markers, soft balls of different sizes, and scarves arranged on a gym floor.",
     "A scarf falls slowly, a soft ball changes the pace of a catch, and floor markers help learners see boundaries and pathways."]
 };
@@ -28,6 +34,9 @@ const nes114PhotoLessons = {
   science: ["0007.7","0007.8","0007.9"],
   ramp: ["0007.3","0007.4","0007.10","0007.11"],
   art: ["0008.4","0008.5","0008.6"],
+  seedling: ["0005.1","0005.4","0005.5","0005.8"],
+  sound: ["0007.6"],
+  space: ["0006.1","0006.2","0006.7"],
   movement: ["0008.3","0008.10","0008.12","0008.13","0008.14"]
 };
 const nes114PhotoForLesson = new Map(Object.entries(nes114PhotoLessons)
@@ -80,6 +89,28 @@ const nes114LearningResources = {
     "Use the diagrams to compare daily tidal changes with the longer cycle of stronger and weaker tides as the Moon and Sun align differently."],
   schoolHygiene: ["Teaching resource","Hand Hygiene in Schools","https://www.cdc.gov/clean-hands/prevention/about-hand-hygiene-in-schools-and-early-care-and-education-settings.html","CDC",
     "Identify two times in a school day when learners can practice the routine."],
+  additionLineVideo: ["Video","Adding and Subtracting on the Number Line","https://www.khanacademy.org/math/arithmetic-home/addition-subtraction/strategies-for-adding-two-and-three-digit-numbers/v/exercise-for-numberline-addition-and-subtraction","Khan Academy",
+    "Pause before each jump. Predict its direction, name the amount it represents, and check the ending point."],
+  matcher: ["Simulation","Fraction Matcher","https://phet.colorado.edu/en/simulations/fraction-matcher","PhET, University of Colorado Boulder",
+    "Match two fractions represented in different ways. Explain why the representations must use equal wholes and show equal shares."],
+  equality: ["Simulation","Equality Explorer: Basics","https://phet.colorado.edu/en/simulations/equality-explorer-basics","PhET, University of Colorado Boulder",
+    "Predict the change that will preserve equality after you add or remove an object. Express your model as an equation."],
+  solarVideo: ["Video","Our World: What Is a Solar System?","https://science.nasa.gov/eclips/videos/what-is-a-solar-system/","NASA",
+    "Pause after an object is identified. Describe its relationship to the Sun and identify one feature that distinguishes it from a different object."],
+  moonShadow: ["Video","Spotlite: Moon Phases and Shadows","https://science.nasa.gov/eclips/videos/moon-phases-and-shadows/","NASA",
+    "Explain what causes the lit shape to change from Earth’s viewpoint. Compare an ordinary phase with a lunar eclipse."],
+  weatherClimate: ["Teaching resource","What’s the Difference Between Weather and Climate?","https://www.ncei.noaa.gov/news/weather-vs-climate","NOAA National Centers for Environmental Information",
+    "Compare an example of a day’s weather with a long-term description of the same place. Identify the observation period each requires."],
+  matterSim: ["Simulation","States of Matter: Basics","https://phet.colorado.edu/en/simulations/states-of-matter-basics","PhET, University of Colorado Boulder",
+    "Compare the arrangement and motion of the particles in two states. Say what the view can represent and what the model leaves out."],
+  forcesSim: ["Simulation","Forces and Motion: Basics","https://phet.colorado.edu/en/simulations/forces-and-motion-basics","PhET, University of Colorado Boulder",
+    "Start with balanced pulls and change one side. Predict the net force direction before running the simulation."],
+  lightSim: ["Simulation","Bending Light","https://phet.colorado.edu/en/simulations/bending-light","PhET, University of Colorado Boulder",
+    "Send light from air into another material at an angle. Compare the angles relative to the normal line."],
+  wavesSim: ["Simulation","Waves Intro","https://phet.colorado.edu/en/simulations/waves-intro","PhET, University of Colorado Boulder",
+    "Select sound. Keep amplitude the same while changing frequency, then reverse which control you change."],
+  printVideo: ["Video and teaching resource","Process and Product: Printmaking","https://www.nga.gov/educational-resources/process-and-product/process-and-product-printmaking","National Gallery of Art",
+    "Watch the artist demonstrate the process. Identify the image carrier, where the ink goes, and how the image moves to paper."],
   handwashing: ["Video","Fight Germs. Wash Your Hands!","https://archive.cdc.gov/www_cdc_gov/digital-social-media-tools/cdctv/fight-germs-wash-hands/fight-germs-wash-hands.html","CDC",
     "Record the order of the handwashing steps and explain why scrubbing with soap matters more than rinsing quickly."]
 };
@@ -108,7 +139,18 @@ const nes114MediaLessons = {
   artVideo:"0008.4 0008.5",
   tides:"0006.2",
   handwashing:"0008.8",
-  schoolHygiene:"0008.8"
+  schoolHygiene:"0008.8",
+  additionLineVideo:"0001.4 0001.5 0001.12 0003.1",
+  matcher:"0002.1 0002.2 0002.10 0002.11 0002.12",
+  equality:"0003.5 0003.8 0003.10",
+  solarVideo:"0006.1",
+  moonShadow:"0006.2 0006.7",
+  weatherClimate:"0006.5",
+  matterSim:"0007.1 0007.2",
+  forcesSim:"0007.3 0007.10",
+  lightSim:"0007.5",
+  wavesSim:"0007.6",
+  printVideo:"0008.5 0008.6"
 };
 
 const nes114ResourcesByLesson = new Map();

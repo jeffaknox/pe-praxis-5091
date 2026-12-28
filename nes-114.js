@@ -316,7 +316,7 @@ function nes114LessonPage(entry) {
       <details class="literacy-reveal"><summary>Another Clue to Look For</summary><p>${html(entry.reteach)}</p></details>
     </section>
     <section class="lesson subsection"><h2>Teach It With a Model or Activity</h2>
-      <p>${html(activity)}</p>${nes114MaterialsPhoto(entry.id)}${nes114InteractiveModel(entry.id)}
+      <p>${html(activity)}</p>${nes114MaterialsPhoto(entry.id)}${nes114LessonLabs(entry.id) || nes114InteractiveModel(entry.id)}
     </section>
     <section class="lesson subsection"><h2>Try It</h2><p>${html(task)}</p>
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(modelAnswer)}</p>${nes114IndependentFigure(entry.id)}</details>
