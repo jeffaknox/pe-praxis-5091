@@ -235,6 +235,7 @@ function finishReadingAssessment(kind, state) {
     updateElementaryDashboardProgress(praxis5005Exam,{fullFocus:praxis5005FullSummary(report),fullStudy:praxis5005StudyItems(report)});
   }
   literacyQueueAssessment(kind, report);
+  window.tleUsage?.assessment("submitted", readingAssessmentPath(kind));
 }
 
 function readingAssessmentIntro(kind, state) {
@@ -537,7 +538,10 @@ document.addEventListener("click", event => {
   if (control.dataset.readingStart) {
     const kind = control.dataset.readingStart;
     const state = readReadingAssessmentState(kind);
-    if (!state.run) saveReadingAssessmentState(kind, { ...state, run: newReadingAssessmentRun(kind) });
+    if (!state.run) {
+      saveReadingAssessmentState(kind, { ...state, run: newReadingAssessmentRun(kind) });
+      window.tleUsage?.assessment("started", readingAssessmentPath(kind));
+    }
     location.hash = readingAssessmentPath(kind) + "/session";
     return;
   }

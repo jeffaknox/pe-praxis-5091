@@ -920,8 +920,12 @@ function begin(mode) {
   };
   results = null;
   saveSession();
+  window.tleUsage?.assessment("started", peUsagePracticePage(mode));
   if (location.hash === "#quiz") render();
   else location.hash = "quiz";
+}
+function peUsagePracticePage(mode) {
+  return mode === "full" ? "exam-practice" : mode === "diagnostic" ? "diagnostic" : "practice";
 }
 function quizPage() {
   if (!quiz) return intro("Practice session", "Choose a practice set to begin or resume from the practice page.") + button("Choose practice", "practice", true);
@@ -1024,6 +1028,7 @@ function finish() {
   }
   saved.attempts = [...saved.attempts, { right: results.right, total: results.total }].slice(-25);
   persist();
+  window.tleUsage?.assessment("submitted", peUsagePracticePage(quiz.mode));
   quiz = null;
   saveSession();
   location.hash = "results";
@@ -1181,6 +1186,7 @@ function render() {
   }
   formatStudyHeadings(main);
   document.title = titleCaseHeading(document.title);
+  window.tleUsage?.pageRendered(route);
   if (nesPage && id === "session" && detail === "exam") {
     tickNesExam();
     if (saved.nes.assessments?.sessions.exam) clock = setInterval(tickNesExam, 1000);

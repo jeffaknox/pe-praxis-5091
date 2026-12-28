@@ -218,6 +218,7 @@ function finishLiteracyPractice(exam, state) {
   const timedOut = Boolean(run.deadline && run.deadline <= Date.now());
   saveLiteracyPractice(exam, { report: { ...run, timedOut } });
   updateLiteracyReview(exam, run.questions.map((key, index) => [key, literacyPracticeRight(bank.get(key), run.answers[index])]));
+  window.tleUsage?.assessment("submitted", literacyStudyRoutes[exam].route + "/practice");
 }
 
 function literacyPracticeView(exam, activity) {
@@ -334,6 +335,7 @@ document.addEventListener("click", event => {
       const run = newLiteracyPractice(exam, control.dataset.literacyPracticeStart, control.dataset.literacyPracticeSection);
       if (!run) return;
       saveLiteracyPractice(exam, { ...state, run });
+      window.tleUsage?.assessment("started", route + "/practice");
     }
     location.hash = route + "/practice/session";
     return;

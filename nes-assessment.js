@@ -46,6 +46,7 @@ function startNesAssessment(mode) {
       deadline: mode === "exam" ? Date.now() + 120 * 60 * 1000 : null,
     };
     persist();
+    window.tleUsage?.assessment("started", mode === "diagnostic" ? "nes/diagnostic" : "nes/practice", mode === "exam");
   }
   location.hash = "nes/session/" + mode;
 }
@@ -61,6 +62,7 @@ function finishNesAssessment(mode) {
   if (mode === "diagnostic") keepDiagnosticSummary("nes-516", nesPeDiagnosticSummary(state.results[mode]));
   delete state.sessions[mode];
   persist();
+  window.tleUsage?.assessment("submitted", mode === "diagnostic" ? "nes/diagnostic" : "nes/practice", mode === "exam");
   location.hash = "nes/review/" + mode;
 }
 
