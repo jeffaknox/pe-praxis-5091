@@ -912,6 +912,15 @@ function nes890TopicQuiz(id) {
   return readingTopicQuiz("nes-890", id);
 }
 
+function nes114IncorrectFeedback(item, choice) {
+  const why = item.explanation || item.explanations[0];
+  const selected = item.explanations?.[choice];
+  const detail = selected && selected !== why ? selected.replace(why, "").trim() : "";
+  return `<p class="feedback">Incorrect. <strong>Correct answer</strong> · ${html(item.options[0])}
+    <br><strong>Why</strong> · ${html(why)}${detail ? `<br><strong>About your choice</strong> · ${html(detail)}` : ""}</p>
+    ${item.teachingConnection ? `<p><strong>Connect it to the lesson.</strong> ${html(item.teachingConnection)}</p>` : ""}`;
+}
+
 function readingTopicQuiz(exam, id) {
   const questions = literacyQuizItems(exam, id);
   const total = questions.length;
@@ -964,6 +973,7 @@ document.addEventListener("click", event => {
   button.setAttribute("aria-describedby", feedback.id);
   feedback.innerHTML = correct
     ? `<p class="feedback">Correct. ${html(item.explanations[0])}</p>`
+    : exam === nes114Exam ? nes114IncorrectFeedback(item, choice)
     : `<p class="feedback">Incorrect. ${html(item.explanations[choice])}
         <br>Correct answer · ${html(item.options[0])}</p>`;
   const answered = form.querySelectorAll("[data-answered]").length;

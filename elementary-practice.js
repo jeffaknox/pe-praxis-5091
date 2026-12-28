@@ -276,6 +276,10 @@ function literacyPracticeView(exam, activity) {
 
 function literacyAnswerFeedback(item, selected) {
   const correct = literacyPracticeRight(item, selected);
+  if (!correct && selected !== undefined && item.reviewKey?.startsWith("nes114:")) {
+    return nes114IncorrectFeedback(item, selected) +
+      (item.path ? `<p><a href="#${html(item.path)}">Review the lesson</a></p>` : "");
+  }
   const explanation = item.explanations?.[selected] || item.explanation || "";
   const right = correct ? "" : `<br>Correct answer · ${html(item.numeric === undefined ? item.options[item.answer] : readingAssessmentOptionText(item))}`;
   const reasoning = !correct && selected !== undefined && item.explanations?.[item.answer] && !explanation.includes(item.explanations[item.answer])

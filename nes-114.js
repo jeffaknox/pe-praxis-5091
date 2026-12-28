@@ -38,8 +38,9 @@ const nes114Guide = {
 
 function nes114AssessmentItem(entry, id, row) {
   const [prompt, correct, first, second, third, explanation] = row;
+  const options = nes114AssessmentEditorial[id] || [correct, first, second, third];
   return {id, topic:entry.id, section:entry.section.id, path:entry.path, skill:entry.title,
-    prompt, options:[correct, first, second, third], explanation};
+    prompt, options, explanation};
 }
 
 function nes114CaseKey(entry) {
@@ -63,7 +64,7 @@ function nes114CaseQuestions(entry) {
     direct.explanations = [direct.explanation, ...wrongCases.map(([term, example]) =>
       term + " would fit this different example: " + example + " In this case, look for " + label.toLowerCase() + ".")];
     if (scenarios.findIndex(([term]) => term === label) !== index) return [direct];
-    return [direct, {prompt:"Which classroom example best illustrates " + label.toLowerCase() + "?",
+    return [direct, {prompt:nes114CaseApplicationPrompt(label, scene),
       options:[scene, ...wrongCases.map(([,example]) => example)],
       explanation:scene + " " + label + " is the idea that accounts for this evidence. " + entry.basics, key:"apply-" + index}];
   });
@@ -149,6 +150,7 @@ function nes114QuizCandidates(entry) {
 
 function prepareNes114LessonQuizzes() {
   const promptUses = new Map();
+  const auditedUses = new Map();
   for (const entry of nes114Catalog) {
     const candidates = nes114QuizCandidates(entry);
     const teachingItems = (nes114TeachingItems[entry.id] ?? []).map((row,index) => {
@@ -175,9 +177,49 @@ function prepareNes114LessonQuizzes() {
     }
     const selected = new Set(questions.map(item => item.prompt));
     pick(candidates.filter(item => !selected.has(item.prompt)), 15);
-    const currentKeys = new Set(questions.map(item => item.reviewKey));
-    const replaced = candidates.slice(0, 15).filter(item => !currentKeys.has(item.reviewKey));
-    nes114PracticeCache.set(entry.id,{questions,replaced,check:entry.transfer});
+    const newQuestions = [nes114TransferQuestions[entry.id], ...(nes114AdditionalTransfer[entry.id] || [])]
+      .map((row,index) => {
+        const key = "transfer-" + (index + 1);
+        const item = nes114AssessmentItem(entry,"114-" + entry.id + "-" + key,row);
+        return {...item,key,reviewKey:"nes114:" + entry.id + ":" + key,
+          explanations:item.options.map(() => item.explanation)};
+      });
+    const active = [...newQuestions,...teachingItems];
+    const available = [...new Map([...questions, ...candidates].map(item => [item.reviewKey,item])).values()]
+      .filter(item => !teachingItems.some(lead => lead.reviewKey === item.reviewKey))
+      .map(item => nes114QuizEditedItem(entry, item))
+      .filter(item => !item.options.some(option => nes114ForbiddenChoice.test(option)));
+    const originalKeys = new Set(questions.map(item => item.reviewKey));
+    const seen = new Set(active.map(item => item.prompt));
+    const forms = new Map();
+    const form = item => {
+      const mirror = item.key.match(/^(?:apply|recognize)-(\d+)$/);
+      if (mirror) return "case-" + mirror[1];
+      if (Number(entry.competency.id) >= 5 && /^model-/.test(item.key)) {
+        const index = item.key.lastIndexOf("-");
+        return item.key.slice(0,index) + "-" + Math.floor(Number(item.key.slice(index+1)) / 3);
+      }
+      return item.family || item.key;
+    };
+    const minimum = entry.id === "0006.2" ? 16 : 15;
+    while (active.length < minimum && available.length) {
+      const rank = item => (originalKeys.has(item.reviewKey) ? 0 : 4) +
+        (auditedUses.get(item.prompt) || 0) * 13 + (forms.get(form(item)) || 0) * 7 +
+        nes114QuizLengthPenalty(item.options) + nes114QuizTopicPenalty(entry,item);
+      const index = available.reduce((best,item,i) => rank(item) < rank(available[best]) ? i : best, 0);
+      const [item] = available.splice(index,1);
+      if (seen.has(item.prompt)) continue;
+      seen.add(item.prompt);
+      active.push(item);
+      forms.set(form(item),(forms.get(form(item)) || 0) + 1);
+    }
+    for (const item of active) auditedUses.set(item.prompt,(auditedUses.get(item.prompt) || 0) + 1);
+    const currentKeys = new Set(active.map(item => item.reviewKey));
+    // Saved review links can refer to any earlier placement of a model question.
+    const replaced = [...new Map([...questions, ...candidates].map(item => [item.reviewKey,item])).values()]
+      .filter(item => !currentKeys.has(item.reviewKey))
+      .map(item => nes114QuizEditedItem(entry,item));
+    nes114PracticeCache.set(entry.id,{questions:active,replaced,check:entry.transfer});
   }
 }
 
