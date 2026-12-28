@@ -993,3 +993,8 @@ dfn {font-style:normal;font-weight:700}
 .nes114-lab-art .accent-1 { background: #1d3e63; }
 .nes114-lab-art .accent-2 { background: #c98042; }
 .nes114-lab-art .enlarged { width: 3.6rem; height: 3.6rem; }
+
+.early-counters { display: grid; grid-template-columns: repeat(6, 1.45rem); gap: .24rem; width: fit-content; }
+.early-counters > i { height: 1.45rem; border-radius: 50%; background: #19736c; border: 1px solid #125d5a; }
+.early-counters.arrangement-1 { column-gap: clamp(.4rem, 3vw, 1.15rem); }
+.early-counters.arrangement-2 { grid-template-columns: repeat(3, 1.45rem); gap: .45rem; }

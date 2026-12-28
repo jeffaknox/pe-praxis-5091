@@ -1,0 +1,213 @@
+"use strict";
+
+const earlyChildhoodRoute = "tennessee/integrated-early-childhood";
+const earlyChildhoodPolicy = "https://www.tn.gov/content/dam/tn/stateboardofeducation/documents/2026-sbe-meetings/february-27,-2026-sbe-meeting/02-27-26%20VI%20E%20Professional%20Assessments%20for%20TN%20Educators%20Policy%205.105%20Attachment.pdf#page=11";
+const earlyChildhoodExams = {
+  "praxis-5025": {
+    title:"Early Childhood Education", code:"5025", provider:"ETS", name:"Praxis 5025", score:156,
+    details:"https://praxis.ets.org/test/early-childhood-education-5025.html",
+    prep:"https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/dwfc7c590f/pdfs/5025.pdf",
+    format:"120 selected-response questions in 120 minutes. ETS does not permit a calculator.",
+    domains:[
+      ["Language and Literacy","30%","Oral language, print and sounds, word reading, fluency, comprehension, and writing."],
+      ["Mathematics","25%","Counting, operations, algebraic reasoning, geometry, measurement, and data."],
+      ["Social Studies","14%","History, geography, economics, and civic life in contexts young children can investigate."],
+      ["Science","14%","Investigation and evidence in life, physical, and Earth and space science."],
+      ["Health, Physical Education, and the Arts","17%","Movement, health concepts, and the tools and elements of the visual and performing arts."]
+    ]
+  },
+  "nes-109": {
+    title:"Early Childhood Education Subtest II", code:"109", provider:"Pearson", name:"NES 109", score:220,
+    details:"https://www.nestest.com/test/109", prep:"https://www.nestest.com/prepare/109",
+    framework:"https://www.nestest.com/static/docs/NES_Framework_109.pdf",
+    format:"80 multiple-choice questions in 120 minutes of testing time.",
+    domains:[
+      ["Assessment, Language, and Literacy","57%","Authentic assessment, oral language and emergent literacy, reading instruction, and written expression. Competencies 0001–0004."],
+      ["Mathematics, Social Studies, Science, Physical Education, and the Arts","43%","Early numeracy, inquiry in social studies and science, wellness and movement, and the creative arts. Competencies 0005–0007."]
+    ]
+  },
+  "praxis-5692": {
+    title:"Special Education: Early Childhood/Early Intervention", code:"5692", provider:"ETS", name:"Praxis 5692", score:159,
+    details:"https://praxis.ets.org/test/special-education-early-childhoodearly-intervention-5692.html",
+    prep:"https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5692.pdf",
+    format:"120 selected-response questions in 120 minutes.",
+    domains:[
+      ["Child Development and Early Learning","21%","Developmental domains, factors that influence learning, and implications of developmental theories."],
+      ["Curriculum, Planning, and Instruction","25%","Accessible environments, individualized goals, intentional instruction, communication, play, and interventions."],
+      ["Assessment","20%","Purposes and tools, bias and access, assessment for intervention, and evidence of progress."],
+      ["Partnering and Collaborating","18%","Family-centered collaboration, strengths and priorities, transitions, and interdisciplinary teaming."],
+      ["Legal and Ethical Practice and Professionalism","16%","Legal foundations and safeguards, ethical decisions, inclusive services, and reflective practice."]
+    ]
+  }
+};
+
+const earlyChildhoodLessonRoute = lesson => earlyChildhoodRoute + "/" + lesson.exam + "/" + lesson.category + "/" + lesson.id;
+
+function earlyChildhoodSources(exam) {
+  const links = [[exam.prep,"Preparation Materials"],[exam.details,"Test Details and Registration"]];
+  if (exam.framework) links.push([exam.framework,"Official Test Framework"]);
+  return '<ul class="refs">' + links.map(([url,label]) =>
+    '<li>' + resourceLink(url,html(label + " · " + exam.provider),exam.provider) + '</li>').join("") + '</ul>';
+}
+
+function earlyChildhoodExamCard(key) {
+  const exam = earlyChildhoodExams[key];
+  return `<article class="card elementary-option">
+    <h3>${html(exam.code + " · " + exam.title + " Study Guide")}</h3>
+    <p>${html(exam.name)} · Tennessee qualifying score ${exam.score}</p>
+    ${button("Open " + exam.name + " Study Guide",earlyChildhoodRoute + "/" + key,true)}
+    ${earlyChildhoodSources(exam)}
+  </article>`;
+}
+
+function earlyChildhoodLiteracyCard(exam,name,title,score,guide) {
+  return `<article class="card elementary-option">
+    <h3>${html(title)}</h3><p>${html(name)} · Tennessee qualifying score ${score}</p>
+    ${button("Open " + name + " Study Guide",guide,true)}
+    ${literacyProviderLink(exam,"preparation")}${literacyProviderLink(exam,"details")}
+  </article>`;
+}
+
+function earlyChildhoodEndorsement() {
+  return `
+    <a class="breadcrumb" href="#tennessee">Tennessee Endorsements</a>
+    <header class="hero elementary-hero" aria-labelledby="early-childhood-title">
+      <div class="hero-copy">
+        <span class="kicker">Tennessee · Endorsement 2001</span>
+        <h1 id="early-childhood-title">Integrated Early Childhood PK–3</h1>
+        <p>Prepare for three requirements covering early childhood education, early childhood special education, and literacy.</p>
+        <div class="actions">${button("Compare Exam Options",earlyChildhoodRoute + "/exam-choice",true)}</div>
+      </div>
+      <div class="elementary-hero-image"><img src="./elementary-classroom.jpg" width="1200" height="900" alt="A teacher sharing a picture book with three children"></div>
+    </header>
+    <section class="elementary-requirement" aria-labelledby="early-content-title">
+      <div class="heading"><h2 id="early-content-title">1. Choose an Early Childhood Education Exam</h2><p>Pass either Praxis 5025 or NES 109.</p></div>
+      <div class="grid">${earlyChildhoodExamCard("praxis-5025")}${earlyChildhoodExamCard("nes-109")}</div>
+    </section>
+    <section class="elementary-requirement" aria-labelledby="early-special-title">
+      <div class="heading"><h2 id="early-special-title">2. Complete Early Childhood Special Education</h2><p>Carson-Newman’s 2026–27 roadmap specifies Praxis 5692.</p></div>
+      <div class="grid">${earlyChildhoodExamCard("praxis-5692")}</div>
+    </section>
+    <section class="elementary-requirement" aria-labelledby="early-literacy-title">
+      <div class="heading"><h2 id="early-literacy-title">3. Choose a Literacy Exam</h2><p>Both options have a study guide, diagnostic, and timed practice exam.</p></div>
+      <div class="grid">
+        ${earlyChildhoodLiteracyCard("praxis-5205","Praxis 5205","5205 · Teaching Reading: Elementary Study Guide",159,praxisReadingRoute)}
+        ${earlyChildhoodLiteracyCard("nes-890","NES 890","890 · Foundations of Reading Study Guide",240,nesReadingRoute)}
+      </div>
+    </section>
+    <section class="panel subsection"><h2>Teacher Licensure Exams Account</h2>
+      <p>Sign in to sync lesson progress and completed quizzes across devices.</p>${button("Open Account","account")}
+    </section>
+    <p class="elementary-source muted">This pathway follows the Carson-Newman advising roadmap for October 6, 2026 through August 31, 2027. Confirm your exam selections with your advisor before registering.
+      ${resourceLink(earlyChildhoodPolicy,"Tennessee Assessment Policy, Table 3 · Tennessee State Board of Education","Tennessee State Board of Education")}
+    </p>`;
+}
+
+function earlyChildhoodExamChoice() {
+  return `<div class="narrow"><a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
+    ${intro("Compare Exam Options","Select an early childhood exam and a literacy exam. The Carson-Newman pathway also requires Praxis 5692.")}
+    <section class="panel"><h2>Early Childhood Education</h2>
+      <p>Praxis 5025 emphasizes subject knowledge applied in early childhood contexts. NES 109 also asks how you assess and teach young children, with more than half the score assigned to assessment, language, and literacy.</p>
+      <div class="table-scroll"><table><caption>Early Childhood Test Formats and Qualifying Scores</caption>
+      <thead><tr><th scope="col">Exam</th><th scope="col">Questions</th><th scope="col">Testing Time</th><th scope="col">Score</th></tr></thead>
+      <tbody><tr><th scope="row"><a href="#${earlyChildhoodRoute}/praxis-5025">Praxis 5025</a></th><td>120</td><td>120 minutes</td><td>156</td></tr>
+      <tr><th scope="row"><a href="#${earlyChildhoodRoute}/nes-109">NES 109</a></th><td>80</td><td>120 minutes</td><td>220</td></tr></tbody></table></div>
+    </section>
+    <section class="panel subsection"><h2>Special Education and Literacy</h2>
+      <p>Study child development, assessment, family collaboration, inclusive teaching, and legal practice for Praxis 5692. Open either literacy guide to compare formats and written-response practice.</p>
+      <div class="actions">${button("Praxis 5692 Study Guide",earlyChildhoodRoute + "/praxis-5692")}
+        ${button("Praxis 5205 Study Guide",praxisReadingRoute)}${button("NES 890 Study Guide",nesReadingRoute)}</div>
+    </section></div>`;
+}
+
+function earlyChildhoodGuide(id) {
+  const exam = earlyChildhoodExams[id];
+  const available = earlyChildhoodLessons.filter(lesson=>lesson.exam===id || id==="nes-109" && lesson.also);
+  const topicCards = exam.domains.map(([title,weight,summary]) =>
+    `<article class="card"><p class="kicker">${html(weight)} of Exam</p><h3>${html(title)}</h3><p>${html(summary)}</p></article>`).join("");
+  return `<a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
+    ${intro(exam.code + " · " + exam.title + " Study Guide",exam.format + " Tennessee qualifying score " + exam.score + ".")}
+    <section class="panel subsection"><h2>Start Studying</h2><p>The lessons below are the first practice topics for this guide.</p><ul class="refs">
+      ${available.map(lesson=>'<li><a href="#'+earlyChildhoodLessonRoute(lesson)+'">'+html(lesson.title)+'</a><p>'+html(lesson.target)+'</p></li>').join("")}
+    </ul></section>
+    <section class="panel subsection"><h2>Exam Content</h2><div class="grid">${topicCards}</div></section>
+    <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
+}
+
+function earlyChildhoodLabArt(lesson, choice) {
+  if (lesson.id === "counting-collections") {
+    return '<div class="early-counters arrangement-' + choice + '">' + '<i></i>'.repeat(6) + '</div>';
+  }
+  const rows = [
+    ["Eligible","Wait","Requests","Record Independent"],
+    ["Eligible","Gesture","Requests","Record Prompted"],
+    ["Opened Early","No Chance to Ask","Record Missed Opportunity"],
+    ["Eligible","Wait and Agreed Cue","No Request","Record No Response"]
+  ];
+  return nes114LabPath(rows[choice]);
+}
+
+function earlyChildhoodLab(lesson) {
+  const {lab,id} = lesson;
+  return `<section class="panel subsection" data-early-childhood-lab="${id}"><h2>${html(lab.title)}</h2>
+    <div class="nes114-lab-controls"><label>${html(lab.label)}<select data-early-childhood-choice>
+      ${lab.choices.map(([label],index)=>'<option value="'+index+'">'+html(label)+'</option>').join("")}
+    </select></label></div>
+    <div class="nes114-lab-graphic" aria-hidden="true">${earlyChildhoodLabArt(lesson,0)}</div>
+    <p class="nes114-lab-result" role="status" aria-live="polite" aria-atomic="true">${html(lab.choices[0][1])}</p>
+  </section>`;
+}
+
+function earlyChildhoodLessonPage(lesson) {
+  const exam = earlyChildhoodExams[lesson.exam];
+  const base = earlyChildhoodRoute + "/" + lesson.exam;
+  const [url,title,publisher,task] = lesson.resource;
+  return `<div class="narrow">
+    <a class="breadcrumb" href="#${base}">${html(exam.name + " Study Guide")}</a>
+    ${intro(lesson.title,exam.name + " · " + lesson.code + (lesson.also ? " · Also supports " + lesson.also : ""))}
+    <section class="panel"><h2>What You Need to Learn</h2><p>${html(lesson.target)}</p>
+      ${lesson.sections.map(([heading,copy])=>'<h3>'+html(heading)+'</h3><p>'+html(copy)+'</p>').join("")}
+      <h3>Worked Example</h3><p>${html(lesson.worked)}</p>
+    </section>
+    <section class="panel subsection"><h2>Recognize and Reteach</h2><p>${html(lesson.contrast)}</p></section>
+    ${earlyChildhoodLab(lesson)}
+    <section class="panel subsection"><h2>Try It</h2><p>${html(lesson.task)}</p>
+      <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.solution)}</p></details>
+    </section>
+    <section class="panel subsection"><h2>Watch or Explore</h2>
+      <p>${resourceLink(url,html(title + " · " + publisher),publisher)}</p><p>${html(task)}</p>
+      ${button("Content and Media Credits","credits")}
+    </section>
+    ${literacyTopicControls(lesson.exam,lesson.id)}
+    ${readingTopicQuiz(lesson.exam,lesson.id)}
+    ${studyTopicNavigation(null,null,{back:{path:base,title:"Back to " + exam.name + " Study Guide"}})}
+  </div>`;
+}
+
+function earlyChildhoodPage(detail,category,id) {
+  if (!detail) return earlyChildhoodEndorsement();
+  if (detail === "exam-choice" && !category) return earlyChildhoodExamChoice();
+  if (!category && Object.hasOwn(earlyChildhoodExams, detail)) return earlyChildhoodGuide(detail);
+  const lesson = earlyChildhoodLessons.find(item=>item.id===id && item.exam===detail && item.category===category);
+  return lesson ? earlyChildhoodLessonPage(lesson) : notFound();
+}
+
+function earlyChildhoodTitle(detail,category,id) {
+  const lesson = earlyChildhoodLessons.find(item=>item.id===id && item.exam===detail && item.category===category);
+  if (lesson) return lesson.title;
+  if (Object.hasOwn(earlyChildhoodExams, detail)) {
+    const exam = earlyChildhoodExams[detail];
+    return exam.name + " " + exam.title + " Study Guide";
+  }
+  if (detail === "exam-choice") return "Compare Integrated Early Childhood Exams";
+  return "Integrated Early Childhood PK–3";
+}
+
+document.addEventListener("change", ({target}) => {
+  if (!target.matches("[data-early-childhood-choice]")) return;
+  const root = target.closest("[data-early-childhood-lab]");
+  const lesson = earlyChildhoodLessons.find(item=>item.id===root.dataset.earlyChildhoodLab);
+  const index = Number(target.value);
+  root.querySelector(".nes114-lab-graphic").innerHTML = earlyChildhoodLabArt(lesson,index);
+  root.querySelector(".nes114-lab-result").textContent = lesson.lab.choices[index][1];
+});

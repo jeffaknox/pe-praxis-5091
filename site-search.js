@@ -37,6 +37,14 @@ function buildSiteSearchIndex() {
   for (const area of studyAccountAreas) {
     for (const exam of area.exams) scopes.set(exam.id, exam.name);
   }
+  add(earlyChildhoodRoute + "/exam-choice", "Compare Integrated Early Childhood Exams", "site", "2001", "Tennessee PK-3 endorsement");
+  for (const [id,exam] of Object.entries(earlyChildhoodExams)) {
+    scopes.set(id,exam.name);
+    add(earlyChildhoodRoute + "/" + id, exam.name + " " + exam.title + " Study Guide",id,exam.code);
+  }
+  for (const lesson of earlyChildhoodLessons) {
+    add(earlyChildhoodLessonRoute(lesson),lesson.title,lesson.exam,lesson.code,lesson.target + " " + (lesson.also || ""));
+  }
   const pe = "praxis-5091";
   add("home", "Praxis 5091 Physical Education Study Guide", pe);
   add("study", "Study by Category", pe);

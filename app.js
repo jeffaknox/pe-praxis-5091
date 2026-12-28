@@ -1071,6 +1071,7 @@ function render() {
   const [page, id, detail, topic, activity, subpage, subId, child] = route.split("/");
   const state = licensureStates.find(state => state.slug === page);
   const endorsement = state?.endorsements.find(endorsement => endorsement.slug === id);
+  const earlyChildhood = endorsement?.slug === "integrated-early-childhood";
   const literacyPage = endorsement?.slug === "elementary-education" && detail === "literacy";
   const elementaryChoicePage = endorsement?.slug === "elementary-education" && detail === "exam-choice";
   const praxisReadingPage = endorsement?.slug === "elementary-education" && detail === "praxis-5205";
@@ -1122,6 +1123,7 @@ function render() {
     nes114Page ? nes114Title(topic, activity) + " | Teacher Licensure Exams" :
     nesReadingPage ? (nesReadingAssessment?.title ||
       (nes890Topic && subpage === "study-lab" && nes890FoundationLabs[nes890Topic[0]]?.title) || nes890Topic?.[1] || nes890Objective?.title || nesReadingSection?.title || "NES 890 Study Guide") + " | Teacher Licensure Exams" :
+    earlyChildhood ? earlyChildhoodTitle(detail,topic,activity) + " | Teacher Licensure Exams" :
     elementaryChoicePage ? "Which Exam Should I Take? | Elementary Education K–5" :
     literacyPage ? "Elementary Literacy | Teacher Licensure Exams" :
     page === "account" ? "Account | Teacher Licensure Exams" :
@@ -1182,6 +1184,7 @@ function render() {
     praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection, praxisContentTopic) :
     nesReadingAssessment ? readingAssessmentPage(nesReadingAssessmentKey, activity) :
     nesReadingPage ? (topic ? (nesReadingSection ? nesReadingLesson(nesReadingSection) : notFound()) : nesReadingHome()) :
+    earlyChildhood ? earlyChildhoodPage(detail,topic,activity) :
     elementaryChoicePage ? elementaryExamChoice(state) :
     state ? (literacyPage ? elementaryLiteracyPage(state) : id ? endorsementPage(state, endorsement) : licensureHome(state)) :
     nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :

@@ -973,7 +973,7 @@ document.addEventListener("click", event => {
   button.setAttribute("aria-describedby", feedback.id);
   feedback.innerHTML = correct
     ? `<p class="feedback">Correct. ${html(item.explanations[0])}</p>`
-    : exam === nes114Exam ? nes114IncorrectFeedback(item, choice)
+    : (exam === nes114Exam || Object.hasOwn(earlyChildhoodExams,exam)) ? nes114IncorrectFeedback(item, choice)
     : `<p class="feedback">Incorrect. ${html(item.explanations[choice])}
         <br>Correct answer · ${html(item.options[0])}</p>`;
   const answered = form.querySelectorAll("[data-answered]").length;

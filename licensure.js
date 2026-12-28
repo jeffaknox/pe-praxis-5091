@@ -22,7 +22,9 @@ const licensureStates = [
         slug: "integrated-early-childhood",
         title: "Integrated Early Childhood",
         grades: "PK–3",
-        summary: "Early childhood, special education, and literacy"
+        framework: earlyChildhoodEndorsement,
+        status: "Study guides and starter lessons",
+        summary: "Praxis 5025, NES 109, Praxis 5692, and literacy preparation"
       },
       {
         slug: "special-education-comprehensive",
@@ -47,6 +49,7 @@ const licensureStates = [
 ];
 
 function endorsementStatus(endorsement) {
+  if (endorsement.status) return '<span class="licensure-status available">' + html(endorsement.status) + '</span>';
   if (endorsement.study) return '<span class="licensure-status available">Study guide available</span>';
   if (endorsement.framework) return '<span class="licensure-status available">Literacy guides available</span>';
   return '<span class="licensure-status">Planned</span>';

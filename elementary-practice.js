@@ -84,6 +84,7 @@ function literacyPracticePool(exam) {
 }
 
 function literacyQuizItems(exam, id) {
+  if (Object.hasOwn(earlyChildhoodExams,exam)) return earlyChildhoodQuizItems(exam,id);
   if (exam === nes114Exam) return nes114QuizItems(id);
   if (exam === nes113Exam) return nes113QuizItems(id);
   if (exam === praxis5003Exam) return praxis5003QuizBank[id] || praxis5003SkillQuiz(id);
