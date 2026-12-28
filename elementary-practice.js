@@ -33,6 +33,12 @@ function literacyPracticePool(exam) {
       ...item, answer: 0, section: topic.section.id, topic: topic.id, path: exam === nes113Exam ? topic.path : item.path || topic.path
     }));
   }
+  if (exam === nes114Exam) {
+    // Keep existing saved misses and in-progress sets attached to their original quiz items.
+    for (const topic of nes114Catalog) for (const item of nes114PracticeMaterial(topic).replaced) {
+      if (!bank.has(item.reviewKey)) add(item.reviewKey,{...item,answer:0,assessment:true});
+    }
+  }
   if (exam === praxis5005Exam) {
     // Keep older questions available for previously saved misses and practice sets.
     for (const id of ["III.B.1", "I.A.4"]) {

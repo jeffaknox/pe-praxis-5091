@@ -25,9 +25,9 @@ const nes114Competencies = nes114Sections.flatMap(section => section.competencie
   id, title, section, path: nes114Route + "/competency-" + id
 })));
 const nes114ByCompetency = new Map(nes114Competencies.map(entry => [entry.id, entry]));
-const nes114Catalog = nes114Rows.map(([id, row, title, related, basics, worked, reteach, caseRow, sourcePages, target]) => {
+const nes114Catalog = nes114Rows.map(([id, row, title, related, basics, worked, reteach, caseRow, sourcePages, target, transfer]) => {
   const competency = nes114ByCompetency.get(id.split(".")[0]);
-  return {id, row, title, related, basics, worked, reteach, caseRow, sourcePages, target, competency, section:competency.section,
+  return {id, row, title, related, basics, worked, reteach, caseRow, sourcePages, target, transfer, competency, section:competency.section,
     path:competency.path + "/" + id, terms:basics};
 });
 const nes114TopicById = new Map(nes114Catalog.map(entry => [entry.id, entry]));
@@ -124,8 +124,7 @@ function nes114DiagnosticItems() {
 }
 
 const nes114PracticeCache = new Map();
-function nes114PracticeMaterial(entry) {
-  if (nes114PracticeCache.has(entry.id)) return nes114PracticeCache.get(entry.id);
+function nes114QuizCandidates(entry) {
   const excluded = new Set([...nes114FullPrompts, ...nes114DiagnosticItems().map(item => item.prompt)]);
   const cases = nes114CaseQuestions(entry);
   const related = nes114RelatedQuiz(entry);
@@ -145,14 +144,46 @@ function nes114PracticeMaterial(entry) {
       reviewKey:"nes114:" + entry.id + ":" + item.key,
       explanations:item.explanations ?? item.options.map(() => explanation)};
   });
-  const movementCheck = {
-    prompt:"A learner slides sideways to a marker, bends to pick up a beanbag, then tosses it into a hoop. Classify each movement and explain the deciding feature.",
-    options:["Slide: locomotor. Bend: nonlocomotor. Toss: manipulative."],
-    explanation:"The slide travels through space, the bend changes body position around a stable base, and the toss controls an object."
-  };
-  const result = {check: entry.id === "0008.13" ? movementCheck : candidates[15], questions:candidates.slice(0, 15)};
-  nes114PracticeCache.set(entry.id, result);
-  return result;
+  return candidates;
+}
+
+function prepareNes114LessonQuizzes() {
+  const promptUses = new Map();
+  for (const entry of nes114Catalog) {
+    const candidates = nes114QuizCandidates(entry);
+    const teachingItems = (nes114TeachingItems[entry.id] ?? []).map((row,index) => {
+      const key = "teaching-" + (index + 1);
+      const item = nes114AssessmentItem(entry, "114-" + entry.id + "-" + key, row);
+      return {...item, key, reviewKey:"nes114:" + entry.id + ":" + key,
+        explanations:item.options.map(() => item.explanation)};
+    });
+    const questions = [...teachingItems];
+    const families = new Set();
+    const pick = (available, target) => {
+      while (questions.length < target && available.length) {
+        // Favor new evidence across lessons and an unused question family within this quiz.
+        const rank = item => (promptUses.get(item.prompt) ?? 0) * 10 + (families.has(item.family) ? 2 : 0);
+        const index = available.reduce((best, item, i) => rank(item) < rank(available[best]) ? i : best, 0);
+        const [item] = available.splice(index, 1);
+        questions.push(item);
+        if (item.family) families.add(item.family);
+        promptUses.set(item.prompt, (promptUses.get(item.prompt) ?? 0) + 1);
+      }
+    };
+    if (teachingItems.length) {
+      pick(candidates.filter(item => !item.key.startsWith("model-")), 9);
+    }
+    const selected = new Set(questions.map(item => item.prompt));
+    pick(candidates.filter(item => !selected.has(item.prompt)), 15);
+    const currentKeys = new Set(questions.map(item => item.reviewKey));
+    const replaced = candidates.slice(0, 15).filter(item => !currentKeys.has(item.reviewKey));
+    nes114PracticeCache.set(entry.id,{questions,replaced,check:entry.transfer});
+  }
+}
+
+function nes114PracticeMaterial(entry) {
+  if (!nes114PracticeCache.size) prepareNes114LessonQuizzes();
+  return nes114PracticeCache.get(entry.id);
 }
 
 function nes114QuizItems(id) {
@@ -218,9 +249,16 @@ function nes114ArtsModel(id) {
   return caseRows ? depthTable(["Examples to Compare", ["Concept","Classroom Evidence"],caseRows.slice(0, 4)]) : "";
 }
 
+function nes114IndependentFigure(id) {
+  if (id === "0004.11") return mathChart("Weekly Seedling Height", "Week", "Height in Centimeters",
+    [1,2,3,4,5], [0,2,4,6,8,10], [["Height",[[1,2],[2,4],[3,5],[4,9],[5,9]],true]],
+    "The steepest segment is from week 3 to week 4. The flat segment from week 4 to week 5 shows no change.");
+  return "";
+}
+
 function nes114LessonPage(entry) {
   const index = nes114Catalog.indexOf(entry);
-  const check = nes114PracticeMaterial(entry).check;
+  const [task, modelAnswer] = entry.transfer;
   rememberLiteracyTopic(nes114Exam, entry.id, entry.section.id);
   return `<article class="narrow">
     <a class="breadcrumb" href="#${entry.competency.path}">${html(entry.competency.title)}</a>
@@ -229,9 +267,9 @@ function nes114LessonPage(entry) {
     <section class="lesson subsection"><h2>Start With the Basics</h2><p>${html(entry.basics)}</p>
       <h3>Worked Example</h3><p>${html(entry.worked)}</p>${nes114ArtsModel(entry.id)}${nes114LessonMedia(entry)}</section>
     <section class="lesson subsection"><h2>Recognize and Reteach</h2><p>${html(entry.reteach)}</p></section>
-    ${check ? `<section class="lesson subsection"><h2>Try It</h2><p>${html(check.prompt)}</p>${check.exhibit?.() ?? ""}
-      <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(check.options[0])}</p><p>${html(check.explanation)}</p></details>
-    </section>` : ""}
+    <section class="lesson subsection"><h2>Try It</h2><p>${html(task)}</p>
+      <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(modelAnswer)}</p>${nes114IndependentFigure(entry.id)}</details>
+    </section>
     ${literacyTopicControls(nes114Exam,entry.id)}
     ${readingTopicQuiz(nes114Exam,entry.id)}
     <div class="actions">${button("Practice This Topic", nes114Route + "/practice/" + entry.id)}</div>

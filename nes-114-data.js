@@ -22,7 +22,11 @@ const nes114Rows = [
       "Her sequence and pairing were accurate. The follow-up tests cardinality, the link from the final spoken number to the whole collection."
     ],
     "3–4",
-    "Understand one-to-one correspondence, stable number sequence, cardinality, ordinality, and hierarchical inclusion in counting."
+    "Understand one-to-one correspondence, stable number sequence, cardinality, ordinality, and hierarchical inclusion in counting.",
+    [
+      "Lay out nine counters and cover the last two. Ask a partner what “seventh” means and how many counters are still part of the whole. How do the answers use different counting ideas?",
+      "“Seventh” marks a position. Nine is the cardinal total because covering counters does not remove them. Seeing seven uncovered and two covered also shows how the smaller sets are included in the whole."
+    ]
   ],
   [
     "0001.2",
@@ -44,7 +48,11 @@ const nes114Rows = [
       "Moving counted items separates them from items still to count and supports one spoken label per object."
     ],
     "3–4",
-    "Assess counting principles from student work and select instructional activities that develop the missing principle."
+    "Assess counting principles from student work and select instructional activities that develop the missing principle.",
+    [
+      "A child recites the number sequence through ten, counts seven counters correctly, then says there are ten after the counters are spread apart. What evidence would you collect before choosing a counting activity?",
+      "Ask whether anything was added and have the child match the same objects before and after the rearrangement. The accurate initial count suggests the sequence and matching may be sound. The change after spreading points to investigating conservation of number."
+    ]
   ],
   [
     "0001.3",
@@ -68,7 +76,11 @@ const nes114Rows = [
       "Trading one of the two flats for ten rods changes 2 hundreds and 4 tens into 1 hundred and 14 tens."
     ],
     "3–4",
-    "Interpret quantity, place value, units, and regrouping in base ten with blocks, drawings, expanded form, and oral descriptions."
+    "Interpret quantity, place value, units, and regrouping in base ten with blocks, drawings, expanded form, and oral descriptions.",
+    [
+      "A child builds 415 with three hundred flats and some tens and ones. What pieces are needed, and what equation checks the representation?",
+      "Use eleven rods and five ones with three flats. The equation 300 + 110 + 5 = 415 shows one hundred was traded for ten tens."
+    ]
   ],
   [
     "0001.4",
@@ -91,7 +103,11 @@ const nes114Rows = [
       "The quantities belong to two people and neither changes. The unknown is the difference between the two quantities."
     ],
     "3–4",
-    "Analyze addition/subtraction relationships and representations using number lines, part-whole models, and comparison problems."
+    "Analyze addition/subtraction relationships and representations using number lines, part-whole models, and comparison problems.",
+    [
+      "A child has 14 stamps and needs 22 to fill a card. Model the unknown with a number line and describe one other story that uses 22 − 14 with a different structure.",
+      "The line starts at 14 and moves 8 units to reach 22, giving the missing addend. A separate comparison story could ask how many more stamps a student with 22 has than a student with 14."
+    ]
   ],
   [
     "0001.5",
@@ -114,7 +130,11 @@ const nes114Rows = [
       "The learner added four extra units to the first addend and must remove them. The exact answer is 874."
     ],
     "3–4",
-    "Use and compare whole-number addition/subtraction strategies: decomposition, anchor numbers, counting on, compensation, and regrouping."
+    "Use and compare whole-number addition/subtraction strategies: decomposition, anchor numbers, counting on, compensation, and regrouping.",
+    [
+      "Solve 601 − 587 by two strategies. Which takes fewer steps mentally, and why?",
+      "Count up 3 to 590, 10 to 600 and 1 to 601, giving 14. Or use 601 − 600 + 13 = 14 by compensating for raising 587 to 600. Counting or compensation avoids multiple written exchanges here."
+    ]
   ],
   [
     "0001.6",
@@ -137,7 +157,11 @@ const nes114Rows = [
       "Replacing nine groups of seven with ten adds one extra group of seven. Subtract it to get 63."
     ],
     "3–4",
-    "Analyze whole-number multiplication and division through equal groups, arrays, area models, fact families, and fluency."
+    "Analyze whole-number multiplication and division through equal groups, arrays, area models, fact families, and fluency.",
+    [
+      "Sketch an 8-by-7 array. Use a break-apart method to find its total and write two related division facts.",
+      "Split the seven columns into five and two, giving 40 + 16 = 56. The related facts are 56 ÷ 8 = 7 and 56 ÷ 7 = 8."
+    ]
   ],
   [
     "0001.7",
@@ -160,7 +184,11 @@ const nes114Rows = [
       "The division gives four full groups with five students left. A fifth van is necessary."
     ],
     "3–4",
-    "Distinguish sharing (partitive) and measurement (quotitive) division; interpret remainders in context."
+    "Distinguish sharing (partitive) and measurement (quotitive) division; interpret remainders in context.",
+    [
+      "Write one sharing and one grouping story for 38 ÷ 5. Explain what the quotient and remainder mean in each.",
+      "Five groups receive seven whole items each, with three items remaining. Alternatively, 38 items fill seven bags of five, with three items left. The quotient names items per group in the first and groups in the second."
+    ]
   ],
   [
     "0001.8",
@@ -183,7 +211,11 @@ const nes114Rows = [
       "The order of terms remains the same and only the grouping changes."
     ],
     "3–4",
-    "Apply associative, commutative, distributive, and identity properties and relationships among operations."
+    "Apply associative, commutative, distributive, and identity properties and relationships among operations.",
+    [
+      "A learner changes 14 × 9 into 9 × (10 + 4) and then into 90 + 36. Name the two properties supporting the moves.",
+      "Switching the factors uses commutativity. Multiplying 9 by both 10 and 4 and adding the products uses distribution."
+    ]
   ],
   [
     "0001.9",
@@ -207,7 +239,11 @@ const nes114Rows = [
       "Estimate the purchase product, then subtract the donation. The exact count is near 550."
     ],
     "3–4",
-    "Solve multi-operation whole-number problems using appropriate order of operations and estimation; check reasonableness."
+    "Solve multi-operation whole-number problems using appropriate order of operations and estimation; check reasonableness.",
+    [
+      "A bakery packs 22 rolls per tray on 17 trays. It keeps 37 rolls for the counter. Write a calculation and an estimate for the number sent out.",
+      "17 × 22 − 37 = 337 rolls. An estimate of 17 × 20 − 40 = 300 is a rough check, and 20 × 20 − 40 = 360 provides a second nearby estimate. In both, multiplication gives the starting total."
+    ]
   ],
   [
     "0001.10",
@@ -230,7 +266,11 @@ const nes114Rows = [
       "The stated column reversal reveals the erroneous rule. Placement and estimation may be sound even when the computation is wrong."
     ],
     "3–4",
-    "Analyze work samples, drawings, and student explanations for correct, partial, or incorrect mathematical reasoning."
+    "Analyze work samples, drawings, and student explanations for correct, partial, or incorrect mathematical reasoning.",
+    [
+      "A learner claims 500 − 267 = 367. They correctly estimate the answer should be near 230. What can you infer, and what follow-up would distinguish a slip from an incorrect rule?",
+      "Their estimate shows useful magnitude reasoning. Ask them to explain the place-by-place subtraction and check with addition. Then ask them to show 500 as 4 hundreds, 9 tens and 10 ones. The result should be 233, and the exchange explanation reveals whether the difficulty is conceptual."
+    ]
   ],
   [
     "0001.11",
@@ -253,7 +293,11 @@ const nes114Rows = [
       "A novel diagram with a value explanation tests the concept instead of imitation."
     ],
     "3–4",
-    "Address counting and operations misconceptions with developmentally appropriate concrete, pictorial, and abstract instruction."
+    "Address counting and operations misconceptions with developmentally appropriate concrete, pictorial, and abstract instruction.",
+    [
+      "Using blocks or a sketch, show how to subtract 168 from 402. Name each trade and explain what stays the same.",
+      "Exchange a hundred for ten tens, then one ten for ten ones. Now 402 is 3 hundreds, 9 tens and 12 ones. Remove 1 hundred, 6 tens and 8 ones, leaving 234. The exchanges preserve the starting quantity."
+    ]
   ],
   [
     "0001.12",
@@ -276,7 +320,11 @@ const nes114Rows = [
       "The representations vary while the mathematical target and evidence of learning remain common."
     ],
     "3–4",
-    "Differentiate and target whole-number instruction while promoting multiple flexible solution strategies."
+    "Differentiate and target whole-number instruction while promoting multiple flexible solution strategies.",
+    [
+      "Design two versions of the same task for 398 + 127, one for a learner using blocks and one for a learner who already uses mental math. What evidence will you collect from both?",
+      "One version uses flats, rods and cubes with a record of trades. The other adds 400 and compensates by subtracting 2. Both should reach 525 and explain why the changes preserve the original sum."
+    ]
   ],
   [
     "0001.13",
@@ -299,7 +347,11 @@ const nes114Rows = [
       "Connecting each step to a quantity helps the class locate the error and understand the valid reasoning."
     ],
     "3–4",
-    "Promote collaborative problem solving, mathematical discourse, and comprehension of real-world whole-number situations."
+    "Promote collaborative problem solving, mathematical discourse, and comprehension of real-world whole-number situations.",
+    [
+      "Two groups solve 6 boxes of 24 crayons minus a donation of 18. One uses an array and the other uses repeated addition. Plan a discussion move that connects their work and checks each learner’s reasoning.",
+      "Ask where each of the six 24s appears, where 144 is represented, and why 18 is subtracted once. Have every learner label and explain an intermediate quantity, then check the shared result of 126 crayons."
+    ]
   ],
   [
     "0001.14",
@@ -322,7 +374,11 @@ const nes114Rows = [
       "The divisor counts teams. The quotient is the number of students assigned to one team."
     ],
     "3–4",
-    "Develop precision in whole-number vocabulary, reasoning, computations, units, and models."
+    "Develop precision in whole-number vocabulary, reasoning, computations, units, and models.",
+    [
+      "Write a precise answer for 72 folders distributed equally among eight groups. Check it using multiplication and identify the units at each step.",
+      "The quotient is 9 folders per group. Multiplying 8 groups by 9 folders per group gives 72 folders. Nine alone does not distinguish folders per group from groups."
+    ]
   ],
   [
     "0002.1",
@@ -346,7 +402,11 @@ const nes114Rows = [
       "The sandwiches are the dividend and people the divisor. Dividing each sandwich into eight parts gives each person five eighths of a sandwich."
     ],
     "4–6",
-    "Interpret fractions as part-whole relationships, numbers, quotients, and measures; use fraction strips, area models, and number lines."
+    "Interpret fractions as part-whole relationships, numbers, quotients, and measures; use fraction strips, area models, and number lines.",
+    [
+      "Explain three meanings of 5/6 using a strip, a number line, and a sharing situation. Where does the unit fraction appear in each?",
+      "Shade five of six equal parts of a strip. On a line, advance five intervals each 1/6 of the distance from 0 to 1. Divide five identical bars among six people to give each five sixths. All three depend on identifying the whole unit."
+    ]
   ],
   [
     "0002.2",
@@ -369,7 +429,11 @@ const nes114Rows = [
       "Both 4/6 and 6/9 simplify to 2/3. The numerator and denominator must scale together."
     ],
     "4–6",
-    "Recognize equivalent fractions, benchmark fractions, ordering, and representations of fractional quantities."
+    "Recognize equivalent fractions, benchmark fractions, ordering, and representations of fractional quantities.",
+    [
+      "Compare 4/9 and 5/8 using a benchmark first, then explain how a common denominator would confirm your comparison.",
+      "4/9 is below one half and 5/8 is above one half. With denominator 72, they are 32/72 and 45/72, confirming the order."
+    ]
   ],
   [
     "0002.3",
@@ -392,7 +456,11 @@ const nes114Rows = [
       "The common denominator 12 converts 3/4 to 9/12 and 1/6 to 2/12. The difference is seven twelfths."
     ],
     "4–6",
-    "Reason flexibly about fraction addition and subtraction using common units, models, and computation."
+    "Reason flexibly about fraction addition and subtraction using common units, models, and computation.",
+    [
+      "A cook uses 5/6 cup of milk and then removes 1/4 cup from the bowl. Find what remains and explain your common unit.",
+      "Use twelfths. 5/6 becomes 10/12 and 1/4 becomes 3/12, leaving 7/12 cup. The cup remains the whole and each counted part has the same volume."
+    ]
   ],
   [
     "0002.4",
@@ -416,7 +484,11 @@ const nes114Rows = [
       "Two thirds equals four sixths. Four copies of the divisor fit in the available length."
     ],
     "4–6",
-    "Reason about fraction multiplication and division using scaling, area models, sharing, and measurement interpretations."
+    "Reason about fraction multiplication and division using scaling, area models, sharing, and measurement interpretations.",
+    [
+      "A student claims that 3/5 ÷ 1/10 is smaller than 3/5 because division makes numbers smaller. Use a strip explanation and compare with 3/5 × 1/10.",
+      "Three fifths covers six tenths, so six divisor-sized pieces fit. Multiplying by one tenth instead gives three fiftieths. Dividing by a small unit counts how many such units fit."
+    ]
   ],
   [
     "0002.5",
@@ -439,7 +511,11 @@ const nes114Rows = [
       "One and four tenths is 140 hundredths. Subtracting 36 hundredths leaves 104 hundredths or 1.04."
     ],
     "4–6",
-    "Interpret decimal place value and representations in the base-ten system; solve decimal arithmetic problems."
+    "Interpret decimal place value and representations in the base-ten system; solve decimal arithmetic problems.",
+    [
+      "Compare 0.305 and 0.35, then find their difference. Tell a learner why aligning the final digits is misleading.",
+      "Write 0.35 as 0.350. The numbers are 305 and 350 thousandths, differing by 45 thousandths, or 0.045. Align like units rather than final written digits."
+    ]
   ],
   [
     "0002.6",
@@ -462,7 +538,11 @@ const nes114Rows = [
       "Three eighths equals 0.375, which exceeds 0.370, 0.360 and 0.365."
     ],
     "4–6",
-    "Compare and convert fractions, decimals, and percentages using benchmarks and equivalence."
+    "Compare and convert fractions, decimals, and percentages using benchmarks and equivalence.",
+    [
+      "Order 7/20, 0.348 and 35.2% from least to greatest. State which common representation you chose.",
+      "Use decimal thousandths. 0.348 < 0.350 < 0.352, so 0.348 < 7/20 < 35.2%."
+    ]
   ],
   [
     "0002.7",
@@ -486,7 +566,11 @@ const nes114Rows = [
       "Multiplying both components by three preserves the ordered ratio."
     ],
     "4–6",
-    "Understand ratio meanings, unit rates, equivalent ratios, and proportional relationships using tables and double number lines."
+    "Understand ratio meanings, unit rates, equivalent ratios, and proportional relationships using tables and double number lines.",
+    [
+      "For every 5 tiles of one color, a design uses 3 of a second color. Build a table for one design, four designs and two-thirds of a design. What stays constant?",
+      "The paired counts are (5, 3), (20, 12) and (10/3, 2) in a mathematical scaling model. The second-to-first rate is 3/5 throughout. For actual whole tiles, a fractional tile requires a model or a design adjustment."
+    ]
   ],
   [
     "0002.8",
@@ -510,7 +594,11 @@ const nes114Rows = [
       "The customer pays 80% of $45, which is $36. The $9 is the discount."
     ],
     "4–6",
-    "Solve proportional and percentage problems, including scaling, discounts, and rate comparisons."
+    "Solve proportional and percentage problems, including scaling, discounts, and rate comparisons.",
+    [
+      "A 16-ounce bag costs $5.60 and a 24-ounce bag costs $7.92. Decide which is the better price per ounce and whether that answers which bag costs less overall.",
+      "The prices per ounce are $0.35 and $0.33. The larger bag has the lower unit price, and the smaller bag has the lower total price."
+    ]
   ],
   [
     "0002.9",
@@ -534,7 +622,11 @@ const nes114Rows = [
       "The original total is $25. The discount is $3, leaving $22."
     ],
     "4–6",
-    "Solve multi-operation problems involving fractions, decimals, percentages, ratios, and proportions; estimate and check reasonableness."
+    "Solve multi-operation problems involving fractions, decimals, percentages, ratios, and proportions; estimate and check reasonableness.",
+    [
+      "Two sets priced $8.50 each are on sale for 15% off. Shipping costs $2 and is excluded from the discount. Find and estimate the total.",
+      "The item total is $17. Multiply by 0.85 to get $14.45, then add $2 for $16.45. A rough check is $17 minus about $2.50 plus $2, or about $16.50."
+    ]
   ],
   [
     "0002.10",
@@ -558,7 +650,11 @@ const nes114Rows = [
       "A ratio table keeps both quantities visible at corresponding scale factors."
     ],
     "4–6",
-    "Evaluate features, advantages, and limitations of representations and solution strategies for rational quantities."
+    "Evaluate features, advantages, and limitations of representations and solution strategies for rational quantities.",
+    [
+      "Choose a representation to show how 4 cups of juice for 10 servings scales to 25 servings. Why does your model fit better than a shaded fraction circle?",
+      "A ratio table or double number line pairs servings with cups. At 25 servings the amount is 10 cups. A shaded circle represents part of one whole and would need extra structure to show two co-varying quantities."
+    ]
   ],
   [
     "0002.11",
@@ -582,7 +678,11 @@ const nes114Rows = [
       "The response suggests a whole-number comparison. Renaming 0.41 as 0.410 makes the common thousandths visible."
     ],
     "4–6",
-    "Analyze student work and mathematical explanations to evaluate correct, partially correct, or incorrect understanding of rational quantities."
+    "Analyze student work and mathematical explanations to evaluate correct, partially correct, or incorrect understanding of rational quantities.",
+    [
+      "A learner adds 3/8 and 1/4 and gets 4/12. Describe the likely rule, a test of the diagnosis, and a corrected result.",
+      "The learner may have added the tops and bottoms separately. Ask what eighths and fourths represent on equal strips. Rewrite 1/4 as 2/8, so the sum is 5/8, and check that the result exceeds each addend."
+    ]
   ],
   [
     "0002.12",
@@ -606,7 +706,11 @@ const nes114Rows = [
       "Transfer to a new sum plus a unit explanation measures understanding beyond copying."
     ],
     "4–6",
-    "Select concrete-to-abstract instruction for misconceptions involving fractions, decimals, percentages, ratios, or proportions."
+    "Select concrete-to-abstract instruction for misconceptions involving fractions, decimals, percentages, ratios, or proportions.",
+    [
+      "Show an instructional sequence for 2/3 − 1/4 with manipulatives, a drawing, and symbols. What feature should stay visible across all three?",
+      "Align equal wholes and repartition into twelfths. Draw eight twelfths and remove three. Record 8/12 − 3/12 = 5/12. Every representation counts equal-size pieces of the same whole."
+    ]
   ],
   [
     "0002.13",
@@ -629,7 +733,11 @@ const nes114Rows = [
       "The fractional scale factor increases the reasoning demand while preserving the proportionality goal."
     ],
     "4–6",
-    "Use differentiation and targeted instruction to promote flexible reasoning with rational quantities."
+    "Use differentiation and targeted instruction to promote flexible reasoning with rational quantities.",
+    [
+      "A recipe uses 6 cups for 8 servings. Give a common goal and one scaffold or extension for learners at different levels.",
+      "Everyone explains the invariant rate of 3/4 cup per serving. A scaffold groups equivalent serving amounts on a table. An extension asks for 18 servings, giving 13.5 cups, and requests a justification using either a unit rate or a fractional scale factor."
+    ]
   ],
   [
     "0002.14",
@@ -652,7 +760,11 @@ const nes114Rows = [
       "The unit rate is invariant across correct proportional methods and ties both explanations to the context."
     ],
     "4–6",
-    "Promote collaboration, mathematical discussion, and real-world problem comprehension involving rational quantities."
+    "Promote collaboration, mathematical discussion, and real-world problem comprehension involving rational quantities.",
+    [
+      "One team scales 5 cups for 8 servings up to 24 by multiplying by three. Another uses 5/8 cup per serving. Explain why the two methods agree.",
+      "The first uses three whole groups of eight servings. The second multiplies 5/8 cup per serving by 24 servings, giving 15 cups. Both maintain 5/8 cup per serving."
+    ]
   ],
   [
     "0002.15",
@@ -676,7 +788,11 @@ const nes114Rows = [
       "The increase is 10 members. Its relative size is 10 divided by 40, or 25%."
     ],
     "4–6",
-    "Promote precision in mathematical vocabulary, units, computation, models, and explanations involving rational quantities."
+    "Promote precision in mathematical vocabulary, units, computation, models, and explanations involving rational quantities.",
+    [
+      "A school participation rate rises from 32% to 40%. Report the difference in percentage points and the relative increase.",
+      "The increase is eight percentage points. Relative to 32%, it is 8/32 = 25%. The two figures answer different questions."
+    ]
   ],
   [
     "0003.1",
@@ -699,7 +815,11 @@ const nes114Rows = [
       "The signed calculation is −4 + 7 − 2 = 1."
     ],
     "6–7",
-    "Perform operations with integers and rational numbers and interpret signs and magnitude on number lines."
+    "Perform operations with integers and rational numbers and interpret signs and magnitude on number lines.",
+    [
+      "A hiker is 3 meters below a marker and another is 2 meters above. Write the difference from the higher position to the lower, and give the distance between them.",
+      "The directed change from +2 to −3 is −3 − 2 = −5 meters. The distance is 5 meters. Direction appears in change and is omitted from distance."
+    ]
   ],
   [
     "0003.2",
@@ -721,7 +841,11 @@ const nes114Rows = [
       "Moving from 7.2 to 0.00072 divides by 10 four times. The leading factor is between 1 and 10."
     ],
     "6–7",
-    "Apply exponent rules and scientific notation, including powers of ten and comparisons of quantities."
+    "Apply exponent rules and scientific notation, including powers of ten and comparisons of quantities.",
+    [
+      "Simplify (10⁵ ÷ 10²)². Write 0.000085 in scientific notation and compare its size with 7 × 10⁻⁵.",
+      "The quotient is 10³ and squaring gives 10⁶. The decimal is 8.5 × 10⁻⁵, which exceeds 7 × 10⁻⁵ because the powers match and 8.5 exceeds 7."
+    ]
   ],
   [
     "0003.3",
@@ -744,7 +868,11 @@ const nes114Rows = [
       "The first common positive multiple is 24. Four divides both intervals but is not itself a multiple of either interval."
     ],
     "6–7",
-    "Identify factors, divisors, multiples, composite numbers, prime numbers, greatest common factors, and least common multiples."
+    "Identify factors, divisors, multiples, composite numbers, prime numbers, greatest common factors, and least common multiples.",
+    [
+      "Two lights flash every 15 and 18 seconds. Find when they next flash together and the largest interval that divides both original periods evenly.",
+      "15 = 3 × 5 and 18 = 2 × 3², so the least common multiple is 90 seconds. Their greatest common factor is 3 seconds."
+    ]
   ],
   [
     "0003.4",
@@ -768,7 +896,11 @@ const nes114Rows = [
       "There are four more tiles each stage. At stage one, 4 × 1 must be supplemented by three fixed tiles."
     ],
     "6–7",
-    "Recognize and extend numerical, geometric, and data patterns; represent quantitative relationships with variables and expressions."
+    "Recognize and extend numerical, geometric, and data patterns; represent quantitative relationships with variables and expressions.",
+    [
+      "Shapes contain 8, 13 and 18 tiles at stages 1, 2 and 3. Write both a recursive and an explicit rule, then test a new stage.",
+      "Start at 8 and add 5 per stage for the recursive rule. The explicit rule 5n + 3 yields 23 at stage 4. The three fixed tiles account for the intercept."
+    ]
   ],
   [
     "0003.5",
@@ -792,7 +924,11 @@ const nes114Rows = [
       "Subtract the admission fee and divide by three. The limit is inclusive because spending exactly $21 is allowed."
     ],
     "6–7",
-    "Use equations and inequalities to represent relationships and interpret solutions."
+    "Use equations and inequalities to represent relationships and interpret solutions.",
+    [
+      "A book fair ticket costs $5 and each activity costs $2. You have $16. Write and solve an inequality and explain what “at most” permits.",
+      "Use 5 + 2a ≤ 16. Then a ≤ 5.5, so the permissible whole counts are 0 through 5. Equality with the budget is allowed but there is no half activity."
+    ]
   ],
   [
     "0003.6",
@@ -816,7 +952,11 @@ const nes114Rows = [
       "The increase is 6 × 4 = 24 liters, added to the initial 18 liters."
     ],
     "6–7",
-    "Model real-world situations with patterns and make predictions based on an identified rule."
+    "Model real-world situations with patterns and make predictions based on an identified rule.",
+    [
+      "Two patterns start at 3. One adds 3 every step and the other triples each step. List the first four values and explain which model fits a constant monthly contribution.",
+      "The additive pattern is 3, 6, 9, 12. The multiplying pattern is 3, 9, 27, 81. A fixed contribution adds the same amount each month, so the first model fits."
+    ]
   ],
   [
     "0003.7",
@@ -839,7 +979,11 @@ const nes114Rows = [
       "Input 1 has two different outputs. Repeated outputs on their own are allowed."
     ],
     "6–7",
-    "Recognize types and properties of functions, including input/output relationships, linear and nonlinear patterns, and function representations."
+    "Recognize types and properties of functions, including input/output relationships, linear and nonlinear patterns, and function representations.",
+    [
+      "A table has pairs (2, 5), (3, 6), (4, 5), and (3, 7). Explain what a graph and a table each reveal about whether it is a function.",
+      "Input 3 has two distinct outputs. On a graph, the vertical line x = 3 crosses two plotted points. The repeated output 5 is allowed."
+    ]
   ],
   [
     "0003.8",
@@ -863,7 +1007,11 @@ const nes114Rows = [
       "Subtract $7 to isolate the mileage charge. Divide $16 by $2 per mile."
     ],
     "6–7",
-    "Solve equations and real-world problems using patterns, algebra, and functions; check solutions in context."
+    "Solve equations and real-world problems using patterns, algebra, and functions; check solutions in context.",
+    [
+      "A printing service charges $11 plus $0.25 per page. A customer pays $24.50. Set up an equation and verify the number of pages by substitution.",
+      "11 + 0.25p = 24.50. The page charge is $13.50, giving 54 pages. Check 11 + 0.25 × 54 = 24.50."
+    ]
   ],
   [
     "0003.9",
@@ -886,7 +1034,11 @@ const nes114Rows = [
       "First multiply n by three, then reduce that result by four."
     ],
     "6–7",
-    "Translate among verbal descriptions, mathematical language, symbols, expressions, equations, and functions."
+    "Translate among verbal descriptions, mathematical language, symbols, expressions, equations, and functions.",
+    [
+      "Write “three times the difference between x and two” and “the difference between three times x and two.” Show that they differ when x = 4.",
+      "The expressions are 3(x − 2) and 3x − 2. At x = 4 they give 6 and 10. The placement of the subtraction changes the grouping."
+    ]
   ],
   [
     "0003.10",
@@ -910,7 +1062,11 @@ const nes114Rows = [
       "Making the same subtraction on both sides preserves equality and leaves 3x = 12."
     ],
     "6–7",
-    "Use and interpret diagrams, models, charts, manipulatives, and other tools to represent algebraic and functional relationships."
+    "Use and interpret diagrams, models, charts, manipulatives, and other tools to represent algebraic and functional relationships.",
+    [
+      "Draw a balance for 3x + 5 = 20. Describe each action on both sides, then show how x can be checked without a drawing.",
+      "Remove five units from each side to get 3x = 15. Split each side into three equal groups, giving x = 5. Substitution checks that 3 × 5 + 5 = 20."
+    ]
   ],
   [
     "0004.1",
@@ -933,7 +1089,11 @@ const nes114Rows = [
       "The same shape meets both sets of defining properties. A square is a special case of each."
     ],
     "7",
-    "Recognize lines, segments, rays, parallel and perpendicular lines, and angle types; classify two-dimensional figures by properties."
+    "Recognize lines, segments, rays, parallel and perpendicular lines, and angle types; classify two-dimensional figures by properties.",
+    [
+      "Draw an 85° angle and a 95° angle using the same ray lengths. Label them and explain whether turning the diagram changes the classification.",
+      "85° is acute because it lies between 0° and 90°. 95° is obtuse because it lies between 90° and 180°. Moving or rotating the whole model preserves the angle opening."
+    ]
   ],
   [
     "0004.2",
@@ -956,7 +1116,11 @@ const nes114Rows = [
       "A valid net covers each of the six cube faces once. Overlap means a face is missing."
     ],
     "7",
-    "Recognize three-dimensional shapes and identify faces, edges, vertices, and nets."
+    "Recognize three-dimensional shapes and identify faces, edges, vertices, and nets.",
+    [
+      "A student draws six squares in one straight line for a cube net. Describe the folding problem and show how you would test a modified design.",
+      "The line can wrap only as a band. It does not close both ends without repeated face positions. Try four in a row with two others on opposite sides of an interior square and track the six face positions as you fold."
+    ]
   ],
   [
     "0004.3",
@@ -979,7 +1143,11 @@ const nes114Rows = [
       "Every side of the second triangle is twice its corresponding side in the first."
     ],
     "7",
-    "Distinguish symmetry, congruence, and similarity of geometric figures."
+    "Distinguish symmetry, congruence, and similarity of geometric figures.",
+    [
+      "Compare a 3-by-5 rectangle, a 6-by-10 rectangle, and a rotated 5-by-3 rectangle. Identify all congruent or similar relationships.",
+      "All three are similar because the side ratios agree and angles are right. The 3-by-5 and rotated 5-by-3 rectangles are congruent. The 6-by-10 rectangle is larger by a factor of two."
+    ]
   ],
   [
     "0004.4",
@@ -1002,7 +1170,11 @@ const nes114Rows = [
       "The original area is 40 m². Remove the 4 m² square to leave 36 m²."
     ],
     "7",
-    "Solve perimeter, area, and volume problems with appropriate formulas, units, and reasoning about composite shapes."
+    "Solve perimeter, area, and volume problems with appropriate formulas, units, and reasoning about composite shapes.",
+    [
+      "A 9 m by 5 m yard includes a 3 m by 2 m corner where grass will not be planted. Find grass coverage and the length of fence around the full outer rectangle.",
+      "Coverage is 45 − 6 = 39 m². The outer rectangle perimeter is 2 × (9 + 5) = 28 m. The grass exclusion does not change the specified outer fence path."
+    ]
   ],
   [
     "0004.5",
@@ -1026,7 +1198,11 @@ const nes114Rows = [
       "Both dimensions triple, so the area is multiplied by nine."
     ],
     "7",
-    "Apply translations, reflections, rotations, dilations, scale, and coordinate-plane reasoning."
+    "Apply translations, reflections, rotations, dilations, scale, and coordinate-plane reasoning.",
+    [
+      "Start with point (−2, 3). Reflect it across the x-axis, then dilate the resulting point by 2 about the origin. What changes under each move?",
+      "Reflection produces (−2, −3) and preserves lengths. Dilation gives (−4, −6) and doubles lengths relative to the origin."
+    ]
   ],
   [
     "0004.6",
@@ -1049,7 +1225,11 @@ const nes114Rows = [
       "Length is the difference between endpoint readings, 12.8 − 2.1."
     ],
     "7",
-    "Select appropriate measurement units, tools, and techniques for length, mass, capacity, time, and temperature."
+    "Select appropriate measurement units, tools, and techniques for length, mass, capacity, time, and temperature.",
+    [
+      "Choose a tool and practical units for the time a cart rolls down a short ramp, the length of the ramp, and the mass of a small block.",
+      "Use a timer in seconds, a meterstick or tape in centimeters or meters, and a scale in grams. Choose instrument precision appropriate to the intended comparison."
+    ]
   ],
   [
     "0004.7",
@@ -1073,7 +1253,11 @@ const nes114Rows = [
       "Both lists center at 4, but the first has zero spread and the second varies around 4."
     ],
     "7",
-    "Interpret mean, median, mode, range, and standard deviation as measures of center and variability."
+    "Interpret mean, median, mode, range, and standard deviation as measures of center and variability.",
+    [
+      "Compare lists 4, 5, 6, 7, 8 and 4, 5, 6, 7, 18. Identify which measures change and which one gives the same description of the middle.",
+      "The median stays 6. The mean rises from 6 to 8 and the range increases from 4 to 14. Standard deviation increases. Neither list has a mode."
+    ]
   ],
   [
     "0004.8",
@@ -1096,7 +1280,11 @@ const nes114Rows = [
       "Multiply 3.5 ft by 12 in per ft. Feet cancel and leave inches."
     ],
     "7",
-    "Convert measurements within metric and customary systems and between systems using given or known conversion relationships."
+    "Convert measurements within metric and customary systems and between systems using given or known conversion relationships.",
+    [
+      "A container holds 1.75 liters. Convert this to milliliters and explain why the new count is larger even though the amount is fixed.",
+      "1.75 L × 1,000 mL/L = 1,750 mL. It takes more smaller units to represent the same amount."
+    ]
   ],
   [
     "0004.9",
@@ -1120,7 +1308,11 @@ const nes114Rows = [
       "The dimensions are 20 m and 12 m. Multiply to obtain 240 square meters."
     ],
     "7",
-    "Solve real-world multistep problems using geometry, measurement, scale, and statistical reasoning."
+    "Solve real-world multistep problems using geometry, measurement, scale, and statistical reasoning.",
+    [
+      "A drawing shows a room as 4 cm by 7 cm, using 1 cm for 1.5 m. Tiles cover 4 m² per pack. Find the minimum pack count.",
+      "The room is 6 m by 10.5 m with an area of 63 m². Dividing by four gives 15.75 packs. Buy 16 whole packs."
+    ]
   ],
   [
     "0004.10",
@@ -1144,7 +1336,11 @@ const nes114Rows = [
       "Length is 2w and area is width times length, giving 2w²."
     ],
     "7",
-    "Translate verbal descriptions into mathematical symbols, units, and quantitative geometry or data relationships."
+    "Translate verbal descriptions into mathematical symbols, units, and quantitative geometry or data relationships.",
+    [
+      "A class collected four values with a mean of 12. After adding x, the mean is 13. Write an equation that describes the new mean.",
+      "The first total is 4 × 12 = 48. Use (48 + x)/5 = 13, so x = 17. The numerator is the total and the denominator counts observations."
+    ]
   ],
   [
     "0004.11",
@@ -1168,7 +1364,11 @@ const nes114Rows = [
       "A line graph preserves the ordered time sequence and the size of each change."
     ],
     "7",
-    "Interpret and construct diagrams, tables, picture graphs, bar graphs, line plots, line graphs, and other models for geometric and data tasks."
+    "Interpret and construct diagrams, tables, picture graphs, bar graphs, line plots, line graphs, and other models for geometric and data tasks.",
+    [
+      "Graph these seedling heights at weeks 1 through 5: 2, 4, 5, 9, 9 cm. Describe one interval of rapid growth and one interval of no change.",
+      "Plot time on the horizontal axis and height on the vertical axis with equal intervals. Height grew 4 cm from week 3 to 4 and did not change from week 4 to 5. A line graph preserves the order of measurements."
+    ]
   ],
   [
     "0004.12",
@@ -1190,7 +1390,11 @@ const nes114Rows = [
       "The observed frequency is 7 of 30 trials. The die has one six among six equally likely faces."
     ],
     "7",
-    "Apply basic probability, sample spaces, experimental versus theoretical probability, simulations, and counting procedures."
+    "Apply basic probability, sample spaces, experimental versus theoretical probability, simulations, and counting procedures.",
+    [
+      "Three red, two blue and five green tokens go into a bag. Explain how a simulation could model ten independent draws, and compare a result of four reds with the theoretical chance.",
+      "Replace and mix the token after each draw to keep the chance constant. Theoretical red chance is 3/10 per draw. Four reds in ten trials give a sample frequency of 4/10, which can differ from the underlying probability."
+    ]
   ],
   [
     "0005.1",
@@ -1213,7 +1417,11 @@ const nes114Rows = [
       "Germination and development are biological processes. Shape and externally caused movement do not distinguish living things."
     ],
     "8",
-    "Describe characteristics of living things and basic structures, functions, and life processes of plants, animals, and other organisms."
+    "Describe characteristics of living things and basic structures, functions, and life processes of plants, animals, and other organisms.",
+    [
+      "Compare a seed that germinates with a powered toy that moves. Identify two stronger pieces of evidence for being alive than motion alone.",
+      "The seed is made of cells and develops when conditions support it. It also uses energy in life processes. A toy can move with a power source without displaying cellular development."
+    ]
   ],
   [
     "0005.2",
@@ -1237,7 +1445,11 @@ const nes114Rows = [
       "Nonphotosynthetic cells can use sugar made elsewhere. Respiration makes energy in that sugar available to the cell."
     ],
     "8",
-    "Understand cells, plant and animal structures, photosynthesis, respiration, and organism needs at an elementary science level."
+    "Understand cells, plant and animal structures, photosynthesis, respiration, and organism needs at an elementary science level.",
+    [
+      "Trace carbon dioxide, water and sugar between roots and leaves in a growing plant.",
+      "Roots take in water from the soil and water moves upward through the plant. Leaves exchange carbon dioxide with air and use it with water and light energy to make sugars. Sugars can move to roots and other growing or storage tissues."
+    ]
   ],
   [
     "0005.3",
@@ -1261,7 +1473,11 @@ const nes114Rows = [
       "If color is heritable, differences in reproduction on dark rocks can shift how common each trait is."
     ],
     "8",
-    "Classify living organisms using shared characteristics and understand how species and populations change over time."
+    "Classify living organisms using shared characteristics and understand how species and populations change over time.",
+    [
+      "Why can penguins and eagles both be birds despite different movement patterns? Then explain how a variation could spread over many generations.",
+      "Classification can use shared traits such as feathers rather than whether an animal flies. When an inherited trait improves reproductive success in a setting, its frequency can rise in later generations."
+    ]
   ],
   [
     "0005.4",
@@ -1284,7 +1500,11 @@ const nes114Rows = [
       "The larva grows before the pupa forms. The adult emerges after the pupal stage."
     ],
     "8",
-    "Describe common organism life cycles, reproduction, and development (including metamorphosis and plant life cycles)."
+    "Describe common organism life cycles, reproduction, and development (including metamorphosis and plant life cycles).",
+    [
+      "Compare the stages of a flowering bean plant and a moth. Which stage functions as the developed reproductive stage in each?",
+      "A bean plant germinates from seed, grows, flowers and can produce seeds. A moth proceeds through egg, larva, pupa and adult. A mature flowering plant and the adult moth can reproduce."
+    ]
   ],
   [
     "0005.5",
@@ -1307,7 +1527,11 @@ const nes114Rows = [
       "An environmental difference can influence the observed trait. The result does not demonstrate a change in inherited information."
     ],
     "8",
-    "Apply basic heredity concepts, inherited traits, variation, and environmental influences."
+    "Apply basic heredity concepts, inherited traits, variation, and environmental influences.",
+    [
+      "Cross Aa with aa in a simple one-gene model. What combinations and probabilities result, and what can the model tell about an individual offspring?",
+      "One parent contributes A or a and the other always contributes a. Aa and aa are each predicted with probability 1/2. This gives a probability under the model, while the actual individual has one outcome."
+    ]
   ],
   [
     "0005.6",
@@ -1331,7 +1555,11 @@ const nes114Rows = [
       "The direction shows transfer from the organism eaten to the consumer."
     ],
     "8",
-    "Analyze ecosystems, populations, habitats, food chains and webs, producers, consumers, decomposers, and organism-environment interactions."
+    "Analyze ecosystems, populations, habitats, food chains and webs, producers, consumers, decomposers, and organism-environment interactions.",
+    [
+      "For a meadow model with grass, rabbits, foxes and decomposers, draw a feeding pathway and explain where matter and energy go.",
+      "Show grass → rabbit → fox. Decomposers break down dead material and return matter to usable forms in the environment. Energy enters through producers and some transfers at each step, with energy also dissipated as heat."
+    ]
   ],
   [
     "0005.7",
@@ -1355,7 +1583,11 @@ const nes114Rows = [
       "Both species need the same scarce nesting resource. That overlap supports competition."
     ],
     "8",
-    "Explain adaptation, competition, predation, interdependence, and effects of environmental changes on populations."
+    "Explain adaptation, competition, predation, interdependence, and effects of environmental changes on populations.",
+    [
+      "Two kinds of plants occupy a garden where water becomes limited. List one interaction that may increase and one observation that would help test the prediction.",
+      "Competition for water may increase. Compare moisture and plant growth under controlled water levels, keeping other factors comparable and recording more than one plant per condition."
+    ]
   ],
   [
     "0005.8",
@@ -1378,7 +1610,11 @@ const nes114Rows = [
       "Replication and controlled water make it easier to attribute an observed difference to light duration."
     ],
     "8",
-    "Apply science and engineering practices: asking questions, modeling, investigation, data analysis, mathematical reasoning, explanations/design, evidence-based argument, and communication."
+    "Apply science and engineering practices: asking questions, modeling, investigation, data analysis, mathematical reasoning, explanations/design, evidence-based argument, and communication.",
+    [
+      "Plant A grows 4 cm and Plant B grows 7 cm. A receives less light and less water than B. What can the class conclude and how could the study be improved?",
+      "The growth differs under combined conditions. It does not isolate light or water. Test one variable at a time while holding the other comparable, use multiple seedlings, and compare repeated observations."
+    ]
   ],
   [
     "0005.9",
@@ -1402,7 +1638,11 @@ const nes114Rows = [
       "The statement links the physical shape of the leaf to a function, capturing incoming light."
     ],
     "8",
-    "Apply science crosscutting concepts (patterns; cause/effect; scale, proportion, quantity; systems/models; energy/matter; structure/function; stability/change) to life science."
+    "Apply science crosscutting concepts (patterns; cause/effect; scale, proportion, quantity; systems/models; energy/matter; structure/function; stability/change) to life science.",
+    [
+      "Use two crosscutting ideas to explain how a leaf works. Give an observation for each idea.",
+      "Structure and function connects a broad blade to exposure to light. Energy and matter connects light input and chemical energy stored in sugars, plus water and carbon dioxide going into photosynthesis."
+    ]
   ],
   [
     "0006.1",
@@ -1425,7 +1665,11 @@ const nes114Rows = [
       "The orbit around a planet and reflected light fit a natural satellite."
     ],
     "8–9",
-    "Describe characteristics of solar-system and universe objects, including the sun, planets, moons, stars, and other celestial objects."
+    "Describe characteristics of solar-system and universe objects, including the sun, planets, moons, stars, and other celestial objects.",
+    [
+      "Compare a comet, the Moon, and the Sun in terms of material, orbit or light. Which observation helps tell them apart more than apparent brightness?",
+      "A comet is rich in ice and dust and can develop a tail near the Sun. The Moon orbits Earth and shines by reflected light. The Sun is a star that generates and emits light. Orbit and source of light are more useful than apparent brightness alone."
+    ]
   ],
   [
     "0006.2",
@@ -1449,7 +1693,11 @@ const nes114Rows = [
       "Tilt and orbit produce opposite hemispheric sunlight patterns. Distance alone cannot explain simultaneous opposite seasons."
     ],
     "8–9",
-    "Explain the effects of the relative positions and motions of the sun, Earth, and moon: day/night, seasons, lunar phases, eclipses, and tides."
+    "Explain the effects of the relative positions and motions of the sun, Earth, and moon: day/night, seasons, lunar phases, eclipses, and tides.",
+    [
+      "In a lamp-and-ball model, one hemisphere of the Earth ball tilts towards the lamp. Predict the day length and sunlight angle there, then explain why a normal full Moon can occur without a lunar eclipse.",
+      "The tilted-toward hemisphere generally has longer days and more direct sunlight. A full Moon presents its lit face toward Earth. Because its orbit is tilted, it usually passes above or below Earth’s shadow."
+    ]
   ],
   [
     "0006.3",
@@ -1473,7 +1721,11 @@ const nes114Rows = [
       "Dropping sediment as moving water loses transport capacity is deposition."
     ],
     "8–9",
-    "Describe Earth's composition, layers, rocks, minerals, and geologic processes such as weathering, erosion, deposition, and tectonic activity."
+    "Describe Earth's composition, layers, rocks, minerals, and geologic processes such as weathering, erosion, deposition, and tectonic activity.",
+    [
+      "Freeze-thaw loosens rocks on a hillside. Water carries the pieces into a stream and leaves them beside a bend. Label the three processes and justify them.",
+      "Loosening or breaking is weathering. Carrying is erosion. Settling in a new place is deposition. The observable distinction is whether material changes in place, moves, or stops."
+    ]
   ],
   [
     "0006.4",
@@ -1497,7 +1749,11 @@ const nes114Rows = [
       "Relatively impermeable pavement reduces entry into soil, so more precipitation can run off."
     ],
     "8–9",
-    "Explain interactions among the geosphere, hydrosphere, atmosphere, and biosphere, including the water cycle and landform changes."
+    "Explain interactions among the geosphere, hydrosphere, atmosphere, and biosphere, including the water cycle and landform changes.",
+    [
+      "Trace two paths for rainfall on a school lawn. Predict a change if it is replaced with a paved surface.",
+      "Rain can infiltrate soil or flow into a drain as runoff. Some water can later be taken up by plants or evaporate. Paving generally reduces infiltration and increases rapid runoff."
+    ]
   ],
   [
     "0006.5",
@@ -1520,7 +1776,11 @@ const nes114Rows = [
       "Climate relies on long-term distributions and recurring conditions, not a short episode."
     ],
     "8–9",
-    "Describe atmospheric processes, weather, and climate; distinguish short-term weather observations from long-term climate patterns."
+    "Describe atmospheric processes, weather, and climate; distinguish short-term weather observations from long-term climate patterns.",
+    [
+      "The forecast predicts unusually cool weather next week. What evidence is needed to describe the climate, and why is the forecast insufficient?",
+      "Compare many years of seasonal observations such as temperature and precipitation distributions. The forecast describes a short period and does not establish a long-term pattern."
+    ]
   ],
   [
     "0006.6",
@@ -1543,7 +1803,11 @@ const nes114Rows = [
       "The balance between inflow and withdrawal controls stored water. Persistent greater withdrawal reduces storage."
     ],
     "8–9",
-    "Identify renewable and nonrenewable resources, their uses, environmental effects, conservation, and management."
+    "Identify renewable and nonrenewable resources, their uses, environmental effects, conservation, and management.",
+    [
+      "A school proposes using solar panels and reducing electricity waste. Explain what each step changes and identify an important limitation.",
+      "Panels change the energy source for some demand. Reducing waste lowers demand. Output varies with sunlight, equipment and setting, so compare timing, storage or backup needs, and impacts of installation."
+    ]
   ],
   [
     "0006.7",
@@ -1567,7 +1831,11 @@ const nes114Rows = [
       "The prediction concerns visible illumination over time, so observations should measure that feature."
     ],
     "8–9",
-    "Apply science and engineering practices to Earth and space science through observing, modeling, investigation, evidence interpretation, and design."
+    "Apply science and engineering practices to Earth and space science through observing, modeling, investigation, evidence interpretation, and design.",
+    [
+      "A globe-and-lamp model predicts two annual patterns. Describe one measurement that could test a prediction and one model limitation.",
+      "Compare hours of daylight at the same location across different months. Scale and distance are simplified, so the classroom model reliably illustrates tilt geometry more than absolute light levels."
+    ]
   ],
   [
     "0006.8",
@@ -1591,7 +1859,11 @@ const nes114Rows = [
       "The description identifies a model boundary and traces major movements of water across it."
     ],
     "8–9",
-    "Apply crosscutting concepts (patterns, cause/effect, scale/proportion/quantity, systems/models, energy/matter, structure/function, stability/change) to Earth and space science."
+    "Apply crosscutting concepts (patterns, cause/effect, scale/proportion/quantity, systems/models, energy/matter, structure/function, stability/change) to Earth and space science.",
+    [
+      "Two streams receive similar rainfall, yet one floods sooner. Give two possible causes and what additional evidence would distinguish them.",
+      "Surface pavement could increase runoff. Steeper slopes or saturated soil could also deliver more water quickly. Compare surface cover, slopes, soil moisture and stream measurements before assigning a cause."
+    ]
   ],
   [
     "0007.1",
@@ -1614,7 +1886,11 @@ const nes114Rows = [
       "Iron responds strongly to the magnet while typical sand in this example does not."
     ],
     "9",
-    "Describe composition, structure, physical properties, and states of matter, including mixtures and substances."
+    "Describe composition, structure, physical properties, and states of matter, including mixtures and substances.",
+    [
+      "A dry mixture contains salt and small pieces of gravel. Design a physical separation and explain the properties used.",
+      "Use a sieve if particle sizes differ enough. Alternatively, dissolve the salt in water, filter the gravel and recover salt by evaporation under safe classroom procedures. The steps use size, solubility or state changes."
+    ]
   ],
   [
     "0007.2",
@@ -1637,7 +1913,11 @@ const nes114Rows = [
       "New substances distinguish chemical changes. Crushing, boiling and folding can preserve identity."
     ],
     "9",
-    "Distinguish physical changes from chemical changes and recognize evidence of new substances."
+    "Distinguish physical changes from chemical changes and recognize evidence of new substances.",
+    [
+      "A clear liquid evaporates and leaves crystals. Does this show a chemical change? Describe evidence that would support a stronger conclusion.",
+      "Crystals alone do not establish a new substance because a dissolved material can be recovered physically. Compare the crystals with the original solute using safe evidence about composition or characteristic properties."
+    ]
   ],
   [
     "0007.3",
@@ -1662,7 +1942,11 @@ const nes114Rows = [
       "A leftward net force causes leftward acceleration and reduces the cart’s rightward speed."
     ],
     "9",
-    "Describe and predict effects of gravity, friction, magnetism, and other forces on the motion of objects."
+    "Describe and predict effects of gravity, friction, magnetism, and other forces on the motion of objects.",
+    [
+      "A cart rolls right across a level surface and gradually slows. Draw arrows for vertical and horizontal forces and explain the motion.",
+      "Weight acts down and the surface acts upward. On a level surface with no vertical acceleration those balance. Friction or rolling resistance acts left and changes the rightward velocity."
+    ]
   ],
   [
     "0007.4",
@@ -1685,7 +1969,11 @@ const nes114Rows = [
       "The same gain in gravitational potential energy can be achieved with less force applied over more distance."
     ],
     "9",
-    "Identify properties and applications of simple machines: lever, pulley, wheel and axle, inclined plane, wedge, and screw."
+    "Identify properties and applications of simple machines: lever, pulley, wheel and axle, inclined plane, wedge, and screw.",
+    [
+      "Compare a short steep ramp and a long shallow ramp reaching the same shelf. Predict differences in force and distance in an ideal model.",
+      "The longer, shallower ramp requires a smaller lifting force along the ramp over a greater distance. Both give the same ideal work for the same load and height. Real friction adds work."
+    ]
   ],
   [
     "0007.5",
@@ -1708,7 +1996,11 @@ const nes114Rows = [
       "The boundary changes the direction of light that travels toward the observer."
     ],
     "9",
-    "Understand properties of light, including reflection, refraction, transmission, absorption, and shadows."
+    "Understand properties of light, including reflection, refraction, transmission, absorption, and shadows.",
+    [
+      "Explain how a mirror, a clear cup of water, and opaque paper change the light reaching an observer.",
+      "A mirror redirects light by reflection. Light changes direction at the water boundary and some is transmitted. Opaque paper blocks direct transmission and can cast a shadow."
+    ]
   ],
   [
     "0007.6",
@@ -1731,7 +2023,11 @@ const nes114Rows = [
       "Pitch follows frequency. Greater amplitude at fixed frequency is mainly a loudness change."
     ],
     "9",
-    "Understand properties of sound, vibration, pitch, volume, and sound transmission."
+    "Understand properties of sound, vibration, pitch, volume, and sound transmission.",
+    [
+      "A student makes the same string longer and plucks it harder. Predict two effects if other features of the setup remain comparable.",
+      "A longer vibrating length generally lowers pitch. A harder pluck generally increases amplitude and loudness. The changes affect different wave properties."
+    ]
   ],
   [
     "0007.7",
@@ -1754,7 +2050,11 @@ const nes114Rows = [
       "Plastic is a poor conductor under these conditions, so the circuit no longer provides a conducting path for useful current."
     ],
     "9",
-    "Understand basic electricity, circuits, conductors, insulators, and magnetic interactions."
+    "Understand basic electricity, circuits, conductors, insulators, and magnetic interactions.",
+    [
+      "Predict what a lamp does when a switch opens. Then replace part of the wire with a good conductor while leaving the switch open. Does the result change?",
+      "The lamp goes out when the circuit path breaks. Adding a good conductor elsewhere cannot restore current because the open switch still interrupts the loop."
+    ]
   ],
   [
     "0007.8",
@@ -1777,7 +2077,11 @@ const nes114Rows = [
       "Raising the ball increases gravitational potential energy. Part of the prior kinetic store accounts for that rise."
     ],
     "9",
-    "Identify forms and sources of energy, including thermal, light, sound, electrical, chemical, kinetic, and potential energy."
+    "Identify forms and sources of energy, including thermal, light, sound, electrical, chemical, kinetic, and potential energy.",
+    [
+      "Trace energy from a charged battery through a small fan. Identify one desired output and one other energy transfer.",
+      "The battery stores chemical energy, which is available through the circuit. The motor turns the blades, transferring energy to moving air. Some energy also transfers as heat and sound."
+    ]
   ],
   [
     "0007.9",
@@ -1800,7 +2104,11 @@ const nes114Rows = [
       "Thermal energy spreads through the solid by conduction. Bulk fluid motion is not needed."
     ],
     "9",
-    "Explain energy transfer and transformations in everyday situations, including thermal energy transfer."
+    "Explain energy transfer and transformations in everyday situations, including thermal energy transfer.",
+    [
+      "At a warm radiator, air rises and a person across the room feels heat. Name two transfer routes and explain when conduction might also occur.",
+      "Moving warm air illustrates convection, and infrared radiation can transfer energy across the gap. Direct contact with a safe warm surface gives an example of conduction."
+    ]
   ],
   [
     "0007.10",
@@ -1823,7 +2131,11 @@ const nes114Rows = [
       "Holding other factors comparable and repeating trials isolates the proposed cause more effectively."
     ],
     "9",
-    "Apply science and engineering practices to physical science investigations, data interpretation, modeling, evidence-based explanation, and design."
+    "Apply science and engineering practices to physical science investigations, data interpretation, modeling, evidence-based explanation, and design.",
+    [
+      "Test which surface slows a rolling toy car fastest. Choose a measure and name two variables you would control.",
+      "Use the same car and release height, switch the test surface, and measure stopping distance or time consistently. Repeat runs and compare typical results and variation."
+    ]
   ],
   [
     "0007.11",
@@ -1847,7 +2159,11 @@ const nes114Rows = [
       "Changing just the switch repeatedly connects the difference in circuit behavior to that change."
     ],
     "9",
-    "Apply crosscutting concepts (patterns, cause/effect, scale/proportion/quantity, systems/models, energy/matter, structure/function, stability/change) to physical science."
+    "Apply crosscutting concepts (patterns, cause/effect, scale/proportion/quantity, systems/models, energy/matter, structure/function, stability/change) to physical science.",
+    [
+      "Explain the effect of opening a switch using two crosscutting ideas. What observation supports the cause you propose?",
+      "Systems thinking traces the switch, source and load in one loop. Cause and effect examines the light changing when only the switch changes. Repeated opening and closing supports the explanation."
+    ]
   ],
   [
     "0008.1",
@@ -1866,7 +2182,11 @@ const nes114Rows = [
       "Loudness is the dimension that changed. Speed, pitches and organization stayed the same."
     ],
     "10",
-    "Identify basic music terms and elements: rhythm, beat, tempo, pitch, melody, dynamics, and form; recognize these concepts in classroom examples."
+    "Identify basic music terms and elements: rhythm, beat, tempo, pitch, melody, dynamics, and form; recognize these concepts in classroom examples.",
+    [
+      "A group keeps the steady pulse while changing a short-short-long sound pattern into long-short-short. Explain what changed and what remained stable. Then describe a way to change tempo only.",
+      "The rhythm changed while the beat remained steady. To change tempo only, keep the relative sound pattern and play the same number of beats at a faster or slower rate."
+    ]
   ],
   [
     "0008.2",
@@ -1885,7 +2205,11 @@ const nes114Rows = [
       "The competing goals create a conflict that can drive what happens next."
     ],
     "10",
-    "Identify basic drama elements: character, setting, plot, conflict, dialogue, movement, and expression."
+    "Identify basic drama elements: character, setting, plot, conflict, dialogue, movement, and expression.",
+    [
+      "Invent two performance choices for showing that a character who wants to return a borrowed costume is worried about arriving late. Identify the conflict and what the audience could observe.",
+      "Time pressure creates the conflict with the character’s goal. Tight posture, a rushed glance at a clock, or a hurried but quiet delivery can communicate worry. Cite the behavior that led to your interpretation."
+    ]
   ],
   [
     "0008.3",
@@ -1904,7 +2228,11 @@ const nes114Rows = [
       "The revised orientation changes how the dancers are positioned relative to each other."
     ],
     "10",
-    "Identify basic dance elements: body, space, time, energy, relationships, and movement patterns."
+    "Identify basic dance elements: body, space, time, energy, relationships, and movement patterns.",
+    [
+      "Plan a four-count gesture phrase and revise only its energy. Then revise only its space.",
+      "Keep action and timing while making an original reach sharp rather than sustained to change energy. Keep the other qualities while changing level or direction to test space."
+    ]
   ],
   [
     "0008.4",
@@ -1923,7 +2251,11 @@ const nes114Rows = [
       "A difference in lightness creates contrast. The singled-out shape becomes a focal point."
     ],
     "10",
-    "Identify visual arts elements and principles such as line, shape, color, value, texture, form, space, balance, contrast, and emphasis."
+    "Identify visual arts elements and principles such as line, shape, color, value, texture, form, space, balance, contrast, and emphasis.",
+    [
+      "A grayscale poster has several equally dark shapes and viewers miss the intended focal point. Suggest two changes using different visual principles.",
+      "Increase value contrast around the target and change its size or surrounding negative space to create emphasis. Check that viewers can identify the focal point and cite the relevant feature."
+    ]
   ],
   [
     "0008.5",
@@ -1942,7 +2274,11 @@ const nes114Rows = [
       "A tableau communicates through a fixed arrangement of bodies and expressions."
     ],
     "10",
-    "Recognize basic techniques, tools, and processes for creating and performing in music, drama, dance, and visual arts."
+    "Recognize basic techniques, tools, and processes for creating and performing in music, drama, dance, and visual arts.",
+    [
+      "Choose a visual or performance technique to show two characters making an important decision. Explain what gives learners access and how you would judge whether the technique worked.",
+      "A tableau can use position and facial expression, with standing, seated or voiced descriptive options. Ask viewers to identify the likely decision and cite the features that communicated it."
+    ]
   ],
   [
     "0008.6",
@@ -1961,7 +2297,11 @@ const nes114Rows = [
       "The evidence demonstrates science understanding and deliberate artistic communication."
     ],
     "10",
-    "Explain arts as communication, self-expression, and social expression and connections to other content areas and everyday life."
+    "Explain arts as communication, self-expression, and social expression and connections to other content areas and everyday life.",
+    [
+      "A class wants to communicate what happens in a food web through visual art. Give one science criterion and one visual-art criterion.",
+      "The science criterion checks direction of energy transfer among organisms. The visual-art criterion checks how deliberate arrangement and contrast guide a reader through the relationships."
+    ]
   ],
   [
     "0008.7",
@@ -1984,7 +2324,11 @@ const nes114Rows = [
       "Blood transports oxygen. Air movement and gas exchange belong to the respiratory system."
     ],
     "10",
-    "Identify major body systems, basic structures, functions, and relationships that support health and movement."
+    "Identify major body systems, basic structures, functions, and relationships that support health and movement.",
+    [
+      "Trace oxygen from breathing to a muscle during a movement task. Name the roles of three body systems.",
+      "The respiratory system brings air to the lungs and exchanges gases with blood. The cardiovascular system transports the oxygenated blood to tissues. The muscular system uses available oxygen in processes that support continued activity."
+    ]
   ],
   [
     "0008.8",
@@ -2005,7 +2349,11 @@ const nes114Rows = [
       "A teacher can protect privacy and follow the school referral process while health professionals determine care."
     ],
     "10",
-    "Recognize common illnesses and disease-prevention principles, appropriate care-seeking, and prevention practices such as hygiene and vaccination."
+    "Recognize common illnesses and disease-prevention principles, appropriate care-seeking, and prevention practices such as hygiene and vaccination.",
+    [
+      "Design a short lesson to reduce disease transmission before shared art materials are used. What happens if a child feels unwell during the lesson?",
+      "Teach the class when and how to wash hands and cover coughs. If a child feels unwell, follow the school’s health procedures and contact the designated adult while respecting the child’s privacy."
+    ]
   ],
   [
     "0008.9",
@@ -2024,7 +2372,11 @@ const nes114Rows = [
       "Repeated intimidation calls for adult support and a response that protects the student."
     ],
     "10",
-    "Describe supportive, respectful, developmentally appropriate relationships with peers, teachers, families, caregivers, and parents/guardians."
+    "Describe supportive, respectful, developmentally appropriate relationships with peers, teachers, families, caregivers, and parents/guardians.",
+    [
+      "Two students disagree on which of them should lead the group. Model a respectful discussion and explain when you would add adult support.",
+      "Let both describe the issue, paraphrase what you heard, then agree on a fair turn-taking plan. If someone is threatened, repeatedly targeted, or unsafe, get adult help using school procedures."
+    ]
   ],
   [
     "0008.10",
@@ -2043,7 +2395,11 @@ const nes114Rows = [
       "A taught routine links recognition, action, and access to support."
     ],
     "10",
-    "Apply age-appropriate principles for physical, mental, and emotional health, safety, and reduction of health risks."
+    "Apply age-appropriate principles for physical, mental, and emotional health, safety, and reduction of health risks.",
+    [
+      "A learner is upset after a noisy game and begins moving too close to others. Design a safe response and a cue the child could learn for next time.",
+      "Move or signal to a safe space, name the feeling if the child wishes, and practice a calm choice or private help signal. Keep others at a safe distance and follow school procedures when immediate safety is at risk."
+    ]
   ],
   [
     "0008.11",
@@ -2062,7 +2418,11 @@ const nes114Rows = [
       "Muscular endurance is the ability to sustain or repeat muscular effort."
     ],
     "10",
-    "Identify health-related fitness components (cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, body composition) and appropriate activities."
+    "Identify health-related fitness components (cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, body composition) and appropriate activities.",
+    [
+      "Design one station for muscular endurance and one for cardiorespiratory endurance. Name a safe way to make each accessible.",
+      "Use repeated controlled wall presses with resistance adjusted by distance from the wall. Use continuous comfortable-paced movement for cardiorespiratory endurance, with standing or seated options and self-paced breaks."
+    ]
   ],
   [
     "0008.12",
@@ -2081,7 +2441,11 @@ const nes114Rows = [
       "A slower, softer object reduces the contact demand while the student practices meeting and controlling an object."
     ],
     "10",
-    "Understand developmental milestones in motor development and individual variability; select developmentally appropriate movement activities."
+    "Understand developmental milestones in motor development and individual variability; select developmentally appropriate movement activities.",
+    [
+      "A student catches a slow toss reliably but struggles when the object travels farther. Design one small adjustment and a fresh transfer check.",
+      "Increase distance a short step while keeping the same ball and toss speed. Later try a new partner at that distance. Observe tracking, ready hands and controlled receiving."
+    ]
   ],
   [
     "0008.13",
@@ -2100,7 +2464,11 @@ const nes114Rows = [
       "Rotating around a fixed base is nonlocomotor. Directing an object is manipulative."
     ],
     "10",
-    "Distinguish locomotor, nonlocomotor, and manipulative skills; use skill progressions and developmentally appropriate practice."
+    "Distinguish locomotor, nonlocomotor, and manipulative skills; use skill progressions and developmentally appropriate practice.",
+    [
+      "A learner slides sideways to a marker, bends to pick up a beanbag, then tosses it into a hoop. Classify each movement and explain the deciding feature.",
+      "The slide is locomotor because it travels. The bend is nonlocomotor because the body changes shape around a base. The toss is manipulative because it controls an object."
+    ]
   ],
   [
     "0008.14",
@@ -2119,7 +2487,11 @@ const nes114Rows = [
       "Straight and curved describe the path through space."
     ],
     "10",
-    "Develop perceptual awareness through body awareness, spatial awareness, effort, directionality, and relationships in movement."
+    "Develop perceptual awareness through body awareness, spatial awareness, effort, directionality, and relationships in movement.",
+    [
+      "Design a movement path using a change of direction, a low level, and a partner relationship. Identify the evidence you would look for.",
+      "For example, take two steps backward, make a low shape, then return beside a partner without touching. Direction is shown by the backward travel, level by height, and relationship by position beside the partner."
+    ]
   ],
   [
     "0008.15",
@@ -2140,7 +2512,11 @@ const nes114Rows = [
       "Water supports essential body functions but is not an energy-yielding nutrient."
     ],
     "10",
-    "Understand general nutrition principles supporting health and development: varied foods, nutrients, hydration, and balanced eating patterns."
+    "Understand general nutrition principles supporting health and development: varied foods, nutrients, hydration, and balanced eating patterns.",
+    [
+      "Compare two culturally familiar meals to show why variety matters. Explain what hydration contributes separately.",
+      "Identify several nutrient contributions in each meal. For example, grains and roots offer carbohydrate, beans or other protein foods offer building blocks for growth, and vegetables contribute various vitamins and minerals. Water supports hydration and temperature regulation."
+    ]
   ],
   [
     "0008.16",
@@ -2159,7 +2535,11 @@ const nes114Rows = [
       "Each learner interprets data and connects the result to a health concept while avoiding sensitive public comparisons."
     ],
     "10",
-    "Connect health and fitness to academic subjects, daily life, and lifelong well-being."
+    "Connect health and fitness to academic subjects, daily life, and lifelong well-being.",
+    [
+      "Design a health and math task using a dataset and an accessible movement choice. What tells you each learner understood the connection?",
+      "Graph fictional data showing activity time and breaks, and offer an accessible movement demonstration or observation. Each learner explains a pattern in the graph and one relevant health decision."
+    ]
   ]
 ];
 const nes114CaseData = {
@@ -3296,3 +3676,343 @@ const nes114WorkbookItems = [
     "Age-appropriate emotional literacy, constructive coping, and access to trusted support promote healthy interpersonal and self-management skills."
   ]
 ];
+const nes114TeachingItems = {
+  "0001.1": [
+    [
+      "Fifteen cubes are arranged in a line. Which question directly tests ordinality?",
+      "Which cube comes just before the fifth cube?",
+      "How many cubes are in the whole line?",
+      "Do the cubes still total fifteen when spread out?",
+      "Can you split the cubes into groups of ten and five?",
+      "Ordinality concerns the position of a member within an ordered collection."
+    ],
+    [
+      "A teacher covers one cube in a seven-cube tower and asks why the rest is six. What does the task make visible?",
+      "The six-cube subcollection is included within the seven-cube whole",
+      "A cube gains value when the tower is taller",
+      "The seven-cube total becomes six when covered",
+      "The sequence of counting words changes with height",
+      "Hierarchical inclusion concerns smaller quantities contained within a larger quantity."
+    ],
+    [
+      "Which student demonstrates stable count order without demonstrating one-to-one correspondence?",
+      "Says the words in sequence but double touches two tiles",
+      "Touches every tile once and consistently skips six",
+      "Counts all items accurately and gives the total",
+      "Names the first and last tile without saying number words",
+      "The sequence is intact, but individual pieces received more than one word."
+    ]
+  ],
+  "0001.2": [
+    [
+      "A learner stops at eight in a scattered set and cannot remember which tiles were touched. Which follow-up would diagnose the source before reteaching?",
+      "Ask them to count a fixed line of the same tiles while moving each counted tile aside",
+      "Say the correct total every time without watching",
+      "Give them fewer tiles and recite the numbers for them",
+      "Ask them to compare written numerals without counters",
+      "Organizing the tiles makes it possible to observe coordination of count words and individual pieces."
+    ],
+    [
+      "A learner accurately counts five blocks in two arrangements but guesses that a widely spaced row has more before counting. What does the combined evidence suggest?",
+      "They can enumerate each set and still need work on conservation of number",
+      "They lack stable count order because the count is always five",
+      "They understand ordinality but cannot match words to objects",
+      "They cannot enumerate because the sets were spaced differently",
+      "Accurate counting coexists with a visual-spacing misconception. The teacher should compare matched sets without adding objects."
+    ],
+    [
+      "A child gives the correct total immediately but names the “fourth” counter as all four counters on the right. What should the teacher target?",
+      "Distinguishing a position from a quantity",
+      "Repeating the count sequence faster",
+      "Subtracting four from the total",
+      "Writing numerals in expanded form",
+      "The child is confusing an individual ordinal position with a cardinal number of objects."
+    ]
+  ],
+  "0001.10": [
+    [
+      "A learner answers 403 − 186 = 383 and says “the larger digit comes first.” Which interpretation fits the work?",
+      "The learner applies a digit-by-digit rule without preserving the original place-value subtraction",
+      "The learner has completed a correct regrouping across a zero",
+      "The learner intentionally gives an approximate result",
+      "The learner uses counting on and then checks with addition",
+      "The rule reverses digits within places and fails to preserve the overall quantity."
+    ],
+    [
+      "A student’s written steps are valid but the learner records 316 instead of 361 at the end. What best distinguishes a transcription mistake from a conceptual one?",
+      "Ask the learner to read back the units and check the result with an inverse operation",
+      "Assume the learner cannot subtract with regrouping",
+      "Replace all written work with a timed drill",
+      "Reteach multiplication before asking about the difference",
+      "A targeted read-back and inverse check show whether the intermediate reasoning was understood."
+    ],
+    [
+      "Two learners give the same wrong answer but different explanations. What should the teacher examine?",
+      "The first unsupported move in each explanation",
+      "The final digit shared by their answers",
+      "Which learner wrote fewer steps",
+      "Whether the written work used the same pencil color",
+      "Different misunderstandings can lead to the same answer. The reasoning reveals the appropriate response."
+    ]
+  ],
+  "0001.11": [
+    [
+      "After a learner models 510 − 276 with blocks, which next representation most clearly connects to the notation?",
+      "Draw the same base-ten exchanges and label the hundreds, tens and ones before subtracting",
+      "Draw only the final answer and omit the starting units",
+      "Erase the record and introduce a different operation",
+      "Trace the digits of the subtraction without changes or labels",
+      "A drawing that records each exchange bridges the concrete model and algorithm."
+    ],
+    [
+      "A child exchanges one hundred flat for ten ten-rods. Which prompt most directly checks the principle of equivalence?",
+      "How many ones do the flat and the ten rods each represent?",
+      "Can you find ten objects with a matching color?",
+      "Which piece takes up more space on the desk?",
+      "Can you copy the new stack without touching it?",
+      "Each representation must be linked to a quantity of 100 ones, which is invariant under the trade."
+    ],
+    [
+      "A class models a valid trade in 602 − 183. What is the best follow-up before removing the materials?",
+      "Ask learners to explain a different regrouping with a sketch and labels",
+      "Repeat the same demonstration at faster speed",
+      "Switch to guessing the final digit from answer choices",
+      "Teach that borrowing always changes the number being subtracted from",
+      "An independent representation in a new case tests conceptual transfer."
+    ]
+  ],
+  "0001.12": [
+    [
+      "A learner succeeds with place-value pieces but struggles to explain how they relate to symbols. What support preserves the target?",
+      "Ask the learner to draw and label each exchange alongside the original expression",
+      "Change the task to copying the answer without explaining",
+      "Require the class to stop using all representations",
+      "Replace the task with memorizing isolated facts",
+      "The labeled drawing makes an explicit bridge while keeping the same operation and reasoning goal."
+    ],
+    [
+      "Which extension is appropriate for a learner who efficiently finds 298 + 135?",
+      "Ask which nearby addend adjustments work and why their corrections preserve the sum",
+      "Give fifteen equivalent problems with no reasoning prompt",
+      "Require the learner to copy a base-ten drawing and stop",
+      "Move the learner to another topic before discussing their method",
+      "Generalizing the adjustment increases reasoning while preserving the target."
+    ],
+    [
+      "Two learners solve the same problem with different supports. What common evidence should the teacher collect?",
+      "An explanation of how the representation accounts for every whole-number quantity",
+      "An identical number of drawn marks",
+      "The same speed of completion",
+      "Use of the same physical object on both desks",
+      "The evidence is understanding of the quantities and reasoning, independent of the chosen support."
+    ]
+  ],
+  "0001.13": [
+    [
+      "After silent problem-solving time, what grouping step best supports mathematical discussion?",
+      "Invite partners to compare a labeled diagram and equation, then explain one matching step",
+      "Pick the first group to finish as the only presenter",
+      "Have one learner solve each group's problem for everyone",
+      "Ask teams to share numbers without showing how they computed them",
+      "Comparing representations with labeled intermediate steps shows individual and group reasoning."
+    ],
+    [
+      "A candidate uses a different but sound representation from the one the teacher expected. Which response strengthens the discussion?",
+      "Ask peers to connect the representation to the same operation in their method",
+      "Require the learner to erase the work and copy the model",
+      "Accept the answer without asking about reasoning",
+      "Tell the learner to give a shorter answer next time",
+      "A valid alternative is an opportunity to connect the structure of the problem across methods."
+    ],
+    [
+      "Which exit task checks whether each student understood a group's strategy?",
+      "Have each explain one operation and its unit in a new but parallel context",
+      "Record that the group presented a correct total",
+      "Give the group leader the only written response",
+      "Ask students to select the most colorful diagram",
+      "Individual explanations in a parallel context provide evidence of transfer."
+    ]
+  ],
+  "0001.14": [
+    [
+      "Which sentence best uses a quotient with its unit after solving 54 bottles ÷ 6 bottles per crate?",
+      "There are nine full crates",
+      "There are nine bottles in each crate",
+      "There are nine bottles in all",
+      "There are nine bottles per crate remaining",
+      "The divisor is bottles per crate, so the quotient counts crates."
+    ],
+    [
+      "A student estimates that 39 × 21 is 800 by rounding both factors. Which notation is appropriate?",
+      "39 × 21 ≈ 800",
+      "39 × 21 = 800 exactly",
+      "39 + 21 = 800",
+      "39 × 21 < 800 because all rounding is upward",
+      "The estimated products use nearby factors, 40 × 20. An approximation sign preserves the difference from the exact product of 819."
+    ],
+    [
+      "What is precise about the two sevens in 717?",
+      "The left 7 represents 700 and the right 7 represents 7",
+      "The two 7s have the same place value because the symbol matches",
+      "The left 7 always represents seven tens",
+      "The right 7 represents seven hundreds",
+      "The digit symbol is the same but its contribution differs according to place."
+    ]
+  ],
+  "0002.10": [
+    [
+      "A class wants to compare annual growth from a fixed fee and a per-unit charge. Which model makes initial amounts and constant rate visible together?",
+      "An input-output table and corresponding line graph with labeled axes",
+      "A single area grid without a time scale",
+      "A shaded circle with no corresponding amounts",
+      "An ordered list of solution strategies with no values",
+      "A table and graph show paired values, starting amounts, and change for equal input steps."
+    ],
+    [
+      "Which model shows 3/4 of 2/3 as an overlap of two selections of the same whole?",
+      "A rectangular area grid with rows and columns shaded in two directions",
+      "An unordered list of decimal names",
+      "A bar graph of student preferences",
+      "A table of unrelated unit prices",
+      "An area grid shows both partitions and the common shaded area."
+    ],
+    [
+      "Students compare 7/8 with 5/6. Which representation supports magnitude comparison most directly?",
+      "Align both amounts on a single number line with common 0 and 1",
+      "Shade fractions on visibly different sized paper without labels",
+      "Mark fractions by comparing just their numerators",
+      "Use a ratio table without keeping a common unit",
+      "A shared number line anchors the amounts against the same whole and benchmarks."
+    ]
+  ],
+  "0002.11": [
+    [
+      "A student says 2/5 equals 2/10 because both use two pieces. What evidence should the teacher collect?",
+      "Ask the learner to build both fractions on equal-sized strips and explain each piece size",
+      "Ask the learner to count aloud to ten more quickly",
+      "Give two strips of different whole lengths and ignore the scale",
+      "Teach a multiplication algorithm without showing the pieces",
+      "The claim treats the numerator as sufficient. Equal strips reveal what the different denominators mean."
+    ],
+    [
+      "A student writes 0.6 × 0.3 = 1.8. Which diagnosis is most directly worth checking?",
+      "Whether the learner understands the product of two positive numbers less than one as a scaling down",
+      "Whether the learner knows the name of a polygon",
+      "Whether the learner always knows the decimal point position in money",
+      "Whether the learner has memorized all of the seven-times facts",
+      "The product exceeds both factors, suggesting the learner may have misplaced the decimal and not used a magnitude check."
+    ],
+    [
+      "Which question best distinguishes confusion about the percent base from an arithmetic mistake?",
+      "What original quantity does your 15% describe?",
+      "Would another calculator produce the same digits?",
+      "Can you round both numbers to integers?",
+      "Which step was written last on your page?",
+      "Naming the reference quantity isolates interpretation before computation."
+    ]
+  ],
+  "0002.12": [
+    [
+      "A class models 0.4 + 0.35 on a hundred grid. What next step best connects the model to the symbolic operation?",
+      "Label 40 and 35 hundredths, then combine them as 75 hundredths",
+      "Count each decimal’s last digit without naming its unit",
+      "Color two grids of different sizes and compare the darker one",
+      "Write 39 hundredths because the digits 4 and 35 are combined",
+      "Renaming 0.4 as 40 hundredths supports combining equal units."
+    ],
+    [
+      "Which action makes 2/3 − 1/6 possible on equal fraction strips?",
+      "Repartition each third into two sixths, then remove one sixth",
+      "Cut one of the whole strips in half and keep its new length as one",
+      "Change the subtraction to adding the two denominators",
+      "Ignore the unshaded part of each strip and compare colors",
+      "Repartitioning changes the labels and part count without changing the amount represented."
+    ],
+    [
+      "A student relies on a ratio table to scale a recipe. What is a good next representation?",
+      "Record how both paired amounts change by the same factor and write that relationship symbolically",
+      "Remove labels and practice only column addition",
+      "Replace the paired quantities with a single shaded fraction",
+      "Keep the table and provide every new pair",
+      "Naming and then recording the shared scale factor links the table to general proportional reasoning."
+    ]
+  ],
+  "0002.13": [
+    [
+      "A learner can build two batches with counters but cannot find the amount for half a batch. Which intermediate support fits?",
+      "Show one complete batch on a ratio table and partition both amounts in half",
+      "Ask the learner to memorize double the original amounts",
+      "Let the learner halve only one ingredient",
+      "Replace proportions with rounding whole numbers",
+      "Both quantities must scale by the same factor, including fractional factors."
+    ],
+    [
+      "Which task adds challenge while preserving comparison of unit rates?",
+      "Compare package prices with different units and convert both to a shared unit",
+      "Assign a page of unrelated geometry names",
+      "Grade the learners only on how fast they divide",
+      "Have the learners compare any two sticker prices without quantities",
+      "Common units increase reasoning demand without changing the goal of comparing rates."
+    ],
+    [
+      "Which choice keeps one target for students using a double number line and students using equations?",
+      "Ask both to justify that scaling preserves the rate and to label the quantities",
+      "Accept a diagram from one group without any explanation",
+      "Give the groups different topics and compare speed",
+      "Require the equation group to skip showing its reasoning",
+      "Both representations should produce comparable evidence about the invariant rate."
+    ]
+  ],
+  "0002.14": [
+    [
+      "Two students compare fraction sizes with different reasoning. Which question best moves their discussion forward?",
+      "Where do both of your comparisons use the same whole or benchmark?",
+      "Whose answer should count as correct first?",
+      "Which partner drew more objects?",
+      "Which fraction has the most total digits?",
+      "The comparison must share a whole or benchmark across representations."
+    ],
+    [
+      "A group scales a recipe with a double number line while another uses unit rates. What should learners explain to each other?",
+      "How the amount for one serving appears in both methods",
+      "Which method uses fewer marks",
+      "Why a ratio never needs units",
+      "Why a longer written explanation always indicates understanding",
+      "The unit rate connects the two valid strategies rather than merely comparing their appearance."
+    ],
+    [
+      "What independent check should follow a group discussion about percent discounts?",
+      "Each learner applies the same reasoning to a new price and identifies the original base",
+      "The group repeats its original answer in unison",
+      "One volunteer silently copies the completed work",
+      "Each learner chooses the discount with the largest printed numerals",
+      "A fresh problem with an identified base reveals understanding for each candidate."
+    ]
+  ],
+  "0002.15": [
+    [
+      "A survey proportion changes from 40% to 50%. Which description is precise?",
+      "An increase of 10 percentage points, or a 25% relative increase",
+      "An increase of 10 percentage points, or a 10% relative increase",
+      "An increase of 25 percentage points because 50 divided by 40 is 1.25",
+      "An increase of 50% because 50% is the ending proportion",
+      "The absolute difference is ten points and the relative difference is 10/40 = 25%."
+    ],
+    [
+      "Two ratios are described as “three to four” with the quantities in reverse order across the drawings. What needs correction?",
+      "Name and preserve which quantity is first and which quantity is second",
+      "Simplify both ratios by dividing each value by four",
+      "Use an approximation sign instead of naming the quantities",
+      "Change the larger quantity into a percent without a base",
+      "The order and units determine what an equal pair of numerals means."
+    ],
+    [
+      "Which is the most precise interpretation of 0.28 in a picture where one square represents one whole?",
+      "Twenty-eight hundredths of the stated whole",
+      "Twenty-eight wholes divided into no parts",
+      "Twenty-eight tenths of the square",
+      "Twenty-eight percent more than the full square",
+      "The digits represent 2 tenths plus 8 hundredths, or 28 hundredths of the whole."
+    ]
+  ]
+};
