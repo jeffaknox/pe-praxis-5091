@@ -782,3 +782,21 @@ dfn {font-style:normal;font-weight:700}
 .credits-publisher { margin-top: .65rem; }
 .credits-filter { display: grid; gap: .3rem; font-weight: 650; margin-block: .95rem .55rem; }
 .credits-filter input { width: 100%; }
+
+.math-angle-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+.math-angle-card {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: .85rem;
+  background: var(--surface);
+}
+.math-angle-card img { display: block; width: 100%; height: auto; }
+.math-angle-card figcaption { padding: .85rem 1rem 1rem; }
+.math-angle-card h4 { margin: 0; }
+.math-angle-card p { margin: .35rem 0 0; }

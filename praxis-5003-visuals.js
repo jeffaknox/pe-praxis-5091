@@ -1,5 +1,36 @@
 "use strict";
 
+function praxis5003AngleClassification() {
+  const examples = [
+    ["acute", "Acute Angle", "Greater than 0° and less than 90°.",
+      "Two rays make a narrow opening marked 45°.",
+      "The arc marks a 45° turn, which is smaller than a 90° quarter turn."],
+    ["right", "Right Angle", "Exactly 90°.",
+      "A horizontal ray and a vertical ray meet at 90°, with a small square at the vertex.",
+      "The rays make a 90° quarter turn. The small square marks the right angle."],
+    ["obtuse", "Obtuse Angle", "Greater than 90° and less than 180°.",
+      "A ray pointing right and a ray slanting up to the left form a 120° opening.",
+      "The arc marks a 120° turn. It opens wider than 90° but stops short of 180°."],
+    ["straight", "Straight Angle", "Exactly 180°.",
+      "Two opposite rays form a straight line with a semicircular arc labeled 180°.",
+      "The arc marks a 180° half turn. The rays point in opposite directions from the same vertex."]
+  ];
+  return `<section class="subsection" aria-labelledby="praxis-5003-angle-types">
+    <h3 id="praxis-5003-angle-types">Four Types of Angles</h3>
+    <p>The dot is the vertex, where the two rays meet. The curved mark shows the opening being measured. Turning the whole drawing or extending either ray leaves that measure the same.</p>
+    <div class="math-angle-grid">${examples.map(([type, title, definition, alt, explanation]) => `
+      <figure class="math-angle-card">
+        <img src="./praxis-5003-angle-${type}.webp" width="600" height="300" loading="lazy" alt="${html(alt)}">
+        <figcaption>
+          <h4>${html(title)}</h4>
+          <p>${html(definition)}</p>
+          <p>${html(explanation)}</p>
+        </figcaption>
+      </figure>`).join("")}</div>
+    <p>When you know the measure, compare it with 90° first. If it is greater than 90°, compare it with 180° to tell an obtuse angle from a straight angle.</p>
+  </section>`;
+}
+
 // Original, precisely positioned HTML diagrams. The captions and data tables
 // carry the same mathematical evidence for readers who cannot see the plots.
 function mathChart(title, xLabel, yLabel, xTicks, yTicks, series, interpretation) {

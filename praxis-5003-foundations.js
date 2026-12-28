@@ -45,6 +45,7 @@ function praxis5003ModelFigure(title, description, width, height, drawing) {
 }
 
 const praxis5003ModelFigures = {
+  "III.A.2": praxis5003AngleClassification,
   "I.A.2": () => praxis5003ModelFigure("One Ten Equals Ten Ones",
     "The joined ten-rod on top and the ten separate squares below each contain ten unit squares.", 440, 176,
     `<text x="24" y="33">1 ten</text><text x="24" y="104">10 ones</text>
