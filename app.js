@@ -111,16 +111,17 @@ function link(url, label, className) {
   const publisher = /^https?:\/\//i.test(url) ? externalResourcePublisher(url) : "";
   return resourceLink(url, html(resourceLinkLabel(label, publisher)), publisher, className);
 }
-const button = (label, target, primary = false) =>
-  '<a class="button' + (primary ? " primary" : "") + '" href="#' + target + '">' + html(label) + '</a>';
+const button = (label, target, primary = false, className = "") =>
+  '<a class="button' + (primary ? " primary" : "") + (className ? " " + html(className) : "") +
+  '" href="#' + target + '">' + html(label) + '</a>';
 function studyTopicNavigation(previous, next, { back, finish } = {}) {
   const primary = next
-    ? button("Next Topic · " + next.title, next.path, true)
-    : finish ? button(finish.title, finish.path, true) : "";
-  return `<nav class="actions subsection" aria-label="Study topic navigation">
+    ? button("Next Topic · " + next.title, next.path, true, "study-topic-next")
+    : finish ? button(finish.title, finish.path, true, "study-topic-next") : "";
+  return `<nav class="actions subsection study-topic-navigation" aria-label="Study topic navigation">
+    ${previous ? button("Previous Topic · " + previous.title, previous.path, false, "study-topic-previous") : ""}
     ${primary}
-    ${previous ? button("Previous Topic · " + previous.title, previous.path) : ""}
-    ${back ? button(back.title, back.path) : ""}
+    ${back ? button(back.title, back.path, false, "study-topic-back") : ""}
   </nav>`;
 }
 const intro = (title, description) => '<div class="page-intro"><h1>' + html(title) +
