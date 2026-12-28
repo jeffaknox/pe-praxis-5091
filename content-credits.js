@@ -103,6 +103,9 @@ const teachingMapCredits = [
 ];
 
 const originalVisualCredits = [
+  ...Object.entries(nes114TeachingPhotos).map(([key, [title]]) => [
+    "nes-114-" + key + "-tools.jpg", title, nes114TopicById.get(nes114PhotoLessons[key][0]).path
+  ]),
   ["teacher-licensure-exams-logo.webp", "Teacher Licensure Exams Logo", "licensure"],
   ["audit-landing.jpg", "Landing and Teacher Observation", "concept/concept-3-a-11"],
   ["audit-literary.jpg", "Children and a Dog Outside a Bakery", creditsLiteraryMedia],

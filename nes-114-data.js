@@ -78,7 +78,7 @@ const nes114Rows = [
     "3–4",
     "Interpret quantity, place value, units, and regrouping in base ten with blocks, drawings, expanded form, and oral descriptions.",
     [
-      "A child builds 415 with three hundred flats and some tens and ones. What pieces are needed, and what equation checks the representation?",
+      "Build 415 with exactly three hundred flats and fewer than ten loose ones. How many tens rods and ones do you need? What equation checks the representation?",
       "Use eleven rods and five ones with three flats. The equation 300 + 110 + 5 = 415 shows one hundred was traded for ten tens."
     ]
   ],

@@ -228,14 +228,13 @@ function nes114Home(topics) {
 }
 
 function nes114LessonMedia(entry) {
-  if (Number(entry.competency.id) <= 4) return entry.related.map(code =>
-    (praxis5003ModelFigures[code] ?? praxis5003Visuals[code])?.() ?? "").filter(Boolean).slice(0, 1).join("") +
-    entry.related.map(praxis5003FoundationVideo).filter(Boolean).slice(0, 1).join("");
-  const handwashing = entry.id === "0008.8" ? `<p class="meta">${resourceLink(
-    "https://www.cdc.gov/clean-hands/prevention/about-hand-hygiene-in-schools-and-early-care-and-education-settings.html",
-    "Hand Hygiene in Schools · CDC","CDC")} Identify two routines a class can practice before an illness occurs.</p>` : "";
-  return handwashing + entry.related.map(praxis5005FoundationImage).filter(Boolean).slice(0, 1).join("") +
-    entry.related.map(praxis5005FoundationMedia).filter(Boolean).slice(0, 1).join("");
+  const explicit = nes114Diagrams[entry.id];
+  if (explicit) return explicit();
+  if (Number(entry.competency.id) <= 4 && !nes114ModelsByLesson[entry.id]) {
+    return entry.related.map(code =>
+      (praxis5003ModelFigures[code] ?? praxis5003Visuals[code])?.() ?? "").find(Boolean) ?? "";
+  }
+  return "";
 }
 
 function nes114ArtsModel(id) {
@@ -259,17 +258,28 @@ function nes114IndependentFigure(id) {
 function nes114LessonPage(entry) {
   const index = nes114Catalog.indexOf(entry);
   const [task, modelAnswer] = entry.transfer;
+  const [explanation, error, correction, activity] = nes114Teaching[entry.id];
   rememberLiteracyTopic(nes114Exam, entry.id, entry.section.id);
   return `<article class="narrow">
     <a class="breadcrumb" href="#${entry.competency.path}">${html(entry.competency.title)}</a>
     ${intro(entry.title, "NES 114 · Study Topic " + entry.id)}
     <section class="lesson subsection"><h2>What You Need to Learn</h2><p>${html(entry.target)}</p></section>
     <section class="lesson subsection"><h2>Start With the Basics</h2><p>${html(entry.basics)}</p>
-      <h3>Worked Example</h3><p>${html(entry.worked)}</p>${nes114ArtsModel(entry.id)}${nes114LessonMedia(entry)}</section>
-    <section class="lesson subsection"><h2>Recognize and Reteach</h2><p>${html(entry.reteach)}</p></section>
+      <h3>How the Concept Works</h3><p>${html(explanation)}</p>
+      <h3>Worked Example</h3><p>${html(entry.worked)}</p>${nes114LessonMedia(entry)}
+      ${nes114Diagrams[entry.id] ? "" : nes114ArtsModel(entry.id)}</section>
+    <section class="lesson subsection"><h2>Recognize and Reteach</h2>
+      <h3>What a Common Error Looks Like</h3><p>${html(error)}</p>
+      <h3>How to Address It</h3><p>${html(correction)}</p>
+      <details class="literacy-reveal"><summary>Another Clue to Look For</summary><p>${html(entry.reteach)}</p></details>
+    </section>
+    <section class="lesson subsection"><h2>Teach It With a Model or Activity</h2>
+      <p>${html(activity)}</p>${nes114MaterialsPhoto(entry.id)}${nes114InteractiveModel(entry.id)}
+    </section>
     <section class="lesson subsection"><h2>Try It</h2><p>${html(task)}</p>
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(modelAnswer)}</p>${nes114IndependentFigure(entry.id)}</details>
     </section>
+    ${nes114ExternalLearning(entry.id)}
     ${literacyTopicControls(nes114Exam,entry.id)}
     ${readingTopicQuiz(nes114Exam,entry.id)}
     <div class="actions">${button("Practice This Topic", nes114Route + "/practice/" + entry.id)}</div>
