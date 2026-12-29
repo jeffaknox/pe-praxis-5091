@@ -250,6 +250,12 @@ function praxis5205AssessmentOverview() {
       <a class="breadcrumb" href="#${praxisReadingRoute}/topics">Praxis 5205 content index</a>
       ${intro(praxisAcrossCategories.title, praxisAcrossCategories.summary)}
       ${praxis5205TopicLinks(praxisAcrossCategories)}
+      <section class="lesson subsection">
+        <h2>Apply It to a Classroom Case</h2>
+        <div class="praxis-classroom-example" data-category-case>
+          ${praxis5205ClassroomSteps(praxis5205CategoryCaseSteps.All)}
+        </div>
+      </section>
       ${praxis5205WatchAndApply("All.A")}
       <p class="elementary-source">${link(praxisReadingCompanion + "#page=8", "ETS cross-category assessment outline")}</p>
     </article>`;
@@ -279,8 +285,7 @@ function praxis5205TopicPage(section, topic) {
           <span class="kicker">Study outcome ${id}</span>
           <h2>${html(target)}</h2>
           <p>${html(concept)}</p>
-          <h3>Classroom Example</h3>
-          <p>${html(example)}</p>
+          ${praxis5205ClassroomExample(id, example)}
           <h3>Check Your Understanding</h3>
           <p>${html(prompt)}</p>
           <details class="literacy-reveal">

@@ -181,6 +181,9 @@ function praxisReadingSection(section) {
         <details class="literacy-reveal">
           <summary>Review the instructional decision</summary>
           <p>${html(section.answer)}</p>
+          <div class="praxis-classroom-example" data-category-case>
+            ${praxis5205ClassroomSteps(praxis5205CategoryCaseSteps[section.number])}
+          </div>
         </details>
       </section>
       ${literacyKnowledgeCheck("praxis-5205-" + section.id + "-check")}

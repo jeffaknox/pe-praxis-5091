@@ -1069,3 +1069,17 @@ dfn {font-style:normal;font-weight:700}
 @media (max-width: 580px) {
   .praxis-reading-figure { grid-template-columns: 1fr; }
 }
+
+.praxis-classroom-example {
+  margin-block: 1.1rem;
+  padding: .95rem clamp(.8rem, 3vw, 1.25rem);
+  border-inline-start: 4px solid #167770;
+  border-radius: .4rem;
+  background: #f0f7f5;
+}
+.praxis-classroom-example h3 { margin-block: 0 .45rem; }
+.praxis-classroom-example p { margin-block: 0 .75rem; }
+.praxis-classroom-example dl { margin: 0; }
+.praxis-classroom-example dt { font-weight: 700; color: var(--green); }
+.praxis-classroom-example dd { margin: .15rem 0 .65rem; }
+.praxis-classroom-example dd:last-child { margin-bottom: 0; }
