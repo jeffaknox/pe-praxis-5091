@@ -1044,3 +1044,5 @@ dfn {font-style:normal;font-weight:700}
 .early-reading-exhibit figcaption { font-weight: 700; }
 .early-reading-exhibit blockquote { margin: .4rem 0 0; }
 .early-reading-exhibit blockquote p { margin: .45rem 0; white-space: pre-line; }
+.early-data-exhibit .nes114-lab-bars { margin-block: .6rem; }
+.early-data-exhibit .meta { margin-block: .3rem 0; }

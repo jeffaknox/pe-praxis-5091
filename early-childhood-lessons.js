@@ -152,7 +152,8 @@ const earlyChildhoodQuizBank = {
 function earlyChildhoodQuizItems(exam,id) {
   if (!earlyChildhoodLessons.some(lesson=>lesson.exam===exam && lesson.id===id)) return [];
   return (earlyChildhoodQuizBank[id] || []).map(([prompt,options,why,...details],index) => ({
-    prompt, options, explanations: details.length ? [why,...details] : Array(options.length).fill(why), reviewKey: id + ":q" + (index + 1)
+    prompt, options, explanations: details.length ? [why,...details.slice(0,options.length-1)] : Array(options.length).fill(why),
+    exhibit: details[options.length-1], reviewKey: id + ":q" + (index + 1)
   }));
 }
 

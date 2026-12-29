@@ -217,6 +217,16 @@ function earlyChildhoodReadingExhibit(exhibit) {
     </figure>`;
 }
 
+function earlyChildhoodBarExhibit(exhibit) {
+  if (!exhibit) return "";
+  const [title, rows, maximum] = exhibit;
+  return `<figure class="early-reading-exhibit early-data-exhibit">
+    <figcaption>${html(title)}</figcaption>
+    ${nes114LabBars(rows,maximum)}
+    <p class="meta">Scale: 0 to ${html(maximum)}</p>
+  </figure>`;
+}
+
 function earlyChildhoodLessonPage(lesson) {
   const exam = earlyChildhoodExams[lesson.exam];
   const base = earlyChildhoodRoute + "/" + lesson.exam;
@@ -232,11 +242,11 @@ function earlyChildhoodLessonPage(lesson) {
     ${intro(lesson.title,exam.name + " · " + lesson.code + (lesson.also ? " · Also supports " + lesson.also : ""))}
     <section class="panel"><h2>What You Need to Learn</h2><p>${html(lesson.target)}</p>
       ${lesson.sections.map(([heading,copy])=>'<h3>'+html(heading)+'</h3><p>'+html(copy)+'</p>').join("")}
-      <h3>Worked Example</h3>${earlyChildhoodReadingExhibit(lesson.workedText)}<p>${html(lesson.worked)}</p>
+      <h3>Worked Example</h3>${earlyChildhoodReadingExhibit(lesson.workedText)}${earlyChildhoodBarExhibit(lesson.workedVisual)}<p>${html(lesson.worked)}</p>
     </section>
     <section class="panel subsection"><h2>Recognize and Reteach</h2><p>${html(lesson.contrast)}</p></section>
     ${earlyChildhoodLab(lesson)}
-    <section class="panel subsection"><h2>Try It</h2>${earlyChildhoodReadingExhibit(lesson.taskText)}<p>${html(lesson.task)}</p>
+    <section class="panel subsection"><h2>Try It</h2>${earlyChildhoodReadingExhibit(lesson.taskText)}${earlyChildhoodBarExhibit(lesson.taskVisual)}<p>${html(lesson.task)}</p>
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.solution)}</p></details>
     </section>
     <section class="panel subsection"><h2>Watch or Explore</h2>
