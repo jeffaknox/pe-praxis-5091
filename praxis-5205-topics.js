@@ -288,6 +288,7 @@ function praxis5205TopicPage(section, topic) {
           </details>
           <p class="elementary-source">${link(praxisReadingCompanion + "#page=" + pages.match(/^\d+/)[0], "ETS Study Companion · pp. " + pages)}</p>
         </section>`).join("")}
+      ${praxis5205CommonErrors(code)}
       ${auditDepthPractice(code)}
       ${praxis5205VisualStudy(code)}
       ${praxis5205WatchAndApply(code)}
