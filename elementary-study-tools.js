@@ -168,7 +168,10 @@ document.addEventListener("change", event => {
   const form = control.closest("[data-literacy-topic-controls]");
   const exam = form.dataset.literacyTopicControls;
   const id = form.dataset.literacyTopicId;
-  if (!literacyTopicByExam[exam].has(id) && !(exam === praxis5003Exam && praxis5003SkillLessons.has(id))) return;
+  const validTopic = literacyTopicByExam[exam]?.has(id) ||
+    (exam === praxis5003Exam && praxis5003SkillLessons.has(id)) ||
+    earlyChildhoodLessons.some(lesson => lesson.exam === exam && lesson.id === id);
+  if (!validTopic) return;
   saveLiteracyTopic(exam, id, { [field]: field === "done" ? control.checked : control.value });
 });
 

@@ -159,7 +159,8 @@ function earlyChildhoodGuide(id) {
     ${elementaryStudyDashboard(praxis5025Exam, praxis5025Sections, praxis5025Route)}
     <section class="panel subsection"><h2>Exam Content</h2>${praxis5025TopicOutline()}</section>
     <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
-  const available = earlyChildhoodLessons.filter(lesson=>lesson.exam===id || id==="nes-109" && lesson.also);
+  if (id === "nes-109") return nes109Guide(exam);
+  const available = earlyChildhoodLessons.filter(lesson=>lesson.exam===id);
   const topicCards = exam.domains.map(([title,weight,summary]) =>
     `<article class="card"><p class="kicker">${html(weight)} of Exam</p><h3>${html(title)}</h3><p>${html(summary)}</p></article>`).join("");
   return `<a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
@@ -169,6 +170,25 @@ function earlyChildhoodGuide(id) {
     </ul></section>
     <section class="panel subsection"><h2>Exam Content</h2>
       <div class="grid">${topicCards}</div>
+    </section>
+    <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
+}
+
+function nes109Guide(exam) {
+  const assessments = earlyChildhoodLessons.filter(lesson => lesson.exam === "nes-109");
+  const related = earlyChildhoodLessons.find(lesson => lesson.exam === "praxis-5025" && lesson.id === "counting-collections");
+  return `<a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
+    ${intro("109 · Early Childhood Education Subtest II Study Guide", exam.format + " Tennessee qualifying score " + exam.score + ".")}
+    <section class="panel subsection"><h2>Start With Assessment</h2>
+      <p>Start with Competency 0001. Follow the worked cases, then try each lesson’s scored questions.</p>
+      <ol class="refs">${assessments.map(lesson => '<li><a href="#' + earlyChildhoodLessonRoute(lesson) +
+      '">' + html(lesson.title) + '</a><p>' + html(lesson.target) + '</p></li>').join("")}</ol>
+    </section>
+    <section class="panel subsection"><h2>Exam Content</h2>
+      ${exam.domains.map(([title, weight], index) => `<h3>${html(title)} · ${weight}</h3>
+        <ul class="refs">${nes109Competencies.slice(index ? 4 : 0,index ? undefined : 4).map(([code, name]) =>
+          '<li>' + html(code + " · " + name) + (code === "0001" ? " · Lessons Available" : " · Planned") + '</li>').join("")}</ul>`).join("")}
+      <p>Related practice for Competency 0005: <a href="#${earlyChildhoodLessonRoute(related)}">${html(related.title)}</a>.</p>
     </section>
     <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
 }
