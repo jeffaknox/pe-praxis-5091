@@ -164,11 +164,29 @@ function earlyChildhoodSoundBoxes(boxes, showPrint) {
     '</div>';
 }
 
+function earlyChildhoodPrintPage(focus) {
+  const tokens = ["We","plant","the","beans","and","then","","water","them","."];
+  const draw = index => {
+    const highlighted = index === focus || focus===4 && index===3;
+    const classes = [highlighted ? "print-spotlight" : "",index===6 ? "print-space" : ""].filter(Boolean).join(" ");
+    return '<span'+(classes ? ' class="'+classes+'"' : '')+'>'+html(tokens[index])+'</span>';
+  };
+  const lineOne = [0,1,2,3].map(draw).join(" ");
+  const lineTwo = draw(4)+" "+draw(5)+draw(6)+draw(7)+" "+draw(8)+draw(9);
+  return '<div class="early-print-page"><div>'+lineOne+'</div><div>'+lineTwo+'</div></div>';
+}
+
 function earlyChildhoodLabArt(lesson, choice, showPrint = false) {
   if (lesson.id === "phonological-awareness") return earlyChildhoodSoundBoxes(lesson.lab.choices[choice][2],showPrint);
   if (lesson.id === "counting-collections") {
     return '<div class="early-counters arrangement-' + choice + '">' + '<i></i>'.repeat(6) + '</div>';
   }
+  const {type,choices} = lesson.lab;
+  const visual = choices[choice][2];
+  if (type === "cards") return nes114LabCards(visual);
+  if (type === "tiles") return '<div class="early-sound-boxes" style="--sound-columns:'+visual.length+'">' +
+    visual.map(tile=>'<span class="early-sound-tile">'+html(tile)+'</span>').join("") + '</div>';
+  if (type === "print-page") return earlyChildhoodPrintPage(visual);
   const rows = [
     ["Eligible","Wait","Requests","Record Independent"],
     ["Eligible","Gesture","Requests","Record Prompted"],
