@@ -272,6 +272,7 @@ function praxis5205TopicPage(section, topic) {
       <section class="lesson">
         <h2>Study the Skill</h2>
         ${praxisTopicStudyDetails(code)}
+        ${praxis5205TeachingFigure(code)}
       </section>
       ${outcomes.map(([id, target, prompt, pages, concept, example, check]) => `
         <section class="lesson subsection">

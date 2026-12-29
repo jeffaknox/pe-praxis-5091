@@ -1051,3 +1051,21 @@ dfn {font-style:normal;font-weight:700}
 .early-reading-exhibit blockquote p { margin: .45rem 0; white-space: pre-line; }
 .early-data-exhibit .nes114-lab-bars { margin-block: .6rem; }
 .early-data-exhibit .meta { margin-block: .3rem 0; }
+
+.praxis-reading-figure {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  margin: 1.25rem 0 .25rem;
+  overflow: hidden;
+  border: 1px solid #bfd4d1;
+  border-radius: .75rem;
+  background: #f0f7f5;
+}
+.praxis-reading-figure img { display: block; width: 100%; height: auto; }
+.praxis-reading-figure figcaption { padding: clamp(.85rem, 2.5vw, 1.4rem); }
+.praxis-reading-figure h3 { margin: 0 0 .45rem; color: var(--green); }
+.praxis-reading-figure p { margin: 0; }
+@media (max-width: 580px) {
+  .praxis-reading-figure { grid-template-columns: 1fr; }
+}

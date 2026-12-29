@@ -103,6 +103,11 @@ const teachingMapCredits = [
 ];
 
 const originalVisualCredits = [
+  ...Object.entries(praxis5205TeachingImages).map(([key, [title, , code]]) => {
+    const category = code.split(".")[0];
+    const section = category === "All" ? praxisAcrossCategories : praxisReadingSections.find(item => item.number === category);
+    return ["praxis-5205-" + key + ".jpg", title, praxis5205TopicPath(section, code)];
+  }),
   ...Object.entries(nes114TeachingPhotos).map(([key, [title]]) => [
     "nes-114-" + key + "-tools.jpg", title, nes114TopicById.get(nes114PhotoLessons[key][0]).path
   ]),
