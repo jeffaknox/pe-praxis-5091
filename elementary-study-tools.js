@@ -1,6 +1,10 @@
 "use strict";
 
 const literacyStudyRoutes = {
+  [praxis5025Exam]: {
+    route: praxis5025Route, name: "Praxis 5025", diagnostic: praxis5025DiagnosticKey, full: praxis5025FullKey,
+    provider: "ETS", testDetails: earlyChildhoodExams[praxis5025Exam].details, preparation: earlyChildhoodExams[praxis5025Exam].prep
+  },
   [nes114Exam]: {
     route: nes114Route, name: "NES 114", diagnostic: nes114DiagnosticKey, full: nes114FullKey,
     provider: "Pearson", testDetails: nes114Details, preparation: nes114Preparation
@@ -48,6 +52,7 @@ function literacyProviderLink(exam, resource) {
 }
 
 function literacyStudyCatalog(exam) {
+  if (exam === praxis5025Exam) return praxis5025Catalog;
   if (exam === nes114Exam) return nes114Catalog;
   if (exam === nes113Exam) return nes113Catalog.map(entry => ({ ...entry, section: entry.competency.section, terms: entry.target }));
   if (exam === praxis5002Exam) return praxis5002Catalog();
@@ -188,6 +193,7 @@ function literacyProgressPage(exam) {
       </div>
       ${compare}
       ${individualDiagnosticPlan(exam)}
+      ${exam === praxis5025Exam ? praxis5025SavedFullPlan() : ""}
       ${exam === praxis5003Exam ? praxis5003FullPlan() : exam === praxis5004Exam ? praxis5004FullPlan() : exam === praxis5005Exam ? praxis5005FullPlan() : ""}
       ${exam === praxis5002Exam && fullReport && diagnosticSignedIn() ? praxis5002StudyPriorities(full, fullReport) : ""}
       <section class="panel subsection">

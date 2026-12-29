@@ -246,6 +246,7 @@ function finishReadingAssessment(kind, state) {
   if (kind === "praxis-5005-full-exam" && diagnosticSignedIn()) {
     updateElementaryDashboardProgress(praxis5005Exam,{fullFocus:praxis5005FullSummary(report),fullStudy:praxis5005StudyItems(report)});
   }
+  if (kind === praxis5025FullKey) praxis5025SaveFullPlan(report);
   literacyQueueAssessment(kind, report);
   window.tleUsage?.assessment("submitted", readingAssessmentPath(kind));
 }
@@ -510,6 +511,8 @@ function readingAssessmentResults(kind, report) {
             ${item.exhibit?.() ?? ""}
             <p>${item.right ? "Correct." : item.selected == null ? "Unanswered." : "Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
             ${item.right ? "" : `<p>${item.correct ? "Correct answers." : "Correct answer."} ${html(readingAssessmentOptionText(item, item.numeric !== undefined ? undefined : item.correct || 0))}</p>`}
+            ${kind === praxis5025DiagnosticKey && item.selected != null && !item.right && item.explanations?.[item.selected] &&
+              item.explanations[item.selected] !== item.explanation ? `<p>${html(item.explanations[item.selected])}</p>` : ""}
             <p>${html(item.explanation)}</p>
             ${diagnostic || config.guide === praxis5005Guide ? readingDiagnosticItemLink(exam || praxis5005Exam, kind, item) : config.guide === praxis5004Guide ? readingDiagnosticItemLink(praxis5004Exam, kind, item) : config.guide === praxis5003Guide ?
               readingDiagnosticItemLink(praxis5003Exam, kind, item) : item.topic && config.guide === praxis5002Guide ?

@@ -30,7 +30,8 @@ function elementaryStudyDashboard(exam, sections, route) {
   const math = exam === praxis5003Exam;
   const social = exam === praxis5004Exam;
   const science = exam === praxis5005Exam;
-  const foundations = exam === praxis5002Exam || math || social || science;
+  const early = exam === praxis5025Exam;
+  const foundations = exam === praxis5002Exam || math || social || science || early;
   const { diagnostic: diagnosticKey, full: timedKey } = literacyStudyRoutes[exam];
   const diagnostic = elementaryStudyStatus(diagnosticKey);
   const savedDiagnosticPlan = diagnosticSignedIn() && activeDiagnosticSummary(exam);
@@ -99,7 +100,7 @@ function elementaryStudyDashboard(exam, sections, route) {
         </article>
         <article class="card practice-card">
           <h3>Full-Length Practice Exam</h3>
-          <p>${math ? "50 questions in 65 minutes, including numeric entry." : science ? "55 selected-response questions in 60 minutes." : social ? "60 selected-response questions in 60 minutes." : foundations ? "80 selected-response questions in 90 minutes." : praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
+          <p>${early ? "120 selected-response questions in 120 minutes." : math ? "50 questions in 65 minutes, including numeric entry." : science ? "55 selected-response questions in 60 minutes." : social ? "60 selected-response questions in 60 minutes." : foundations ? "80 selected-response questions in 90 minutes." : praxis ? "90 selected-response questions and three written responses in 150 minutes." : "100 multiple-choice questions and two written assignments in four hours."}</p>
           <div class="actions">
             ${button(timed.run ? "Resume timed exam" : "Open full-length exam", timedPath + (timed.run ? "/session" : ""))}
             ${timed.report ? button("Latest exam results", timedPath + "/results") : ""}

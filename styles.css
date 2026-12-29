@@ -1042,6 +1042,9 @@ dfn {font-style:normal;font-weight:700}
 
 .early-reading-exhibit { margin: .9rem 0 1.1rem; padding: .9rem 1rem; border-inline-start: 4px solid #167770; background: #f0f7f5; }
 .early-reading-exhibit figcaption { font-weight: 700; }
+.early-reading-exhibit img { display: block; inline-size: 100%; max-block-size: 26rem; object-fit: contain; border-radius: .55rem; }
+.early-reading-exhibit img + figcaption { margin-block-start: .65rem; }
+.early-reading-exhibit .literacy-table caption { text-align: start; font-weight: 700; padding-block-end: .55rem; }
 .early-reading-exhibit blockquote { margin: .4rem 0 0; }
 .early-reading-exhibit blockquote p { margin: .45rem 0; white-space: pre-line; }
 .early-data-exhibit .nes114-lab-bars { margin-block: .6rem; }

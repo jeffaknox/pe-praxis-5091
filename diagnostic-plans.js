@@ -82,7 +82,11 @@ function readingDiagnosticSummary(kind, report) {
         topic ? { route: topic.path, title: topic.title } : null };
   });
   let sections;
-  if (exam === praxis5005Exam) {
+  if (exam === praxis5025Exam) {
+    sections = praxis5025Sections.map(section =>
+      diagnosticSection(section.id, section.title, section.path, items.filter(item => item.section === section.id),
+        guide.route + "/practice/" + section.id, Infinity));
+  } else if (exam === praxis5005Exam) {
     sections = praxis5005DiagnosticClusters.map(({id,title,topics,section}) => ({
       ...diagnosticSection(id,title,praxis5005Route+"/"+section.id,items.filter(item=>topics.includes(item.topic)),guide.route+"/practice/"+section.id),
       weight:section.weight
@@ -253,7 +257,7 @@ document.addEventListener("click", event => {
   const candidate = guestDiagnosticToUse(exam);
   if (!candidate || !window.confirm("Use the guest diagnostic you completed on this device to create your account study plan?")) return;
   keepDiagnosticSummary(exam, candidate);
-  if (exam === nes113Exam || exam === nes114Exam) {
+  if ([nes113Exam, nes114Exam, praxis5025Exam].includes(exam)) {
     const {diagnostic} = literacyStudyRoutes[exam];
     const config = readingAssessments[diagnostic];
     const guestReport = stored(config.guide.storagePrefix + config.route)?.report;

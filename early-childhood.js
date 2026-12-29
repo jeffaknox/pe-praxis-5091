@@ -138,8 +138,27 @@ function praxis5025TopicOutline() {
   }).join("");
 }
 
+function praxis5025TopicsPage(section) {
+  const topics = praxis5025Catalog.filter(topic => !section || topic.section === section);
+  const title = section?.title || "Praxis 5025 Study Topics";
+  const description = section ? section.summary + " About " + section.weight + "% of the ETS exam." :
+    "Browse all " + topics.length + " lessons across the five content categories.";
+  return `<a class="breadcrumb" href="#${praxis5025Route}">Praxis 5025 Study Guide</a>
+    ${intro(title, description)}
+    <section class="panel subsection"><h2>${section ? "Lessons" : "Exam Content"}</h2>
+      ${section ? '<ol class="refs">' + topics.map(topic => '<li><a href="#' + topic.path + '">' + html(topic.title) +
+        '</a><p>' + html(topic.terms) + '</p></li>').join("") + '</ol>' : praxis5025TopicOutline()}
+      ${section ? button("Practice This Category", praxis5025Route + "/practice/" + section.id) : ""}
+    </section>`;
+}
+
 function earlyChildhoodGuide(id) {
   const exam = earlyChildhoodExams[id];
+  if (id === praxis5025Exam) return `<a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
+    ${intro(exam.code + " · " + exam.title + " Study Guide", exam.format + " Tennessee qualifying score " + exam.score + ".")}
+    ${elementaryStudyDashboard(praxis5025Exam, praxis5025Sections, praxis5025Route)}
+    <section class="panel subsection"><h2>Exam Content</h2>${praxis5025TopicOutline()}</section>
+    <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
   const available = earlyChildhoodLessons.filter(lesson=>lesson.exam===id || id==="nes-109" && lesson.also);
   const topicCards = exam.domains.map(([title,weight,summary]) =>
     `<article class="card"><p class="kicker">${html(weight)} of Exam</p><h3>${html(title)}</h3><p>${html(summary)}</p></article>`).join("");
@@ -149,7 +168,7 @@ function earlyChildhoodGuide(id) {
       ${available.map(lesson=>'<li><a href="#'+earlyChildhoodLessonRoute(lesson)+'">'+html(lesson.title)+'</a><p>'+html(lesson.target)+'</p></li>').join("")}
     </ul></section>
     <section class="panel subsection"><h2>Exam Content</h2>
-      ${id==="praxis-5025" ? praxis5025TopicOutline() : '<div class="grid">'+topicCards+'</div>'}
+      <div class="grid">${topicCards}</div>
     </section>
     <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
 }
@@ -227,6 +246,15 @@ function earlyChildhoodBarExhibit(exhibit) {
   </figure>`;
 }
 
+function earlyChildhoodTableExhibit(exhibit) {
+  if (!exhibit) return "";
+  const [caption, headers, rows] = exhibit;
+  return '<div class="literacy-table-wrap early-reading-exhibit" tabindex="0" role="region" aria-label="' + html(caption) + '"><table class="literacy-table"><caption>' + html(caption) +
+    '</caption><thead><tr>' + headers.map(label => '<th scope="col">' + html(label) + '</th>').join("") +
+    '</tr></thead><tbody>' + rows.map(([label, ...cells]) => '<tr><th scope="row">' + html(label) + '</th>' +
+      cells.map(cell => '<td>' + html(cell) + '</td>').join("") + '</tr>').join("") + '</tbody></table></div>';
+}
+
 function earlyChildhoodLessonPage(lesson) {
   const exam = earlyChildhoodExams[lesson.exam];
   const base = earlyChildhoodRoute + "/" + lesson.exam;
@@ -242,10 +270,12 @@ function earlyChildhoodLessonPage(lesson) {
     ${intro(lesson.title,exam.name + " · " + lesson.code + (lesson.also ? " · Also supports " + lesson.also : ""))}
     <section class="panel"><h2>What You Need to Learn</h2><p>${html(lesson.target)}</p>
       ${lesson.sections.map(([heading,copy])=>'<h3>'+html(heading)+'</h3><p>'+html(copy)+'</p>').join("")}
-      <h3>Worked Example</h3>${earlyChildhoodReadingExhibit(lesson.workedText)}${earlyChildhoodBarExhibit(lesson.workedVisual)}<p>${html(lesson.worked)}</p>
+      ${lesson.image ? `<figure class="early-reading-exhibit"><img src="./${html(lesson.image[0])}" alt="${html(lesson.image[1])}" loading="lazy"><figcaption>${html(lesson.image[2])}</figcaption></figure>` : ""}
+      <h3>Worked Example</h3>${earlyChildhoodReadingExhibit(lesson.workedText)}${earlyChildhoodBarExhibit(lesson.workedVisual)}${earlyChildhoodTableExhibit(lesson.workedTable)}<p>${html(lesson.worked)}</p>
     </section>
     <section class="panel subsection"><h2>Recognize and Reteach</h2><p>${html(lesson.contrast)}</p></section>
     ${earlyChildhoodLab(lesson)}
+    ${lesson.exam === praxis5025Exam ? praxis5025ExtraModels(lesson.id) : ""}
     <section class="panel subsection"><h2>Try It</h2>${earlyChildhoodReadingExhibit(lesson.taskText)}${earlyChildhoodBarExhibit(lesson.taskVisual)}<p>${html(lesson.task)}</p>
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.solution)}</p></details>
     </section>
@@ -263,11 +293,25 @@ function earlyChildhoodPage(detail,category,id) {
   if (!detail) return earlyChildhoodEndorsement();
   if (detail === "exam-choice" && !category) return earlyChildhoodExamChoice();
   if (!category && Object.hasOwn(earlyChildhoodExams, detail)) return earlyChildhoodGuide(detail);
+  if (detail === praxis5025Exam) {
+    if (category === "diagnostic") return readingAssessmentPage(praxis5025DiagnosticKey, id);
+    if (category === "full-exam") return readingAssessmentPage(praxis5025FullKey, id);
+    if (category === "topics" && !id) return praxis5025TopicsPage();
+    const section = praxis5025Sections.find(entry => entry.id === category);
+    if (section && !id) return praxis5025TopicsPage(section);
+  }
   const lesson = earlyChildhoodLessons.find(item=>item.id===id && item.exam===detail && item.category===category);
   return lesson ? earlyChildhoodLessonPage(lesson) : notFound();
 }
 
 function earlyChildhoodTitle(detail,category,id) {
+  if (detail === praxis5025Exam) {
+    if (category === "diagnostic") return readingAssessments[praxis5025DiagnosticKey].title;
+    if (category === "full-exam") return readingAssessments[praxis5025FullKey].title;
+    if (category === "topics") return "Praxis 5025 Study Topics";
+    const section = !id && praxis5025Sections.find(entry => entry.id === category);
+    if (section) return section.title + " | Praxis 5025";
+  }
   const lesson = earlyChildhoodLessons.find(item=>item.id===id && item.exam===detail && item.category===category);
   if (lesson) return lesson.title;
   if (Object.hasOwn(earlyChildhoodExams, detail)) {
