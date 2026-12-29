@@ -26,7 +26,7 @@ add5025Lesson("digital-writing", {
     ["Families need spoken directions","Record the directions and publish a transcript. Compare both versions to confirm that they give the same location and time.",[["Final format","Recording with transcript"],["Check","Access without hearing the recording"]]],
     ["Directions beside the supply bin","Place a readable print copy beside the bin. Add an informative picture if it shows where an unfamiliar item goes.",[["Final format","Read-at-the-station handout"],["Check","Access without a device"]]]
   ]},
-  resources:[["https://www.cast.org/impact/universal-design-for-learning-udl","Universal Design for Learning","CAST","Compare two ways a reader could access the same essential information."]],
+  resources:[["https://www.cast.org/what-we-do/universal-design-for-learning/","Universal Design for Learning","CAST","Compare two ways a reader could access the same essential information."]],
   questions:praxis5025DigitalQuestions(`
 Two partners need to see the earlier version of a sentence before resolving conflicting edits. Which format fits?|draft|Version history can show what the sentence said before each edit, while comments document the decision.
 A classroom recording models how expression changes a line of dialogue. Families also need a text version. Which format fits?|record|The recording demonstrates the actual expression, and captions or a transcript preserve the words.
@@ -335,7 +335,11 @@ add5025Lesson("figurative-language-and-tone",{
     ["‘The old hinge protested.’","The hinge made a resistant sound. The writer gives it a human reaction.",[["Device","Personification"],["Effect","The door seems unwilling to move"]]],
     ["‘The job was a piece of cake.’","The context is about an easy task, and piece of cake has that established figurative meaning.",[["Device","Idiom"],["Meaning","Easy"]]]
   ]},
-  resources:[["https://www.poetryfoundation.org/education/glossary","Glossary of Poetic Terms","Poetry Foundation","Find simile, metaphor, and personification and compare their effects in your own sentences."]],
+  resources:[
+    ["https://www.poetryfoundation.org/education/glossary/Simile","Simile","Poetry Foundation","Identify both things in a comparison and name the feature they share."],
+    ["https://www.poetryfoundation.org/education/glossary/metaphor","Metaphor","Poetry Foundation","Write a comparison using a metaphor and explain what a reader should infer from it."],
+    ["https://www.poetryfoundation.org/education/glossary/Personification","Personification","Poetry Foundation","Choose an example and identify the human behavior assigned to a nonhuman subject."]
+  ],
   questions:praxis5025Classify(praxis5025Figurative,`
 ‘His footsteps were as light as falling snow.’ Which device compares one quality of the footsteps?|simile|As compares faint, gentle footsteps with the quiet arrival of snow.|metaphor,person,idiom
 ‘The hallway was a river of children.’ Which device represents the movement?|metaphor|It describes the crowd as a flowing river without like or as.|simile,person,idiom
