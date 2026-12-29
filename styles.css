@@ -39,6 +39,8 @@ p + p {margin-top:1rem}
 .hero-image {min-height:310px;background:linear-gradient(135deg,#346d63,#133a3b);background-image:url('./depth-pe.jpg'),linear-gradient(135deg,#346d63,#133a3b);background-size:cover;background-position:center}
 .kicker {display:block;color:var(--green);font-size:.84rem;font-weight:550;letter-spacing:.075em;text-transform:uppercase;margin-bottom:.6rem}
 .hero .kicker {color:var(--orange)}
+.grade-range {white-space:nowrap}
+#early-childhood-title {font-size:clamp(2rem,4.35vw,3.75rem);text-wrap:balance}
 .actions {display:flex;gap:.65rem;flex-wrap:wrap;margin-top:1.25rem}
 .button {display:inline-flex;align-items:center;justify-content:center;padding:.65rem 1rem;min-height:44px;max-inline-size:100%;min-inline-size:0;border:1px solid var(--rule);border-radius:.55rem;background:white;color:var(--deep);text-decoration:none;font-weight:550;line-height:1.2;white-space:normal;overflow-wrap:anywhere}
 .button:hover {background:var(--pale)}

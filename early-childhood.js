@@ -74,7 +74,7 @@ function earlyChildhoodEndorsement() {
     <header class="hero elementary-hero" aria-labelledby="early-childhood-title">
       <div class="hero-copy">
         <span class="kicker">Tennessee · Endorsement 2001</span>
-        <h1 id="early-childhood-title">Integrated Early Childhood PK–3</h1>
+        <h1 id="early-childhood-title">Integrated Early Childhood <span class="grade-range">PK–3</span></h1>
         <p>Prepare for three requirements covering early childhood education, early childhood special education, and literacy.</p>
         <div class="actions">${button("Compare Exam Options",earlyChildhoodRoute + "/exam-choice",true)}</div>
       </div>

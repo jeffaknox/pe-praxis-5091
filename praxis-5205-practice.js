@@ -631,5 +631,6 @@ function praxis5205WritingPage() {
   return `<article class="narrow">
     <a class="breadcrumb" href="#${praxisReadingRoute}/assessment-instruction">Category VI. Assessment and Instructional Decision Making</a>
     ${praxisReadingWrittenPractice()}
+    ${praxis5205WatchAndApply("VI.A")}
   </article>`;
 }

@@ -168,6 +168,7 @@ function praxisReadingSection(section) {
       </header>
       ${section.number === "VI" ? `<div class="actions subsection">${button("Open Response Preparation", praxisReadingRoute + "/assessment-instruction/workshop", true)}</div>` : ""}
       ${praxis5205TopicLinks(section)}
+      ${praxis5205WatchAndApply(section.number + ".A")}
       ${section.topics.map(([title, description], topicIndex) => `
         <section class="lesson subsection">
           <h2 id="elementary-topic-${topicIndex + 1}" tabindex="-1">${html(title)}</h2>
