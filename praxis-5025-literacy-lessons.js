@@ -722,3 +722,238 @@ earlyChildhoodQuizBank["story-elements-and-theme"] = [
     ["Read a new short story and defend a theme with two linked details","Copy the theme already written on the completed class map","Retell the original story using the teacher’s prompts","Name the main character from a new short story"],
     "A fresh text and a supported claim show independent application of the theme strategy.","Copying supplies the interpretation.","A prompted retell can show sequence without theme.","Naming a character is only one part of the analysis."]
 ];
+
+earlyChildhoodLessons.push(
+  {
+    id:"informational-text-ideas", exam:"praxis-5025", category:"language-literacy", code:"I.C.1b,f",
+    title:"Central Ideas and Relationships in Informational Text",
+    target:"State what an informational text explains about its subject, identify the details that support that idea, and distinguish relationships among people, events, and concepts.",
+    sections:[
+      ["Start With Subject and Claim","The subject is who or what the text is about. The central idea is the author’s most important point about that subject in the selected text. ‘A garden’ is a subject. ‘The class used a new watering plan to help seedlings survive the break’ says something specific about it. Check whether the idea explains most of the important information in the passage."],
+      ["Check How Details Support the Idea","A detail can give an example, explain a reason, describe a step, or report an outcome. Ask what work the detail does. A description of the bottle’s color may help a reader picture it, while a record of which soil stayed moist helps answer the question the text addresses. Keep relevant information even when it appears late in the passage."],
+      ["Distinguish Relationships","Time order explains when events happen. Cause and effect explains why a change happens and what follows from it. A comparison identifies how two things are alike or different. A problem-and-solution relationship shows a need, the response, and any evidence that the response helped. Some passages use more than one relationship. Match the answer to the actual pair of events or ideas the question asks about."],
+      ["Read Beyond Signal Words","Because often signals a cause, but an author can explain a cause without using because. Conversely, then can mark order without proving the first event caused the second. Look for a stated mechanism or comparison. When a paragraph states an outcome without checking other causes, describe what it shows without adding a stronger claim."]
+    ],
+    workedText:["A Watering Plan for the Break",["The class needed to water its seedlings while school was closed. Students put a cotton cord from each pot into a jar of water. One end touched the potting soil and the other sat in the jar. Water moved through the cord into the soil. When the class returned, the soil in these pots was still damp."]],
+    worked:"The subject is the seedlings’ watering plan. The central idea is that students used cords to carry water to the soil while the school was closed. The closure creates the problem. The cords provide the solution. The sentence about water moving through the cord explains how it works, and damp soil is the reported result. The passage gives no comparison to other watering methods.",
+    contrast:"A learner answers ‘The jar had two ends’ because they remember the two ends of the cord. Ask them to point to what the sentence actually describes and then match each detail to a question: What was the problem? What did the class do? What happened? Use those answers to form a central idea that includes the subject and the main action.",
+    taskText:["A Sign That Changes the Line",["At dismissal, families often waited at the wrong classroom door. The school put a sign at the hallway entrance showing each class and its pickup door. At the end of the first week, most families went directly to the posted door. A teacher also replaced the paper backing when it tore."]],
+    task:"Write a central idea. Identify the problem, response, and reported result. Which detail can you leave out of a one-sentence account of the problem and response?",
+    solution:"A hallway sign helped families find the correct pickup doors. Families had been waiting at the wrong doors, the school posted directions at the entrance, and most families went directly to the correct door by the end of the first week. Replacing the backing is a maintenance detail that does not explain the main change.",
+    resources:[
+      ["https://www.readingrockets.org/videos/classroom/teaching-text-structures-non-fiction-reading","Teaching Text Structures for Non-Fiction Reading","Reading Rockets (WETA)","Identify how the instructor helps learners connect details. Classify the relationship in the watering passage before comparing with the video."],
+      ["https://www.readingrockets.org/classroom/classroom-strategies/summarizing","Summarizing","Reading Rockets (WETA)","Try the publisher’s strategy on the pickup passage and retain the detail that shows whether the response helped."]
+    ],
+    lab:{title:"Trace the Ideas in the Watering Passage",label:"Relationship to inspect",type:"cards",choices:[
+      ["Problem","The closing of the school left the class with a watering need. That is what the method had to address.",[["Situation","School would be closed"],["Need","Keep the soil from drying"]]],
+      ["Mechanism","The cord connects the supply to the soil. Water moving through the cord explains how the plan works.",[["Source","Water in the jar"],["Path","Cotton cord into the potting soil"]]],
+      ["Reported result","Damp soil supports the claim that the setup delivered water. The passage does not compare how much water the setup used or show whether it was the best method.",[["Observation","Soil remained damp"],["Scope","Evidence about this setup"]]],
+      ["Central idea","The important details work together to explain how students kept the soil damp while school was closed.",[["Subject","Watering seedlings"],["Central idea","A cord carried water from a jar into the soil during the break"]]]
+    ]}
+  },
+  {
+    id:"inferences-and-summaries", exam:"praxis-5025", category:"language-literacy", code:"I.C.1c–d",
+    title:"Support Inferences and Write Summaries",
+    target:"Use details and relevant background knowledge to support a reasonable inference. Write a concise summary that keeps the source’s important ideas and level of certainty.",
+    sections:[
+      ["Start With the Difference","An explicit detail is stated directly. An inference goes beyond the wording by linking clues to a reasonable conclusion. A summary shortens a text by keeping its most important information in your own words. A summary may express a central idea that is implied, but it should preserve what the source supports."],
+      ["Connect Evidence With a Reason","State a tentative inference, point to a clue, and explain why the clue supports your conclusion. Use another relevant clue when possible. General knowledge helps explain a clue, such as knowing that someone may protect paper from rain, but the text supplies evidence that the character did so in this case. A good inference still allows for uncertainty when more than one explanation fits."],
+      ["Select and Combine Details","In a story, include the goal or problem, the action that changes it, and the result. In informational text, name what the text explains and include the most important reason, process, or result. Eliminate repeated or incidental information. Group related details under a precise phrase and paraphrase so the result stays shorter than the source."],
+      ["Teach the Two Skills Separately","Give students an organizer with clue, inference, and reason columns. For summaries, ask what would be missing if a detail were removed. Compare the finished response with the text. Check whether a student added a motive, result, or certainty the passage did not supply. Use a new passage to see whether they can apply the method independently."]
+    ],
+    workedText:["The Walk to the Office",["Mara carried a stack of paper invitations toward the school office. She stopped at the door, looked at rain streaking down the window, and slid the invitations into her folder. Then she walked outside with the folder tucked under her coat."]],
+    worked:"It is explicit that Mara noticed rain and covered the invitations. It is reasonable to infer that she wanted to keep the invitations dry. The cover and timing support that purpose. A concise summary is ‘On her way to the office, Mara protected the invitations from the rain by putting them in a folder and carrying it under her coat.’ The passage does not say whether she delivered them.",
+    contrast:"A student writes ‘Mara hates rain and the office lost her invitations.’ Ask the learner to underline the details that would justify each claim. The scene gives a reason to infer she wanted to protect the paper. It gives no evidence about her feelings toward rain or what happened later. Reteach by writing ‘The text says…’ and ‘I infer…’ as separate notes, then keeping only supported information in the summary.",
+    taskText:["Two Lunch Trays",["Luca saw that returning the class’s lunch trays one at a time blocked the aisle. He cleared one table to make a return station. Students placed trays on the table and walked through the open aisle. The teacher said she would watch the routine again tomorrow."]],
+    task:"Write one reasonable inference and a two-sentence summary. Identify one claim you cannot make from the evidence.",
+    solution:"Luca likely wanted the aisle to stay clear, because he created a different place to leave trays after seeing the blockage. Summary: ‘Returning trays one at a time blocked the aisle. Luca created a return station so students could set down their trays and pass through.’ The text does not show the routine becoming a permanent rule.",
+    resources:[
+      ["https://www.readingrockets.org/videos/classroom/grade-k-2-inferencing-strategies","Grade K–2: Inferencing Strategies","Reading Rockets (WETA)","Watch for a prompt that asks for the evidence behind an inference. Compare it with the clue and reason from Mara’s passage."],
+      ["https://www.readingrockets.org/videos/classroom/teaching-strategies-using-summarizing-comprehension-reading-lessons","Teaching Strategies for Using Summarizing for Comprehension","Reading Rockets (WETA), video from eHow","Listen for a way to distinguish a key idea from a detail, then apply it to the lunch-tray passage."]
+    ],
+    lab:{title:"Sort Evidence, Inference, and Summary",label:"Statement about Mara",type:"cards",choices:[
+      ["Mara slid the invitations into her folder","This is explicit. The passage directly reports what she did.",[["Statement type","Text detail"],["Evidence","She slid the invitations into her folder."]]],
+      ["Mara wanted to keep the invitations dry","This is a supported inference. The rain, folder, and coat together point to protection.",[["Statement type","Inference"],["Reason","She covered the paper after seeing rain."]]],
+      ["Mara delivered every invitation","The text ends as Mara walks outside. Reaching the office and making a delivery are unsupported outcomes.",[["Statement type","Unsupported conclusion"],["Missing evidence","An arrival or delivery"]]],
+      ["Mara protected the invitations on her way to the office","This summarizes the main action and purpose without claiming what happened after the scene.",[["Statement type","Summary"],["Kept details","Trip, rain, and action to protect invitations"]]]
+    ]}
+  },
+  {
+    id:"literary-structure", exam:"praxis-5025", category:"language-literacy", code:"I.C.2a,d",
+    title:"Structure in Stories, Drama, and Poetry",
+    target:"Identify how narrative prose, a script, and a poem organize information. Explain how a specific feature affects what readers notice, hear, or infer.",
+    sections:[
+      ["Start With How the Text Is Organized","Narrative prose usually uses sentences and paragraphs. A narrator can describe actions, settings, and private thoughts. Dialogue presents what a character says, often with quotation marks and an attribution. A paragraph break can mark a new speaker, a shift in time, or a change in focus."],
+      ["Read a Script as Performance Instructions and Speech","A cast list identifies the roles. Speaker labels identify whose words are spoken. Stage directions tell performers what to do or describe scene conditions. They are often marked with parentheses or italics and are usually not spoken as dialogue. Scenes organize the action and may signal a shift in setting or time."],
+      ["Read a Poem as Lines and Stanzas","A line is a row of verse, and a stanza is a group of lines separated from other groups. A sentence may continue across a line break. Read the punctuation and phrase structure when deciding how to pace it. Rhyme repeats similar sounds, such as bright and night. Meter is a recurring pattern of poetic beats, often based on stressed and unstressed syllables. A poem can use line breaks, repetition, or stanza grouping without regular rhyme or meter."],
+      ["Explain What the Feature Does","For a drama, removing a direction can remove evidence about where a character looks. In a poem, a short line can isolate a word and emphasize it. In prose, a narrator’s explanation can offer information that dialogue does not reveal. Compare the same event in different forms to see exactly what each feature contributes."]
+    ],
+    workedText:["One Moment in Three Forms",[
+      "Story: Nell checked the floor for a clue. She did not want anyone to know she had lost the key.",
+      "Script — NELL: I’ll find it. [Nell kneels and looks under the bench.]",
+      "Poem\nUnder the bench,\nbeneath the dust,\na glint."
+    ]],
+    worked:"The story gives Nell’s private reason for searching through narration. In the script, the speaker label tells who says ‘I’ll find it,’ and the bracketed direction shows how the search is performed. In the poem, ‘a glint’ occupies a short final line and gives the discovery emphasis after two lines that delay it.",
+    contrast:"A reader may speak a bracketed action aloud or pause at every poetic line as if the end of a line were a period. Compare the spoken words and performance directions in the script, then offer a poem with a phrase continuing across lines. Read it aloud once with the syntax intact, and ask what changes when a longer pause is forced at the break.",
+    taskText:["A Quiet Knock",[
+      "Script — JAY: Did you hear that? [Jay steps back from the door.]",
+      "Poem\nTap, tap,\nthe quiet hall\nholds its breath."
+    ]],
+    task:"Which script words tell the actor what to do? Explain how the poem’s repeated sound and the line break after hall affect the experience.",
+    solution:"The direction ‘Jay steps back from the door’ tells the actor what to do. The repeated tap imitates or emphasizes the sound. ‘The quiet hall’ is the subject of ‘holds its breath,’ so the meaning carries across the break. The separation can briefly delay the image without making the first part a complete sentence.",
+    resources:[
+      ["https://www.readingrockets.org/classroom/classroom-strategies/readers-theater","Reader’s Theater","Reading Rockets (WETA)","Compare the jobs of spoken lines and speaker labels when preparing a script. Locate any directions that tell the performers how to read or move."],
+      ["https://www.readingrockets.org/videos/classroom/readers-theater-building-fluency-and-expression","Reader’s Theater: Building Fluency and Expression","Reading Rockets (WETA), lesson from The Balanced Literacy Diet","Choose a line from the activity and explain how a performer’s voice conveys a character’s intention."]
+    ],
+    lab:{title:"Compare One Moment Across Three Forms",label:"Text form to inspect",type:"cards",choices:[
+      ["Narrative prose","The narrator can say what Nell wants to keep secret, even though Nell never says it aloud.",[["Narration","Nell did not want anyone to know she lost the key."],["Reader learns","A private motive"]]],
+      ["Drama: spoken words","NELL is a speaker label. The actor says the words that follow the label.",[["Speaker label","NELL"],["Spoken line","I’ll find it."]]],
+      ["Drama: stage direction","The direction is typically enacted. The movement gives the audience information about where Nell searches.",[["Instruction","Nell kneels and looks under the bench."],["Audience sees","Where and how she searches"]]],
+      ["Poetry: final line","Placing ‘a glint’ on its own short line gives the discovery emphasis. The earlier lines suggest where to look.",[["Earlier lines","Under the bench, / beneath the dust,"],["Final line","a glint."]]]
+    ]}
+  }
+);
+
+earlyChildhoodQuizBank["informational-text-ideas"] = [
+  ["A class recorded room temperature beside a window and near the hallway each morning. The window readings changed more than the hallway readings. What is the central idea?",
+    ["Temperature varied more near the window","The class measured before the school day","Every reading in the hallway was the same","The hallway was colder throughout the day"],
+    "The comparison of variation is the most important result from both locations.","The morning schedule is a recording detail.","Less variation does not mean no variation.","The passage compares variation, not which location was colder."],
+  ["A paragraph explains how volunteers sort donated coats by size so visitors can find one that fits. Which choice is the subject rather than the central idea?",
+    ["Organizing donated coats","Sorting coats by size helps visitors find a fit","Volunteers make donations easier to use by sorting them","The coat program uses categories to organize donations"],
+    "Organizing donated coats names the subject. It leaves room to ask what the text says about it.","This states the result of the organizing process.","This states a point about the volunteers’ work.","This explains how the subject is organized."],
+  ["A class added labels to recycling bins after students mixed paper and plastic. Which detail most directly shows the result?",
+    ["Students put fewer items in the wrong bins","The new labels used capital letters","The bins stood in the same hallway","Students made the signs before lunch"],
+    "Fewer sorting errors show a change connected to the problem.","Letter case describes the design.","The location is background information.","The time describes when the labels were made."],
+  ["A passage says the school moved its book cart inside because cold rain was blowing onto the sidewalk. What is the stated cause?",
+    ["Cold rain was blowing onto the sidewalk","The cart was moved inside the school","The books remained on the cart","The sidewalk was beside the school"],
+    "The weather is the stated reason for moving the cart.","Moving the cart is the response.","The books’ location does not explain the decision.","The location alone does not cause the move."],
+  ["An article says a festival ended, then a delivery truck arrived. Which relationship is established?",
+    ["The two events occurred in that order","The festival caused the delivery to arrive","The delivery was a solution to festival traffic","The two events served the same purpose"],
+    "Then establishes sequence. No reason for the arrival is given.","Order alone does not establish causation.","The passage provides no traffic problem or response.","No common purpose is stated."],
+  ["A bird guide notes that robins often forage on the ground, while chickadees often search along branches. What is the relationship?",
+    ["A comparison of typical feeding locations","A sequence of one bird’s actions","An explanation of why branches grow","A solution to a robin’s feeding problem"],
+    "The passage compares where two kinds of birds forage.","The details describe two species, not one sequence.","The passage does not discuss branch growth.","No problem or solution is present."],
+  ["A report explains that wet paint made the bare steps slippery. Staff added gritty strips before reopening the steps. What is the problem-and-solution pair?",
+    ["Slippery steps and added traction strips","Slippery strips and reopened steps","Closed steps and a new coat of paint","Wet paint and a report about staff"],
+    "The slippery surface is the problem and the strips address traction.","The strips are the remedy rather than the slippery surface.","The report does not describe painting as the remedy.","A report about staff does not address traction."],
+  ["A paragraph describes how a cup keeps a bulb upright while roots grow into water. A learner chooses ‘the cup is blue’ as the central idea. What should the teacher ask?",
+    ["How does the setup support the bulb and its roots?","How many colors of cups can you name?","Which letter starts the word blue?","When did the author choose the cup color?"],
+    "The prompt redirects the learner from an incidental feature to how the parts work together.","More colors leave the text’s purpose unclear.","The initial letter is unrelated to the explanation.","The author’s color choice does not explain the setup."],
+  ["An article says a town opened a tool-lending shed so residents could borrow equipment they rarely need to buy. Which detail best explains why the shed was created?",
+    ["Residents can share tools used only occasionally","The shed has shelves near its back wall","The shed was painted before it opened","Residents sign a slip next to the entrance"],
+    "Occasional need supports the rationale for sharing instead of buying separately.","Shelf placement is a storage detail.","Painting is an opening detail.","Signing describes a procedure rather than the reason for creating the shed."],
+  ["A text says thick curtains blocked sunlight and helped a room stay cooler. Which statement best explains the mechanism?",
+    ["Less sunlight reached the room and heated it","More sunlight entered through the curtain fabric","Cool air was generated by the curtains","The cooler room made the curtains thicker"],
+    "Blocking sunlight limits one way heat enters the room.","The curtains reduce the light reaching the room.","Curtains block some energy transfer rather than generating cold.","This reverses the relationship."],
+  ["An article begins with the history of a community garden, then spends three paragraphs explaining how the beds are divided to welcome more growers. What should its central idea emphasize?",
+    ["How the garden divides space so more people can grow plants","The year the garden was founded","The number of paragraphs after the introduction","One founder’s name from the first paragraph"],
+    "A central idea reflects what most of the article explains.","The date is background information.","Paragraph count does not state what the text explains.","The founder is a detail from one part of the text."],
+  ["A class moved seedlings closer to a window. The next day, the soil looked dry. The text gives no other evidence. Which conclusion is supported?",
+    ["The soil looked dry after the move","Moving the seedlings proved that light caused the drying","The class forgot to water the seedlings","The move dried every part of the soil"],
+    "The passage establishes a sequence and a limited observation.","No comparison or other evidence isolates light as the cause.","The passage does not mention a watering decision.","Looking dry at the surface does not establish the condition everywhere."],
+  ["A text explains that a class put picture labels on supply boxes so new classmates could locate materials. Which detail would best support that point?",
+    ["New classmates found the scissors using the scissors picture","The teacher chose a blue border for each label","The classroom had two windows near the supplies","Students sharpened pencils before adding the labels"],
+    "Using the picture to find a tool demonstrates the purpose of the labels.","Color alone does not show that a tool was located.","Window count does not explain the label’s function.","The pencil routine precedes the task but does not show its result."],
+  ["Which question best checks whether a learner can connect two details to an informational central idea?",
+    ["How do the two examples help explain the author’s main point?","Which detail can you repeat exactly as written?","How many words did the author use to describe both examples?","Which sentence includes the longest word?"],
+    "The learner must link evidence to the claim rather than list facts.","Verbatim recall does not show the relationship.","Counting words does not establish importance.","Word length does not indicate support for an idea."],
+  ["A school added floor markers between two classroom doors. A report says the morning line stayed straighter, but no change was reported at dismissal. Which central statement stays within the evidence?",
+    ["Floor markers helped organize the morning line","Floor markers improved every line throughout the day","Floor markers made dismissal faster for all classes","Floor markers were the only way to organize a line"],
+    "The improvement reported applies to the morning line.","The text gives no comparable result at every time.","The text provides no evidence about dismissal speed.","The text does not compare the markers with all other options."]
+];
+
+earlyChildhoodQuizBank["inferences-and-summaries"] = [
+  ["Inez noticed mud on the floor, took a towel from the shelf, and knelt beside the muddy patch. Which inference is best supported?",
+    ["Inez probably planned to clean the floor","Inez brought the mud in on her boots","Inez had been told to stay after school","Inez had already cleaned the floor once"],
+    "The towel and kneeling beside the mud support a likely cleanup.","The text gives no source for the mud.","No adult direction or time consequence is given.","The text does not mention an earlier cleanup."],
+  ["Liam turned off the lamp and carried his book to the window. What does the text state directly?",
+    ["Liam carried his book to the window","Liam preferred natural light for reading","Liam was asked to save electricity","Liam finished reading at the window"],
+    "The movement to the window is directly stated.","A reason for moving is not stated.","No request is described.","The text ends before he reads or finishes."],
+  ["Talia put the glass jar low in the basket and placed soft cloth around it. Which reason best connects the action to a plausible inference?",
+    ["Padding can protect a glass jar from bumps","The cloth suggests the jar was already broken","The basket shows she planned to buy a jar","A low position proves she meant to hide the jar"],
+    "Soft material around glass can cushion it. That is consistent with an attempt to prevent damage.","No damage is described.","The jar is already in her possession.","The position alone does not establish an intent to hide it."],
+  ["A text says, ‘The air felt cold. Theo zipped his coat.’ Which conclusion stays within the available evidence?",
+    ["Theo probably zipped the coat to stay warmer","Theo zipped his coat because he had a fever","Theo was worried the coat would get wet","Theo zipped his coat on an adult’s instruction"],
+    "Cold air and closing a coat together support a warmth inference.","The text contains no evidence of fever.","Cold is reported, but rain or moisture is not.","No adult instruction appears."],
+  ["Kira’s bike chain slipped. She stopped and called her brother, who helped put the chain back. They rode home. Which is the strongest short summary?",
+    ["Kira got help fixing her bike chain and then rode home","Kira called her brother about something on the way home","Kira stopped because a repair shop had closed early","Kira and her brother rode home on different bikes"],
+    "The response preserves the problem, help, and outcome.","The call alone leaves out why it mattered and how the problem ended.","No repair shop appears.","The text does not identify each person’s bike."],
+  ["A note explains that cloth bags protected borrowed books from drizzle. It mentions the bags were green. Which detail can usually be omitted from a one-sentence summary?",
+    ["The bags were green","The books were borrowed","The bags protected the books","The books were exposed to drizzle"],
+    "The color does not help explain the problem or response.","Borrowed can help identify the books in the situation.","Protection is the central action.","Drizzle explains the need for protection."],
+  ["Which response preserves the source’s uncertainty? The text says, ‘The footprints might belong to a fox.’",
+    ["The footprints may have been made by a fox","A fox definitely left the footprints","A small dog made the footprints","The footprints prove foxes live nearby"],
+    "May preserves the uncertainty of might.","Definitely increases the certainty beyond the source.","The passage does not identify a dog.","One possible track does not prove where foxes live."],
+  ["A bus driver waited while a child searched for a dropped mitten. A learner writes, ‘The driver always waits for every child.’ What correction is most useful?",
+    ["Limit the claim to the driver waiting in this scene","Add a claim that the driver is usually late","Replace the mitten with a more familiar object","Keep always because the driver waited once"],
+    "The passage supports one observed action, not a universal pattern.","Lateness is not reported.","Changing the object would distort the source.","One case cannot establish always."],
+  ["Which question best helps a learner distinguish a supported inference from a guess?",
+    ["Which detail supports your conclusion, and how does it fit?","Which conclusion sounds the most surprising?","Which sentence did you read most quickly?","Which answer uses a word from the title?"],
+    "The prompt requires a clue and the reasoning that links it to the conclusion.","Surprise does not establish validity.","Reading pace does not determine evidence.","A word shared with the title does not make an inference supported."],
+  ["A class guide explains that labels show where tools belong, numbered cards show who borrowed them, and a checkout table records their return. Which summary preserves the central idea?",
+    ["The class uses a system to locate, loan, and track tools","The class uses mostly labels because its pens are unusual","The checkout table is the only way to borrow a tool","The class numbers every tool before placing it on a shelf"],
+    "The response combines the related details into a single idea without inventing a fact.","The guide gives no evidence about unusual pens.","The guide describes several parts of the system.","The cards, not the tools, are described as numbered."],
+  ["Which response best paraphrases ‘The team placed a tarp over the equipment to keep it dry’?",
+    ["The group covered the equipment to protect it from moisture","The team put the equipment on top of the tarp to dry","The group used a tarp to make the equipment easier to carry","The team discovered the equipment had already dried"],
+    "The response preserves the covering action and its protective purpose in new words.","This reverses the placement and changes the purpose.","The source does not mention carrying.","The source describes prevention, not a result already observed."],
+  ["At a shelter, Jo lowered her voice, stopped moving, and waited for a frightened dog to approach. Which inference and evidence pair is strongest?",
+    ["Jo wanted to reassure the dog, as shown by her quiet, still behavior","Jo disliked the dog, as shown by the fact that she stopped","Jo wanted to leave immediately, as shown by her waiting","Jo was told to be quiet, as shown by her lowered voice"],
+    "Quiet and still behavior fits an effort to reassure a frightened animal.","Stopping is also consistent with comforting the dog; it does not show dislike.","Waiting weakens the claim that she wanted to leave immediately.","The text does not report another person speaking."],
+  ["A learner writes a long summary that repeats several examples of the same rule. Which revision best preserves the meaning?",
+    ["State the rule once and include one representative example if needed","Copy all examples but omit the statement of the rule","Keep only the example with the most words","Add a personal reaction to each example"],
+    "Combining repeated examples foregrounds the idea while reducing length.","Dropping the rule removes the central idea.","Example length does not establish importance.","Personal reactions add content beyond the source."],
+  ["A student uses a clue–inference organizer correctly with the teacher. How should the teacher check transfer?",
+    ["Give a fresh short text and ask for an inference with a reason","Ask the student to copy the completed organizer","Reask the exact question answered during the model","Give only a vocabulary question about the original passage"],
+    "Fresh text requires independently finding the clue and connecting it to the inference.","Copying reproduces a completed judgment.","A repeated answer could be recalled from the model.","Vocabulary does not measure inference reasoning directly."],
+  ["Nico put up a sign asking visitors to close the gate. The next day he saw that the gate was closed when he arrived. Which summary avoids overstating what happened?",
+    ["Nico posted a gate reminder and later found the gate closed","Nico’s sign made every visitor close the gate","Nico watched each visitor follow the new instruction","The gate had never been closed before Nico posted the sign"],
+    "The statement connects both reported events without asserting a cause the passage does not establish.","The text does not report how every visitor behaved.","Nico observed the condition, not each visitor.","The prior history of the gate is unknown."]
+];
+
+earlyChildhoodQuizBank["literary-structure"] = [
+  ["Which feature of a script tells the performers which roles appear?",
+    ["A cast list","A stage direction","A scene heading","A line of dialogue"],
+    "A cast list names the roles in the play.","Directions describe movement, delivery, or conditions.","A scene heading locates a section of the play.","Dialogue gives a character’s words."],
+  ["In ‘ELI: I found it. [Eli waves a red scarf.]’ which words are spoken?",
+    ["I found it.","Eli waves a red scarf.","Eli","I found it. Eli waves a red scarf."],
+    "The line after ELI is dialogue. The brackets mark an action for the performer.","The actor shows this movement rather than saying those words.","ELI labels the speaker.","This combines dialogue and a separate performance direction."],
+  ["A new scene heading reads ‘The bus stop, the next morning.’ What does the heading establish?",
+    ["A change in time and setting","A shift in the rhyme pattern","A new actor’s spoken line","The reason a character is worried"],
+    "The heading places the action at a location and time.","A scene heading does not establish poetic sound patterns.","The words are scene information, not character speech.","The heading does not give a private motive."],
+  ["A drama gives the direction ‘[whispering]’ before ‘Come here.’ What effect does the direction most directly have?",
+    ["It tells the performer how to deliver the line","It adds a new character to the cast","It changes which words the character speaks","It tells the reader that a new scene has begun"],
+    "Whispering changes the volume and manner of delivery.","The cast is unchanged.","The spoken words remain ‘Come here.’","No change of scene is indicated."],
+  ["‘Nell stepped onto the stage. She hoped no one would notice her shaking hands.’ Which feature reveals information a silent stage action might only suggest?",
+    ["Narration explains Nell’s private hope","Dialogue lets Nell tell others her hope","A script label assigns Nell a spoken line","A cast list identifies who Nell is"],
+    "The narrator directly reports what Nell privately hopes.","No spoken dialogue appears here.","There is no speaker label.","A cast entry would name a role without stating what Nell thinks."],
+  ["In a prose story, a paragraph ends with Mei asking ‘Are you ready?’ and a new paragraph begins ‘Almost,’ said Ren. What does the break help show?",
+    ["A turn from one speaker to another","A change from literal to figurative language","A transition into a different scene","A shift from narrative to poetic meter"],
+    "The attribution names Ren, and the paragraph break helps organize the change of speaker.","Both phrases can be read literally.","The example changes speaker without establishing new time or place.","Nothing indicates metric verse."],
+  ["A poem has three groups of four lines separated by blank lines. What are the three groups called?",
+    ["Stanzas","Sentences","Scenes","Cast lists"],
+    "A stanza is a group of verse lines separated from other groups.","Sentences are grammatical units that can cross lines or stanzas.","Scenes organize a play or sequence of action.","Cast lists identify roles."],
+  ["In ‘The cloud above / the hill grew dark,’ what connects across the line break?",
+    ["Part of the noun phrase and the rest of the sentence","Two complete sentences separated by a full stop","A stage direction and a character’s spoken words","A heading and a caption that describes a photograph"],
+    "The phrase ‘above the hill’ spans the break. The sentence continues to ‘grew dark.’","There is no punctuation or complete sentence at the first break.","The lines are poetic text with no script indicators.","Both parts are lines of verse, not separate features."],
+  ["Which pair displays rhyme at the ends of two lines?",
+    ["Bright and night","Bright and bring","Night and noon","Day and dark"],
+    "Bright and night repeat the ending /aɪt/ sound.","The beginnings are similar, but their endings differ.","The words start similarly but have different endings.","Their initial sounds are similar; their endings differ."],
+  ["A poem repeats a regular stressed and unstressed beat across its lines. What feature does this describe?",
+    ["Meter","Rhyme","Dialogue","Stanza breaks"],
+    "Meter is a repeating pattern of beats in verse.","Rhyme repeats similar sounds.","Dialogue is speech between or among characters.","Stanza breaks group lines visually."],
+  ["A poem reads ‘Past the steps, / beside the gate, / one light.’ What is the effect of giving ‘one light’ its own last line?",
+    ["It isolates and emphasizes what the speaker notices","It identifies a new actor entering a scene","It explains who turned the light on and when","It marks the first two lines as separate sentences"],
+    "The short final line sets the object apart after two location phrases.","The poem does not present actor labels.","The person and time are unstated.","The earlier lines are location phrases, not complete sentences."],
+  ["A learner speaks every bracketed action aloud while rehearsing a script. Which response best addresses the error?",
+    ["Mark spoken lines and enact directions separately during rehearsal","Ask the learner to read faster so the directions sound natural","Delete every bracketed action from the shared script","Have the learner rewrite the spoken lines into a paragraph"],
+    "Separating speech from action preserves the information and clarifies who uses it and how.","Pace does not fix the difference between speech and action.","Deleting the directions removes performance information.","A paragraph would delay practice reading the script structure."],
+  ["A poem’s second stanza shifts from a crowded street to a silent room. What can the stanza break do for the reader?",
+    ["Set apart the change in place and mood","Prove every line in the poem rhymes","Identify which actor reads the next line","Make the second stanza an independent short story"],
+    "Grouping the new setting and quieter mood in another stanza emphasizes the shift.","Rhyme must be checked from sound, not the spacing.","The stanza break does not assign speaking roles.","Both stanzas can still belong to one poem."],
+  ["How could a play show that a character is nervous if the script has no narrator?",
+    ["Add a direction to pause and steady a shaking cup","Add the character’s name to the cast list again","Change the next scene heading to ‘Later’","Give every character a spoken line of equal length"],
+    "Visible movement and pacing can give the audience evidence of nervousness.","A repeated name does not show a feeling.","A time marker does not convey emotion by itself.","Line length does not establish nervousness."],
+  ["Which question best tests why an author used a structural feature instead of only asking for its label?",
+    ["What changes for the reader when the discovery is placed on its own line?","What is a group of lines in a poem called?","Which word appears last in this sentence?","How many spoken lines appear on the script page?"],
+    "The question asks what the arrangement contributes to emphasis or meaning.","That question asks for the term stanza.","Finding a last word does not examine its function.","Counting the lines does not establish their effect."]
+];

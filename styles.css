@@ -1039,3 +1039,8 @@ dfn {font-style:normal;font-weight:700}
   border-radius: .1em;
 }
 .early-print-page .print-space { display: inline-block; width: .4em; min-height: 1em; vertical-align: -.15em; }
+
+.early-reading-exhibit { margin: .9rem 0 1.1rem; padding: .9rem 1rem; border-inline-start: 4px solid #167770; background: #f0f7f5; }
+.early-reading-exhibit figcaption { font-weight: 700; }
+.early-reading-exhibit blockquote { margin: .4rem 0 0; }
+.early-reading-exhibit blockquote p { margin: .45rem 0; white-space: pre-line; }
