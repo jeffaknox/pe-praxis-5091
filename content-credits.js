@@ -85,7 +85,7 @@ const thirdPartyImageCredits = [
     source: ["https://www.metmuseum.org/art/collection/search/545281", "The Met collection record", "The Metropolitan Museum of Art"],
     rights: [creditsCC0, "CC0 1.0 Public Domain Dedication", "Creative Commons"],
     note: "The Met labels the object image public domain under its Open Access program.",
-    path: praxis5004Path("III.A.1") + "/study-lab"
+    path: praxis5004Path("III.A.1")
   }
 ];
 

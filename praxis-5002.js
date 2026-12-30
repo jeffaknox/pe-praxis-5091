@@ -80,7 +80,7 @@ function praxis5002Home(showTopics) {
     </article>`;
 }
 
-function praxis5002TopicPage(topic, activity, subpage) {
+function praxis5002TopicPage(topic, activity, subpage, subId, child) {
   if (!topic) return praxis5002Home(false);
   if (topic === "topics" && !activity) return praxis5002Home(true);
   if (["diagnostic", "full-exam"].includes(topic)) return readingAssessmentPage(praxis5002Exam + "-" + topic, activity);
@@ -95,7 +95,9 @@ function praxis5002TopicPage(topic, activity, subpage) {
   </article>`;
   const current = catalog.find(item => item.id === activity && item.section === section);
   if (!current) return notFound();
-  if (subpage) return subpage === "study-lab" ? praxis5002FoundationLab(current) : notFound();
+  if (subpage === "study-lab" && !subId && !child) return praxis5002FoundationLab(current);
+  if (subpage && (subpage !== "section" || child ||
+      !amber5002SkillGroups[current.id]?.some(([key]) => key === subId))) return notFound();
   const { id, title } = current;
   const [ , explanation, worked, transfer ] = praxis5002Lessons[id];
   const [target, task, model] = praxis5002TransferCases[id];

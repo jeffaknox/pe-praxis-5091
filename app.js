@@ -1202,7 +1202,7 @@ function render() {
     praxis5005Page ? praxis5005PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
     praxis5004Page ? praxis5004PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
     praxis5003Page ? praxis5003PageContent(topic, activity, subpage === "skill" ? (subId || "unknown") : undefined, child) :
-    praxis5002Page ? praxis5002TopicPage(topic, activity, subpage) :
+    praxis5002Page ? praxis5002TopicPage(topic, activity, subpage, subId, child) :
     praxisReadingPage && topic === "topics" ? praxis5205TopicIndex() :
     nesReadingPage && topic === "topics" ? nes890ObjectiveIndex() :
     nes890Objective && (!activity || nes890Topic) ? nes890ObjectivePage(nes890Objective, nes890Topic, subpage) :
