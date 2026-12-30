@@ -21,7 +21,7 @@ function fullExamModel(kind, attempt, reviewing = false) {
   const config = readingAssessments[kind];
   const state = readReadingAssessmentState(kind);
   const exam = literacyExamForAssessment(kind);
-  const items = readingAssessmentItems(kind).slice(0, attempt.order.length);
+  const items = readingAssessmentItems(kind, attempt).slice(0, attempt.order.length);
   return {kind, attempt, names:exam.name, overview:readingAssessmentPath(kind), progress:exam.route+"/progress",
     clock:"praxis-reading-clock", items, written:readingAssessmentWriting(kind,attempt), answers:attempt.answers,
     flags:attempt.flags || {}, config, save:()=>saveReadingAssessmentState(kind,{...state,[reviewing?"report":"run"]:attempt}),

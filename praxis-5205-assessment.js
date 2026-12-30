@@ -125,6 +125,7 @@ const readingAssessments = {
     title: "Praxis 5205 Full-Length Practice Exam",
     description: "Allow 150 minutes for 90 selected-response questions and three written responses. The timer starts when you begin and keeps running if you leave or refresh.",
     minutes: 150,
+    optionRevision: 1,
     items: praxisReadingAssessmentBanks["full-exam"],
     written: praxisReadingExamWriting.full
   },
@@ -143,6 +144,7 @@ const readingAssessments = {
     description: "Allow four hours for 100 multiple-choice questions and two open responses. The timer starts when you begin and keeps running if you leave or refresh.",
     pacing: "For online-test pacing, aim to finish the multiple-choice questions in 150 minutes and leave 90 minutes for writing. This practice uses one continuous timer and lets you revisit both parts until you submit.",
     minutes: 240,
+    optionRevision: 1,
     items: nesReadingFullExamItems,
     written: nesReadingFullExamWriting
   }
@@ -206,8 +208,10 @@ function readingAssessmentPage(kind, activity) {
   return notFound();
 }
 
-function readingAssessmentItems(kind) {
-  return readingAssessments[kind].items;
+function readingAssessmentItems(kind, attempt) {
+  const { items, optionRevision } = readingAssessments[kind];
+  if (!attempt || !optionRevision || attempt.optionRevision === optionRevision) return items;
+  return items.map(item => item.previous ? { ...item, ...item.previous } : item);
 }
 
 function readingAssessmentWriting(kind, record) {
@@ -228,6 +232,7 @@ function newReadingAssessmentRun(kind) {
     responses: {},
     flags: {},
     order: readingAssessmentItems(kind).map(item => shuffled(item.options.map((_, index) => index))),
+    ...(config.optionRevision ? { optionRevision: config.optionRevision } : {}),
     writtenCount: config.written.length,
     deadline: config.minutes ? Date.now() + config.minutes * 60_000 : null
   };
@@ -235,8 +240,9 @@ function newReadingAssessmentRun(kind) {
 
 function finishReadingAssessment(kind, state) {
   if (!state.run) return;
-  const { answers, responses, order } = state.run;
+  const { answers, responses, order, optionRevision } = state.run;
   const report = { answers, responses, order,
+    ...(optionRevision ? { optionRevision } : {}),
     ...(readingAssessments[kind].route === "full-exam" ? { id: state.run.id, flags: state.run.flags || {}, notes: state.run.notes || {} } : {}),
     writtenCount: readingAssessmentWriting(kind, state.run).length,
     completedAt: Date.now(), selfScores: {}, timedOut: readingAssessmentTimeExpired(state.run) };
@@ -414,7 +420,7 @@ function tickReadingAssessment(kind) {
 }
 
 function readingAssessmentItemResults(kind, report) {
-  return readingAssessmentItems(kind).slice(0, report.order?.length).map((item, index) => {
+  return readingAssessmentItems(kind, report).slice(0, report.order?.length).map((item, index) => {
     const selected = report.answers[index];
     const right = item.correct
       ? Array.isArray(selected) && selected.length === item.correct.length && item.correct.every(option => selected.includes(option))
