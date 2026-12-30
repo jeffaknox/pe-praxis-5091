@@ -232,12 +232,15 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
     (summary.writing.length ? '<h3>Written Response Priorities</h3><ul class="refs">' +
       summary.writing.map(item => '<li>' + diagnosticStudyLink(item.route, item.title) + '. ' +
         (!item.responded ? 'Try a fresh response and compare it with the model.' :
-          item.score == null ? 'Use the results screen on the device where you wrote the response to score it, or try a fresh case with its rubric.' :
+          item.score == null ? (exam === "praxis-5205" && saved.praxis5205DiagnosticReport ?
+            'Open Diagnostic Results to score your response, or try a fresh case with its rubric.' :
+            'Use the results screen on the device where you wrote the response to score it, or try a fresh case with its rubric.') :
           item.score !== item.max ? 'Revise the response, then apply the scoring criteria to another case.' :
           'Confirm your reasoning with a fresh case.') +
         (item.focus ? ' Revision focus: ' + html(item.focus) + '.' : '') + '</li>').join("") + '</ul>' : '') +
     '<div class="actions">' + button("Open Full-Length Practice", routes.next) +
-    (exam === "praxis-5205" && summary.writing.length ? button("Open Constructed-Response Workshop", praxisReadingRoute + "/assessment-instruction/workshop") : "") +
+    (exam === "praxis-5205" && summary.writing.length ? button("Open Constructed-Response Workshop", praxisReadingRoute + "/assessment-instruction/workshop") +
+      (readReadingAssessmentState("diagnostic").report ? button("Open Diagnostic Results", praxisReadingRoute + "/diagnostic/results") : "") : "") +
     ([nes113Exam, nes114Exam].includes(exam) ? button("Open Missed-Question Review", literacyStudyRoutes[exam].route + "/practice") : "") +
     '</div>' + panels + '</section>';
 }
@@ -266,11 +269,13 @@ document.addEventListener("click", event => {
   const candidate = guestDiagnosticToUse(exam);
   if (!candidate || !window.confirm("Use the guest diagnostic you completed on this device to create your account study plan?")) return;
   keepDiagnosticSummary(exam, candidate);
-  if ([nes113Exam, nes114Exam, praxis5025Exam].includes(exam)) {
+  if (["praxis-5205", nes113Exam, nes114Exam, praxis5025Exam].includes(exam)) {
     const {diagnostic} = literacyStudyRoutes[exam];
     const config = readingAssessments[diagnostic];
-    const guestReport = stored(config.guide.storagePrefix + config.route)?.report;
+    const guestKey = config.guide.storagePrefix + config.route;
+    const guestReport = (stored(guestKey) || readingAssessmentMemory.get(guestKey))?.report;
     if (guestReport?.completedAt === candidate.completedAt) {
+      if (exam === "praxis-5205") keepPraxis5205DiagnosticReport(guestReport);
       const misses = readingAssessmentItemResults(diagnostic, guestReport)
         .filter(item => !item.right)
         .map(item => ["exam:" + diagnostic + ":" + (item.number - 1), false]);

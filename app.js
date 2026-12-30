@@ -42,7 +42,17 @@ let results = saved.lastAssessmentResult;
 try { quiz ??= JSON.parse(sessionStorage.getItem(sessionKey)); } catch {}
 
 const account = window.createPraxisAccount?.({
-  readProgress: () => ({ saved, quiz }),
+  readProgress: () => {
+    // Include a local result saved by an older release when this account next syncs.
+    if (profileKey !== storageKey) {
+      const { report } = readReadingAssessmentState("diagnostic");
+      if (report && report.completedAt === saved.diagnosticPlans?.["praxis-5205"]?.completedAt &&
+          report.completedAt > (saved.praxis5205DiagnosticReport?.completedAt ?? 0)) {
+        keepPraxis5205DiagnosticReport(report);
+      }
+    }
+    return { saved, quiz };
+  },
   guestProgress: () => {
     const guest = stored(storageKey);
     const activeQuiz = stored(sessionKey);
@@ -50,6 +60,7 @@ const account = window.createPraxisAccount?.({
     const snapshot = { ...(guest || emptyProgress()) };
     if (snapshot.diagnosticPlans) {
       snapshot.diagnosticPlans = { ...snapshot.diagnosticPlans };
+      delete snapshot.diagnosticPlans["praxis-5205"];
       delete snapshot.diagnosticPlans[praxis5003Exam];
       delete snapshot.diagnosticPlans[praxis5004Exam];
       delete snapshot.diagnosticPlans[praxis5005Exam];
@@ -713,7 +724,7 @@ function accountPage(context) {
       '<ul class="refs">' + area.exams.map(exam => '<li><a href="#' + exam.progress + '">' + html(exam.label) + '</a></li>').join("") +
       '</ul></section>').join("") + '</div></section>';
   const benefits = '<p>Sign in with one account to sync progress across devices. Each exam keeps its own study record. You can also study and view progress as a guest.</p>' +
-    '<p class="meta">Individual diagnostic study plans save to your account. Practice exam attempts and written drafts save in this browser.</p>';
+    '<p class="meta">Individual diagnostic study plans and submitted Praxis 5205 diagnostic results save to your account. In-progress drafts and full-length practice exam attempts save in this browser.</p>';
   const status = state.status ? '<p role="status">' + html(state.status) + '</p>' : '';
   let controls;
   if (!state.configured) {

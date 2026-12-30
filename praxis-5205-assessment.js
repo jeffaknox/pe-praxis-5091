@@ -161,7 +161,17 @@ function readingStateKey(kind) {
 
 function readReadingAssessmentState(kind) {
   const key = readingStateKey(kind);
-  return stored(key) || readingAssessmentMemory.get(key) || {};
+  const local = stored(key) || readingAssessmentMemory.get(key) || {};
+  // Only completed diagnostics for this exam travel with the signed-in profile.
+  const synced = kind === "diagnostic" && profileKey !== storageKey ? saved.praxis5205DiagnosticReport : null;
+  if (!synced || (local.report?.completedAt ?? 0) > synced.completedAt) return local;
+  return { ...local, report: synced };
+}
+
+function keepPraxis5205DiagnosticReport(report) {
+  if (profileKey !== storageKey && report?.completedAt >= (saved.praxis5205DiagnosticReport?.completedAt ?? 0)) {
+    saved.praxis5205DiagnosticReport = report;
+  }
 }
 
 function saveReadingAssessmentState(kind, state) {
@@ -233,6 +243,7 @@ function finishReadingAssessment(kind, state) {
   saveReadingAssessmentState(kind, { report });
   const exam = readingDiagnosticExam(kind);
   if (exam) {
+    if (kind === "diagnostic") keepPraxis5205DiagnosticReport(report);
     keepDiagnosticSummary(exam, readingDiagnosticSummary(kind, report));
     persist();
   }
@@ -264,7 +275,9 @@ function readingAssessmentIntro(kind, state) {
         ${diagnostic ? diagnosticAccess(readingDiagnosticExam(kind)) : ""}
         ${diagnostic ? '<p>For the clearest baseline, take the diagnostic before the topic quizzes and work without notes. Try every question so each study area has enough evidence.</p>' : ""}
         ${config.pacing ? `<p>${html(config.pacing)}</p>` : ""}
-        <p class="muted">Attempts and written drafts save in this browser for the active profile.</p>
+        <p class="muted">${kind === "diagnostic" ?
+          "In-progress work stays in this browser. When you submit while signed in, your completed answers, written responses, and self-scores sync to your account." :
+          "Attempts and written drafts save in this browser for the active profile."}</p>
         ${!diagnostic?fullExamIssueOverview(kind):""}
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
@@ -645,6 +658,7 @@ document.addEventListener("change", event => {
       const exam = readingDiagnosticExam(kind);
       const summary = readingDiagnosticSummary(kind, state.report);
       if (summary.completedAt >= (activeDiagnosticSummary(exam)?.completedAt || 0)) {
+        if (kind === "diagnostic") keepPraxis5205DiagnosticReport(state.report);
         keepDiagnosticSummary(exam, summary);
         persist();
       }
