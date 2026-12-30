@@ -294,7 +294,7 @@ const literacyDiagnosticTopics = {
   diagnostic: [
     "I.A", "I.B", "I.C", "I.D", "I.E", "I.F",
     "II.A", "II.B", "II.E", "II.D", "II.F", "II.G",
-    "III.B", "III.E", "III.E", "III.I", "III.F", "III.G",
+    "III.B", "III.D", "III.E", "III.I", "III.F", "III.G",
     "IV.A", "IV.E", "IV.K", "IV.L", "IV.L", "IV.M",
     "V.A", "V.E", "V.C", "V.F", "V.H", "V.I"
   ],

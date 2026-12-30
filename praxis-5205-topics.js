@@ -261,6 +261,10 @@ function praxis5205AssessmentOverview() {
     </article>`;
 }
 
+function praxis5205WrittenTopic(index) {
+  return literacyTopicByExam["praxis-5205"].get(["VI.A", "VI.B", "VI.C"][index]);
+}
+
 function praxis5205TopicPage(section, topic) {
   const [code, title, outcomes] = topic;
   const parent = praxisReadingRoute + "/" + section.id;

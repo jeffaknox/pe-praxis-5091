@@ -392,9 +392,9 @@ const fullExamLiteracyTopics = {
   "praxis-5205": [
     "I.A I.A I.A I.B I.B I.B I.C I.C I.D I.D I.E I.F I.F I.C",
     "II.A II.C II.B II.B II.C II.C II.C II.E II.E II.E II.C II.E II.D II.D II.F II.G II.B II.G",
-    "III.C III.C III.A III.A III.B III.B III.D III.D III.E III.E III.B III.F III.F III.F III.G III.F III.G III.G III.H III.I III.I",
-    "IV.C IV.B IV.A IV.A IV.D IV.E IV.I IV.I IV.J IV.I IV.L IV.L IV.L IV.L IV.M IV.G IV.F IV.M IV.D IV.K IV.K",
-    "V.A V.A V.B V.E V.E V.E V.C V.C V.G V.F V.H V.H V.D V.A V.I V.I"
+    "III.C III.C III.A III.A III.B III.E III.D III.D III.D III.D III.B III.I III.I III.F III.F III.F III.F III.G III.H III.I III.I",
+    "IV.C IV.B IV.D IV.A IV.D IV.E IV.I IV.I IV.J IV.I IV.L IV.L IV.L IV.L IV.M IV.G IV.F IV.M IV.D IV.K IV.K",
+    "V.A V.B V.B V.E V.E V.E V.C V.C V.G V.F V.H V.H V.D V.A V.I V.I"
   ].join(" ").split(" "),
   "nes-890": [
     "0001.2 0001.2 0001.2 0001.2 0001.3 0001.3 0001.3 0001.4 0001.5 0001.10 0001.8 0001.6",
@@ -463,7 +463,8 @@ function fullExamStudyGuide(model,outcomes) {
       </li>`).join("")}</ol>`:"<p>You answered every selected-response question correctly.</p>"}
     ${model.written.length?`<h3>Written Response Follow-Up</h3><ul class="refs">${model.written.map((item,index)=>
       `<li><button class="button" type="button" data-full-jump="${model.items.length+index}">Written Response ${index+1}</button>
-        ${html(model.attempt.responses[index]?.trim()?"Compare your response with the model, self-score it, then revise one scoring criterion.":"Draft this skipped response, then compare it with the model and scoring criteria.")}</li>`).join("")}</ul>`:""}
+        ${html(model.attempt.responses[index]?.trim()?"Compare your response with the model, self-score it, then revise one scoring criterion.":"Draft this skipped response, then compare it with the model and scoring criteria.")}
+        ${model.kind==="full-exam" && praxis5205WrittenTopic(index) ? `<div><a href="#${html(praxis5205WrittenTopic(index).path)}">Study ${html(praxis5205WrittenTopic(index).title)}</a></div>` : ""}</li>`).join("")}</ul>`:""}
     <div class="actions">${priorities.length?(model.kind==="praxis-5091"?startButton("Retry Missed Questions","missed",true):button("Retry Missed Questions",retry,true)):""}
       ${button("Open My Study Plan",model.progress)}</div>
   </section>`;

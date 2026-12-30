@@ -174,7 +174,7 @@ const praxis5205SharedSets = {
   "All.E": ["0009.11", "0008.2"]
 };
 
-function praxis5205TopicQuizItems(id) {
+function praxis5205LegacyTopicQuizItems(id) {
   const cases = praxis5205QuizCases[id];
   if (cases) {
     return nes890TopicQuizPrompts.flatMap((_, type) => cases.map((studyCase, index) => ({
@@ -191,4 +191,70 @@ function praxis5205TopicQuizItems(id) {
     }
   }
   return questions;
+}
+
+// Legacy question order is fixed so old missed-item records keep the same meanings.
+const praxis5205LegacyOutcomes = {
+  "I.A": "140201201134134",
+  "I.B": "213010010013013",
+  "I.C": "112211122111221",
+  "I.D": "102020121212101",
+  "I.E": "112121121211212",
+  "I.F": "001112211221002",
+  "II.A": "111111111111111",
+  "II.B": "122111211221122",
+  "II.C": "113113113120120",
+  "II.D": "110110110110110",
+  "II.E": "112211121211111",
+  "II.F": "111000000000000",
+  "II.G": "122122122020022",
+  "III.A": "111111111111111",
+  "III.B": "011111011111111",
+  "III.C": "102020102010202",
+  "III.D": "202020101010202",
+  "III.E": "120220220121121",
+  "III.F": "123212321232132",
+  "III.G": "121212121212121",
+  "III.H": "100100100101101",
+  "III.I": "122020121122122",
+  "IV.A": "011101101011011",
+  "IV.B": "110110110110110",
+  "IV.C": "110111111111010",
+  "IV.D": "112331123311233",
+  "IV.E": "111111111111101",
+  "IV.F": "011011011011011",
+  "IV.G": "112111111112112",
+  "IV.H": "101110111011101",
+  "IV.I": "111111111111111",
+  "IV.J": "111111111111111",
+  "IV.K": "122112111211122",
+  "IV.L": "112112112112112",
+  "IV.M": "111221112211122",
+  "V.A": "111111111111111",
+  "V.B": "122311223112231",
+  "V.C": "111111111111111",
+  "V.D": "111111111111111",
+  "V.E": "123131231312313",
+  "V.F": "111111111111111",
+  "V.G": "111111111111111",
+  "V.H": "111111111111111",
+  "V.I": "112221122211222",
+  "VI.A": "111211112111121",
+  "VI.B": "111121111211112",
+  "VI.C": "112221122211222",
+  "All.A": "111111111101101",
+  "All.B": "111111111111111",
+  "All.C": "111011111111101",
+  "All.D": "111111111111101",
+  "All.E": "101010101010101"
+};
+
+function praxis5205TopicQuizItems(id) {
+  const application = praxis5205ApplicationItems(id);
+  const legacy = praxis5205LegacyTopicQuizItems(id).flatMap((item, index) => {
+    const outcome = praxis5205LegacyOutcomes[id]?.[index];
+    if (!outcome || outcome === "0") return [];
+    return [{ ...item, outcome: id + "." + outcome, reviewKey: "topic:" + id + ":" + index }];
+  });
+  return [...application, ...legacy];
 }

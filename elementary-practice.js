@@ -34,6 +34,16 @@ function literacyPracticePool(exam) {
       ...item, answer: 0, section: topic.section.id, topic: topic.id, path: exam === nes113Exam ? topic.path : item.path || topic.path
     }));
   }
+  if (exam === "praxis-5205") {
+    // Retired questions remain reachable from older saved review and practice records.
+    for (const topic of literacyTopicByExam[exam].values()) {
+      praxis5205LegacyTopicQuizItems(topic.id).forEach((item, index) => {
+        const key = "topic:" + topic.id + ":" + index;
+        if (!bank.has(key)) add(key, { ...item, answer: 0, assessment: true,
+          section: topic.section.id, topic: topic.id, path: topic.path });
+      });
+    }
+  }
   if (exam === nes114Exam) {
     // Keep existing saved misses and in-progress sets attached to their original quiz items.
     for (const topic of nes114Catalog) for (const item of nes114PracticeMaterial(topic).replaced) {
@@ -74,9 +84,12 @@ function literacyPracticePool(exam) {
         [item.correct[0], wrong[0]],
         [item.correct[1], wrong[1]]
       ].map(pair => readingAssessmentOptionText(item, pair)) : item.options;
+      const topicCode = item.topic || (exam === "praxis-5205" ?
+        (kind === diagnostic ? literacyDiagnosticTopics[kind] : fullExamLiteracyTopics[exam])?.[index] : undefined);
+      const topic = literacyTopicByExam[exam].get(topicCode);
       add(key, {
         ...item, options, explanations: item.correct ? undefined : item.explanations,
-        answer: 0, assessment: true, path: item.path || literacyTopicByExam[exam].get(item.topic)?.path || guide.route + "/" + item.section
+        answer: 0, assessment: true, topic: topicCode, path: item.path || topic?.path || guide.route + "/" + item.section
       });
     });
   }

@@ -585,6 +585,7 @@ function praxisReadingWrittenPractice() {
       </ul>
       <p>${link(praxisReadingCompanion + "#page=23", "ETS constructed-response scoring guide and sample responses")}</p>
     </section>
+    ${praxis5205ScoredResponseWorkshop()}
     ${praxisReadingWrittenCases.map((worked, index) => `
       <section class="lesson subsection">
         <h2>${html(worked.title)}</h2>

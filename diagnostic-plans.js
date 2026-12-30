@@ -112,13 +112,14 @@ function readingDiagnosticSummary(kind, report) {
         items.filter(item => item.topic?.startsWith(id + ".")), guide.route + "/practice/" + section.id));
   } else {
     sections = guide.sections.map(section => diagnosticSection(section.id, section.title,
-      guide.route + "/" + section.id, items.filter(item => item.section === section.id), guide.route + "/practice/" + section.id));
+      guide.route + "/" + section.id, items.filter(item => item.section === section.id), guide.route + "/practice/" + section.id,
+      exam === "praxis-5205" ? Infinity : 4));
   }
   const writing = readingAssessmentWriting(kind, report).map((item, index) => {
     let route = guide.route + "/" + guide.writingRoute;
     let focus = "";
     const score = report.selfScores?.[index];
-    if (exam === "praxis-5205") route += "/workshop";
+    if (exam === "praxis-5205") route = praxis5205WrittenTopic(index)?.path ?? route + "/workshop";
     if (exam === "nes-890") {
       const selected = report.revisionGoals?.[index];
       const goal = Object.hasOwn(nesWritingRevisionGoals, selected) ? nesWritingRevisionGoals[selected] : null;
@@ -143,7 +144,14 @@ function keepDiagnosticSummary(exam, summary) {
 
 function activeDiagnosticSummary(exam) {
   const current = saved.diagnosticPlans?.[exam];
-  if (current) return current;
+  if (current) {
+    if (exam === "praxis-5205") {
+      const { diagnostic } = literacyStudyRoutes[exam];
+      const { report } = readReadingAssessmentState(diagnostic);
+      if (report && report.completedAt === current.completedAt) return readingDiagnosticSummary(diagnostic, report);
+    }
+    return current;
+  }
   if (exam === "praxis-5091") {
     const report = saved.lastAssessmentResult;
     return report?.title.toLowerCase().includes("diagnostic") ? praxisPeDiagnosticSummary(report) : null;
@@ -215,8 +223,8 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
         '<li class="subsection">' + diagnosticStudyLink(section.route, section.title) + ' · ' + section.right +
         ' correct out of ' + section.answered + ' answered' + (section.total > section.answered ?
           ' · ' + (section.total - section.answered) + ' skipped' : '') +
-        (section.focus.length && status !== "Maintain" ? '<ul class="refs">' + section.focus.map(topic =>
-          '<li>' + diagnosticStudyLink(topic.route, topic.title) + ((exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) ? ' · ' + topic.misses +
+        (section.focus.length && (status !== "Maintain" || exam === "praxis-5205") ? '<ul class="refs">' + section.focus.map(topic =>
+          '<li>' + diagnosticStudyLink(topic.route, topic.title) + ((exam === "praxis-5205" || exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) ? ' · ' + topic.misses +
           (topic.misses === 1 ? ' miss, confirm with the lesson check' : ' misses, revisit the worked example') : '') + '</li>').join("") + '</ul>' : '') +
         (section.practice && status !== "Maintain" ? '<div>' + diagnosticStudyLink(section.practice, "Practice This Area") + '</div>' : '') +
         '</li>').join("") + '</ol>';
@@ -229,6 +237,7 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
           'Confirm your reasoning with a fresh case.') +
         (item.focus ? ' Revision focus: ' + html(item.focus) + '.' : '') + '</li>').join("") + '</ul>' : '') +
     '<div class="actions">' + button("Open Full-Length Practice", routes.next) +
+    (exam === "praxis-5205" && summary.writing.length ? button("Open Constructed-Response Workshop", praxisReadingRoute + "/assessment-instruction/workshop") : "") +
     ([nes113Exam, nes114Exam].includes(exam) ? button("Open Missed-Question Review", literacyStudyRoutes[exam].route + "/practice") : "") +
     '</div>' + panels + '</section>';
 }

@@ -7,7 +7,8 @@ function addDiagnosticQuestions(exam, assignments) {
   const seen = new Set([...items, ...readingAssessments[full].items].map(item => item.prompt));
   for (const [topic, count] of assignments) {
     const { section, title } = literacyTopicByExam[exam].get(topic);
-    const pool = literacyQuizItems(exam, topic).filter(item => !seen.has(item.prompt));
+    const source = exam === "praxis-5205" ? praxis5205LegacyTopicQuizItems(topic) : literacyQuizItems(exam, topic);
+    const pool = source.filter(item => !seen.has(item.prompt));
     // Use separate scenarios when a topic offers several questions about the same case.
     const families = new Set();
     const sample = pool.filter(item => {
@@ -35,6 +36,13 @@ addDiagnosticQuestions("praxis-5205", [
   ["IV.B", 1], ["IV.D", 1], ["IV.G", 1], ["IV.J", 1],
   ["V.B", 1], ["V.D", 1], ["V.G", 1], ["V.I", 1]
 ]);
+
+// Refine coaching targets while leaving the questions, order, and reporting categories intact.
+for (const [position, code] of [[34, "II.G"], [41, "III.F"], [42, "III.A"], [43, "IV.H"]]) {
+  const item = readingAssessments.diagnostic.items[position - 1];
+  item.topic = code;
+  item.skill = literacyTopicByExam["praxis-5205"].get(code).title;
+}
 
 addDiagnosticQuestions("nes-890", [
   ["0001.7", 1],
