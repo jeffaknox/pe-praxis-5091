@@ -304,6 +304,11 @@ function praxis5205TopicPage(section, topic) {
       ${praxis5205WatchAndApply(code)}
       ${literacyTopicControls("praxis-5205", code)}
       ${readingTopicQuiz("praxis-5205", code)}
+      <section class="panel subsection">
+        <h2>Apply the Skill to a New Case</h2>
+        <p>${html(praxis5205FreshScore(literacyTopicRecord("praxis-5205", code).freshCheck))}</p>
+        ${button("Take the Fresh Check", praxis5205TopicPath(section, code) + "/fresh-check", true)}
+      </section>
       ${studyTopicNavigation(previous, next, {
         back: {title: "Back to Content Category", path: parent},
         finish: {title: "All Study Topics", path: praxisReadingRoute + "/topics"}

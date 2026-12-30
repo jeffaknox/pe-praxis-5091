@@ -225,7 +225,9 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
           ' · ' + (section.total - section.answered) + ' skipped' : '') +
         (section.focus.length && (status !== "Maintain" || exam === "praxis-5205") ? '<ul class="refs">' + section.focus.map(topic =>
           '<li>' + diagnosticStudyLink(topic.route, topic.title) + ((exam === "praxis-5205" || exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) ? ' · ' + topic.misses +
-          (topic.misses === 1 ? ' miss, confirm with the lesson check' : ' misses, revisit the worked example') : '') + '</li>').join("") + '</ul>' : '') +
+          (exam === "praxis-5205" ? (topic.misses === 1 ? " diagnostic miss" : " diagnostic misses") :
+            (topic.misses === 1 ? ' miss, confirm with the lesson check' : ' misses, revisit the worked example')) : '') +
+          (exam === "praxis-5205" ? praxis5205FreshPlanLink(topic) : "") + '</li>').join("") + '</ul>' : '') +
         (section.practice && status !== "Maintain" ? '<div>' + diagnosticStudyLink(section.practice, "Practice This Area") + '</div>' : '') +
         '</li>').join("") + '</ol>';
     }).join("") +

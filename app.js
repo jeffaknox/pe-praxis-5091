@@ -1099,6 +1099,7 @@ function render() {
   const praxisReadingPage = endorsement?.slug === "elementary-education" && detail === "praxis-5205";
   const readingSection = praxisReadingPage ? [...praxisReadingSections, praxisAcrossCategories].find(section => section.id === topic) : null;
   const praxisContentTopic = praxis5205TopicFor(readingSection, activity);
+  const praxisFreshCheck = praxisReadingPage && praxisContentTopic && subpage === "fresh-check" && !subId;
   const nes113Page = endorsement?.slug === "elementary-education" && detail === nes113Exam;
   const nes114Page = endorsement?.slug === "elementary-education" && detail === nes114Exam;
   const nesReadingPage = endorsement?.slug === "elementary-education" && detail === "nes-890";
@@ -1131,7 +1132,7 @@ function render() {
   const peEndorsementPage = Boolean(endorsement?.study);
   const sharedPage = peEndorsementPage || ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
-  document.title = literacyTool ? literacyStudyRoutes[literacyExam].name + " " + ({practice: "Practice", progress: "Study Plan", registration: "Registration and Study"})[literacyTool] + " | Teacher Licensure Exams" : praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
+  document.title = praxisFreshCheck ? "Fresh Check for " + praxisContentTopic[1] + " | Teacher Licensure Exams" : literacyTool ? literacyStudyRoutes[literacyExam].name + " " + ({practice: "Practice", progress: "Study Plan", registration: "Registration and Study"})[literacyTool] + " | Teacher Licensure Exams" : praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
     praxis5005Page ? ((child === "visual-lab" && praxis5005MediaLabs[subId]?.[0]) || readingAssessments[praxis5005Exam + "-" + topic]?.title || (subpage === "skill" && praxis5005Lessons.get(subId)?.title) || praxis5005Topics[activity] ||
       praxis5005Category?.title || (topic === "topics" ? "Praxis 5005 Study Topics" : "Praxis 5005 Science Guide")) + " | Teacher Licensure Exams" :
@@ -1205,6 +1206,7 @@ function render() {
     praxisReadingPage && topic === "topics" ? praxis5205TopicIndex() :
     nesReadingPage && topic === "topics" ? nes890ObjectiveIndex() :
     nes890Objective && (!activity || nes890Topic) ? nes890ObjectivePage(nes890Objective, nes890Topic, subpage) :
+    praxisFreshCheck ? praxis5205FreshCheckPage(readingSection, praxisContentTopic) :
     praxisReadingPage ? praxisReadingPageContent(topic, activity, readingSection, praxisContentTopic) :
     nesReadingAssessment ? readingAssessmentPage(nesReadingAssessmentKey, activity) :
     nesReadingPage ? (topic ? (nesReadingSection ? nesReadingLesson(nesReadingSection) : notFound()) : nesReadingHome()) :
