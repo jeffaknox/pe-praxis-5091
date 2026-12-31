@@ -131,7 +131,9 @@ function nesAssessmentReview(mode) {
   const summary = mode === "diagnostic" ? nesPeDiagnosticSummary(result) : null;
   return nesCheckpointResults(result.order.map((_, index) => result.answers[index] ?? -1),
     result.order.map(key => nesModes[mode].items[key]), nesModes[mode].title + " Results",
-    summary ? diagnosticResultsBySection(summary, "Results by Competency") + individualDiagnosticPlan("nes-516", summary) : "");
+    summary ? diagnosticResultsBySection(summary, "Results by Competency") + diagnosticNextSteps("nes-516", summary) +
+      individualDiagnosticPlan("nes-516", summary) : "",
+    summary ? result.order.map(nes516DiagnosticTarget) : []);
 }
 
 function saveNesAssessmentAnswer(mode, answer) {

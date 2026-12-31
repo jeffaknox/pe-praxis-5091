@@ -8,6 +8,8 @@ function nesReviewItem(source, index) {
   if (Object.hasOwn(nesModes, source)) {
     const [code, ...question] = nesModes[source].items[index] ?? [];
     const lesson = source === "exam" && nes516FullExamLesson(index);
+    const diagnostic = source === "diagnostic" && nes516DiagnosticTarget(index);
+    if (diagnostic) return { question, route: diagnostic.route, title: diagnostic.title };
     if (lesson) return { question, route: "nes/lesson/" + lesson.id, title: lesson.title };
     return code && { question, route: "nes/competency/" + code };
   }

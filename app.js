@@ -1072,9 +1072,10 @@ function resultPage(report = results || saved.lastAssessmentResult) {
     '</ul><div class="actions">' + button("Open my study plan", "plan", true) + button("More practice", "practice") + '</div></section>' +
     (report.mode === "diagnostic" || report.title.toLowerCase().includes("diagnostic") ?
       diagnosticResultsBySection(praxisPeDiagnosticSummary(report)) +
+      diagnosticNextSteps("praxis-5091", praxisPeDiagnosticSummary(report)) +
       individualDiagnosticPlan("praxis-5091", praxisPeDiagnosticSummary(report)) : '') +
     '<section class="panel subsection"><h2>Question review</h2><ol class="quiz-results">' +
-    report.items.map(item => '<li><p class="result-prompt">' + html(item.prompt) + '</p><p>' + (item.correct ? 'Correct' : 'Review needed') +
+    report.items.map(item => '<li><p class="result-prompt">' + html(item.prompt) + '</p><p>' + (item.correct ? 'Correct' : item.response == null ? 'Skipped' : 'Incorrect') +
       ' · Your answer: ' + html(item.response || 'Unanswered') + '</p><p>Correct answer: ' +
       sentence(item.choices[0]) + ' ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
       '">Study ' + html(topicById.get(item.lesson).title) + '</a></li>').join("") + '</ol></section></div>';
@@ -1215,6 +1216,7 @@ function render() {
     state ? (literacyPage ? elementaryLiteracyPage(state) : id ? endorsementPage(state, endorsement) : licensureHome(state)) :
     nesPage ? nesRoute(id, detail) : page === "lesson" ? lessonPage(lessons.find(lesson => lesson.id === id)) :
     page === "concept" ? conceptPage(concepts.find(concept => concept.id === id)) :
+    page === "diagnostic-check" ? diagnosticFollowupPage(id, route.split("/").slice(2).join("/")) :
     Object.hasOwn(pages, page) ? pages[page]() : notFound();
   if (["practice", "exam-practice", "plan"].includes(page) && quiz) {
     main.insertAdjacentHTML("afterbegin", '<p class="panel">A practice session is in progress. ' + button("Resume practice", "quiz") + '</p>');

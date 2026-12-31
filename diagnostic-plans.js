@@ -32,18 +32,19 @@ function diagnosticStudyLink(route, label) {
   return '<a href="#' + html(route) + '">' + html(label) + '</a>';
 }
 
-function diagnosticSection(id, title, route, items, practice = "", focusLimit = 4) {
+function diagnosticSection(id, title, route, items, practice = "") {
   const answered = items.filter(item => item.answered);
-  const correct = answered.filter(item => item.right).length;
   const focus = new Map();
-  for (const item of answered.filter(item => !item.right)) {
-    if (!item.target) continue;
+  for (const item of items) {
+    if (item.right || !item.target) continue;
     const { route, title } = item.target;
-    focus.set(route, { route, title, misses: (focus.get(route)?.misses ?? 0) + 1 });
+    if (!focus.has(route)) focus.set(route, { route, title, misses: 0, skips: 0 });
+    focus.get(route)[item.answered ? "misses" : "skips"]++;
   }
   return {
-    id, title, route, practice, total: items.length, answered: answered.length, right: correct,
-    focus: [...focus.values()].sort((left, right) => right.misses - left.misses).slice(0, focusLimit)
+    id, title, route, practice, total: items.length, answered: answered.length,
+    right: answered.filter(item => item.right).length,
+    focus: [...focus.values()].sort((left, right) => right.misses - left.misses || right.skips - left.skips)
   };
 }
 
@@ -59,13 +60,13 @@ function praxisPeDiagnosticSummary(report) {
     });
     return diagnosticSection(section.id, section.title, route, items, "practice");
   });
-  return { completedAt: report.completedAt || 0, sections, writing: [] };
+  return { completedAt: report.completedAt || 0, sections, writing: [], usedQuestionKeys: report.items.map(item => item.key).filter(Boolean) };
 }
 
 function nesPeDiagnosticSummary(report) {
   if (!report) return null;
   const items = report.order.map((key, position) => ({ code: nesModes.diagnostic.items[key]?.[0],
-    answered: report.answers[position] != null, right: report.answers[position] === 0 }));
+    answered: report.answers[position] != null, right: report.answers[position] === 0, target: nes516DiagnosticTarget(key) }));
   const sections = nesCompetencies.map(([code, , title]) => diagnosticSection(code, title,
     "nes/competency/" + code, items.filter(item => item.code === code), "nes/competency-review/" + code));
   return { completedAt: report.completedAt || 0, sections, writing: [] };
@@ -77,15 +78,14 @@ function readingDiagnosticSummary(kind, report) {
   const { guide } = readingAssessments[kind];
   const items = readingAssessmentItemResults(kind, report).map(item => {
     const topic = literacyTopicByExam[exam].get(item.topic || literacyDiagnosticTopics[kind]?.[item.number - 1]);
-    return { section: item.section, topic: topic?.id, answered: item.selected != null, right: item.right,
-      target: exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam ? { route: item.path, title: item.skill } :
-        topic ? { route: topic.path, title: topic.title } : null };
+    return { section: item.section, topic: topic?.id, answered: diagnosticResponseAnswered(item.selected), right: item.right,
+      target: readingDiagnosticTarget(exam, kind, item) };
   });
   let sections;
   if (exam === praxis5025Exam) {
     sections = praxis5025Sections.map(section =>
       diagnosticSection(section.id, section.title, section.path, items.filter(item => item.section === section.id),
-        guide.route + "/practice/" + section.id, Infinity));
+        guide.route + "/practice/" + section.id));
   } else if (exam === praxis5005Exam) {
     sections = praxis5005DiagnosticClusters.map(({id,title,topics,section}) => ({
       ...diagnosticSection(id,title,praxis5005Route+"/"+section.id,items.filter(item=>topics.includes(item.topic)),guide.route+"/practice/"+section.id),
@@ -103,7 +103,7 @@ function readingDiagnosticSummary(kind, report) {
     const competencies = exam === nes114Exam ? nes114Competencies : nes113Competencies;
     sections = competencies.map(({ id, title, path, section }) => ({
       ...diagnosticSection(id, title, path, items.filter(item => item.topic?.startsWith(id + ".")),
-        guide.route + "/practice/" + section.id, 6),
+        guide.route + "/practice/" + section.id),
       weight: section.weight
     }));
   } else if (exam === "nes-890") {
@@ -112,8 +112,7 @@ function readingDiagnosticSummary(kind, report) {
         items.filter(item => item.topic?.startsWith(id + ".")), guide.route + "/practice/" + section.id));
   } else {
     sections = guide.sections.map(section => diagnosticSection(section.id, section.title,
-      guide.route + "/" + section.id, items.filter(item => item.section === section.id), guide.route + "/practice/" + section.id,
-      exam === "praxis-5205" ? Infinity : 4));
+      guide.route + "/" + section.id, items.filter(item => item.section === section.id), guide.route + "/practice/" + section.id));
   }
   const writing = readingAssessmentWriting(kind, report).map((item, index) => {
     let route = guide.route + "/" + guide.writingRoute;
@@ -144,34 +143,37 @@ function keepDiagnosticSummary(exam, summary) {
 
 function activeDiagnosticSummary(exam) {
   const current = saved.diagnosticPlans?.[exam];
-  if (current) {
-    if (exam === "praxis-5205") {
-      const { diagnostic } = literacyStudyRoutes[exam];
-      const { report } = readReadingAssessmentState(diagnostic);
-      if (report && report.completedAt === current.completedAt) return readingDiagnosticSummary(diagnostic, report);
-    }
-    return current;
-  }
   if (exam === "praxis-5091") {
     const report = saved.lastAssessmentResult;
-    return report?.title.toLowerCase().includes("diagnostic") ? praxisPeDiagnosticSummary(report) : null;
+    return report?.title.toLowerCase().includes("diagnostic") && (report.completedAt ?? 0) >= (current?.completedAt ?? 0) ?
+      praxisPeDiagnosticSummary(report) : current || null;
   }
-  if (exam === "nes-516") return nesPeDiagnosticSummary(saved.nes.assessments?.results.diagnostic);
+  if (exam === "nes-516") {
+    const report = saved.nes.assessments?.results.diagnostic;
+    return report && (report.completedAt ?? 0) >= (current?.completedAt ?? 0) ? nesPeDiagnosticSummary(report) : current || null;
+  }
   const { diagnostic } = literacyStudyRoutes[exam];
-  return readingDiagnosticSummary(diagnostic, readReadingAssessmentState(diagnostic).report);
+  const { report } = readReadingAssessmentState(diagnostic);
+  return report && (report.completedAt ?? 0) >= (current?.completedAt ?? 0) ?
+    readingDiagnosticSummary(diagnostic, report) : current || null;
 }
 
 function guestDiagnosticSummary(exam) {
   const guest = stored(storageKey);
-  if (guest?.diagnosticPlans?.[exam]) return guest.diagnosticPlans[exam];
+  const current = guest?.diagnosticPlans?.[exam];
+  let candidate;
   if (exam === "praxis-5091") {
     const report = guest?.lastAssessmentResult;
-    return report?.title.toLowerCase().includes("diagnostic") ? praxisPeDiagnosticSummary(report) : null;
+    if (report?.title.toLowerCase().includes("diagnostic")) candidate = praxisPeDiagnosticSummary(report);
+  } else if (exam === "nes-516") {
+    candidate = nesPeDiagnosticSummary(guest?.nes?.assessments?.results.diagnostic);
+  } else {
+    const { diagnostic } = literacyStudyRoutes[exam];
+    const config = readingAssessments[diagnostic];
+    const key = config.guide.storagePrefix + config.route;
+    candidate = readingDiagnosticSummary(diagnostic, (stored(key) || readingAssessmentMemory.get(key))?.report);
   }
-  if (exam === "nes-516") return nesPeDiagnosticSummary(guest?.nes?.assessments?.results.diagnostic);
-  const { diagnostic } = literacyStudyRoutes[exam];
-  const config = readingAssessments[diagnostic];
-  return readingDiagnosticSummary(diagnostic, stored(config.guide.storagePrefix + config.route)?.report);
+  return candidate && (candidate.completedAt ?? 0) >= (current?.completedAt ?? 0) ? candidate : current || null;
 }
 
 function guestDiagnosticToUse(exam) {
@@ -215,19 +217,15 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
   return '<section class="panel subsection" aria-labelledby="diagnostic-plan-title">' +
     '<h2 id="diagnostic-plan-title">Your Individual Study Plan</h2>' +
     (exam === praxis5003Exam ? '<p>These priorities come from your diagnostic. One incorrect answer is a cue to take the linked fresh check. Revisit place value and fraction operations before proportional reasoning if those skills are flagged.</p>' : '') +
-    '<p>Start with the lowest scores from areas you answered. Read the suggested topics, take their lesson quizzes, and then try fresh questions in the same area. Areas with too few answers need a fresh check. These practice results estimate where to study.</p>' +
+    '<p>Start with the lowest scores from areas you answered. Review the linked lessons, then use the Fresh Check for each skill. Skipped questions identify skills to check. These practice results estimate where to study.</p>' +
     groups.map(status => {
       const group = ordered.filter(section => diagnosticEvidenceStatus(section) === status);
       if (!group.length) return "";
       return '<h3>' + status + '</h3><ol class="refs">' + group.map(section =>
         '<li class="subsection">' + diagnosticStudyLink(section.route, section.title) + ' · ' + section.right +
-        ' correct out of ' + section.answered + ' answered' + (section.total > section.answered ?
+        ' correct out of ' + section.answered + ' answered · ' + (section.answered - section.right) + ' incorrect' + (section.total > section.answered ?
           ' · ' + (section.total - section.answered) + ' skipped' : '') +
-        (section.focus.length && (status !== "Maintain" || exam === "praxis-5205") ? '<ul class="refs">' + section.focus.map(topic =>
-          '<li>' + diagnosticStudyLink(topic.route, topic.title) + ((exam === "praxis-5205" || exam === praxis5003Exam || exam === praxis5004Exam || exam === praxis5005Exam) ? ' · ' + topic.misses +
-          (exam === "praxis-5205" ? (topic.misses === 1 ? " diagnostic miss" : " diagnostic misses") :
-            (topic.misses === 1 ? ' miss, confirm with the lesson check' : ' misses, revisit the worked example')) : '') +
-          (exam === "praxis-5205" ? praxis5205FreshPlanLink(topic) : "") + '</li>').join("") + '</ul>' : '') +
+        (section.focus.length ? diagnosticFocusList(exam, section.focus) : '') +
         (section.practice && status !== "Maintain" ? '<div>' + diagnosticStudyLink(section.practice, "Practice This Area") + '</div>' : '') +
         '</li>').join("") + '</ol>';
     }).join("") +
@@ -280,7 +278,7 @@ document.addEventListener("click", event => {
       if (exam === "praxis-5205") keepPraxis5205DiagnosticReport(guestReport);
       const misses = readingAssessmentItemResults(diagnostic, guestReport)
         .filter(item => !item.right)
-        .map(item => ["exam:" + diagnostic + ":" + (item.number - 1), false]);
+        .map(item => [literacyAssessmentPracticeKey(diagnostic, item.number - 1, guestReport.optionRevision), false]);
       updateLiteracyReview(exam, misses);
     }
   }

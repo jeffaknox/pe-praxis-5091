@@ -402,7 +402,7 @@ function nesCheckpointPage() {
       '</fieldset>').join("") + '<button class="button primary" type="submit">Review my answers</button></form></div>';
 }
 
-function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your NES checkpoint results", diagnostic = "") {
+function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your NES checkpoint results", diagnostic = "", targets = []) {
   const outcomes = bank.map((item, index) => ({ item, choice: Number(responses[index]) }));
   const correct = outcomes.filter(answer => answer.choice === 0).length;
   const review = nesCompetencies.map(([code, , title]) => {
@@ -424,10 +424,10 @@ function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your N
       (total - missed) + ' of ' + total + ' correct' +
       (missed ? ' · <a href="#nes/competency/' + code + '">Study competency ' + code + '</a>' : '') +
       '</li>').join("") + '</ul></section>') + '<section class="lesson subsection"><h2>Review your answers</h2><ol class="refs">' +
-    outcomes.map(({ item: [, prompt, choices, explanation], choice }) =>
-      '<li class="subsection">' + html(prompt) + '<p>Your answer: ' + (choice < 0 ? 'Unanswered.' : sentence(choices[choice])) +
-      '</p><p>' + (choice === 0 ? 'Correct.' : 'Correct answer: ' + sentence(choices[0])) +
-      ' ' + html(explanation) + '</p></li>').join("") + '</ol><div class="actions">' + nesMissedLink() + '</div></section></div>';
+    outcomes.map(({ item: [, prompt, choices, explanation], choice }, index) =>
+      '<li class="subsection">' + html(prompt) + '<p>Your answer: ' + (choice < 0 ? 'Skipped.' : sentence(choices[choice])) +
+      '</p><p>' + (choice === 0 ? 'Correct.' : (choice < 0 ? '' : 'Incorrect. ') + 'Correct answer: ' + sentence(choices[0])) +
+      ' ' + html(explanation) + '</p>' + diagnosticQuestionActions('nes-516', targets[index], choice !== 0) + '</li>').join("") + '</ol><div class="actions">' + nesMissedLink() + '</div></section></div>';
 }
 
 function nesProgressPage() {

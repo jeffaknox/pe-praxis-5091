@@ -461,15 +461,15 @@ function readingAssessmentResults(kind, report) {
   const writing = readingAssessmentWriting(kind, report);
   const summary = diagnostic ? readingDiagnosticSummary(kind, report) : null;
   const right = results.filter(item => item.right).length;
-  const answered = results.filter(item => item.selected != null).length;
+  const answered = results.filter(item => diagnosticResponseAnswered(item.selected)).length;
   return `
     <div class="narrow${model?" science-exam":""}" data-reading-report="${kind}" ${model?`data-full-kind="${kind}" data-full-review="${fullExamIdentity(model,true)}"`:""}>
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
       ${intro(model ? model.names+" "+title : title, model ? fullExamTotals(model,outcomes) : (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide || config.guide === praxis5004Guide || config.guide === praxis5005Guide ?
-        " questions correct. " + (answered - right) + " incorrect. " : " selected-response questions correct. ") +
-        (results.length - answered) + " unanswered.")}
+        " questions correct. " + (answered - right) + " incorrect. " : " selected-response questions correct. " + (answered - right) + " incorrect. ") +
+        (results.length - answered) + " skipped.")}
       ${config.guide === praxis5003Guide ? '<p class="meta">Each practice question counts as one point. Multiple selections must match the full correct set. Numeric entry accepts equivalent numbers. Unanswered questions receive no point and are shown separately.</p>' : ""}
-      ${diagnostic ? diagnosticResultsBySection(summary) +
+      ${diagnostic ? diagnosticResultsBySection(summary) + diagnosticNextSteps(exam, summary) +
         '<div data-reading-diagnostic-plan>' + individualDiagnosticPlan(exam, summary) + '</div>' : `
         <section class="panel">
           <h2>${config.guide.resultsHeading || "Selected Responses by Category"}</h2>
@@ -528,12 +528,12 @@ function readingAssessmentResults(kind, report) {
         <ol class="quiz-results">
           ${results.map(item => `<li>${html(item.prompt)}
             ${item.exhibit?.() ?? ""}
-            <p>${item.right ? "Correct." : item.selected == null ? "Unanswered." : "Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
+            <p>${item.right ? "Correct." : !diagnosticResponseAnswered(item.selected) ? "Skipped." : "Incorrect. Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
             ${item.right ? "" : `<p>${item.correct ? "Correct answers." : "Correct answer."} ${html(readingAssessmentOptionText(item, item.numeric !== undefined ? undefined : item.correct || 0))}</p>`}
             ${kind === praxis5025DiagnosticKey && item.selected != null && !item.right && item.explanations?.[item.selected] &&
               item.explanations[item.selected] !== item.explanation ? `<p>${html(item.explanations[item.selected])}</p>` : ""}
             <p>${html(item.explanation)}</p>
-            ${diagnostic || config.guide === praxis5005Guide ? readingDiagnosticItemLink(exam || praxis5005Exam, kind, item) : config.guide === praxis5004Guide ? readingDiagnosticItemLink(praxis5004Exam, kind, item) : config.guide === praxis5003Guide ?
+            ${diagnostic ? diagnosticQuestionActions(exam, readingDiagnosticTarget(exam, kind, item), !item.right) : config.guide === praxis5005Guide ? readingDiagnosticItemLink(praxis5005Exam, kind, item) : config.guide === praxis5004Guide ? readingDiagnosticItemLink(praxis5004Exam, kind, item) : config.guide === praxis5003Guide ?
               readingDiagnosticItemLink(praxis5003Exam, kind, item) : item.topic && config.guide === praxis5002Guide ?
               `<p>${diagnosticStudyLink(literacyTopicByExam[praxis5002Exam].get(item.topic).path, "Study " + item.skill)}</p>` : ""}
           </li>`).join("")}
