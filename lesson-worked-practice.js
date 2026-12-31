@@ -1337,16 +1337,16 @@ const lessonWorkedCases = {
         "repeatEvidence": true
       },
       {
-        "prompt": "On a second straight-segment position graph, a cart moves from +7 m at 3 s to +1 m at 5 s. What is its average velocity for the segment?",
+        "prompt": "A rover moves from −6 m to +2 m in 4 seconds, then returns directly to −6 m in 4 seconds. What are its average velocity and average speed for the entire trip?",
         "options": [
-          "−3 m/s",
-          "+3 m/s",
-          "+0.5 m/s"
+          "Average velocity 0 m/s and average speed 2 m/s.",
+          "Average velocity 2 m/s and average speed 2 m/s.",
+          "Average velocity 0 m/s and average speed 0 m/s."
         ],
         "explanations": [
-          "Position changes by −6 m over 2 s. A positive final position can still have negative velocity.",
-          "That is the average speed for this straight segment. The position decreased, so velocity has a negative sign.",
-          "This divides the ending position by the time difference. Use the change in position, including its sign."
+          "The rover ends where it began, so displacement is zero. It travels 8 m in each direction, for 16 m in 8 seconds.",
+          "Dividing 16 m by 8 seconds gives the average speed. Velocity uses displacement, which is zero.",
+          "The ending position matches the start, but the rover traveled 16 m. That distance gives a nonzero average speed."
         ]
       }
     ],

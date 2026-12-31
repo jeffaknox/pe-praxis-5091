@@ -37,6 +37,9 @@ function praxis5005DefinitionQuiz(id) {
        term+" → "+meaning+" "+neighbor+" → "+other[0][1],
        term+" → "+other[1][1]+" "+neighbor+" → "+related],
       why+" In comparison, "+neighbor+" is supported by different evidence: "+related));
+    // The first two questions ask for the same relationship in opposite directions.
+    items[items.length - 3].family = id + ":" + index;
+    items[items.length - 2].family = id + ":" + index;
   }
   if (id === "III.B.6") {
     items[2] = praxis5005Question(id,items[2].id,"Which segment has the greatest speed on this position–time chart?",
