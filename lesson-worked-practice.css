@@ -120,3 +120,37 @@
 }
 .lesson-y-label { position: absolute; right: calc(100% + .4rem); bottom: var(--level); transform: translateY(52%); }
 .lesson-x-label { position: absolute; left: var(--at); top: calc(100% + .15rem); transform: translateX(-50%); }
+
+.lesson-tile-border, .lesson-cube-layers { display: grid; gap: .7rem; justify-items: start; }
+.lesson-tiles {
+  display: grid;
+  grid-template-columns: repeat(var(--columns), 1.45rem);
+  border: 2px solid #0c5651;
+  background: #d4e8e5;
+}
+.lesson-tiles i { height: 1.45rem; border: 1px solid #52746f; }
+.lesson-cube-layers { grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); width: min(100%, 21rem); }
+.lesson-cube-layers .lesson-tiles { margin-top: .3rem; }
+.lesson-cube-layers i { box-shadow: inset -.2rem -.2rem #a9cdca; }
+.lesson-model-strip i.removed { background: repeating-linear-gradient(135deg, #fff 0 .22rem, #a9cdca .22rem .44rem); }
+.lesson-trays { display: flex; gap: .45rem; flex-wrap: wrap; }
+.lesson-trays span { display: grid; grid-template-columns: repeat(2, .65rem); gap: .25rem; padding: .4rem; border: 1px solid #52746f; border-radius: .3rem; }
+.lesson-trays i, .lesson-sediment-path i { display: block; width: .65rem; height: .65rem; border-radius: 50%; background: #0c5651; }
+
+.lesson-site-map, .lesson-sediment-path { display: flex; flex-wrap: wrap; gap: .4rem; }
+.lesson-site-map span, .lesson-sediment-path span { display: grid; min-width: 5.25rem; padding: .35rem .55rem; border: 1px solid #52746f; border-radius: .3rem; background: #fff; }
+.lesson-site-map span.flood { background: #e7f1fd; border-style: dashed; border-color: #325f90; }
+.lesson-site-map span.eligible { outline: 2px solid #087369; outline-offset: -3px; }
+.lesson-sediment-path span { min-height: 3.25rem; align-content: start; }
+.lesson-sediment-path i { margin-top: .25rem; }
+.lesson-sediment-path span:nth-child(2) { background: #f1f4e5; }
+.lesson-sediment-path span:nth-child(3) { background: #e7f1fd; }
+
+.lesson-shadow-stage { isolation: isolate; position: relative; width: min(100%, 28rem); height: 7rem; border-block-end: 1px solid #52746f; }
+.lesson-shadow-stage span { position: absolute; display: block; }
+.lesson-shadow-beam { inset: 0; background: #f6e1b0; clip-path: polygon(5% 50%, 95% 9%, 95% 91%); }
+.lesson-shadow-screen { left: 95%; top: 6%; bottom: 6%; width: .23rem; background: #72928d; }
+.lesson-shadow-light { z-index: 1; left: 5%; top: 50%; width: .7rem; height: .7rem; transform: translate(-50%, -50%); border: 1px solid #8f4b00; border-radius: 50%; background: #ffcd55; }
+.lesson-shadow-card { left: var(--card); top: 40.5%; bottom: 40.5%; width: .25rem; background: #0c5651; }
+.lesson-shadow-blocked { left: 95%; top: var(--top); bottom: calc(100% - var(--bottom)); width: .27rem; background: #183431; }
+.lesson-shadow-labels { display: flex; justify-content: space-between; max-width: 28rem; font-size: .9rem; }

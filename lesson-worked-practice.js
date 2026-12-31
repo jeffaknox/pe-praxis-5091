@@ -1646,6 +1646,1046 @@ const lessonWorkedCases = {
       "A peer calls out which partner is open and the teacher scores the learner's response as an independent tactical decision.",
       "Use the peer cue during guided practice if helpful. In the scored trial, give access to the locations while leaving the choice to the learner."
     ]
+  },
+  "praxis-5003/III.B.3": {
+    "title": "Cover the Floor or Trace the Fence",
+    "questions": [
+      {
+        "prompt": "Two unit squares and a third square directly above the left square form an L when they meet edge to edge. How many unit lengths of trim cover the outside?",
+        "options": [
+          "8 unit lengths",
+          "12 unit lengths",
+          "10 unit lengths",
+          "6 unit lengths"
+        ],
+        "explanations": [
+          "The three tiles contribute 12 edges before joining. Each of the two joins hides two edges, leaving eight exposed edges.",
+          "This counts every square's edges, including both sides of each shared edge.",
+          "Two joins hide four edges, because each join includes an edge from both tiles.",
+          "Six undercounts the exposed boundary. Trace the inset corner as well as the other turns."
+        ]
+      },
+      {
+        "prompt": "A 3-by-8 garden and a 4-by-6 garden have equal areas. Which claim about fencing is supported?",
+        "options": [
+          "The 4-by-6 garden needs 2 fewer units of fencing.",
+          "The 4-by-6 garden needs 2 more units of fencing.",
+          "The gardens need equal fencing because both cover 24 square units.",
+          "The 4-by-6 garden needs 1 fewer unit of fencing."
+        ],
+        "explanations": [
+          "Double the sum of the side lengths. The two perimeters are 22 and 20.",
+          "The 3-by-8 garden has the larger sum of adjacent sides, so the direction is reversed.",
+          "Equal areas do not imply equal perimeter. Count the outside units separately.",
+          "The adjacent sides differ in sum by one. Doubling includes both pairs of sides."
+        ]
+      }
+    ],
+    "steps": [
+      "Build a 1-by-6 rectangle and a 2-by-3 rectangle with six unit tiles each. The area of each rectangle is 6 square units.",
+      "Trace the exposed edges or count them with a finger. The first shape has perimeter 14 units, while the second has perimeter 10 units.",
+      "Look for the shared edges. An edge between two tiles belongs inside the shape and has no fence around it."
+    ],
+    "model": "tileBorder",
+    "error": [
+      "A learner counts every edge of every tile to find the perimeter.",
+      "Mark each shared edge with a removable strip, then trace only the exposed edges. Check by walking a finger around the complete boundary once."
+    ]
+  },
+  "praxis-5003/III.F.2": {
+    "title": "Choose a Display That Keeps the Relationship Visible",
+    "questions": [
+      {
+        "prompt": "Which display directly lets a reader compare the two genre counts within each branch and the mystery counts across branches?",
+        "options": [
+          "Two bars for each branch on a common zero-based count axis.",
+          "One bar per branch showing the combined total of the two genres.",
+          "A line connecting branch totals in alphabetical order.",
+          "One circle graph per branch showing the percent for each genre."
+        ],
+        "explanations": [
+          "Side-by-side bars keep each raw count visible and make both requested differences readable on the same scale.",
+          "Combining the genres hides the within-branch difference and the mystery count at each branch.",
+          "The line hides the two separate counts and suggests a sequence between location labels.",
+          "Percents describe composition. The question asks for raw counts, which depend on branch totals."
+        ]
+      },
+      {
+        "prompt": "The same 20 gardens each record rainfall and weekly plant growth. Which display best shows whether wetter gardens tend to show more growth?",
+        "options": [
+          "A scatterplot pairing rainfall and growth for each garden.",
+          "Two histograms, one for rainfall and one for plant growth.",
+          "A line joining plant growth values by alphabetical garden name.",
+          "A circle graph showing the total growth attributed to each garden."
+        ],
+        "explanations": [
+          "Each dot preserves the rainfall and growth pair. The pattern can show association across gardens.",
+          "Separate distributions lose the pairings, so they cannot show which growth measurement goes with each rainfall value.",
+          "The line shows patterns in name order, and the rainfall measurement is missing.",
+          "A share of total growth does not retain the paired rainfall information needed for an association."
+        ]
+      }
+    ],
+    "steps": [
+      "A librarian records mystery and biography checkouts at two branches in one week. Branch category and genre are the two labels needed for a comparison.",
+      "Draw two neighboring bars for each branch, one for each genre. Use one scale for all the bars so the heights can be compared.",
+      "If instead the purpose is to study how returns change over six consecutive weeks, put week in order on the horizontal axis. A line can show the direction of change."
+    ],
+    "error": [
+      "A learner draws a line between the values for alphabetically ordered branches.",
+      "Ask whether traveling along the line represents continuous change. Try rearranging the branch labels. A branch comparison should still make sense after reordering them."
+    ],
+    "evidence": {
+      "caption": "Fictional One-Week Checkout Tally",
+      "header": [
+        "Branch",
+        "Mystery",
+        "Biography"
+      ],
+      "rows": [
+        [
+          "Cedar",
+          "21",
+          "11"
+        ],
+        [
+          "Hillside",
+          "16",
+          "18"
+        ]
+      ]
+    }
+  },
+  "praxis-5003/I.B.19": {
+    "title": "Make the Units Match Before Subtracting Fractions",
+    "questions": [
+      {
+        "prompt": "A spool contains 7/8 meter of thread. A repair uses 2/3 meter. How much remains?",
+        "options": [
+          "5/24 meter",
+          "5/8 meter",
+          "5/5 meter",
+          "5/12 meter"
+        ],
+        "explanations": [
+          "Subtract 16/24 from 21/24. The equivalent fractions keep the original lengths and give matching units.",
+          "Subtracting the numerators here treats 2/3 as 2/8. Thirds and eighths have different lengths.",
+          "Subtracting denominators changes the unit rather than measuring the leftover length.",
+          "The difference is five twenty-fourths. There is no factor common to five and twenty-four that would justify simplification."
+        ]
+      },
+      {
+        "prompt": "A learner estimates 5/6 + 5/8 as slightly less than one. Which quick test corrects the estimate?",
+        "options": [
+          "Each fraction is more than one half, so together they exceed one.",
+          "Sixths are larger than eighths, so their sum is just under one.",
+          "The numerators match, so their sum is 10/14 and below one.",
+          "Each addend is less than one, so the total remains less than one."
+        ],
+        "explanations": [
+          "Compare each fraction with one half of the same whole to determine that together they exceed a whole.",
+          "The size comparison is true for the unit fractions, but both addends here exceed one half.",
+          "Adding the denominators incorrectly changes the sizes of the pieces. The benchmark already rules out a total below one.",
+          "Two numbers below one can sum to more than one. Compare them with two halves."
+        ]
+      }
+    ],
+    "steps": [
+      "Start with a strip marked in sixths and shade five pieces to show 5/6.",
+      "Partition the same strip into twelfths. Five sixths becomes ten twelfths. One fourth of the same whole occupies three twelfths.",
+      "Remove three of the ten shaded pieces. The remaining length is 7/12. The subtraction changes the count of equal pieces and keeps their size."
+    ],
+    "model": "fractionDifference",
+    "error": [
+      "A learner subtracts both numerators and denominators to turn 5/6 − 1/4 into 4/2.",
+      "Ask whether taking away some of a strip could leave more than one whole. Repartition the strips into matching pieces before removing any."
+    ]
+  },
+  "nes-114/0002.7": {
+    "title": "Keep the Rate Fixed When the Quantity Changes",
+    "questions": [
+      {
+        "prompt": "A sensor records 18 readings in 6 seconds at a constant rate. What count should it record in 14 seconds?",
+        "options": [
+          "42 readings",
+          "26 readings",
+          "36 readings",
+          "84 readings"
+        ],
+        "explanations": [
+          "Each second contributes three readings. Multiply three readings per second by fourteen seconds.",
+          "Adding the eight extra seconds to the count assumes one reading each second. The rate is three.",
+          "Doubling covers only twelve seconds. Two additional seconds contribute six more readings.",
+          "This uses the original count of seconds as readings per second. Divide readings by seconds to obtain the rate."
+        ]
+      },
+      {
+        "prompt": "Plan A charges $8 for 4 copies. Plan B charges $15 for 6 copies. What comparison is valid?",
+        "options": [
+          "Plan A is cheaper by $0.50 per copy.",
+          "Plan B is cheaper by $0.50 per copy.",
+          "Plan A is cheaper by $7 per copy.",
+          "The unit prices are equal because the larger package costs more."
+        ],
+        "explanations": [
+          "The unit prices are $2 and $2.50 per copy. Compare costs for one copy.",
+          "The unit-price difference is correct, but the larger total divided by six still yields the higher price per copy.",
+          "Seven dollars is the difference in package prices, not a unit-price difference.",
+          "Packages with more items can cost more at the same rate, but here the quotients differ."
+        ]
+      }
+    ],
+    "steps": [
+      "Three identical trays hold 12 starters in an even arrangement. Use one counter for each starter and one group for each tray.",
+      "Find the unit rate, four starters per tray. To fill five trays at the same rate, build five groups of four.",
+      "Check whether the ratio remains equivalent: 12 ÷ 3 and 20 ÷ 5 are both four starters per tray."
+    ],
+    "model": "unitGroups",
+    "error": [
+      "A learner adds two to both counts and predicts 14 starters for five trays.",
+      "Build the two extra trays with four counters each. Connect adding two trays to adding eight starters, then compare the quotients."
+    ]
+  },
+  "nes-114/0004.4": {
+    "title": "Distinguish Cubes That Fill From Squares That Cover",
+    "questions": [
+      {
+        "prompt": "A rectangular box is 5 cm long, 3 cm wide, and 4 cm tall. How many cubic centimeters fill it?",
+        "options": [
+          "60 cm³",
+          "15 cm³",
+          "47 cm³",
+          "94 cm³"
+        ],
+        "explanations": [
+          "There are 15 unit cubes per layer and four layers. Multiply 15 by four.",
+          "This counts one layer of cubes. Four such layers fill the box.",
+          "This is the sum of areas of three different faces. Interior capacity is a product of three lengths.",
+          "This number equals the total surface area in square centimeters. It counts covering rather than filling."
+        ]
+      },
+      {
+        "prompt": "A box has two opposite 6-by-4 faces, two 6-by-2 faces, and two 4-by-2 faces. How much cardstock covers it, allowing no overlap or waste?",
+        "options": [
+          "88 square units",
+          "44 square units",
+          "48 square units",
+          "48 cubic units"
+        ],
+        "explanations": [
+          "Add both of each face: 2 × (24 + 12 + 8) = 88.",
+          "This includes one face of each size, leaving out the opposite faces.",
+          "This counts only the two largest faces. The four sides need cardstock as well.",
+          "The product of three lengths describes the capacity and uses the wrong units for covering."
+        ]
+      }
+    ],
+    "steps": [
+      "Build the bottom of a 3-by-2-by-2 box with six unit cubes. Add an identical layer to fill the box with twelve cubes.",
+      "Count outward-facing squares separately. The two largest pairs of opposite faces have six squares each, and the remaining pair has four each.",
+      "The numbers 12 and 32 answer different questions. Use cubic units for filling and square units for covering the outside."
+    ],
+    "model": "layers",
+    "error": [
+      "A learner adds the visible square faces to report the volume.",
+      "Lift one layer off the model and show that cubes still occupy the inside, including faces hidden where layers meet."
+    ]
+  },
+  "praxis-5004/II.C.2": {
+    "title": "Combine Map Layers Before Choosing a Site",
+    "questions": [
+      {
+        "prompt": "In the table, which decision follows the town's two rules?",
+        "options": [
+          "Advance Birch because its route is under 600 m and the lot is outside the zone.",
+          "Advance Mill because the shortest route makes it suitable regardless of flood exposure.",
+          "Advance Pine because being outside the flood zone makes it suitable at any distance.",
+          "Advance Birch and Pine because the flood rule separates both from Mill."
+        ],
+        "explanations": [
+          "It is the only lot that meets both the distance and flood conditions.",
+          "Mill meets the walking rule but fails the flood rule. Both criteria are required.",
+          "Pine meets the flood rule but exceeds the 600 m walking limit.",
+          "Both avoid the zone, but only Birch meets the other required condition."
+        ],
+        "repeatEvidence": true
+      },
+      {
+        "prompt": "A city is considering bus stops for people using mobility devices. Which additional layer most directly tests whether people can reach each stop from their homes?",
+        "options": [
+          "Continuous sidewalks, accessible crossings, and curb ramps.",
+          "Parcel ownership categories for commercial buildings near the routes.",
+          "Population totals by district without the locations of homes or paths.",
+          "Street lengths along the bus route after each pickup point."
+        ],
+        "explanations": [
+          "Continuity and crossings describe whether the route can actually be used, which a distance circle cannot show.",
+          "Ownership may matter for construction permission, but it does not establish physical access to the stop.",
+          "Totals indicate possible demand but cannot show whether particular routes are passable.",
+          "That information describes bus travel after boarding, not how riders reach the stop."
+        ]
+      }
+    ],
+    "steps": [
+      "A town wants a play area outside its mapped flood zone with a walking route of 600 meters or less. The records are fictional.",
+      "Check flood exposure and walking distance on the same base map. By distance alone the Mill lot looks best, but it fails the flood criterion.",
+      "The Birch lot meets both rules. Before building, verify the crossing and whether the route is usable from the entrance."
+    ],
+    "evidence": {
+      "caption": "Fictional Site Records",
+      "header": [
+        "Lot",
+        "Walking route from school",
+        "Mapped flood zone"
+      ],
+      "rows": [
+        [
+          "Mill",
+          "300 m",
+          "Inside"
+        ],
+        [
+          "Birch",
+          "550 m",
+          "Outside"
+        ],
+        [
+          "Pine",
+          "800 m",
+          "Outside"
+        ]
+      ]
+    },
+    "model": "siteMap",
+    "error": [
+      "A learner selects the site closest in straight-line distance or reads only one layer.",
+      "Have learners cross off any site that fails one required criterion, then trace the actual walking path for the remaining sites."
+    ]
+  },
+  "praxis-5004/II.B.5": {
+    "title": "Separate a Growing Population From a Densely Settled One",
+    "questions": [
+      {
+        "prompt": "What does the table establish about Ash and Elm in Year 2?",
+        "options": [
+          "Ash had the larger population and Elm had the higher population density.",
+          "Ash had the larger population and Ash had the higher population density.",
+          "Elm had the larger population and Elm had the higher population density.",
+          "Elm had the larger population and Ash had the higher population density."
+        ],
+        "explanations": [
+          "Ash has 2,400 people. Elm has 300 people per square kilometer compared with Ash's 200.",
+          "Ash has more people, but its area is twice Elm's. Divide each count by its own area.",
+          "The density comparison is correct, but Ash has the larger population count.",
+          "Both comparisons are reversed. Check the original counts and then calculate people per square kilometer."
+        ]
+      },
+      {
+        "prompt": "A town grew by 200 residents. Births exceeded deaths by 120 during the same period, and there were no boundary changes. What would reconcile the population records?",
+        "options": [
+          "Net migration of 80 more arrivals than departures.",
+          "Net migration of 80 more departures than arrivals.",
+          "Net migration of 320 more arrivals than departures.",
+          "Net migration of 120 more arrivals than departures."
+        ],
+        "explanations": [
+          "Subtract the natural increase of 120 from the total increase of 200. The remaining 80 is positive net migration.",
+          "That would reduce the natural increase to 40. The observed growth was greater than the natural increase.",
+          "Adding the natural increase to the total counts it twice. The total already includes both sources of change.",
+          "The 120 already describes births minus deaths. The migration contribution is the remaining change."
+        ]
+      }
+    ],
+    "steps": [
+      "Population is a count. Density divides the count by area. Elm has 1,800 people in 6 square kilometers, or 300 per square kilometer.",
+      "Ash has more people, but 2,400 spread over 12 square kilometers gives 200 per square kilometer. Elm is denser.",
+      "To explain growth, compare records over time. A rising total alone does not tell whether births, deaths, or migration changed the count."
+    ],
+    "error": [
+      "A learner points to the higher total and labels that place both denser and faster-growing.",
+      "Make three columns for count, density, and change over time. Ask which raw measurements are needed to fill each one."
+    ],
+    "evidence": {
+      "caption": "Fictional District Records",
+      "header": [
+        "District",
+        "Population in Year 1",
+        "Population in Year 2",
+        "Land area"
+      ],
+      "rows": [
+        [
+          "Elm",
+          "1700",
+          "1800",
+          "6 km²"
+        ],
+        [
+          "Ash",
+          "2000",
+          "2400",
+          "12 km²"
+        ]
+      ]
+    }
+  },
+  "nes-113/0007.12": {
+    "title": "Trace a Repeated Claim to Its Original Source",
+    "questions": [
+      {
+        "prompt": "Which statement correctly reconciles the park records?",
+        "options": [
+          "The notice scheduled June 7, and the gate log records opening on June 10.",
+          "June 7 is the confirmed opening because two newsletters reported it.",
+          "June 10 is the date on which the original schedule was published.",
+          "The two dates prove that someone fabricated one of the reports."
+        ],
+        "explanations": [
+          "The documents refer to different events. A scheduled date and a documented gate opening can differ.",
+          "The newsletters rely on the same notice, which describes a plan rather than observing the reopening.",
+          "The gate log dates an action. The planning notice was published on May 28.",
+          "The records describe different things, so their dates do not establish fabrication."
+        ],
+        "repeatEvidence": true
+      },
+      {
+        "prompt": "Three websites give the same estimate for attendance at a meeting. Each cites the organizer's press release. What adds the strongest independent check?",
+        "options": [
+          "A separately maintained entrance count with a record of how it was collected.",
+          "A fourth article quoting the same press release and adding nearby traffic conditions.",
+          "A shorter summary of the press release written by a different editor.",
+          "An organizer's later presentation copying the earlier press release number."
+        ],
+        "explanations": [
+          "An independently collected count can support or challenge the estimate and its method can be examined.",
+          "The contextual detail is new, but the attendance claim still has the same origin.",
+          "Changing the editor does not create new observational evidence.",
+          "The number still comes from the same source even when it appears at a later date."
+        ]
+      }
+    ],
+    "steps": [
+      "A neighborhood blog and a parent newsletter both claim that a park reopened on June 7. Each links to the same early notice.",
+      "Count the shared notice as one line of evidence. Two retellings do not independently confirm that the plan happened.",
+      "Compare a dated gate log or direct record from a different origin. Distinguish a planned opening date from the date the gate actually opened."
+    ],
+    "sources": [
+      "Fictional Park Records",
+      "Planning notice posted May 28: The reopening is planned for June 7. Two newsletters repeat this date.",
+      "Gate log entered June 10: Crew removed the closure sign and unlocked the public gate at 9 a.m."
+    ],
+    "error": [
+      "A learner equates the number of websites repeating a date with the amount of independent evidence.",
+      "Draw an arrow from each article to where it got the date. Look for an additional record that observed the actual event."
+    ]
+  },
+  "nes-113/0007.9": {
+    "title": "Match the Visual to the Question About Change",
+    "questions": [
+      {
+        "prompt": "A city wants to show where three schools are and how each school's enrollment changed from 2018 through 2023. What combination answers both parts?",
+        "options": [
+          "A location map and a line graph showing each school on the same annual scale.",
+          "A labeled location map and three drawings sized by current enrollment.",
+          "A timeline of the schools' opening dates and a list of current enrollments.",
+          "A line graph of combined enrollment and a color key identifying the three schools."
+        ],
+        "explanations": [
+          "The map answers where. The lines show the time pattern and allow direct comparisons across schools.",
+          "This locates the schools and depicts current enrollment but gives no time trend.",
+          "This shows openings and a snapshot but omits locations and the annual enrollment trend.",
+          "The aggregate line cannot show which school gained or lost students, and the key does not give locations."
+        ]
+      },
+      {
+        "prompt": "A timeline places a 1920 event 2 cm from a 1930 event. On the same scale, how far apart should events in 1930 and 1960 appear?",
+        "options": [
+          "6 cm",
+          "2 cm",
+          "3 cm",
+          "9 cm"
+        ],
+        "explanations": [
+          "Thirty years is three times the reference interval of ten years, so it takes three times the distance.",
+          "Equal label spacing would hide the unequal time gaps. Use the time scale rather than the number of events.",
+          "Three counts the ten-year intervals, not their widths. Each interval is two centimeters.",
+          "That length would represent 45 years at the stated scale, rather than 30 years."
+        ]
+      }
+    ],
+    "steps": [
+      "A class records a neighborhood store's opening in 1950, relocation in 1970, and closure in 1990. A timeline uses positions 20 years apart to show timing and equal durations.",
+      "A map shows the two locations and surrounding streets. It can answer how far the store moved but does not show how long it operated at either address.",
+      "Choose the display by asking whether the relationship is time, location, category size, or association between paired measurements."
+    ],
+    "error": [
+      "A learner spaces timeline labels evenly even when the dates are uneven.",
+      "Use a ruler and mark equal-length time intervals first. Put event labels at their actual positions, then check whether the gaps represent elapsed time."
+    ]
+  },
+  "praxis-5002/II.A.1": {
+    "title": "Turn Two Sources Into a Supported Recommendation",
+    "questions": [
+      {
+        "prompt": "Which draft uses the fictional refill evidence while avoiding a claim it cannot support?",
+        "options": [
+          "Trial a second station near the gym and measure whether it shortens the reported lines at comparable times.",
+          "Replace the hall station with a gym station, because the survey shows that the whole school enters by the gym.",
+          "Keep only the gym station, because its longer line shows students prefer it over every alternative.",
+          "Build permanent stations schoolwide, because the two reports prove that extra stations end lines."
+        ],
+        "explanations": [
+          "The two sources support a focused trial. The recommendation includes a way to test whether the change helps.",
+          "The survey covers respondents using the gym entrance. It provides no count of how the whole school enters.",
+          "Waits can reflect location or demand. The count does not measure preference or show that the hall station is unnecessary.",
+          "These reports describe an existing issue. They do not establish that permanent expansion will eliminate lines."
+        ],
+        "repeatEvidence": true
+      },
+      {
+        "prompt": "Which source use is strongest in an explanatory paragraph about the refill lines?",
+        "options": [
+          "Cite the line counts and use the survey to describe gym users’ responses.",
+          "Quote the survey twice so the paragraph contains as many references as the assignment requests.",
+          "Combine the two sources into one numeric average for student wait time.",
+          "State that students gave up and omit where the information came from."
+        ],
+        "explanations": [
+          "The two attributed sources serve different jobs: measuring the observed line and describing reported behavior.",
+          "Repeated quotations from one source do not give a second kind of evidence.",
+          "The counts and reports do not contain measured wait durations, so a time average cannot be computed.",
+          "Attribution helps a reader distinguish students' reports from direct observations and evaluate the claim."
+        ]
+      }
+    ],
+    "steps": [
+      "Read the fictional facilities report and survey. The report tells which refill station has lines, while the survey tells what some students say keeps them from using it.",
+      "Write one recommendation tied to both: Test a second refill location near the gym so students can fill bottles without joining the long line.",
+      "Describe a check rather than guaranteeing success. Compare wait times at both locations before and after the trial."
+    ],
+    "sources": [
+      "Fictional Refill Station Records",
+      "Facilities a.m. count: The gym station had a line of at least five students on four mornings. The hall station never had more than two.",
+      "Student survey: Twelve of 20 respondents who use the gym entrance reported giving up when the line was long."
+    ],
+    "error": [
+      "A writer says 12 of 20 students prove that most of the school would use the new station.",
+      "Name the respondent group and what they actually reported, then explain what result would support the recommendation after a trial."
+    ]
+  },
+  "praxis-5205/IV.K": {
+    "title": "Use Two Reading Conditions to Find the Next Teaching Step",
+    "questions": [
+      {
+        "prompt": "Which next step best matches Nia's pattern in the table?",
+        "options": [
+          "Check vowel-team decoding in new words and a printed passage.",
+          "Teach chronology first using the same passage read aloud.",
+          "Repeat the listening passage and ask the same questions for a score.",
+          "Start teaching how to distinguish a character's opinion from a fact."
+        ],
+        "explanations": [
+          "The listening response suggests she can explain the events when print is removed. Check the specific pattern that interrupted her reading.",
+          "The listening sample already shows a coherent explanation. A check of the observed misreadings is the more direct first step.",
+          "That repeats an already successful task and offers little evidence about vowel-team reading.",
+          "The record does not show a fact-opinion error. Choose instruction connected to the observed difficulty."
+        ],
+        "repeatEvidence": true
+      },
+      {
+        "prompt": "A student reads an unfamiliar passage accurately and understands a retell only after the teacher defines three terms. Which follow-up best tests transfer?",
+        "options": [
+          "Review the terms in context and have the student use them to explain a new passage.",
+          "Have the student repeat the original retell immediately after hearing the teacher's version.",
+          "Give the student a more difficult passage on an unrelated topic without checking the vocabulary.",
+          "Time another oral reading of the original passage without asking what the terms mean."
+        ],
+        "explanations": [
+          "A new passage checks whether the vocabulary learning carries beyond the original explanation.",
+          "Repeating the modeled answer can show imitation and does not test use of the terms in a new setting.",
+          "The added difficulty introduces several possible reasons for failure and makes the vocabulary effect unclear.",
+          "Fluency timing does not test whether the learner can use the language to understand an unfamiliar text."
+        ]
+      }
+    ],
+    "steps": [
+      "Compare what happens when the student reads and when similar text is read aloud. In these fictional records, Nia accurately answers listening questions but misreads several vowel teams while reading. Omar reads accurately yet misses the chain of events in both conditions.",
+      "For Nia, test print-to-sound mapping of the patterns she actually misread. For Omar, teach how to connect events, and check whether vocabulary or relevant background knowledge also needs support.",
+      "Use new matched samples to check the response. One short comparison helps plan instruction and should be combined with further observations."
+    ],
+    "evidence": {
+      "caption": "Fictional Reading Conference Records",
+      "header": [
+        "Learner",
+        "Own reading",
+        "Listening to a comparable text"
+      ],
+      "rows": [
+        [
+          "Nia",
+          "Misreads boat and float and misses the outcome",
+          "Explains the main event and outcome"
+        ],
+        [
+          "Omar",
+          "Reads accurately and lists events out of order",
+          "Lists events out of order"
+        ]
+      ]
+    },
+    "error": [
+      "A teacher puts both learners in the same rereading group because both missed a meaning question.",
+      "Record enough about word reading and meaning to tell the patterns apart. Set one next teaching goal per learner and collect a fresh sample."
+    ]
+  },
+  "praxis-5205/II.E": {
+    "title": "Test a Vowel Pattern Before Settling on a Pronunciation",
+    "questions": [
+      {
+        "prompt": "A student reads pilot with a short first vowel. Which teaching move directly targets the error?",
+        "options": [
+          "Contrast the open pi in pi/lot with a closed syllable and reblend.",
+          "Count the two vowels and read each as short before blending.",
+          "Mark the final t as silent and reread the second syllable.",
+          "Practice changing the pitch on the second syllable without examining the print."
+        ],
+        "explanations": [
+          "The open pi syllable suggests trying long i. Blending and checking meaning verify the word.",
+          "A word's vowel count does not determine its sounds. Check the written pattern of each syllable.",
+          "The error is at the first vowel. Treating the final t as silent introduces a different error.",
+          "Changing pitch can affect phrasing or stress. It does not teach how to try a different first vowel."
+        ]
+      },
+      {
+        "prompt": "After teaching a reader to decode open syllables in robot and pilot, which check shows independent application?",
+        "options": [
+          "Read basic in a new sentence and explain which pattern helped decode it.",
+          "Ask the student to repeat robot and pilot after the teacher.",
+          "Draw two pictures and have the student match them to the words read aloud.",
+          "Have the student count the letters in the two original words."
+        ],
+        "explanations": [
+          "The word changes but the open-syllable pattern still supports trying the long first vowel.",
+          "This checks repetition of familiar pronunciations and supplies the decoding decision.",
+          "Matching meaning to spoken words does not show how the student decoded a printed word.",
+          "Counting letters does not establish vowel choice or whole-word pronunciation."
+        ]
+      }
+    ],
+    "steps": [
+      "In a fictional reading sample, a student reads robot with the first vowel as short o. Write ro/bot to show the first syllable ending in a vowel.",
+      "Contrast ro with a closed syllable such as rob. Try the long vowel in ro, blend both syllables, then verify the whole word in the original sentence.",
+      "Explain that division is a strategy for generating a likely pronunciation. Some words require a different division or a different sound, so a reader checks meaning as well."
+    ],
+    "error": [
+      "A learner treats the first division attempt as a rule every word must follow.",
+      "Model a second plausible attempt when the first does not match a known spoken word. Use familiar meanings so the check is possible."
+    ]
+  },
+  "nes-890/0008.5": {
+    "title": "Choose an Assessment That Shows the Student's Own Reasoning",
+    "questions": [
+      {
+        "prompt": "A student gives accurate interpretive answers in a group, but a peer always reads the evidence first. Which measure clarifies the student's independent evidence selection?",
+        "options": [
+          "Ask the student to justify a claim from a new passage independently.",
+          "Have the student restate the peer's answer in a second group discussion.",
+          "Ask a different peer to select a line and have the student record it on a form.",
+          "Use a word-reading list and count correct words per minute."
+        ],
+        "explanations": [
+          "A new individual trial removes the peer's selection and samples the same target.",
+          "Restating the choice leaves the source of the evidence selection uncertain.",
+          "The form changes, but someone else still makes the selection being assessed.",
+          "That can show aspects of word reading, but it does not measure evidence selection."
+        ]
+      },
+      {
+        "prompt": "Which procedure best checks classwide understanding of a recently taught text feature while preserving individual evidence?",
+        "options": [
+          "Ask every student to annotate the same diagram and explain its function independently.",
+          "Ask each table group to pick a spokesperson and record only each spoken answer.",
+          "Show the correct annotation before asking students to copy it into their notebooks.",
+          "Count students who raise a hand when asked whether the diagram makes sense."
+        ],
+        "explanations": [
+          "Everyone works on the same criterion, and the teacher can identify each learner's reasoning.",
+          "The oral responses represent the spokespeople. They can hide differences within each group.",
+          "Copying shows completion, without showing who identified or understood the feature independently.",
+          "Self-reports offer some information about confidence but give no sample of demonstrated understanding."
+        ]
+      }
+    ],
+    "steps": [
+      "A class partner retell shows that two students can produce a coherent summary together. It does not reveal which student made which inference.",
+      "Use a short individual passage when planning instruction for one learner. Ask for a response and the line supporting it, then record the reasoning.",
+      "Keep the partner activity for supported practice. Use the individual evidence to decide whether a learner needs help making an inference or selecting supporting evidence."
+    ],
+    "error": [
+      "A teacher assigns a shared retell score to each pupil as proof both learned independently.",
+      "Collect one fresh individual sample with the needed access supports. Distinguish those supports from prompts that supply the answer."
+    ]
+  },
+  "nes-890/0006.6": {
+    "title": "Use a Picture to Extend a Claim From the Text",
+    "questions": [
+      {
+        "prompt": "Which interpretation uses the narration and illustration description accurately?",
+        "options": [
+          "Raya plans to reach the dock, and the branch may block the direct route.",
+          "Raya reaches the dock before the rain by taking the unmarked path.",
+          "Raya sets out to clear the branch from the path so others can pass.",
+          "The unmarked path leads to the dock because it appears beside the main route."
+        ],
+        "explanations": [
+          "The dock sign and departure support the goal, while the illustrated obstruction supports a possible complication.",
+          "Neither source shows her arrival, so the route and outcome remain uncertain.",
+          "The branch creates a possible obstacle. The sentence gives no branch-clearing purpose.",
+          "Proximity in the picture does not establish the path's destination."
+        ],
+        "repeatEvidence": true
+      },
+      {
+        "prompt": "A character says, “I’m ready,” while an illustration shows a packed bag beside the door and a coat still on its hook. What question best checks integration of the two sources?",
+        "options": [
+          "What supports the claim of readiness, and what might still be unfinished?",
+          "How many words did the character say on the page?",
+          "What color is the bag, and how many hooks are pictured?",
+          "Does the character always tell the truth, based only on this one picture?"
+        ],
+        "explanations": [
+          "The reader has to connect the claim to visual evidence and distinguish readiness from an action the image does not show.",
+          "Counting words uses one source and gives no evidence about the meaning of the picture.",
+          "This locates visual details but does not relate them to what the character said.",
+          "A single scene does not establish a stable trait. Ask about the specific statement and visible evidence."
+        ]
+      }
+    ],
+    "steps": [
+      "Read the fictional narration and the written description of the illustration as separate sources. The sentence gives a planned goal. The picture shows a possible barrier that the sentence never names.",
+      "Combine them cautiously: Raya intended to reach the dock, but a downed branch may force her to change paths.",
+      "Compare with the next page to confirm what she actually did. An illustration can supply evidence without proving what happens next."
+    ],
+    "sources": [
+      "Original Text and Illustration Description",
+      "Narration: Raya checked the dock sign and set off before the rain.",
+      "Illustration description: A low branch lies across the path to the dock. A second path goes around it but has no destination marker."
+    ],
+    "error": [
+      "A learner says the illustration proves Raya used the alternate path.",
+      "Ask the learner to point to something shown, then say what they are inferring from it. Check the later action if the story gives it."
+    ]
+  },
+  "praxis-5025/oral-language-development": {
+    "title": "Respond to Identical Silence With Different Supports",
+    "questions": [
+      {
+        "prompt": "Which response best follows the evidence about the two learners in the table?",
+        "options": [
+          "Give Rae partner rehearsal and model language Sol can use to explain how events connect.",
+          "Offer both learners the same word-labeling drill before allowing story discussion.",
+          "Ask Rae to retell first in front of the group and ask Sol to copy picture labels.",
+          "Give both children the model retell and score any repeated line as independent language."
+        ],
+        "explanations": [
+          "The first support changes the conversational setting. The second targets an observed difficulty in linking events.",
+          "Rae already produces a detailed retell. Neither observation identifies word labeling as the common need.",
+          "This raises the participation demand for Rae and leaves Sol's event relationships unaddressed.",
+          "Repeating a provided line is supported production and cannot establish each child's independent language use."
+        ],
+        "repeatEvidence": true
+      },
+      {
+        "prompt": "Which follow-up best shows that a picture sequence helped Sol learn to connect events?",
+        "options": [
+          "Use new pictures and fewer prompts, and listen for Sol’s event links.",
+          "Show the practiced pictures again and count the nouns that Sol names.",
+          "Repeat the exact modeled sentence and ask Sol to echo it more quickly.",
+          "Ask whether Sol enjoyed the first story and use a smile as evidence of learning."
+        ],
+        "explanations": [
+          "The new story and reduced prompting test whether Sol can use the language to reason across events.",
+          "Naming objects can be a strength. The target concerns connections among events.",
+          "An echo can support practice but does not show independent use in a new sample.",
+          "Engagement is worth observing, but it does not demonstrate the language connection."
+        ]
+      }
+    ],
+    "steps": [
+      "Two children are quiet during a whole-group story discussion. Rae tells a detailed version to a partner later. Sol points to pictures but has difficulty stating how events connect in both settings.",
+      "Offer Rae a private rehearsal before a voluntary turn. Offer Sol a picture sequence and model a sentence that connects two actions.",
+      "Listen again on a new story. Look for an independently shared idea from Rae and a clearer connection between events from Sol. Use additional observations and family input if the pattern persists."
+    ],
+    "evidence": {
+      "caption": "Fictional Classroom Observations",
+      "header": [
+        "Learner",
+        "Whole group",
+        "Partner discussion"
+      ],
+      "rows": [
+        [
+          "Rae",
+          "Quiet",
+          "Uses complete ideas in a detailed retell"
+        ],
+        [
+          "Sol",
+          "Quiet",
+          "Names pictured objects but does not link the events"
+        ]
+      ]
+    },
+    "error": [
+      "A teacher interprets silence in a group as evidence that both children lack story vocabulary.",
+      "Compare settings and response types. A familiar partner or more wait time may help one learner, while another may need an explicit language model."
+    ]
+  },
+  "praxis-5005/III.F.2": {
+    "title": "Use Repeated Readings to Judge an Apparent Difference",
+    "questions": [
+      {
+        "prompt": "What is the best conclusion from the helicopter trial table?",
+        "options": [
+          "B’s mean was slightly higher, but the trial readings overlap.",
+          "B always stayed in the air longer, because its longest flight was 2.2 seconds.",
+          "A has the higher mean because its readings are closer together.",
+          "A and B had identical results because some readings match."
+        ],
+        "explanations": [
+          "This distinguishes a descriptive result from a reliable difference between designs.",
+          "B also had a 1.8-second flight, the same as A's shortest flight. A maximum says little about every run.",
+          "Consistency describes spread. It does not determine which mean is higher.",
+          "Matching readings show overlap, while the full sets and their means still differ."
+        ],
+        "repeatEvidence": true
+      },
+      {
+        "prompt": "Two students' stopwatches differ by about 0.3 s when timing the same flight. The measured difference between two designs is about 0.1 s. What action best addresses the problem?",
+        "options": [
+          "Use the same video timing rule and repeat trials for both designs.",
+          "Average these two stopwatch values and report the result to four decimals.",
+          "Use the larger stopwatch value for the design expected to fly longer.",
+          "Reduce the number of trials so observers can take more time between releases."
+        ],
+        "explanations": [
+          "The technique reduces inconsistent reaction-time decisions, which are larger than the apparent design effect.",
+          "Extra decimals do not remove inconsistent timing. Report precision consistent with the method.",
+          "Choosing the reading based on the expectation biases the comparison.",
+          "Fewer trials provide less information about variability and do not standardize the timing rule."
+        ]
+      }
+    ],
+    "steps": [
+      "A class tests two paper helicopter shapes with the same release height. Time the flights three times per shape and keep the original readings.",
+      "The first shape's mean is 1.9 s and the second's is 2.0 s. The ranges overlap: 1.8–2.0 s for the first and 1.8–2.2 s for the second.",
+      "The second mean is higher in this small sample. Collect more trials with a consistent release and video timing before claiming a reliable design advantage."
+    ],
+    "evidence": {
+      "caption": "Fictional Helicopter Trials",
+      "header": [
+        "Shape",
+        "Trial 1",
+        "Trial 2",
+        "Trial 3"
+      ],
+      "rows": [
+        [
+          "A",
+          "1.8 s",
+          "2.0 s",
+          "1.9 s"
+        ],
+        [
+          "B",
+          "2.2 s",
+          "1.8 s",
+          "2.0 s"
+        ]
+      ]
+    },
+    "error": [
+      "A learner concludes that the largest single observation proves shape B is better.",
+      "Circle the largest and smallest readings for each shape. Ask how much the reading changes between trials without changing the design."
+    ]
+  },
+  "praxis-5005/I.B.1": {
+    "title": "Trace a Grain From Rock to Deposit",
+    "questions": [
+      {
+        "prompt": "A crack widens in a boulder and flakes form. Later, a stream carries the flakes to a pool where they settle. Which sequence fits the observations?",
+        "options": [
+          "Weathering, then erosion, then deposition.",
+          "Erosion, then weathering, then deposition.",
+          "Weathering, then deposition, then erosion.",
+          "Deposition, then weathering, then erosion."
+        ],
+        "explanations": [
+          "Breaking, moving, and settling correspond to the three observations in that order.",
+          "The first event makes fragments. Transport begins in the second event.",
+          "Transport precedes settling. The stream moves the flakes before they reach the pool.",
+          "The first observation concerns a crack in the original rock. Settling is the last event."
+        ]
+      },
+      {
+        "prompt": "A stream tray has the same slope for both runs. Adding a flat basin at the end creates a pile of sand there. What observation best supports deposition in the basin?",
+        "options": [
+          "Sand carried into the basin settles and remains after drainage.",
+          "A dry clod at the top of the slope breaks into smaller pieces before the run.",
+          "Particles continue past the basin and leave the tray in suspension.",
+          "The water is cloudy upstream before the basin is added."
+        ],
+        "explanations": [
+          "The evidence shows the sediment was transported and then left behind in that location.",
+          "That is evidence about physical weathering at the source, not deposition in the basin.",
+          "Those particles are still being transported through the basin.",
+          "Cloudy water may contain moving sediment but does not show where it settled."
+        ]
+      }
+    ],
+    "steps": [
+      "Picture a rock at the top of a slope. Water in a crack freezes, expands, and helps a piece break loose. Breaking rock into pieces is physical weathering.",
+      "After rain, running water picks up that grain and moves it downhill. That transport is erosion.",
+      "Where the water enters a broad, quieter basin, the grain can settle. Material left behind is deposited."
+    ],
+    "model": "sediment",
+    "error": [
+      "A learner sees rock fragments at the base of a hill and calls everything weathering.",
+      "Give the learner a paper grain to move through a labeled slope model. At each stop, ask whether the material changed, moved, or settled."
+    ]
+  },
+  "nes-114/0007.5": {
+    "title": "Compare Shadow Size While Keeping Other Distances Fixed",
+    "questions": [
+      {
+        "prompt": "The card is moved toward a fixed point light while the screen stays in place. What should happen to the shadow?",
+        "options": [
+          "The shadow gets wider even though the dimensions of the card stay the same.",
+          "The shadow gets smaller because the card is farther from the screen.",
+          "The shadow keeps its size because the card's dimensions stay the same.",
+          "The shadow disappears because a closer card receives more light."
+        ],
+        "explanations": [
+          "The card blocks a wider region on the distant screen when it is closer to the source of the spreading rays.",
+          "That extra distance lets the blocked region spread farther before reaching the screen, so the size increases.",
+          "Shadow size also depends on the geometry of the light, card, and screen.",
+          "The opaque card still blocks light. Brightness at the card does not make it transparent."
+        ]
+      },
+      {
+        "prompt": "What plan best tests how card position affects a shadow's width?",
+        "options": [
+          "Move the same card through marked positions with a fixed light and screen.",
+          "Use a larger card each time the card is moved closer to the light.",
+          "Move the screen and light together whenever the card changes position.",
+          "Move the card to two positions and estimate each shadow with different units."
+        ],
+        "explanations": [
+          "Only card position changes. Width can be measured with the same scale at each position.",
+          "Card size and position both change, so either could contribute to the result.",
+          "Altering all distances makes it hard to identify which geometric change caused the effect.",
+          "Using incompatible units without conversion makes the comparison difficult. Hold the measurement method constant."
+        ]
+      }
+    ],
+    "steps": [
+      "Put a card between a small light and a screen. Keep the light and screen fixed. Observe the outline with the card near the screen.",
+      "Move the same card closer to the light. The card blocks rays that spread outward across more of the distant screen, so the shadow grows.",
+      "Use the same card, screen, and light to isolate distance. Repeat at two marked positions and measure the widest part of each shadow."
+    ],
+    "model": "shadow",
+    "error": [
+      "A learner changes the size of the card and moves the light, then attributes the change to light distance alone.",
+      "Place tape marks for fixed objects and change only the card position. Repeat the comparison with the same card."
+    ]
+  },
+  "praxis-5091/assessment-design-and-instructional-decisions": {
+    "title": "Record the Decision and the Execution Separately",
+    "questions": [
+      {
+        "prompt": "The learner chooses an open partner consistently but throws behind that partner. What is the best next teaching move?",
+        "options": [
+          "Model leading a moving receiver and track placement separately from choice.",
+          "Reteach the definition of an open partner and score only correct choices.",
+          "Have the receiver remain still and count all completed passes as good choices.",
+          "Score every pass as a failure until the learner places it accurately."
+        ],
+        "explanations": [
+          "The record isolates a placement difficulty. Keeping the choice score checks whether the tactical skill stays intact.",
+          "Correct choices are already consistent. This plan offers no instruction or measure for throwing placement.",
+          "This may simplify practice, but the completion score still blends a choice with its execution.",
+          "One total hides useful evidence of correct tactical decisions and does not describe what to teach."
+        ]
+      },
+      {
+        "prompt": "Which new assessment best measures whether a learner can choose an open receiver without being helped?",
+        "options": [
+          "Use a new defender arrangement and record the receiver selected before each throw.",
+          "Use the practiced arrangement and let the teacher point to the receiver before each throw.",
+          "Remove defenders and score the fastest completed pass in each trial.",
+          "Tell all receivers to move to the same cone and score only arm mechanics."
+        ],
+        "explanations": [
+          "Changing the arrangement tests the choice, and scoring before the throw separates it from execution.",
+          "The cue supplies the decision, so the result does not establish independent selection.",
+          "With no defender there is little evidence about choosing an open route, and speed is a different criterion.",
+          "The setup removes the meaningful choice and shifts the assessment to execution form."
+        ]
+      }
+    ],
+    "steps": [
+      "In a small-sided passing drill, assess the decision to choose an open partner before evaluating pass accuracy. One short mark per trial can record each outcome.",
+      "A learner may choose the open partner on four of five trials and complete only one pass. That points to an execution need more than a recognition need under these conditions.",
+      "Keep the decision task, model one passing cue, and compare both outcomes again with an equivalent but unfamiliar arrangement."
+    ],
+    "error": [
+      "A teacher scores every incomplete pass as a tactical mistake.",
+      "Record the intended receiver before the ball is sent. Then score the result of the throw independently, so instruction can address the right issue."
+    ]
+  },
+  "nes-516/observing-and-recording-learning": {
+    "title": "Select an Observation Method That Matches the Skill",
+    "questions": [
+      {
+        "prompt": "Which observation best answers whether a learner consistently lands with control?",
+        "options": [
+          "Record the share of landings that meet the control criterion.",
+          "Record how many turns the learner takes during class.",
+          "Record whether the learner can name the landing cues after class.",
+          "Record the longest jump and use it as the landing score."
+        ],
+        "explanations": [
+          "The numerator and total show the proportion of successful attempts using a consistent observable rule.",
+          "Turn count measures opportunity. It does not establish the quality of the landings.",
+          "The answer measures knowledge of cues. The target here is observed performance.",
+          "Distance and control are different outcomes. A long jump can end in an uncontrolled landing."
+        ]
+      },
+      {
+        "prompt": "One student shows six controlled landings in eight tries, and a second shows four in five. What conclusion is justified?",
+        "options": [
+          "The second has a higher observed success rate in this small sample.",
+          "The first has a higher observed success proportion because six is greater than four.",
+          "Both have the same proportion because both missed fewer than three landings.",
+          "The second is definitively more skilled because four of five exceeds six of eight."
+        ],
+        "explanations": [
+          "Four of five is 80 percent and six of eight is 75 percent. More comparable trials would improve confidence.",
+          "Comparing only successful counts ignores the different numbers of opportunities.",
+          "Having small miss counts does not make the fractions equal. Use each student's total attempts.",
+          "The observed proportion is higher, but small trial samples do not establish a reliable general difference."
+        ]
+      }
+    ],
+    "steps": [
+      "A PE teacher wants to know how often students clear the landing zone after a jump and whether they land with control. Define the two behaviors so another observer can spot them.",
+      "Record one mark for each controlled landing out of a known number of jumps, and note whether the student clears the zone before the next turn.",
+      "Check again in a different station where the zone is marked differently but the expectations stay the same."
+    ],
+    "error": [
+      "A teacher counts only the number of jumps and assumes more jumps mean better landings.",
+      "Give each trial a separate control mark and a separate clearance mark. Compare proportion of successful trials when learners have different numbers of turns."
+    ]
   }
 };
 
@@ -1658,6 +2698,86 @@ function lessonModelStrip(parts, filled) {
 }
 
 const lessonModels = {
+  tileBorder: {
+    label: "Rearrange Six Square Tiles",
+    prediction: "Predict whether the boundary will stay the same when the six tiles are rearranged.",
+    states: [
+      ["Build one long row", "One row of six tiles covers six square units. The boundary measures 14 units.", [6, 14]],
+      ["Build two shorter rows", "Two rows of three tiles still cover six square units. The boundary is now 10 units.", [3, 10]]
+    ],
+    draw: ([columns, length]) => `<div class="lesson-tile-border">
+      <div class="lesson-tiles" style="--columns:${columns}">${lessonModelMarks(6)}</div>
+      <span>Area: 6 square units · Boundary: ${length} units</span>
+    </div>`
+  },
+  fractionDifference: {
+    label: "Remove Equal Pieces From the Same Whole",
+    prediction: "How many pieces will remain when one fourth is taken away?",
+    states: [
+      ["Shade five sixths", "First, shade five of the six equal parts.", [6, 5, 0]],
+      ["Mark twelfths", "Partition each sixth into two. The same shaded length is now ten twelfths.", [12, 10, 0]],
+      ["Take away one fourth", "One fourth equals three twelfths. Remove three of the ten shaded parts to leave seven twelfths.", [12, 7, 3]]
+    ],
+    draw: ([parts, remaining, removed]) => `<div class="lesson-model-strip" style="--parts:${parts}">
+      ${lessonModelMarks(remaining)}${'<i class="removed"></i>'.repeat(removed)}${'<i class="unfilled"></i>'.repeat(parts - remaining - removed)}
+    </div>${removed ? '<span>Striped pieces were removed.</span>' : ''}`
+  },
+  unitGroups: {
+    label: "Extend a Constant Rate",
+    prediction: "If two more trays are added, predict how many more counters will be needed.",
+    states: [
+      ["Fill three trays", "Three trays filled with four starters each hold twelve starters.", 3],
+      ["Fill five trays", "Five trays at the same rate hold twenty starters. Two added trays need eight more starters.", 5]
+    ],
+    draw: count => `<div class="lesson-trays">${Array.from({ length: count }, () => `<span>${lessonModelMarks(4)}</span>`).join("")}</div>`
+  },
+  layers: {
+    label: "Build a Box in Layers",
+    prediction: "How many unit cubes will the second layer add?",
+    states: [
+      ["Show the bottom layer", "The bottom layer has two rows of three cubes, for six cubic units.", 1],
+      ["Add the top layer", "Two layers have six cubes each. The complete box holds twelve cubic units.", 2]
+    ],
+    draw: count => `<div class="lesson-cube-layers">${Array.from({ length: count }, (_, index) =>
+      `<div><span>Layer ${index + 1}</span><div class="lesson-tiles" style="--columns:3">${lessonModelMarks(6)}</div></div>`).join("")}</div>`
+  },
+  siteMap: {
+    label: "Compare Site Criteria",
+    prediction: "Predict which location will meet both rules before turning on both layers.",
+    states: [
+      ["Show the walking routes", "Mill is 300 m away, Birch is 550 m away, and Pine is 800 m away. Mill and Birch meet the distance rule.", 0],
+      ["Show the flood zone", "Mill is inside the flood zone. Birch and Pine are outside the zone.", 1],
+      ["Show both criteria", "Only Birch is outside the flood zone and within the 600 m walking limit.", 2]
+    ],
+    draw: state => `<div class="lesson-site-map">${[["Mill", 300, true], ["Birch", 550, false], ["Pine", 800, false]].map(([name, distance, flood]) =>
+      `<span class="${state !== 0 && flood ? "flood" : ""}${state === 2 && !flood && distance <= 600 ? " eligible" : ""}">
+        <b>${name}</b>${state !== 1 ? `<small>${distance} m</small>` : ""}${state !== 0 ? `<small>${flood ? "Inside zone" : "Outside zone"}</small>` : ""}
+      </span>`).join("")}</div>`
+  },
+  sediment: {
+    label: "Follow One Grain Down the Slope",
+    prediction: "Decide where the grain changes, where it moves, and where it is left behind.",
+    states: [
+      ["Break a fragment loose", "Weathering: the parent rock breaks and a grain forms at the top of the slope.", 0],
+      ["Carry the grain", "Erosion: running water carries the grain down the slope.", 1],
+      ["Let the grain settle", "Deposition: the grain settles on the basin floor as the flow slows.", 2]
+    ],
+    draw: step => `<div class="lesson-sediment-path">
+      ${["Rock", "Slope", "Basin"].map((label, index) => `<span>${label}${step === index ? "<i></i>" : ""}</span>`).join("")}
+    </div>`
+  },
+  shadow: {
+    label: "Move a Card Between a Light and Screen",
+    prediction: "Which card position makes the wider shadow on the screen?",
+    states: [
+      ["Card closer to the screen", "The blocked rays cover a smaller part of the screen.", [70, 13]],
+      ["Card closer to the light", "The same card blocks a wider region on the screen when it is closer to the light.", [38, 24]]
+    ],
+    draw: ([card, halfShadow]) => `<div class="lesson-shadow-stage" style="--card:${card}%;--top:${50 - halfShadow}%;--bottom:${50 + halfShadow}%">
+      <span class="lesson-shadow-light"></span><span class="lesson-shadow-beam"></span>
+      <span class="lesson-shadow-card"></span><span class="lesson-shadow-screen"></span><span class="lesson-shadow-blocked"></span>
+    </div><div class="lesson-shadow-labels"><span>Light</span><span>Screen</span></div>`
+  },
   array: {
     label: "Account for the Four Partial Products",
     states: [
@@ -1770,6 +2890,7 @@ function lessonModel(key) {
   const [, summary, state] = model.states[0];
   return `<div class="lesson-model" data-lesson-model="${key}">
     <h3>${model.label}</h3>
+    ${model.prediction ? `<p>${model.prediction}</p>` : ""}
     <div class="lesson-model-controls" role="group" aria-label="${model.label}">
       ${model.states.map(([label], index) => `<button type="button" class="button" data-lesson-state="${index}" aria-pressed="${index === 0}">${label}</button>`).join("")}
     </div>
@@ -1792,7 +2913,7 @@ document.addEventListener("click", event => {
 });
 
 function peWorkedPractice(id) {
-  const exam = id === "adapted-pe-ieps-and-disability-supports" ? "nes-516" : "praxis-5091";
+  const exam = Object.hasOwn(lessonWorkedCases, "nes-516/" + id) ? "nes-516" : "praxis-5091";
   const entry = exam + "/" + id;
   const lesson = lessonWorkedCases[entry];
   if (!lesson) return "";

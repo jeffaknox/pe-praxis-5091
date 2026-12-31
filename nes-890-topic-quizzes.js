@@ -924,7 +924,19 @@ function nes114IncorrectFeedback(item, choice) {
 function readingTopicQuiz(exam, id) {
   const questions = literacyQuizItems(exam, id);
   const total = questions.length;
-  const keyPositions = shuffled(Array.from({ length: total }, (_, index) => index % (questions[index].options.length)));
+  const keyPositions = [];
+  const byOptionCount = new Map();
+  questions.forEach((item, index) => {
+    const count = item.options.length;
+    if (!byOptionCount.has(count)) byOptionCount.set(count, []);
+    byOptionCount.get(count).push(index);
+  });
+  for (const [count, indices] of byOptionCount) {
+    const positions = shuffled(Array.from({ length: count }, (_, index) => index));
+    shuffled(indices).forEach((index, offset) => {
+      keyPositions[index] = positions[offset % count];
+    });
+  }
   return `
     ${lessonWorkedPractice(exam, id)}
     <section class="subsection concept-check" aria-labelledby="nes-topic-quiz-title">
