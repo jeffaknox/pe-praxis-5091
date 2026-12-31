@@ -7,6 +7,8 @@ function nesReviewItem(source, index) {
   }
   if (Object.hasOwn(nesModes, source)) {
     const [code, ...question] = nesModes[source].items[index] ?? [];
+    const lesson = source === "exam" && nes516FullExamLesson(index);
+    if (lesson) return { question, route: "nes/lesson/" + lesson.id, title: lesson.title };
     return code && { question, route: "nes/competency/" + code };
   }
   const lesson = nesLessonById.get(source);
@@ -56,9 +58,10 @@ function nesMissedPage() {
       "Retry missed and skipped questions. A correct answer clears the question from this list." :
       "Your review list is empty. Questions appear here after an incorrect answer or when you skip them in a submitted assessment.") +
     '<p id="nes-missed-status" role="status">' + entries.length + ' to review</p>' +
-    entries.map(({key, question, route}, index) =>
+    entries.map(({key, question, route, title}, index) =>
       '<section class="lesson subsection" data-nes-missed-item="' + html(key) + '">' +
-      nesQuestion(question, index, undefined, '<p class="meta"><a href="#' + html(route) + '">Study this topic</a></p>') +
+      nesQuestion(question, index, undefined, '<p class="meta"><a href="#' + html(route) + '">' +
+        html(title ? "Study " + title : "Study this topic") + '</a></p>') +
       '</section>').join("") +
     '<div class="actions">' + button("Open NES Practice", "nes/practice") + '</div></div>';
 }

@@ -85,16 +85,22 @@ function literacyPracticePool(exam) {
     readingAssessmentItems(kind).forEach((item, index) => {
       const key = literacyAssessmentPracticeKey(kind, index, readingAssessments[kind].optionRevision);
       const wrong = item.correct && item.options.map((_, option) => option).filter(option => !item.correct.includes(option));
-      const options = wrong ? [
+      const selections = wrong ? [
         item.correct,
         [item.correct[0], wrong[0]],
         [item.correct[1], wrong[1]]
-      ].map(pair => readingAssessmentOptionText(item, pair)) : item.options;
+      ] : item.options.map((_, option) => option);
+      const options = wrong ? selections.map(pair => readingAssessmentOptionText(item, pair)) : item.options;
       const topicCode = item.topic || (exam === "praxis-5205" ?
         (kind === diagnostic ? literacyDiagnosticTopics[kind] : fullExamLiteracyTopics[exam])?.[index] : undefined);
       const topic = literacyTopicByExam[exam].get(topicCode);
+      const explanations = kind === full && item.numeric === undefined ? selections.map((selected, option) => {
+        const reviewModel = { kind, attempt: { optionRevision: readingAssessments[kind].optionRevision } };
+        const feedback = fullExamFeedback(reviewModel, { ...item, number: index + 1, selected, right: option === 0 });
+        return feedback.map(({ label, text }) => [label, text].filter(Boolean).join(". ")).join(" ") || item.explanation;
+      }) : item.correct ? undefined : item.explanations;
       const practiceItem = {
-        ...item, options, explanations: item.correct ? undefined : item.explanations,
+        ...item, options, explanations, numericFullExam: kind === full && item.numeric !== undefined ? kind : undefined,
         answer: 0, assessment: true, topic: topicCode, path: item.path || topic?.path || guide.route + "/" + item.section
       };
       add(key, practiceItem);
@@ -305,7 +311,9 @@ function literacyAnswerFeedback(item, selected) {
     return nes114IncorrectFeedback(item, selected) +
       (item.path ? `<p><a href="#${html(item.path)}">Review the lesson</a></p>` : "");
   }
-  const explanation = item.explanations?.[selected] || item.explanation || "";
+  const numericNote = item.numericFullExam && fullExamFeedback(
+    { kind: item.numericFullExam, attempt: {} }, { ...item, selected, right: correct })[0]?.text;
+  const explanation = numericNote ? numericNote + " " + item.explanation : item.explanations?.[selected] || item.explanation || "";
   const right = correct ? "" : `<br>Correct answer · ${html(item.numeric === undefined ? item.options[item.answer] : readingAssessmentOptionText(item))}`;
   const reasoning = !correct && selected !== undefined && item.explanations?.[item.answer] && !explanation.includes(item.explanations[item.answer])
     ? " " + item.explanations[item.answer] : "";

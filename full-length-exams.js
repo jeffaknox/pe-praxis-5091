@@ -414,7 +414,11 @@ function fullExamOutcomes(model) {
     const lesson=topicById.get(item.lesson);
     return {...item, selected:item.response, right:item.correct, path:lesson?topicRoute(lesson):"study", skill:lesson?.title||"Study Lessons"};
   });
-  if (model.kind==="nes-516") return model.items.map((item,index)=>({...item,selected:model.answers[index],right:model.answers[index]===0}));
+  if (model.kind==="nes-516") return model.items.map((item,index)=>{
+    const lesson=nes516FullExamLesson(model.attempt.order[index]);
+    return {...item,selected:model.answers[index],right:model.answers[index]===0,
+      path:lesson?"nes/lesson/"+lesson.id:item.path,skill:lesson?.title||item.skill};
+  });
   const exam=model.kind==="full-exam"?"praxis-5205":model.kind.replace(/-full-exam$/,"");
   return readingAssessmentItemResults(model.kind,model.attempt).map(item=>{
     const topic=literacyTopicByExam[exam].get(item.topic||fullExamLiteracyTopics[exam]?.[item.number-1]);
@@ -423,23 +427,39 @@ function fullExamOutcomes(model) {
   });
 }
 
+function nes516FullExamLesson(bankIndex) {
+  return nesLessonById.get(nes516FullExamLessons[bankIndex]);
+}
+
 function fullExamOptionText(model,item,correct=false) {
   if (model.kind==="praxis-5091") return correct?item.choices[0]:item.selected;
   const choice=correct?(item.numeric!==undefined?undefined:item.correct||0):item.selected;
   return readingAssessmentOptionText(item,choice);
 }
 
-function fullExamFeedback(item) {
-  if (item.selected==null || item.right) return "";
+function fullExamFeedback(model,item) {
+  if (item.selected==null || item.right) return [];
+  // These two forms preserve different distractors for attempts from before the wording review.
+  const earlierLiteracyForm = (model.kind === "full-exam" || model.kind === "nes-890-full-exam") &&
+    model.attempt.optionRevision !== 1;
+  const notes = earlierLiteracyForm ? undefined :
+    fullExamAnswerNotes[model.kind]?.get(item.id || item.key || String(item.number));
   if (Array.isArray(item.correct)) {
-    const extra=item.selected.filter(index=>!item.correct.includes(index)).map(index=>item.options[index]);
-    const omitted=item.correct.filter(index=>!item.selected.includes(index)).map(index=>item.options[index]);
-    return [extra.length?"Extra selection"+(extra.length>1?"s":"")+": "+extra.join(" · "):"",
-      omitted.length?"Correct option"+(omitted.length>1?"s":"")+" left out: "+omitted.join(" · "):""].filter(Boolean).join(". ");
+    const extra=item.selected.filter(index=>!item.correct.includes(index)).map(index=>({
+      label:"Incorrect selection · "+item.options[index],text:notes?.[index] || item.explanations?.[index]
+    }));
+    const omitted=item.correct.filter(index=>!item.selected.includes(index)).map(index=>({
+      label:"Correct option left out · "+item.options[index],text:notes?.[index]
+    }));
+    return [...extra,...omitted];
   }
-  if (item.numeric !== undefined) return "The entered value is not equivalent to the expected result. Follow the calculation below and check the requested units or form.";
-  const specific=item.explanations?.[item.selected];
-  return specific&&specific!==item.explanation?specific:"";
+  if (item.numeric !== undefined) {
+    const matches = Object.entries(praxis5003NumericMistakes[item.id] || {})
+      .find(([value]) => praxis5003NumericCorrect(item.selected, Number(value)));
+    return [{text:matches?.[1] || notes?.[0] || "Work through the calculation below and check the requested units or form."}];
+  }
+  const specific=notes?.[item.selected-1] || item.explanations?.[item.selected];
+  return specific && specific!==item.explanation ? [{text:specific}]:[];
 }
 
 function fullExamStudyGuide(model,outcomes) {
@@ -459,7 +479,7 @@ function fullExamStudyGuide(model,outcomes) {
       <ol class="refs science-study-priorities">${priorities.map(([path,{title,rows,wrong}])=>`<li><h3>${html(title)}</h3>
         <p class="meta">${wrong} incorrect · ${rows.length-wrong} unanswered</p>
         <a href="#${html(path)}">Study ${html(title)}</a>
-        <ul>${rows.map(({item,index})=>`<li><button type="button" class="button" data-full-jump="${index}">Question ${index+1}</button> ${html(item.explanation)}</li>`).join("")}</ul>
+        <ul>${rows.map(({item,index})=>`<li><button type="button" class="button" data-full-jump="${index}">Question ${index+1}</button> ${html(fullExamFeedback(model,item).map(({label,text})=>text || label).join(" ") || item.explanation)}</li>`).join("")}</ul>
       </li>`).join("")}</ol>`:"<p>You answered every selected-response question correctly.</p>"}
     ${model.written.length?`<h3>Written Response Follow-Up</h3><ul class="refs">${model.written.map((item,index)=>
       `<li><button class="button" type="button" data-full-jump="${model.items.length+index}">Written Response ${index+1}</button>
@@ -474,15 +494,17 @@ function fullExamSelectedReview(model,outcomes) {
   return `<section class="lesson subsection"><h2>Review Every Answer</h2>
     ${outcomes.map((item,index)=>{
       const status=item.right?"Correct":item.selected==null?"Unanswered":"Incorrect";
-      const feedback=fullExamFeedback(item);
+      const feedback=fullExamFeedback(model,item);
       const correct=fullExamOptionText(model,item,true);
       return `<section class="science-exam-result-item">
         <div class="science-exam-item-title"><h3 id="full-exam-heading-${index}" tabindex="-1">Question ${index+1} · ${status}</h3>${fullExamFlag(model,index,true)}</div>
         <p>${html(item.prompt)}</p>${item.exhibit?.()??""}
         <p>Your answer · ${html(item.selected==null?"Unanswered":fullExamOptionText(model,item))}</p>
-        ${item.right?"":`<p>${item.correct?"Correct answers":"Correct answer"} · ${html(correct)}</p>`}
-        ${feedback?`<p>${html(feedback)}</p>`:""}
-        ${!item.right&&item.selected!=null?`<p><strong>How to Solve It</strong></p>`:""}
+        ${item.right?"":`<p>${Array.isArray(item.correct)?"Correct answers":"Correct answer"} · ${html(correct)}</p>`}
+        ${feedback.length?`<p><strong>What to Revisit</strong></p>${feedback.some(note=>note.label)
+          ? `<ul class="refs">${feedback.map(({label,text})=>`<li><strong>${html(label)}</strong>${text?" "+html(text):""}</li>`).join("")}</ul>`
+          : feedback.map(({text})=>`<p>${html(text)}</p>`).join("")}`:""}
+        ${!item.right&&item.selected!=null?`<p><strong>Why the Correct Answer Works</strong></p>`:""}
         <p>${html(item.explanation)}</p>${item.right?"":`<p><a href="#${html(item.path)}">Review ${html(item.skill)}</a></p>`}</section>`;
     }).join("")}
   </section>`;
