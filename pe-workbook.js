@@ -104,6 +104,10 @@ const peAccessCaseTopics = new Set([
 ]);
 
 function peWorkbookDecisionCase(id) {
+  return peWorkedPractice(id) + peWorkbookComparison(id);
+}
+
+function peWorkbookComparison(id) {
   if (peFacilityCaseTopics.has(id)) return `<details class="lesson subsection extra-reading">
     <summary>Compare Two Facility Changes</summary>
     <p>The class will practice sending a foam ball to a partner. After the activity moves indoors, a column blocks the teacher’s view of one lane. In another part of the room, a taped boundary is hard to distinguish from the floor, but the route is clear and visible from the teacher’s position.</p>

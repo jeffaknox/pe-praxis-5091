@@ -35,9 +35,17 @@ function literacyPracticePool(exam) {
     (literacyChecks.get(exam + "-" + section.id + "-check") || []).forEach((item, index) =>
       add("section:" + section.id + ":" + index, { ...item, section: section.id, path: guide.route + "/" + section.id }));
   }
+  function addLessonItems(id, withLocation) {
+    const { items, retired } = reviseLessonQuiz(exam, id, baseLiteracyQuizItems(exam, id));
+    const key = (item, index) => item.reviewKey ?? ("topic:" + id + ":" + index);
+    items.forEach((item, index) => add(key(item, index), { ...withLocation(item), answer: 0 }));
+    for (const { item, index } of retired) {
+      add(key(item, index), { ...withLocation(item), answer: 0, assessment: true });
+    }
+  }
   for (const topic of literacyTopicByExam[exam].values()) {
-    literacyQuizItems(exam, topic.id).forEach((item, index) => add(item.reviewKey ?? ("topic:" + topic.id + ":" + index), {
-      ...item, answer: 0, section: topic.section.id, topic: topic.id, path: exam === nes113Exam ? topic.path : item.path || topic.path
+    addLessonItems(topic.id, item => ({
+      ...item, section: topic.section.id, topic: topic.id, path: exam === nes113Exam ? topic.path : item.path || topic.path
     }));
   }
   if (exam === "praxis-5205") {
@@ -67,7 +75,7 @@ function literacyPracticePool(exam) {
   }
   if (exam === praxis5003Exam) {
     for (const [skillId] of praxis5003SkillLessons) {
-      praxis5003SkillQuiz(skillId).forEach((item, index) => add("topic:" + skillId + ":" + index, { ...item, answer: 0 }));
+      addLessonItems(skillId, item => item);
     }
   }
   if (exam === nes113Exam) {
@@ -114,6 +122,10 @@ function literacyPracticePool(exam) {
 }
 
 function literacyQuizItems(exam, id) {
+  return reviseLessonQuiz(exam, id, baseLiteracyQuizItems(exam, id)).items;
+}
+
+function baseLiteracyQuizItems(exam, id) {
   if (Object.hasOwn(earlyChildhoodExams,exam)) return earlyChildhoodQuizItems(exam,id);
   if (exam === nes114Exam) return nes114QuizItems(id);
   if (exam === nes113Exam) return nes113QuizItems(id);

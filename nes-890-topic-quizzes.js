@@ -926,6 +926,7 @@ function readingTopicQuiz(exam, id) {
   const total = questions.length;
   const keyPositions = shuffled(Array.from({ length: total }, (_, index) => index % (questions[index].options.length)));
   return `
+    ${lessonWorkedPractice(exam, id)}
     <section class="subsection concept-check" aria-labelledby="nes-topic-quiz-title">
       <h2 id="nes-topic-quiz-title">${(exam === praxis5003Exam && praxis5003SkillLessons.has(id)) || exam === praxis5004Exam || exam === praxis5005Exam ? "Skill Practice Quiz" : "Topic Practice Quiz"}</h2>
       <p>Answer ${total} questions. Choose one answer per question to see immediate feedback.</p>
@@ -973,7 +974,7 @@ document.addEventListener("click", event => {
   button.setAttribute("aria-describedby", feedback.id);
   feedback.innerHTML = correct
     ? `<p class="feedback">Correct. ${html(item.explanations[0])}</p>`
-    : (exam === nes114Exam || exam === "praxis-5205" || Object.hasOwn(earlyChildhoodExams,exam)) ? nes114IncorrectFeedback(item, choice)
+    : (exam === nes114Exam || exam === "praxis-5205" || Object.hasOwn(earlyChildhoodExams,exam) || item.reviewKey?.startsWith("worked-transfer:")) ? nes114IncorrectFeedback(item, choice)
     : `<p class="feedback">Incorrect. ${html(item.explanations[choice])}
         <br>Correct answer · ${html(item.options[0])}</p>`;
   const answered = form.querySelectorAll("[data-answered]").length;
