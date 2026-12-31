@@ -18,6 +18,12 @@ function literacyPracticeRight(item, selected) {
   return Boolean(item) && (item.numeric === undefined ? selected === item.answer : praxis5003NumericCorrect(selected, item.numeric));
 }
 
+function literacyAssessmentPracticeKey(kind, index, revision) {
+  const config = readingAssessments[kind];
+  const versioned = revision && config.route === "diagnostic" && config.items[index].previous;
+  return "exam:" + kind + ":" + index + (versioned ? ":revision-" + revision : "");
+}
+
 function literacyPracticePool(exam) {
   if (literacyPracticeBanks.has(exam)) return literacyPracticeBanks.get(exam);
   const { diagnostic, full } = literacyStudyRoutes[exam];
@@ -77,7 +83,7 @@ function literacyPracticePool(exam) {
   }
   for (const kind of [diagnostic, full].filter(Boolean)) {
     readingAssessmentItems(kind).forEach((item, index) => {
-      const key = "exam:" + kind + ":" + index;
+      const key = literacyAssessmentPracticeKey(kind, index, readingAssessments[kind].optionRevision);
       const wrong = item.correct && item.options.map((_, option) => option).filter(option => !item.correct.includes(option));
       const options = wrong ? [
         item.correct,
@@ -87,10 +93,14 @@ function literacyPracticePool(exam) {
       const topicCode = item.topic || (exam === "praxis-5205" ?
         (kind === diagnostic ? literacyDiagnosticTopics[kind] : fullExamLiteracyTopics[exam])?.[index] : undefined);
       const topic = literacyTopicByExam[exam].get(topicCode);
-      add(key, {
+      const practiceItem = {
         ...item, options, explanations: item.correct ? undefined : item.explanations,
         answer: 0, assessment: true, topic: topicCode, path: item.path || topic?.path || guide.route + "/" + item.section
-      });
+      };
+      add(key, practiceItem);
+      if (key !== literacyAssessmentPracticeKey(kind, index)) {
+        add(literacyAssessmentPracticeKey(kind, index), { ...practiceItem, ...item.previous });
+      }
     });
   }
   literacyPracticeBanks.set(exam, bank);
@@ -133,7 +143,7 @@ function literacyQueueAssessment(kind, report) {
   const entry = literacyExamForAssessment(kind);
   const exam = Object.keys(literacyStudyRoutes).find(id => literacyStudyRoutes[id] === entry);
   updateLiteracyReview(exam, readingAssessmentItemResults(kind, report).map((item, index) => [
-    "exam:" + kind + ":" + index, item.right
+    literacyAssessmentPracticeKey(kind, index, report.optionRevision), item.right
   ]));
 }
 

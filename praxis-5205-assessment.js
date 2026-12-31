@@ -211,7 +211,7 @@ function readingAssessmentPage(kind, activity) {
 function readingAssessmentItems(kind, attempt) {
   const { items, optionRevision } = readingAssessments[kind];
   if (!attempt || !optionRevision || attempt.optionRevision === optionRevision) return items;
-  return items.map(item => item.previous ? { ...item, ...item.previous } : item);
+  return items.map(({ previous, ...item }) => previous ? { ...item, ...previous } : item);
 }
 
 function readingAssessmentWriting(kind, record) {
@@ -335,7 +335,7 @@ function readingWrittenEvidence(item) {
 function readingAssessmentSession(kind, run) {
   if (readingAssessments[kind].route === "full-exam") return fullExamSession(kind,run);
   const config = readingAssessments[kind];
-  const items = readingAssessmentItems(kind).slice(0, run.order.length);
+  const items = readingAssessmentItems(kind, run).slice(0, run.order.length);
   const writing = readingAssessmentWriting(kind, run);
   const total = items.length + writing.length;
   const count = readingAssessmentPosition(run, items.length);
