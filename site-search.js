@@ -45,6 +45,7 @@ function buildSiteSearchIndex() {
   add(nes109Route + "/diagnostic", "NES 109 Diagnostic", "nes-109", "109", "baseline assessment");
   add(nes109Route + "/progress", "NES 109 Study Plan", "nes-109", "109", "individual study plan diagnostic");
   add(nes109Route + "/coverage", "NES 109 Framework Coverage", "nes-109", "109", "coverage study skills");
+  add(examCoverageRoute(nes109FullKey), "NES 109 Practice Exam Coverage and Targeted Sets", "nes-109", "109", "blueprint full-length practice thin topics");
   for (const [code,title] of nes109Competencies) {
     if (nes109Lessons(code).length) add(nes109Route + "/competency-" + code,title,"nes-109",code);
   }

@@ -273,7 +273,7 @@ document.addEventListener("click", event => {
   const candidate = guestDiagnosticToUse(exam);
   if (!candidate || !window.confirm("Use the guest diagnostic you completed on this device to create your account study plan?")) return;
   keepDiagnosticSummary(exam, candidate);
-  if (["praxis-5205", nes113Exam, nes114Exam, praxis5025Exam].includes(exam)) {
+  if (["praxis-5205", nes113Exam, nes114Exam, praxis5025Exam, nes109Exam].includes(exam)) {
     const {diagnostic} = literacyStudyRoutes[exam];
     const config = readingAssessments[diagnostic];
     const guestKey = config.guide.storagePrefix + config.route;

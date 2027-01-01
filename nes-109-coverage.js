@@ -80,7 +80,7 @@ const nes109CoverageRows = {
 function nes109CoveragePage() {
   const lessons = new Map(nes109Lessons().map(lesson => [lesson.id, lesson]));
   return `<a class="breadcrumb" href="#${nes109Route}">NES 109 Study Guide</a>
-    ${intro("NES 109 Framework Coverage", "Find the lesson and practice goal for each part of the Pearson test framework. Planned lessons are listed as they are scheduled for development.")}
+    ${intro("NES 109 Framework Coverage", "Find the study lessons and practice goals for each competency in the Pearson test framework.")}
     ${nes109Competencies.map(([code, title]) => `
       <section class="panel subsection">
         <h2>${html(code + " · " + title)}</h2>
