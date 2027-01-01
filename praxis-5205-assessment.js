@@ -164,8 +164,9 @@ function readingStateKey(kind) {
 function readReadingAssessmentState(kind) {
   const key = readingStateKey(kind);
   const local = stored(key) || readingAssessmentMemory.get(key) || {};
-  // Only completed diagnostics for this exam travel with the signed-in profile.
-  const synced = kind === "diagnostic" && profileKey !== storageKey ? saved.praxis5205DiagnosticReport : null;
+  const synced = profileKey === storageKey ? null :
+    kind === "diagnostic" ? saved.praxis5205DiagnosticReport :
+    kind === nes109DiagnosticKey ? saved.nes109DiagnosticReport : null;
   if (!synced || (local.report?.completedAt ?? 0) > synced.completedAt) return local;
   return { ...local, report: synced };
 }
@@ -251,6 +252,7 @@ function finishReadingAssessment(kind, state) {
   const exam = readingDiagnosticExam(kind);
   if (exam) {
     if (kind === "diagnostic") keepPraxis5205DiagnosticReport(report);
+    if (kind === nes109DiagnosticKey && diagnosticSignedIn()) saved.nes109DiagnosticReport = report;
     keepDiagnosticSummary(exam, readingDiagnosticSummary(kind, report));
     persist();
   }
@@ -265,7 +267,7 @@ function finishReadingAssessment(kind, state) {
     updateElementaryDashboardProgress(praxis5005Exam,{fullFocus:praxis5005FullSummary(report),fullStudy:praxis5005StudyItems(report)});
   }
   if (kind === praxis5025FullKey) praxis5025SaveFullPlan(report);
-  literacyQueueAssessment(kind, report);
+  if (kind !== nes109DiagnosticKey) literacyQueueAssessment(kind, report);
   window.tleUsage?.assessment("submitted", readingAssessmentPath(kind));
 }
 
@@ -284,7 +286,9 @@ function readingAssessmentIntro(kind, state) {
         ${config.pacing ? `<p>${html(config.pacing)}</p>` : ""}
         <p class="muted">${kind === "diagnostic" ?
           "In-progress work stays in this browser. When you submit while signed in, your completed answers, written responses, and self-scores sync to your account." :
-          "Attempts and written drafts save in this browser for the active profile."}</p>
+          kind === nes109DiagnosticKey ?
+            "An in-progress attempt stays in this browser. Signed-in accounts can save completed results and study plans. A retake uses the same questions." :
+            "Attempts and written drafts save in this browser for the active profile."}</p>
         ${!diagnostic?fullExamIssueOverview(kind):""}
         ${!diagnostic?button("Exam Coverage and Targeted Sets",examCoverageRoute(kind)):""}
         <div class="actions">
@@ -487,7 +491,7 @@ function readingAssessmentResults(kind, report) {
           <ul class="refs">
             ${config.guide.sections.map(section => {
               const category = results.filter(item => item.section === section.id);
-              return `<li><a href="#${config.guide.route}/${section.id}">${html(section.title)}</a> · ${category.filter(item => item.right).length} of ${category.length} correct</li>`;
+              return `<li><a href="#${section.path || config.guide.route + "/" + section.id}">${html(section.title)}</a> · ${category.filter(item => item.right).length} of ${category.length} correct</li>`;
             }).join("")}
           </ul>
           <p class="literacy-note">These results show the number of practice questions answered correctly. Official score reports use a scaled score.</p>
@@ -498,7 +502,7 @@ function readingAssessmentResults(kind, report) {
       ${!diagnostic && config.guide === praxis5004Guide ? praxis5004FullPlan(praxis5004FullSummary(report)) : ""}
       ${!diagnostic ? literacyAssessmentComparison(readReadingAssessmentState(literacyExamForAssessment(kind).diagnostic).report, kind, report) : ""}
       <div class="actions">
-         ${exam === nes113Exam ? button("Open Missed-Question Review", config.guide.route + "/practice") :
+         ${exam === nes109Exam ? "" : exam === nes113Exam ? button("Open Missed-Question Review", config.guide.route + "/practice") :
           `<button type="button" class="button" data-literacy-review-assessment="${kind}">Add missed and skipped items to review</button>`}
         ${button("Open my study plan", config.guide.route + "/progress")}
       </div>
@@ -542,7 +546,7 @@ function readingAssessmentResults(kind, report) {
             ${item.exhibit?.() ?? ""}
             <p>${item.right ? "Correct." : !diagnosticResponseAnswered(item.selected) ? "Skipped." : "Incorrect. Your answer was “" + html(readingAssessmentOptionText(item, item.selected)) + ".”"}</p>
             ${item.right ? "" : `<p>${item.correct ? "Correct answers." : "Correct answer."} ${html(readingAssessmentOptionText(item, item.numeric !== undefined ? undefined : item.correct || 0))}</p>`}
-            ${kind === praxis5025DiagnosticKey && item.selected != null && !item.right && item.explanations?.[item.selected] &&
+            ${[praxis5025DiagnosticKey, nes109DiagnosticKey].includes(kind) && item.selected != null && !item.right && item.explanations?.[item.selected] &&
               item.explanations[item.selected] !== item.explanation ? `<p>${html(item.explanations[item.selected])}</p>` : ""}
             <p>${html(item.explanation)}</p>
             ${diagnostic ? diagnosticQuestionActions(exam, readingDiagnosticTarget(exam, kind, item), !item.right) : config.guide === praxis5005Guide ? readingDiagnosticItemLink(praxis5005Exam, kind, item) : config.guide === praxis5004Guide ? readingDiagnosticItemLink(praxis5004Exam, kind, item) : config.guide === praxis5003Guide ?

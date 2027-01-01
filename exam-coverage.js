@@ -128,6 +128,7 @@ function examCoveragePage(kind, area, set) {
       <a href="#${html(model.overview)}">Back to Practice Exam</a>
     </nav>
     ${intro(model.name + " Practice Exam Coverage", covered + " of " + skills.length + " study-guide skills appear in the current full-length form.")}
+    ${kind === nes109FullKey ? '<p>The timed form uses 46 questions for competencies 0001–0004 and 34 for competencies 0005–0007. Targeted sets draw on original lesson practice and give immediate feedback after submission.</p>' : ""}
     <p>Counts show the primary lesson mapped to each selected-response question. A zero means this practice form leaves the skill for separate review. Use the targeted sets for skills with zero or one exam question.</p>
     ${!skills.some(topic=>topic.count<2) ? "<p>Every listed skill has at least two questions. Use the lesson links below for more practice.</p>" : ""}
     ${model.mapped !== model.total ? `<p>${model.total - model.mapped} questions have only a broader study-area mapping.</p>` : ""}

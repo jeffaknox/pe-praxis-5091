@@ -7,7 +7,7 @@ function diagnosticRoutes(exam) {
   if (exam === "praxis-5091") return { entry: "diagnostic", progress: "plan", next: "exam-practice" };
   if (exam === "nes-516") return { entry: "nes/diagnostic", progress: "nes/progress", next: "nes/practice" };
   const { route, full } = literacyStudyRoutes[exam];
-  return { entry: route + "/diagnostic", progress: route + "/progress", next: route + (full ? "/full-exam" : "/practice") };
+  return { entry: route + "/diagnostic", progress: route + "/progress", next: route + (exam === nes109Exam ? "/coverage" : full ? "/full-exam" : "/practice") };
 }
 
 function diagnosticSignedIn() {
@@ -82,7 +82,10 @@ function readingDiagnosticSummary(kind, report) {
       target: readingDiagnosticTarget(exam, kind, item) };
   });
   let sections;
-  if (exam === praxis5025Exam) {
+  if (exam === nes109Exam) {
+    sections = guide.sections.map(section => diagnosticSection(section.id, section.title,
+      section.path, items.filter(item => item.section === section.id)));
+  } else if (exam === praxis5025Exam) {
     sections = praxis5025Sections.map(section =>
       diagnosticSection(section.id, section.title, section.path, items.filter(item => item.section === section.id),
         guide.route + "/practice/" + section.id));
@@ -210,6 +213,7 @@ function individualDiagnosticPlan(exam, summary = activeDiagnosticSummary(exam))
   if (!summary) return '<section class="panel subsection"><h2>Your Individual Study Plan</h2>' +
     '<p>Finish the diagnostic to see your study priorities.</p>' +
     '<div class="actions">' + button("Open Diagnostic", routes.entry, true) + '</div>' + panels + '</section>';
+  if (exam === nes109Exam) return nes109IndividualPlan(summary, panels);
   const sections = summary.sections.filter(section => section.total);
   const groups = ["Study first", "Review", "Take a fresh check", "Maintain"];
   const ordered = [...sections].sort((left, right) => left.right / Math.max(1, left.answered) -
@@ -274,7 +278,13 @@ document.addEventListener("click", event => {
     const config = readingAssessments[diagnostic];
     const guestKey = config.guide.storagePrefix + config.route;
     const guestReport = (stored(guestKey) || readingAssessmentMemory.get(guestKey))?.report;
-    if (guestReport?.completedAt === candidate.completedAt) {
+    if (exam === nes109Exam) {
+      if (guestReport?.completedAt === candidate.completedAt) saved.nes109DiagnosticReport = guestReport;
+      const guestChecks = stored(storageKey)?.diagnosticChecks?.[exam] || {};
+      const currentChecks = Object.fromEntries(Object.entries(guestChecks)
+        .filter(([, record]) => record.diagnosticCompletedAt === candidate.completedAt));
+      saved.diagnosticChecks = { ...saved.diagnosticChecks, [exam]: currentChecks };
+    } else if (guestReport?.completedAt === candidate.completedAt) {
       if (exam === "praxis-5205") keepPraxis5205DiagnosticReport(guestReport);
       const misses = readingAssessmentItemResults(diagnostic, guestReport)
         .filter(item => !item.right)

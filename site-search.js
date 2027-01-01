@@ -42,6 +42,8 @@ function buildSiteSearchIndex() {
     scopes.set(id,exam.name);
     add(earlyChildhoodRoute + "/" + id, exam.name + " " + exam.title + " Study Guide",id,exam.code);
   }
+  add(nes109Route + "/diagnostic", "NES 109 Diagnostic", "nes-109", "109", "baseline assessment");
+  add(nes109Route + "/progress", "NES 109 Study Plan", "nes-109", "109", "individual study plan diagnostic");
   add(nes109Route + "/coverage", "NES 109 Framework Coverage", "nes-109", "109", "coverage study skills");
   for (const [code,title] of nes109Competencies) {
     if (nes109Lessons(code).length) add(nes109Route + "/competency-" + code,title,"nes-109",code);
@@ -91,14 +93,14 @@ function buildSiteSearchIndex() {
   for (const [exam, { name, route, diagnostic, full }] of Object.entries(literacyStudyRoutes)) {
     const guide = readingAssessments[diagnostic].guide;
     add(route, guide.title, exam);
-    add(route + "/topics", name + " Study Topics", exam);
+    if (exam !== nes109Exam) add(route + "/topics", name + " Study Topics", exam);
     add(route + "/practice", name + " Practice and Missed-Question Review", exam);
     add(route + "/progress", "My " + name + " Study Plan", exam);
-    add(route + "/registration", name + " Registration and Study", exam, "", "test details preparation materials");
+    if (exam !== nes109Exam) add(route + "/registration", name + " Registration and Study", exam, "", "test details preparation materials");
     add(route + "/diagnostic", readingAssessments[diagnostic].title, exam, "", "baseline pretest");
     if (full) add(route + "/full-exam", readingAssessments[full].title, exam, "", "mock test timed");
     for (const section of guide.sections) {
-      add(route + "/" + section.id, section.title, exam, section.number, section.summary);
+      add(exam === nes109Exam ? section.path : route + "/" + section.id, section.title, exam, section.number, section.summary);
     }
     const [labs, labRoute] = labCollections[exam] ?? [];
     const catalog = [...literacyTopicByExam[exam].values()];

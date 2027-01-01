@@ -67,6 +67,11 @@ const account = window.createPraxisAccount?.({
       delete snapshot.diagnosticPlans[nes113Exam];
       delete snapshot.diagnosticPlans[nes114Exam];
       delete snapshot.diagnosticPlans[praxis5025Exam];
+      delete snapshot.diagnosticPlans[nes109Exam];
+    }
+    if (snapshot.diagnosticChecks?.[nes109Exam]) {
+      snapshot.diagnosticChecks = { ...snapshot.diagnosticChecks };
+      delete snapshot.diagnosticChecks[nes109Exam];
     }
     return { saved: snapshot, quiz: activeQuiz };
   },
@@ -86,6 +91,7 @@ const account = window.createPraxisAccount?.({
       location.hash === "#" + praxis5005Route || location.hash.startsWith("#" + praxis5005Route + "/") ||
       location.hash === "#" + nes113Route || location.hash === "#" + nes113Route + "/progress" ||
       location.hash === "#" + nes114Route || location.hash === "#" + nes114Route + "/progress" ||
+      ["", "/progress", "/diagnostic", "/diagnostic/results"].some(suffix => location.hash === "#" + nes109Route + suffix) ||
       location.hash === "#" + praxis5025Route || location.hash === "#" + praxis5025Route + "/progress" ||
       location.hash === "#" + praxis5025Route + "/diagnostic" || location.hash === "#" + praxis5025Route + "/diagnostic/results") render();
     // NES 113 lesson quizzes keep their answers in the page. Account switches render separately.
@@ -685,7 +691,9 @@ const studyAccountAreas = [
     name: "Integrated Early Childhood PK–3",
     route: earlyChildhoodRoute,
     exams: [{ id: praxis5025Exam, name: "Praxis 5025", route: praxis5025Route,
-      progress: praxis5025Route + "/progress", label: "Praxis 5025 Study Plan" }]
+      progress: praxis5025Route + "/progress", label: "Praxis 5025 Study Plan" },
+    { id: nes109Exam, name: "NES 109", route: nes109Route,
+      progress: nes109Route + "/progress", label: "NES 109 Study Plan" }]
   },
   {
     id: "physical-education",
@@ -1121,7 +1129,9 @@ function render() {
   const praxis5005Page = endorsement?.slug === "elementary-education" && detail === praxis5005Exam;
   const praxis5005Category = praxis5005Page && praxis5005Sections.find(section => section.id === topic);
   const literacyExam = praxisReadingPage || nes113Page || nes114Page || nesReadingPage || praxis5002Page || praxis5003Page || praxis5004Page || praxis5005Page || praxis5025Page ? detail : null;
-  const literacyTool = literacyExam && ["practice", "progress", "registration"].includes(topic) ? topic : null;
+  const literacyTool = literacyExam && ["practice", "progress", "registration"].includes(topic) ? topic :
+    earlyChildhood && detail === nes109Exam && topic === "practice" ? "practice" : null;
+  const practiceExam = literacyTool === "practice" ? literacyExam || nes109Exam : null;
   const elementaryReadingSection = (readingSection === praxisAcrossCategories ? null : readingSection) || nesReadingSection || nes890Objective?.section;
   const praxis5025Lesson = praxis5025Page && praxis5025Catalog.find(item => item.id === activity && item.section.id === topic);
   if (praxis5025Lesson) rememberLiteracyTopic(praxis5025Exam, praxis5025Lesson.id, topic);
@@ -1136,7 +1146,7 @@ function render() {
   const peEndorsementPage = Boolean(endorsement?.study);
   const sharedPage = peEndorsementPage || ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
-  document.title = page === "exam-coverage" ? "Practice Exam Coverage and Targeted Sets | Teacher Licensure Exams" : praxisFreshCheck ? "Fresh Check for " + praxisContentTopic[1] + " | Teacher Licensure Exams" : literacyTool ? literacyStudyRoutes[literacyExam].name + " " + ({practice: "Practice", progress: "Study Plan", registration: "Registration and Study"})[literacyTool] + " | Teacher Licensure Exams" : praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
+  document.title = page === "exam-coverage" ? "Practice Exam Coverage and Targeted Sets | Teacher Licensure Exams" : praxisFreshCheck ? "Fresh Check for " + praxisContentTopic[1] + " | Teacher Licensure Exams" : literacyTool ? literacyStudyRoutes[literacyExam || nes109Exam].name + " " + ({practice: "Practice", progress: "Study Plan", registration: "Registration and Study"})[literacyTool] + " | Teacher Licensure Exams" : praxisReadingPage ? ((topic === "assessment-instruction" && activity === "workshop" ? "Open Response Preparation" : praxisContentTopic?.[1]) || readingSection?.title ||
     (Object.hasOwn(readingAssessments, topic) && readingAssessments[topic].guide === praxisReadingGuide ? readingAssessments[topic].title : "Praxis 5205 Study Guide")) + " | Teacher Licensure Exams" :
     praxis5005Page ? ((child === "visual-lab" && praxis5005MediaLabs[subId]?.[0]) || readingAssessments[praxis5005Exam + "-" + topic]?.title || (subpage === "skill" && praxis5005Lessons.get(subId)?.title) || praxis5005Topics[activity] ||
       praxis5005Category?.title || (topic === "topics" ? "Praxis 5005 Study Topics" : "Praxis 5005 Science Guide")) + " | Teacher Licensure Exams" :
@@ -1190,7 +1200,7 @@ function render() {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
     if (a.dataset.nav === "account") {
-      const context = literacyExam || (nes113Page ? nes113Exam : null) || (endorsement?.slug === "elementary-education" ? "elementary" :
+      const context = literacyExam || (earlyChildhood && detail === nes109Exam ? nes109Exam : null) || (nes113Page ? nes113Exam : null) || (endorsement?.slug === "elementary-education" ? "elementary" :
         peEndorsementPage || page === "exams" || page === "register" ? "physical-education" :
         nesPage ? "nes-516" : !directoryPage ? "praxis-5091" : "");
       a.href = page === "account" ? "#" + route : "#account" + (context ? "/" + context : "");
@@ -1198,7 +1208,7 @@ function render() {
   });
   if (page === "study") selectedCategory = categories.some(category => category.id === Number(id)) ? Number(id) : 0;
   const pages = { licensure: licensureHome, exams: peExamHome, home, study, diagnostic: praxisPeDiagnosticPage, "pe-workbook": () => peWorkbookCrosswalk(false), practice, plan, account: () => accountPage(id), register: registrationPage, sa: saPage, "exam-practice": examPractice, "assistive-technology": rankingPage, sources: sourcesPage, credits: contentCredits, quiz: quizPage, results: resultPage, "assessment-results": () => resultPage(saved.lastAssessmentResult) };
-  main.innerHTML = literacyTool === "practice" ? literacyPracticeView(literacyExam, activity) :
+  main.innerHTML = literacyTool === "practice" ? literacyPracticeView(practiceExam, activity) :
     literacyTool === "progress" ? literacyProgressPage(literacyExam) :
     literacyTool === "registration" ? literacyRegistrationPage(literacyExam) :
     nes113Page ? nes113PageContent(topic, activity, subpage) :
@@ -1236,8 +1246,8 @@ function render() {
     tick();
     if (quiz) clock = setInterval(tick, 1000);
   }
-  if (literacyTool === "practice" && activity === "session" && tickLiteracyPractice(literacyExam)) {
-    clock = setInterval(() => tickLiteracyPractice(literacyExam), 1000);
+  if (literacyTool === "practice" && activity === "session" && tickLiteracyPractice(practiceExam)) {
+    clock = setInterval(() => tickLiteracyPractice(practiceExam), 1000);
   }
   const timedReadingKey = praxisReadingPage && topic === "full-exam" ? "full-exam" :
     praxis5002Page && topic === "full-exam" ? "praxis-5002-full-exam" :
@@ -1247,6 +1257,7 @@ function render() {
     nes113Page && topic === "full-exam" ? nes113FullKey :
     nes114Page && topic === "full-exam" ? nes114FullKey :
     praxis5025Page && topic === "full-exam" ? praxis5025FullKey :
+    earlyChildhood && detail === nes109Exam && topic === "full-exam" ? nes109FullKey :
     nesReadingAssessment?.minutes ? nesReadingAssessmentKey : null;
   if (timedReadingKey && activity === "session" && tickReadingAssessment(timedReadingKey)) {
     clock = setInterval(() => tickReadingAssessment(timedReadingKey), 1000);

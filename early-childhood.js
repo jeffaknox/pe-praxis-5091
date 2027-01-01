@@ -193,6 +193,16 @@ function nes109CompetencyPage(code) {
 function nes109Guide(exam) {
   return `<a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
     ${intro("109 · Early Childhood Education Subtest II Study Guide", exam.format + " Tennessee qualifying score " + exam.score + ".")}
+    <section class="panel subsection"><h2>Diagnostic and Study Plan</h2>
+      <p>Start with the diagnostic to see which lessons to review. After studying, use the Fresh Checks to apply the same skills in new situations.</p>
+      <div class="actions">${button("Open NES 109 Diagnostic", nes109Route + "/diagnostic", true)}
+        ${button("My NES 109 Study Plan", nes109Route + "/progress")}</div>
+    </section>
+    <section class="panel subsection"><h2>Full-Length Practice Exam</h2>
+      <p>Take the timed 80-question exam, review your answers, and practice the skills sampled lightly on this form.</p>
+      <div class="actions">${button("Open NES 109 Full-Length Practice Exam", nes109Route + "/full-exam", true)}
+        ${button("Exam Coverage and Targeted Sets", examCoverageRoute(nes109FullKey))}</div>
+    </section>
     <section class="panel subsection"><h2>Exam Content</h2>
       <p>${button("View the Framework Coverage Map", nes109Route + "/coverage")}</p>
       ${exam.domains.map(([title, weight], index) => `<h3>${html(title)} · ${weight}</h3>
@@ -328,6 +338,10 @@ function earlyChildhoodPage(detail,category,id) {
   if (!detail) return earlyChildhoodEndorsement();
   if (detail === "exam-choice" && !category) return earlyChildhoodExamChoice();
   if (!category && Object.hasOwn(earlyChildhoodExams, detail)) return earlyChildhoodGuide(detail);
+  if (detail === nes109Exam && category === "diagnostic") return readingAssessmentPage(nes109DiagnosticKey, id);
+  if (detail === nes109Exam && category === "full-exam") return readingAssessmentPage(nes109FullKey, id);
+  if (detail === nes109Exam && category === "practice") return literacyPracticeView(nes109Exam, id);
+  if (detail === nes109Exam && category === "progress" && !id) return nes109StudyPlanPage();
   if (detail === "nes-109" && category === "coverage" && !id) return nes109CoveragePage();
   if (detail === "nes-109" && !id && category?.startsWith("competency-")) {
     const code = category.slice("competency-".length);
@@ -345,6 +359,10 @@ function earlyChildhoodPage(detail,category,id) {
 }
 
 function earlyChildhoodTitle(detail,category,id) {
+  if (detail === nes109Exam && category === "diagnostic") return id === "results" ? "NES 109 Diagnostic Results" : "NES 109 Diagnostic";
+  if (detail === nes109Exam && category === "progress" && !id) return "NES 109 Study Plan";
+  if (detail === nes109Exam && category === "full-exam") return id === "results" ? "NES 109 Full-Length Practice Exam Results" : "NES 109 Full-Length Practice Exam";
+  if (detail === nes109Exam && category === "practice") return "NES 109 Practice and Missed-Question Review";
   if (detail === "nes-109" && category === "coverage" && !id) return "NES 109 Framework Coverage";
   if (detail === "nes-109" && !id && category?.startsWith("competency-")) {
     const code = category.slice("competency-".length);

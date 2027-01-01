@@ -4,6 +4,7 @@ const literacyPracticeBanks = new Map();
 const literacyPracticeMemory = new Map();
 
 function literacyPracticeSections(exam) {
+  if (exam === nes109Exam) return nes109DiagnosticSections;
   if (exam === praxis5025Exam) return praxis5025Sections;
   if (exam === nes114Exam) return nes114Sections;
   if (exam === nes113Exam) return nes113Sections;

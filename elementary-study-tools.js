@@ -1,6 +1,10 @@
 "use strict";
 
 const literacyStudyRoutes = {
+  [nes109Exam]: {
+    route: nes109Route, name: "NES 109", diagnostic: nes109DiagnosticKey, full: nes109FullKey,
+    provider: "Pearson", testDetails: earlyChildhoodExams[nes109Exam].details, preparation: earlyChildhoodExams[nes109Exam].prep
+  },
   [praxis5025Exam]: {
     route: praxis5025Route, name: "Praxis 5025", diagnostic: praxis5025DiagnosticKey, full: praxis5025FullKey,
     provider: "ETS", testDetails: earlyChildhoodExams[praxis5025Exam].details, preparation: earlyChildhoodExams[praxis5025Exam].prep
@@ -52,6 +56,7 @@ function literacyProviderLink(exam, resource) {
 }
 
 function literacyStudyCatalog(exam) {
+  if (exam === nes109Exam) return nes109DiagnosticCatalog;
   if (exam === praxis5025Exam) return praxis5025Catalog;
   if (exam === nes114Exam) return nes114Catalog;
   if (exam === nes113Exam) return nes113Catalog.map(entry => ({ ...entry, section: entry.competency.section, terms: entry.target }));

@@ -115,8 +115,8 @@ function diagnosticFreshCheckStatus(exam, topic) {
       return record ? '<p class="meta">' + html(praxis5205FreshScore(record)) + '</p>' : "";
     }
   }
-  const record = saved.diagnosticChecks?.[exam]?.[topic.route];
-  return record ? '<p class="meta">Latest fresh check: ' + record.right + ' of ' + record.total + ' correct.</p>' : "";
+  const record = exam === nes109Exam ? nes109FreshCheckRecord(topic.route) : saved.diagnosticChecks?.[exam]?.[topic.route];
+  return record ? '<p class="meta">' + (exam === nes109Exam ? 'Fresh Check: ' : 'Latest fresh check: ') + record.right + ' of ' + record.total + ' correct.</p>' : "";
 }
 
 function diagnosticReviewActions() {
@@ -185,6 +185,7 @@ function diagnosticPromptKey(prompt) {
 }
 
 function diagnosticFollowupItems(exam, target) {
+  if (exam === nes109Exam) return nes109FreshChecks.get(target.id) || [];
   let items, excluded;
   if (exam === "praxis-5091") {
     const topic = topicById.get(target.id);
@@ -216,7 +217,8 @@ function diagnosticFollowupItems(exam, target) {
 }
 
 function diagnosticFollowupKey(exam, route) {
-  return profileKey + ":diagnostic-check:" + exam + ":" + route;
+  const attempt = exam === nes109Exam ? ":" + nes109DiagnosticCompletion() : "";
+  return profileKey + ":diagnostic-check:" + exam + ":" + route + attempt;
 }
 
 function newDiagnosticFollowup(items, key) {
@@ -245,23 +247,30 @@ function diagnosticFollowupPage(exam, route) {
     run = newDiagnosticFollowup(diagnosticFollowupItems(exam, target), key);
     diagnosticFollowupRuns.set(key, run);
   }
-  const retry = '<button type="button" class="button" data-diagnostic-check-next>Try Another Set</button>';
+  const retry = exam === nes109Exam ? "" :
+    '<button type="button" class="button" data-diagnostic-check-next>Try Another Set</button>';
+  const freshRecord = exam === nes109Exam ? nes109FreshCheckRecord(route) : null;
+  const feedback = run.feedback ?? "";
+  const maySubmit = exam !== nes109Exam || !feedback;
   return '<article class="narrow" data-diagnostic-check="' + html(exam) + '" data-diagnostic-check-route="' + html(route) + '" data-diagnostic-check-id="' + html(run.id) + '">' +
     '<a class="breadcrumb" href="#' + html(route) + '">Back to ' + html(target.title) + '</a>' +
     intro("Fresh Check for " + target.title, "Try these questions after reviewing the lesson. You’ll see the reasoning when you submit.") +
     diagnosticFreshCheckStatus(exam, { route }) +
-    (run.chosen.length ? '<section class="lesson"><form class="concept-check" data-diagnostic-check-form>' +
+    (freshRecord && !feedback ? '<p>These are the same cases you already checked. You can practice them again. Your study plan keeps the result from your first check for this diagnostic.</p>' : '') +
+    (run.chosen.length ? '<section class="lesson">' + (maySubmit ? '<form class="concept-check" data-diagnostic-check-form>' +
       run.chosen.map(({item, choices}, index) => '<fieldset><legend>' + (index + 1) + '. ' + html(item.prompt) + '</legend>' +
         (item.exhibit?.() ?? "") + choices.map(choice =>
           '<label class="choice"><input type="radio" name="check-' + index + '" value="' + choice + '" required> ' +
           html(item.options[choice]) + '</label>').join("") + '</fieldset>').join("") +
-      '<button class="button primary" type="submit">Check My Reasoning</button></form>' +
-      '<div class="subsection" data-diagnostic-check-result tabindex="-1" hidden></div></section>' :
+      '<button class="button primary" type="submit">Check My Reasoning</button></form>' : '') +
+      '<div class="subsection" data-diagnostic-check-result tabindex="-1"' + (feedback ? '' : ' hidden') + '>' + feedback + '</div></section>' :
       '<p>There are no different questions available for this check. Review the lesson and apply the skill to a new example.</p>') +
     '<nav class="actions subsection" aria-label="Fresh check navigation">' + button("Review the Lesson", route) +
     button("Back to Diagnostic Results", diagnosticResultsRoute(exam)) +
     button("Open My Study Plan", diagnosticRoutes(exam).progress) +
-    (run.chosen.length ? retry : "") + '</nav></article>';
+    (exam === nes109Exam && feedback ?
+      '<button type="button" class="button" data-diagnostic-check-next>Practice These Cases Again</button>' :
+      run.chosen.length ? retry : "") + '</nav></article>';
 }
 
 document.addEventListener("submit", event => {
@@ -276,18 +285,39 @@ document.addEventListener("submit", event => {
   if (selections.some(value => value === null)) return;
   const count = selections.filter(value => Number(value) === 0).length;
   const output = holder.querySelector("[data-diagnostic-check-result]");
-  output.innerHTML = '<h2>Fresh Check Result</h2><p>' + count + ' of ' + run.chosen.length + ' correct.</p><ol class="refs">' +
-    run.chosen.map(({item}, index) => '<li>' + html(item.prompt) +
-      literacyAnswerFeedback({...item, answer: 0}, Number(selections[index])) + '</li>').join("") +
-    '</ol><p>' + (count === run.chosen.length ? 'Try another set to test the skill with different examples.' :
-      'Review the lesson, then try another set.') + '</p>';
   const exam = holder.dataset.diagnosticCheck;
   const route = holder.dataset.diagnosticCheckRoute;
-  saved.diagnosticChecks = {
-    ...saved.diagnosticChecks,
-    [exam]: { ...saved.diagnosticChecks?.[exam], [route]: { right: count, total: run.chosen.length } }
-  };
-  persist();
+  const isNES109 = exam === nes109Exam;
+  if (isNES109 && run.feedback) return;
+  const alreadyChecked = isNES109 && Boolean(nes109FreshCheckRecord(route));
+  output.innerHTML = '<h2>' + (alreadyChecked ? 'Practice Result' : 'Fresh Check Result') + '</h2><p>' + count + ' of ' + run.chosen.length + ' correct.</p><ol class="refs">' +
+    run.chosen.map(({item}, index) => '<li>' + html(item.prompt) +
+      literacyAnswerFeedback({...item, answer: 0}, Number(selections[index])) + '</li>').join("") +
+    '</ol><p>' + (isNES109 ?
+      (alreadyChecked ? 'Your first check is still the result shown in your study plan.' :
+        count === run.chosen.length ? 'Both checks support your understanding. Try applying the skill in another classroom context.' :
+          'Revisit the exact lesson and explain how you would apply its strategy in a new situation.') :
+      count === run.chosen.length ? 'Try another set to test the skill with different examples.' :
+        'Review the lesson, then try another set.') + '</p>';
+  if (!alreadyChecked) {
+    const record = { right: count, total: run.chosen.length };
+    if (isNES109) record.diagnosticCompletedAt = nes109DiagnosticCompletion();
+    saved.diagnosticChecks = {
+      ...saved.diagnosticChecks,
+      [exam]: { ...saved.diagnosticChecks?.[exam], [route]: record }
+    };
+    persist();
+  }
+  if (isNES109) {
+    run.feedback = output.innerHTML;
+    form.hidden = true;
+    const retry = document.createElement("button");
+    retry.type = "button";
+    retry.className = "button";
+    retry.dataset.diagnosticCheckNext = "";
+    retry.textContent = "Practice These Cases Again";
+    holder.querySelector("nav").append(retry);
+  }
   output.hidden = false;
   output.focus();
 });
