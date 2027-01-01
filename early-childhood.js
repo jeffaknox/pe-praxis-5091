@@ -174,21 +174,34 @@ function earlyChildhoodGuide(id) {
     <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
 }
 
+const nes109Route = earlyChildhoodRoute + "/nes-109";
+
+function nes109Lessons(code) {
+  return earlyChildhoodLessons.filter(lesson => lesson.exam === "nes-109" && (!code || lesson.code === "Competency " + code));
+}
+
+function nes109CompetencyPage(code) {
+  const [, title] = nes109Competencies.find(([number]) => number === code);
+  const lessons = nes109Lessons(code);
+  return `<div class="narrow"><a class="breadcrumb" href="#${nes109Route}">NES 109 Study Guide</a>
+    ${intro(title, "NES 109 · Competency " + code)}
+    <section class="panel subsection"><h2>Lessons</h2>
+      <ol class="refs">${lessons.map(lesson => `<li><a href="#${earlyChildhoodLessonRoute(lesson)}">${html(lesson.title)}</a><p>${html(lesson.target)}</p></li>`).join("")}</ol>
+    </section></div>`;
+}
+
 function nes109Guide(exam) {
-  const assessments = earlyChildhoodLessons.filter(lesson => lesson.exam === "nes-109");
-  const related = earlyChildhoodLessons.find(lesson => lesson.exam === "praxis-5025" && lesson.id === "counting-collections");
   return `<a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
     ${intro("109 · Early Childhood Education Subtest II Study Guide", exam.format + " Tennessee qualifying score " + exam.score + ".")}
-    <section class="panel subsection"><h2>Start With Assessment</h2>
-      <p>Start with Competency 0001. Follow the worked cases, then try each lesson’s scored questions.</p>
-      <ol class="refs">${assessments.map(lesson => '<li><a href="#' + earlyChildhoodLessonRoute(lesson) +
-      '">' + html(lesson.title) + '</a><p>' + html(lesson.target) + '</p></li>').join("")}</ol>
-    </section>
     <section class="panel subsection"><h2>Exam Content</h2>
       ${exam.domains.map(([title, weight], index) => `<h3>${html(title)} · ${weight}</h3>
-        <ul class="refs">${nes109Competencies.slice(index ? 4 : 0,index ? undefined : 4).map(([code, name]) =>
-          '<li>' + html(code + " · " + name) + (code === "0001" ? " · Lessons Available" : " · Planned") + '</li>').join("")}</ul>`).join("")}
-      <p>Related practice for Competency 0005: <a href="#${earlyChildhoodLessonRoute(related)}">${html(related.title)}</a>.</p>
+        <ul class="refs">${nes109Competencies.slice(index ? 4 : 0,index ? undefined : 4).map(([code, name]) => {
+          const label = html(code + " · " + name);
+          const count = nes109Lessons(code).length;
+          return count
+            ? `<li><a href="#${nes109Route}/competency-${code}">${label}</a> <span class="muted">· ${count} lessons</span></li>`
+            : `<li>${label} <span class="muted">· Planned</span></li>`;
+        }).join("")}</ul>`).join("")}
     </section>
     <section class="panel subsection"><h2>Preparation and Registration</h2>${earlyChildhoodSources(exam)}</section>`;
 }
@@ -243,7 +256,7 @@ function earlyChildhoodLab(lesson) {
     </select></label>
       ${id==="phonological-awareness" ? '<label>Representation<select data-early-childhood-print><option value="sounds">Sounds and counters</option><option value="print">Sounds and spelling</option></select></label>' : ""}
     </div>
-    <div class="nes114-lab-graphic" aria-hidden="true">${earlyChildhoodLabArt(lesson,0)}</div>
+    <div class="nes114-lab-graphic"${lesson.exam === "nes-109" && lab.type === "cards" ? "" : ' aria-hidden="true"'}>${earlyChildhoodLabArt(lesson,0)}</div>
     <p class="nes114-lab-result" role="status" aria-live="polite" aria-atomic="true">${html(lab.choices[0][1])}</p>
   </section>`;
 }
@@ -287,6 +300,7 @@ function earlyChildhoodLessonPage(lesson) {
   const navigation = item => item && {title:item.title,path:earlyChildhoodLessonRoute(item)};
   return `<div class="narrow">
     <a class="breadcrumb" href="#${base}">${html(exam.name + " Study Guide")}</a>
+    ${lesson.exam === "nes-109" ? `<a class="breadcrumb" href="#${nes109Route}/competency-${lesson.code.slice(-4)}">${html(lesson.code)}</a>` : ""}
     ${intro(lesson.title,exam.name + " · " + lesson.code + (lesson.also ? " · Also supports " + lesson.also : ""))}
     <section class="panel"><h2>What You Need to Learn</h2><p>${html(lesson.target)}</p>
       ${lesson.sections.map(([heading,copy])=>'<h3>'+html(heading)+'</h3><p>'+html(copy)+'</p>').join("")}
@@ -313,6 +327,10 @@ function earlyChildhoodPage(detail,category,id) {
   if (!detail) return earlyChildhoodEndorsement();
   if (detail === "exam-choice" && !category) return earlyChildhoodExamChoice();
   if (!category && Object.hasOwn(earlyChildhoodExams, detail)) return earlyChildhoodGuide(detail);
+  if (detail === "nes-109" && !id && category?.startsWith("competency-")) {
+    const code = category.slice("competency-".length);
+    return nes109Lessons(code).length ? nes109CompetencyPage(code) : notFound();
+  }
   if (detail === praxis5025Exam) {
     if (category === "diagnostic") return readingAssessmentPage(praxis5025DiagnosticKey, id);
     if (category === "full-exam") return readingAssessmentPage(praxis5025FullKey, id);
@@ -325,6 +343,11 @@ function earlyChildhoodPage(detail,category,id) {
 }
 
 function earlyChildhoodTitle(detail,category,id) {
+  if (detail === "nes-109" && !id && category?.startsWith("competency-")) {
+    const code = category.slice("competency-".length);
+    const competency = nes109Competencies.find(([number]) => number === code);
+    if (competency && nes109Lessons(code).length) return competency[1] + " | NES 109";
+  }
   if (detail === praxis5025Exam) {
     if (category === "diagnostic") return readingAssessments[praxis5025DiagnosticKey].title;
     if (category === "full-exam") return readingAssessments[praxis5025FullKey].title;

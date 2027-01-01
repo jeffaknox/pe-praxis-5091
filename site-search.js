@@ -42,6 +42,9 @@ function buildSiteSearchIndex() {
     scopes.set(id,exam.name);
     add(earlyChildhoodRoute + "/" + id, exam.name + " " + exam.title + " Study Guide",id,exam.code);
   }
+  for (const [code,title] of nes109Competencies) {
+    if (nes109Lessons(code).length) add(nes109Route + "/competency-" + code,title,"nes-109",code);
+  }
   for (const lesson of earlyChildhoodLessons) {
     add(earlyChildhoodLessonRoute(lesson),lesson.title,lesson.exam,lesson.code,lesson.target + " " + (lesson.also || ""));
   }
