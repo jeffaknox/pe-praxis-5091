@@ -13,7 +13,7 @@ const praxis5205ScoredCases = [
     examples: [
       ["1 · Limited", "Mina needs more phonemic awareness. I would give her easier words and practice more often.", "It suggests practice but mistakes an established oral strength for the need. No exhibit, teaching steps, or independent check is given."],
       ["2 · General", "Mina can separate all three sounds in ‘ship’, but she writes ‘sop’ for ‘shop’. I would teach ch and sh with sound boxes and check whether she can read and spell them.", "The response gets the oral-to-print distinction right and names a matching routine. It leaves out how the boxes represent digraphs and what would count as independent success."],
-      ["3 · Thorough", "Mina segments three phonemes in ‘ship’ and ‘chat’. She drops or substitutes part of the digraph when reading ‘shed’ and when spelling ‘shop’. Her next target is mapping /sh/ and /ch/ to sh and ch. Model one counter per sound, then replace the first counter with both letters of the digraph. Blend from print and have Mina segment and spell a different word during guided practice. For the independent check, have her read ‘shut’ and ‘chum’ and spell ‘shin’ and ‘chip’ without boxes or a model. Record whether she represents the complete first sound in both tasks.", "Specific evidence distinguishes oral segmentation from print mapping. The routine teaches the exact contrast and the new items separately demonstrate decoding and encoding."]
+      ["3 · Thorough", "Mina segments three phonemes in ‘ship’ and ‘chat’. She substitutes /s/ for /sh/ when reading ‘shed’ and omits h when spelling ‘shop’. Her next target is mapping /sh/ and /ch/ to sh and ch. Model one counter per sound, then replace the first counter with both letters of the digraph. Blend from print and have Mina segment and spell a different word during guided practice. For the independent check, have her read ‘shut’ and ‘chum’ and spell ‘shin’ and ‘chip’ without boxes or a model. Record whether she represents the complete first sound in both tasks.", "Specific evidence distinguishes oral segmentation from print mapping. The routine teaches the exact contrast and the new items separately demonstrate decoding and encoding."]
     ]
   },
   {
@@ -52,6 +52,7 @@ function praxis5205ScoredResponseWorkshop() {
   return `<section class="lesson subsection" aria-labelledby="praxis-5205-scored-cases">
     <h2 id="praxis-5205-scored-cases">Practice With Student Exhibits</h2>
     <p>Draft your response before opening the scored examples. Use the same exhibit to compare a limited, generally sound, and thorough response. These are original practice examples.</p>
+    ${writingCalibrationScale("ets")}
     ${praxis5205ScoredCases.map(item => `<section class="subsection" data-praxis-scored-case="${html(item.id)}">
       <h3>${html(item.title)}</h3>
       ${depthTable(item.exhibit)}
@@ -62,6 +63,7 @@ function praxis5205ScoredResponseWorkshop() {
         ${item.examples.map(([score, response, rationale]) => `<h4>${html(score)}</h4><p>${html(response)}</p>
           <p><strong>Scoring rationale.</strong> ${html(rationale)}</p>`).join("")}
       </details>
+      ${writtenCalibrationDetails("ets",praxisWorkshopCalibration[item.id])}
     </section>`).join("")}
   </section>`;
 }

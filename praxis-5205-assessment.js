@@ -115,7 +115,7 @@ const readingAssessments = {
     guide: praxisReadingGuide,
     route: "diagnostic",
     title: "Praxis 5205 Diagnostic",
-    description: "Answer 50 untimed selected-response questions, with ten in each of Categories I–V, and write three responses for Category VI. Use the rubrics to self-score your written responses after submission.",
+    description: "Answer 50 untimed selected-response questions, with ten in each of Categories I–V, and write one response for Category VI. Use the rubrics to self-score your written responses after submission.",
     items: praxisReadingAssessmentBanks.diagnostic,
     written: [praxisReadingExamWriting.diagnostic]
   },
@@ -286,6 +286,7 @@ function readingAssessmentIntro(kind, state) {
           "In-progress work stays in this browser. When you submit while signed in, your completed answers, written responses, and self-scores sync to your account." :
           "Attempts and written drafts save in this browser for the active profile."}</p>
         ${!diagnostic?fullExamIssueOverview(kind):""}
+        ${!diagnostic?button("Exam Coverage and Targeted Sets",examCoverageRoute(kind)):""}
         <div class="actions">
           ${state.run ? button("Resume attempt", planningPath + "/session", true) :
             `<button type="button" class="button primary" data-reading-start="${kind}">${state.report ? "Start another attempt" : "Begin assessment"}</button>`}
@@ -520,6 +521,7 @@ function readingAssessmentResults(kind, report) {
               <p>Model response</p>
               ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
               <p>Scoring check. ${html(item.scoring)}</p>
+              ${readingExamCalibration(kind,index)}
               ${response ? `<label class="reading-score-label">Your self-score
                 <select data-reading-score="${index}">
                   <option value="">Choose a score</option>

@@ -74,6 +74,7 @@ function nesSetCard(mode, description) {
     '<div class="actions">' + (mode === "diagnostic" ? button(active ? "Resume Diagnostic" : "Open Diagnostic", "nes/diagnostic", true) :
       '<button class="button primary" type="button" data-nes-start="' + mode + '">' +
       (active ? 'Resume' : mode === 'exam' ? 'Start 2-hour timer' : 'Start') + '</button>') +
+    (mode === "exam" ? button("Exam Coverage and Targeted Sets", examCoverageRoute("nes-516")) : '') +
     (state.results[mode] ? button("Latest results", "nes/review/" + mode) : '') + '</div></section>';
 }
 

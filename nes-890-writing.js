@@ -143,11 +143,13 @@ function nesWritingCase(item, index, workedExample) {
       ${readingPracticeDraft("nes-890", practiceId)}
       ${auditWritingDepth(practiceId)}
       ${nesWritingIndependentExhibit(practiceId)}
+      ${nesLowerExcerptComparison(practiceId)}
       ${scoredComparison || `<details class="literacy-reveal">
         <summary>Review the model and scoring notes</summary>
         ${item.model.map(paragraph => `<p>${html(paragraph)}</p>`).join("")}
         <p>Scoring notes. ${html(item.check)}</p>
       </details>`}
+      ${nesWorkshopCalibration[practiceId] ? writtenCalibrationDetails("pearson",nesWorkshopCalibration[practiceId]) : ""}
     </section>`;
 }
 
@@ -219,6 +221,7 @@ function nesReadingResponsePractice() {
         <li>Rationale. Mark the sentence explaining how the routine will move this learner toward the target. Rewrite it if it could apply to any lesson.</li>
       </ul>
       <p>Use Pearson’s holistic 1–4 scale after the four checks. A 4 reflects a complete, accurate, well-supported response with clear reasoning. A 3 generally meets the task with adequate evidence and reasoning. A 2 is partial or uneven. A 1 shows limited understanding and support. Use one overall practice score per case.</p>
+      ${writingCalibrationScale("pearson")}
       <details class="literacy-reveal">
         <summary>See how to revise a vague recommendation</summary>
         <p>First draft. “Dev understands the article but has trouble with higher-order thinking. I would use a graphic organizer to improve comprehension.”</p>

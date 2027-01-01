@@ -590,6 +590,7 @@ function fullExamReviewActions(model) {
     <button type="button" class="button primary" data-full-jump="study">Open Recommended Study</button>
     <button type="button" class="button" data-full-jump="flagged" ${Object.values(model.flags).some(Boolean)?"":"hidden"}>Review Flagged Questions</button>
     <button type="button" class="button" data-full-jump="answers">Review Every Answer</button>
+    ${button("Exam Coverage and Targeted Sets",examCoverageRoute(model.kind))}
   </nav>`;
 }
 

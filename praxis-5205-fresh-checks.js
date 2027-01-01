@@ -264,12 +264,906 @@ const praxis5205FreshCases = {
   ]
 };
 
+const praxis5205AlternateFreshCases = {
+  "I.A": [
+    "Nora can clap the two syllables in rabbit but cannot name the two rhyming words in lake, cake, and leaf.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Compare spoken lake and cake by stretching their shared ending.",
+      "Clap the syllables in rabbit and basket again.",
+      "Name the matching initial letters in lake and leaf.",
+      "Identifying a shared spoken ending isolates rhyme from syllable counting and print."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Pick rhyme partners for spoken boat from goat and bowl.",
+      "Count syllables in spoken boat and goat.",
+      "Copy the endings of boat and goat.",
+      "Identifying a shared spoken ending isolates rhyme from syllable counting and print."
+    ]
+  ],
+  "I.B": [
+    "Eli says /b/ /ĭ/ /k/ for blink when moving one chip per sound, but segments lick accurately.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model one chip each for /b/ and /l/ and retain /ŋ/ before /k/.",
+      "Show that the letters bl occupy one sound box together.",
+      "Practice sorting blink and lick by number of syllables.",
+      "Blink has five phonemes. A new orally presented cluster word tests whether the child preserves each sound."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Independently segment spoken crust with five chips.",
+      "Count the five printed letters in blink.",
+      "Repeat the teacher’s segmentation of blink.",
+      "Blink has five phonemes. A new orally presented cluster word tests whether the child preserves each sound."
+    ]
+  ],
+  "I.C": [
+    "Pia describes a seed’s growth by saying “water, plant” but accurately orders three pictures showing what happened.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Expand her words into a cause-and-effect sentence and invite an oral retell.",
+      "Give a longer sequence of pictures without a speaking task.",
+      "Ask for copied labels under each picture.",
+      "The difficulty is expressing relationships orally. Accurate sequencing is a resource to build on."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Explain a new picture sequence using an explicit cause-and-effect link.",
+      "Put the same pictures in order again.",
+      "Repeat the teacher’s exact sentence about the seed.",
+      "The difficulty is expressing relationships orally. Accurate sequencing is a resource to build on."
+    ]
+  ],
+  "I.D": [
+    "A child tracks the first word correctly, then points once under every letter when reading a familiar sentence from memory.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model one point for each spoken word while tracking the whole printed word.",
+      "Reteach where to start on the front cover.",
+      "Practice naming the first letter of each word.",
+      "One-to-one matching concerns a word as a printed unit. Initial position and letter naming test different skills."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Match each spoken word to its printed word in a different short sentence.",
+      "Name the letters of the familiar sentence in order.",
+      "Point to the left edge of another book page.",
+      "One-to-one matching concerns a word as a printed unit. Initial position and letter naming test different skills."
+    ]
+  ],
+  "I.E": [
+    "When cards are shuffled, Leo names lowercase b as d, but he correctly produces /b/ when told the letter name.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Contrast and name b and d in a small shuffled set with distinct formation cues.",
+      "Spend the time on an oral /b/ versus /d/ listening task.",
+      "Keep cards in alphabetical order for naming practice.",
+      "The evidence concerns recognition of printed forms. Mixed and varied print reduces dependence on memorized order."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Name both letters from a mixed set in two different typefaces.",
+      "Generate words beginning with /b/ orally.",
+      "Recite letters from a to d in order.",
+      "The evidence concerns recognition of printed forms. Mixed and varied print reduces dependence on memorized order."
+    ]
+  ],
+  "I.F": [
+    "Sara scores low on a screening composite. She names most letters and blends spoken words, but hears words in a sentence as one continuous string.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Probe word boundaries with a short spoken sentence and one counter per word.",
+      "Repeat longer letter-name lists.",
+      "Probe blending individual phonemes again first.",
+      "A focused probe tests the suspected language unit. Equivalent new items support an instructional judgment."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Count words in new comparable spoken sentences without a model.",
+      "Count syllables in the original sentence after coaching.",
+      "Compare this result with the original composite total.",
+      "A focused probe tests the suspected language unit. Equivalent new items support an instructional judgment."
+    ]
+  ],
+  "II.A": [
+    "A student reads bump as bunk and writes lump as lunk, even while saying the target words accurately.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Map the /m/ and /p/ in the final cluster to separate graphemes and blend the whole word.",
+      "Add a final-e lesson for each word.",
+      "Treat mp as a single phoneme and use one box.",
+      "Correct pronunciation during conversation does not establish the sound-to-print mapping in reading and spelling."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Read damp and spell camp without a model.",
+      "Copy bump under a picture of a bump.",
+      "Name the last letter on a printed card.",
+      "Correct pronunciation during conversation does not establish the sound-to-print mapping in reading and spelling."
+    ]
+  ],
+  "II.B": [
+    "A class can decode short a and short i with taught blends. Unfamiliar long-vowel spellings interrupt the planned reading application.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Introduce one new spelling explicitly and apply it in a cumulative controlled passage.",
+      "Ask students to infer the new spellings solely from context.",
+      "Teach every upcoming vowel pattern just before the reading.",
+      "Explicit sequence and cumulative practice build on known patterns and allow an independent transfer check."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Decode a fresh sentence containing the new pattern and earlier short-vowel patterns.",
+      "Recite the first passage after repeated reading.",
+      "Recognize a story character from an illustration.",
+      "Explicit sequence and cumulative practice build on known patterns and allow an independent transfer check."
+    ]
+  ],
+  "II.C": [
+    "A learner writes th in two sound boxes while putting both letters of st in one box.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Map th as one sound and /s/ and /t/ as two in contrasting words.",
+      "Map both spellings as one sound because each is a frequent pattern.",
+      "Give two boxes to both patterns based on letter count.",
+      "A digraph can represent one phoneme, while a consonant blend preserves two."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Represent the starts of thin and stop with one and two sound boxes respectively.",
+      "Name all four printed letters in th and st.",
+      "Count each word as one syllable.",
+      "A digraph can represent one phoneme, while a consonant blend preserves two."
+    ]
+  ],
+  "II.D": [
+    "A student reads replay correctly but interprets repaint as painting a different color, even when the text says the same color is used.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Compare re- in replay and repaint and test the meaning again against the sentence.",
+      "Define the entire target word without comparing its parts.",
+      "Analyze the vowel patterns while leaving meaning unaddressed.",
+      "Morpheme analysis combines meaningful parts and confirms a plausible meaning in context."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Explain rewrap in a new sentence by combining prefix and base meanings.",
+      "Copy repaint and underline its first two letters.",
+      "Read repaint faster on a timed word list.",
+      "Morpheme analysis combines meaningful parts and confirms a plausible meaning in context."
+    ]
+  ],
+  "II.E": [
+    "Kai tries a long first vowel in lemon after dividing it le-mon and cannot recognize the resulting word.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model trying lem-on and checking the resulting short vowel against the word and context.",
+      "Apply the open-first division without reconsidering the pronunciation.",
+      "Skip the unfamiliar word and use the next noun in the sentence.",
+      "Flexible syllable division combines spelling evidence with checks of pronunciation and meaning."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Try two divisions in a new familiar VCV-pattern word and verify the result.",
+      "Recite the long vowels in alphabetical order.",
+      "Repeat the teacher’s pronunciation of lemon alone.",
+      "Flexible syllable division combines spelling evidence with checks of pronunciation and meaning."
+    ]
+  ],
+  "II.F": [
+    "A student reads the as a guessed rhyme with be while accurately decoding later words in the sentence.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Map the known consonant digraph and explicitly connect the unexpected vowel to the spoken word.",
+      "Require the learner to guess it from the following noun.",
+      "Practice it as a regular silent-e word.",
+      "Orthographic learning maps the regular and unexpected parts to sounds, then verifies recognition away from practice."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Read the independently in a new sentence and spell it from dictation.",
+      "Recognize the word from the teacher’s illustration.",
+      "Echo the original sentence with a model.",
+      "Orthographic learning maps the regular and unexpected parts to sounds, then verifies recognition away from practice."
+    ]
+  ],
+  "II.G": [
+    "A decoding inventory shows repeated errors on both printed silent-e words and spellings, but good oral phoneme blending.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Teach the silent-e contrast in read-and-spell pairs and use alternate probes for each direction.",
+      "Return first to syllable clapping because both scores are low.",
+      "Increase oral reading speed before teaching the observed pattern.",
+      "The profile isolates a print pattern. Comparable fresh probes distinguish reading from encoding progress."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use previously untaught silent-e examples in separate reading and dictation tasks.",
+      "Rescore the original coached dictation.",
+      "Compare informal total quiz points from different tasks.",
+      "The profile isolates a print pattern. Comparable fresh probes distinguish reading from encoding progress."
+    ]
+  ],
+  "III.A": [
+    "A reader knows predict and prediction but interprets predictable as impossible to predict.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Use predict plus -able, compare the meaning with readable, and confirm it in context.",
+      "Explain that every suffix reverses the meaning of its base.",
+      "Have the reader sound out the word again without discussing meaning.",
+      "Word parts support meaning when their contribution is combined with contextual evidence."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Explain washable using the suffix and a new sentence.",
+      "Highlight the first vowel of predictable.",
+      "Recite a provided definition of prediction.",
+      "Word parts support meaning when their contribution is combined with contextual evidence."
+    ]
+  ],
+  "III.B": [
+    "Two learners can define fragile but use it only for glass in classroom examples.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Contrast fragile glass, a delicate shell, and a sturdy object and justify the classification.",
+      "Repeat the dictionary definition without additional examples.",
+      "Have students copy fragile three times.",
+      "Varied examples and nonexamples deepen the boundaries of the concept."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Justify whether a new object could be described as fragile.",
+      "Match the original glass picture to its label.",
+      "List words with the same first letter.",
+      "Varied examples and nonexamples deepen the boundaries of the concept."
+    ]
+  ],
+  "III.C": [
+    "Students know cold weather words but misunderstand the core of a planet as its outer coating.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Contrast the center meaning of core across fruit and planet examples using a labeled cross-section.",
+      "Assign alphabetizing of science words.",
+      "Introduce several unrelated terms before revisiting core.",
+      "An example and a nonexample support a transferable concept across contexts."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Explain core in a fresh context and distinguish it from surface.",
+      "Label the original drawing after the teacher points to the center.",
+      "Recite the letters of core.",
+      "An example and a nonexample support a transferable concept across contexts."
+    ]
+  ],
+  "III.D": [
+    "In a passage about a bike ride, braking shortened the distance, but a student interprets shortened as “took more time.”",
+    [
+      "Which instructional move best fits this evidence?",
+      "Identify that distance is the quantity described, then verify the meaning with the next sentence.",
+      "Choose the first dictionary meaning without checking the noun.",
+      "Count syllables as the primary way to infer the meaning.",
+      "A contextual meaning fits the relationship between words in the sentence and surrounding ideas."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use nearby language in a new passage to distinguish a time meaning from a distance meaning.",
+      "Underline shortened in the original passage.",
+      "Read the word accurately in isolation.",
+      "A contextual meaning fits the relationship between words in the sentence and surrounding ideas."
+    ]
+  ],
+  "III.E": [
+    "A student recognizes shore in a picture but struggles with the sentence “We approached the shore as the fog lifted.”",
+    [
+      "Which instructional move best fits this evidence?",
+      "Rehearse the spoken words and use a picture to model the relationship expressed in the sentence.",
+      "Replace all of the passage’s unfamiliar terms with context-free spelling drills.",
+      "Check vocabulary only by copying dictionary definitions.",
+      "Spoken context and visual support build flexible use of the word in connected language."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Explain a new sentence that uses shore and a different action.",
+      "Choose the same picture again.",
+      "Read a known word list faster.",
+      "Spoken context and visual support build flexible use of the word in connected language."
+    ]
+  ],
+  "III.F": [
+    "A learner reads an unfamiliar passage accurately at a steady pace but pauses after every word and misses a cause-and-effect link.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model phrase boundaries using the causal clause and let the learner reread with expression.",
+      "Increase the reading speed target without attending to boundaries.",
+      "Focus only on more practice identifying single letter sounds.",
+      "Prosody should support meaningful grouping. A fresh passage distinguishes transfer from imitation."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Group meaningful words and explain a causal link in a new passage.",
+      "Beat the time on the practiced passage.",
+      "Recite the teacher’s phrase markings.",
+      "Prosody should support meaningful grouping. A fresh passage distinguishes transfer from imitation."
+    ]
+  ],
+  "III.G": [
+    "Group members are still unsure where to pause in a complex sentence after several speed-focused rereadings.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model meaningful phrasing, echo read, and fade the marked boundaries.",
+      "Add more timed repetitions without a phrasing cue.",
+      "Assign isolated flashcards for punctuation names.",
+      "A modeled-and-faded routine targets phrasing directly and checks independence."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Phrase an unmarked sentence and explain how its ideas fit together.",
+      "Read the marked sentence again with the class.",
+      "Name the punctuation in the original sentence.",
+      "A modeled-and-faded routine targets phrasing directly and checks independence."
+    ]
+  ],
+  "III.H": [
+    "Lee reads nearly all words accurately but treats indirect speech as one continuous string of words.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Use a short dialogue for guided rereading with character voice and sentence boundaries.",
+      "Increase the rate goal before checking phrasing.",
+      "Ask Lee to recall the glossary definitions without rereading.",
+      "Expressive phrasing supports tracking speaker and meaning when accuracy is already strong."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Read new dialogue with clear sentence breaks and distinguish who spoke.",
+      "Recite the rehearsed dialogue from memory.",
+      "Count the lines of speech on the original page.",
+      "Expressive phrasing supports tracking speaker and meaning when accuracy is already strong."
+    ]
+  ],
+  "III.I": [
+    "Two readers have the same correct-words-per-minute score. One makes decoding substitutions; the other reads accurately but breaks clauses awkwardly.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Record error patterns and phrasing separately before choosing instruction.",
+      "Place both readers in the same rate intervention based on the tied score.",
+      "Compare punctuation knowledge without examining oral reading.",
+      "A single rate score masks different needs. Comparable measures document targeted change."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Check decoding accuracy and phrase grouping in comparable fresh texts.",
+      "Repeat the same passage until both read it more quickly.",
+      "Rank readers only by total spelling scores.",
+      "A single rate score masks different needs. Comparable measures document targeted change."
+    ]
+  ],
+  "IV.A": [
+    "A student predicts an ending from the title and keeps that prediction after a contradictory event.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model updating a prediction and citing the new event that changes it.",
+      "Accept the early prediction without revisiting the text.",
+      "Focus on listing character names only.",
+      "Comprehension monitoring means revising an interpretation when new evidence conflicts with it."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Revise a prediction after contradictory evidence in a new story.",
+      "Repeat the original prediction more fluently.",
+      "Recall the names in the original story.",
+      "Comprehension monitoring means revising an interpretation when new evidence conflicts with it."
+    ]
+  ],
+  "IV.B": [
+    "During discussion, several learners offer unsupported opinions after a read-aloud.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Rehearse a claim and one clue with a partner before sharing and comparing claims.",
+      "Call on faster speakers and record every opinion as equally supported.",
+      "Require students to copy the teacher’s interpretation before talking.",
+      "Accountable oral discussion surfaces the evidence-to-claim connection and supports participation."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Explain how a specific detail supports a claim in a new read-aloud discussion.",
+      "Repeat the teacher’s claim word for word.",
+      "Count how many learners spoke during the old discussion.",
+      "Accountable oral discussion surfaces the evidence-to-claim connection and supports participation."
+    ]
+  ],
+  "IV.C": [
+    "Students recount explicit text events but miss why a character repeatedly hides a letter.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Think aloud from observable actions to a plausible motive and test it against another clue.",
+      "Provide the correct motive before students read.",
+      "Ask students to recite the events again without inferring.",
+      "Modeling the reasoning bridge turns literal recall into a defensible inference."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use two clues to support a possible motive in a different story.",
+      "List events from the original text in order.",
+      "Write a synonym for the character’s name.",
+      "Modeling the reasoning bridge turns literal recall into a defensible inference."
+    ]
+  ],
+  "IV.D": [
+    "After modeling how to identify a topic sentence, a group can point to the first line but misses the central idea when it appears at the end.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model comparing the details with a possible central idea regardless of its position.",
+      "Reteach that the first sentence is always the central idea.",
+      "Have students copy all first sentences in the text.",
+      "Explicit instruction should name the reasoning and show it works beyond the original layout."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "State a central idea and connect it to details in a passage organized differently.",
+      "Identify the first sentence of the practiced paragraph.",
+      "Echo the class’s original central-idea sentence.",
+      "Explicit instruction should name the reasoning and show it works beyond the original layout."
+    ]
+  ],
+  "IV.E": [
+    "A learner says “this makes no sense” and rereads the same confusing line without changing strategies.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model identifying the unclear reference and rereading surrounding sentences to resolve it.",
+      "Require repeated reading at the same speed without a purpose.",
+      "Skip the entire section and answer with background knowledge alone.",
+      "Monitoring includes identifying the source of confusion and checking whether a repair worked."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Locate a new confusion, select a repair, and explain what changed.",
+      "Reread the original sentence faster.",
+      "Name the page of the confusing passage.",
+      "Monitoring includes identifying the source of confusion and checking whether a repair worked."
+    ]
+  ],
+  "IV.F": [
+    "A learner names the setting but calls the setting the theme because it appears in many scenes.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model how setting shapes events, then infer a broader message from repeated choices and consequences.",
+      "Ask the learner to identify more places in the same story.",
+      "Give a thematic statement to memorize before reading another story.",
+      "A theme is a general meaning supported by patterns, while setting is a story element."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Support a broader message with related events from a new story.",
+      "List locations from the original story.",
+      "Copy the given theme without citing events.",
+      "A theme is a general meaning supported by patterns, while setting is a story element."
+    ]
+  ],
+  "IV.G": [
+    "Students can list steps from a process article but misread a second article that compares two processes.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Teach how comparison signal words and paired categories organize a text.",
+      "Use the same event timeline for both articles without revision.",
+      "Treat all headings as chronological clues.",
+      "Recognizing informational structure directs the reader to different relationships."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Create a paired comparison for a fresh article and cite its clues.",
+      "Recite the steps from the first article.",
+      "Copy the second article’s title.",
+      "Recognizing informational structure directs the reader to different relationships."
+    ]
+  ],
+  "IV.H": [
+    "Students put cause, evidence, and outcome into the same organizer cell.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model a flow with labeled cause and effect boxes and attach evidence to the matching link.",
+      "Use a vocabulary web with all terms around the title.",
+      "Have students duplicate the same sentence into every box.",
+      "An organizer works when its structure represents the reasoning in the text."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Place a new case’s cause and outcome separately and cite the linking evidence.",
+      "Copy the original organizer from the board.",
+      "List important terms without showing relationships.",
+      "An organizer works when its structure represents the reasoning in the text."
+    ]
+  ],
+  "IV.I": [
+    "A class accepts an unsigned site’s prediction because it has a polished interactive graph.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Trace the source, examine the graph’s scale and evidence, and compare an independent account.",
+      "Judge reliability by image quality and length.",
+      "Accept the first result and average its claims with other sites.",
+      "Digital evaluation examines evidence and provenance, not production quality or repetition."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Evaluate a different claim using a source check and a second independent record.",
+      "Find another copy of the same graph.",
+      "Describe the original website’s colors.",
+      "Digital evaluation examines evidence and provenance, not production quality or repetition."
+    ]
+  ],
+  "IV.J": [
+    "Learners understand events in a read-aloud but cannot write a summary of a similar text independently.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model writing a brief gist from the spoken retell, then guide and fade the written structure.",
+      "Have learners copy a full summary before every reading.",
+      "Insist on silent independent writing before any modeling.",
+      "Reading-to-writing support makes the selection and organization of ideas visible before independence."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Write a new concise summary with major events and no frame.",
+      "Repeat the original retell with the teacher.",
+      "Copy an accurate summary of the practiced text.",
+      "Reading-to-writing support makes the selection and organization of ideas visible before independence."
+    ]
+  ],
+  "IV.K": [
+    "A class answers explicit questions accurately but attributes a character’s conclusion to the narrator.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Assess perspective with brief text-based prompts and teach how to track whose words express a view.",
+      "Use only a count of reading errors to explain the problem.",
+      "Assign more literal comprehension questions before assessing perspective.",
+      "Separate what readers retrieve from how they attribute information to a speaker."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Identify perspective and cite a telltale line in an unfamiliar text.",
+      "Locate the original character’s name.",
+      "Sort words from the passage by syllable count.",
+      "Separate what readers retrieve from how they attribute information to a speaker."
+    ]
+  ],
+  "IV.L": [
+    "A small group benefits from previewing vocabulary, while other students need no preview to reason from the same evidence.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Provide focused vocabulary access while keeping the common evidence-based reasoning goal.",
+      "Give students with vocabulary needs only isolated word-matching tasks.",
+      "Require one identical support routine for every learner.",
+      "Differentiation changes supports to reach a shared learning target and checks the target itself."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Compare claims and supporting details on a new task with appropriate access.",
+      "Compare how many previewed words were copied.",
+      "Count how often each learner used the glossary.",
+      "Differentiation changes supports to reach a shared learning target and checks the target itself."
+    ]
+  ],
+  "IV.M": [
+    "Readers remember one author’s claim but include conflicting facts from a second source without labeling their origin.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Build a source-by-claim chart and teach students to explain disagreements using attributed evidence.",
+      "Combine notes from both texts into one unlabeled list.",
+      "Choose the clearer text and discard the conflicting data.",
+      "Source comparison and synthesis depend on tracking where evidence comes from and how sources relate."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Synthesize a new pair of texts while attributing each key piece of evidence.",
+      "List the titles of the original texts.",
+      "Copy one quote from each source without connecting them.",
+      "Source comparison and synthesis depend on tracking where evidence comes from and how sources relate."
+    ]
+  ],
+  "V.A": [
+    "A writer has rich ideas in oral rehearsal, but slow handwriting leaves several details off the page.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Support transcription separately and compare the message produced with and without that barrier.",
+      "Conclude the student cannot develop ideas because the draft is short.",
+      "Score handwriting and idea development together as one trait.",
+      "Separating transcription and composition measures identifies the appropriate next support."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Compare independent writing growth in idea detail and transcription on fresh prompts.",
+      "Count the student’s oral details only.",
+      "Rank the visual appearance of the original page.",
+      "Separating transcription and composition measures identifies the appropriate next support."
+    ]
+  ],
+  "V.B": [
+    "A learner corrects spelling in a draft but leaves the order of reasons confusing.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model revising the sequence of reasons before editing sentence-level errors.",
+      "Have the learner correct punctuation again first.",
+      "Rewrite the order for the learner without demonstrating the thinking.",
+      "Revision changes meaning and structure. Editing addresses surface conventions."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Reorder reasons and explain the new sequence in an independent draft.",
+      "Recopy the revised original paragraph neatly.",
+      "Spell the topic words from the draft.",
+      "Revision changes meaning and structure. Editing addresses surface conventions."
+    ]
+  ],
+  "V.C": [
+    "A science explanation uses an opinion-writing frame that asks for personal preferences.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Teach how an informative explanation states a process and connects causes and outcomes.",
+      "Use the opinion frame and grade enthusiasm.",
+      "Replace the frame with a narrative plot diagram.",
+      "Purpose and genre shape the structure and evidence a writer needs."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use relevant process details to explain a fresh science example.",
+      "List personal preferences about the original topic.",
+      "Copy the features of an opinion paragraph.",
+      "Purpose and genre shape the structure and evidence a writer needs."
+    ]
+  ],
+  "V.D": [
+    "Students add personal praise in shared comments but do not identify changes a partner could make.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model private criterion-based feedback and ask authors to log the revision they chose.",
+      "Increase the required number of public comments.",
+      "Allow partners to edit the draft without documenting changes.",
+      "Digital feedback should support actionable, responsible revision while keeping the author in control."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use a criterion to propose a change and revise a fresh shared draft.",
+      "Count the total comments in the original document.",
+      "Apply every partner suggestion automatically.",
+      "Digital feedback should support actionable, responsible revision while keeping the author in control."
+    ]
+  ],
+  "V.E": [
+    "A student writes “The plant grew fast it got more light” in several explanations.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model combining clauses with a conjunction that states the relationship.",
+      "Have the student underline spelling words in the sentence.",
+      "Replace all complex ideas with single noun labels.",
+      "Sentence work links grammar and meaning and checks application in unfamiliar writing."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Combine two new ideas with a connector that preserves their meaning.",
+      "Copy the teacher’s repaired plant sentence.",
+      "Name the first noun in the original sentence.",
+      "Sentence work links grammar and meaning and checks application in unfamiliar writing."
+    ]
+  ],
+  "V.F": [
+    "A writer gives three reasons for a claim, but two reasons repeat the claim using synonyms.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model adding concrete evidence and explaining how it supports each reason.",
+      "Ask for a higher word count using the same reasons.",
+      "Count transition words as evidence of elaboration.",
+      "Elaboration requires adding distinct supporting details and showing their relevance."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Add a specific example and explanation to a new argument.",
+      "Rephrase the original claim with different words.",
+      "List transition words apart from a draft.",
+      "Elaboration requires adding distinct supporting details and showing their relevance."
+    ]
+  ],
+  "V.G": [
+    "Students quote exact lines without indicating who made each claim.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model paraphrasing and introducing each source before using its ideas.",
+      "Ask for more quotations without attribution.",
+      "Combine several claims into a single line without source names.",
+      "Clear attribution and genuine paraphrase distinguish the writer’s voice from the source."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Paraphrase and attribute evidence from an unfamiliar source.",
+      "Highlight quotations in the original draft.",
+      "Copy a source’s title at the bottom only.",
+      "Clear attribution and genuine paraphrase distinguish the writer’s voice from the source."
+    ]
+  ],
+  "V.H": [
+    "A learner spells last week’s list correctly but still omits endings in independent writing.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Find the pattern in current writing and teach the ending in new meaningful sentences.",
+      "Repeat the memorized list without checking writing.",
+      "Average the list and writing scores before deciding which pattern to teach.",
+      "Transfer checks for the spelling pattern in unfamiliar words and authentic use."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use new words with the same ending in dictation and independent writing.",
+      "Repeat the list with the same cue.",
+      "Count every correct vowel in the original sentences.",
+      "Transfer checks for the spelling pattern in unfamiliar words and authentic use."
+    ]
+  ],
+  "V.I": [
+    "Two drafts show accurate conventions. One gives strong evidence; the other lists unrelated details.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Score conventions and evidence use separately and give the second writer feedback on relevance.",
+      "Use spelling alone to rank the drafts.",
+      "Increase draft length requirements for both writers.",
+      "An analytic assessment makes the instructional need visible and tracks that feature over time."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Apply the same evidence criterion to comparable new drafts.",
+      "Count all details in the original writing without judging fit.",
+      "Use word count as the sole follow-up measure.",
+      "An analytic assessment makes the instructional need visible and tracks that feature over time."
+    ]
+  ],
+  "VI.A": [
+    "A child segments words orally, but spells mist as mit and fast as fat while producing both blends in conversation.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Teach how to map each consonant in final clusters, comparing words the learner can already segment.",
+      "Give broad oral segmentation practice before examining spelling.",
+      "Teach final-e patterns because the error occurs near the end.",
+      "Cite oral strengths and spelling errors separately, then match instruction and follow-up to the print need."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Read and spell unfamiliar final-cluster words independently.",
+      "Repeat an original oral segmentation item.",
+      "Copy mist and fast from a model.",
+      "Cite oral strengths and spelling errors separately, then match instruction and follow-up to the print need."
+    ]
+  ],
+  "VI.B": [
+    "An accurate reader repeats two important facts but gives a main idea that covers only one paragraph.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Model testing a candidate central idea against details from separate paragraphs.",
+      "Assign word recognition alone because the text contains unfamiliar vocabulary.",
+      "Give the central idea and ask for copying before every task.",
+      "The strongest instructional case ties specific evidence to a routine that addresses synthesis."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Propose and justify a central idea using multiple paragraphs of fresh text.",
+      "Repeat the first fact from the original passage.",
+      "Read the same passage faster.",
+      "The strongest instructional case ties specific evidence to a routine that addresses synthesis."
+    ]
+  ],
+  "VI.C": [
+    "A reader explains an inference after hearing the text, but misses it when independently reading untaught vowel patterns.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Provide access for the inference task and separately teach and measure decoding of the patterns.",
+      "Replace the inference goal with spelling only.",
+      "Judge comprehension exclusively from the unsupported decoding task.",
+      "A differentiated plan preserves the reasoning goal and collects separate evidence about word reading."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Check evidence-based inference with permitted access and decoding on new printed words.",
+      "Use a single combined score to decide whether both skills improved.",
+      "Ask the student to memorize the original inference.",
+      "A differentiated plan preserves the reasoning goal and collects separate evidence about word reading."
+    ]
+  ],
+  "All.A": [
+    "An initial screening result flags risk, and a second brief probe reveals a specific gap in blending.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Use the screening to flag risk and the focused probe to decide what to teach.",
+      "Treat both scores as final evidence of yearly proficiency.",
+      "Ignore the probe and group solely by the composite.",
+      "The use of the evidence defines the assessment decision, and progress requires comparable measures."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Compare repeated blending probes of similar difficulty after instruction.",
+      "Compare a blending probe with a writing fluency score.",
+      "Repeat the exact modeled word and count it as independent.",
+      "The use of the evidence defines the assessment decision, and progress requires comparable measures."
+    ]
+  ],
+  "All.B": [
+    "A dictation sample and reading probe suggest different needs for the same group of learners.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Check patterns in both tasks and plan instruction around the most clearly supported need.",
+      "Average both totals and select one strategy solely by that number.",
+      "Ignore the lower score as measurement error without reviewing the items.",
+      "Multiple measures can clarify what students know and where performance diverges."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use comparable fresh reading and dictation evidence to adjust the next lesson.",
+      "Repeat both originals after teaching their exact answers.",
+      "Check only how many students completed the worksheet.",
+      "Multiple measures can clarify what students know and where performance diverges."
+    ]
+  ],
+  "All.C": [
+    "Readers improved on a practiced passage but did not improve on a comparable unfamiliar passage.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Keep the positive practice result and check transfer before reducing support.",
+      "End support because the practiced passage score improved.",
+      "Trade both readings for a spelling quiz to make the assessment harder.",
+      "A teaching response should depend on growth that carries to comparable independent work."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Use new comparable text and score the same target over several checks.",
+      "Repeat the practiced passage until its score rises again.",
+      "Use much harder passages and compare the raw totals directly.",
+      "A teaching response should depend on growth that carries to comparable independent work."
+    ]
+  ],
+  "All.D": [
+    "A family sees that a student’s phonics score rose but does not know what the student can now do.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Describe the skill, give a concrete student example, and explain the next check in plain language.",
+      "Provide only the percentile rank and a technical label.",
+      "Share another student’s score as a comparison.",
+      "Clear private communication connects data to observable learning and the next action."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Explain what a successful fresh response would look like and report it privately.",
+      "Send the original item sequence to the entire class.",
+      "Change the goal without describing prior progress.",
+      "Clear private communication connects data to observable learning and the next action."
+    ]
+  ],
+  "All.E": [
+    "A digital reading measure uses automatic captions that reveal the words a student is supposed to decode.",
+    [
+      "Which instructional move best fits this evidence?",
+      "Disable the answer-revealing feature for decoding while preserving allowed access for other tasks.",
+      "Keep captions on and treat word recognition as independent.",
+      "Remove all assistive supports from every form of literacy assessment.",
+      "Choose digital supports according to the measured construct, and record conditions before interpreting scores."
+    ],
+    [
+      "Which response best checks independent transfer?",
+      "Compare fresh items under conditions that preserve the decoding target.",
+      "Compare supported copying with unsupported decoding as the same measure.",
+      "Use dashboard totals across every activity without checking conditions.",
+      "Choose digital supports according to the measured construct, and record conditions before interpreting scores."
+    ]
+  ]
+};
+
 function praxis5205FreshScore(record) {
   if (!record) return "Fresh check not yet completed.";
-  return "Latest fresh check: " + record.right + " of " + record.total + " correct. " +
+  return "Latest fresh check" + (record.variant ? " (" + record.variant + ")" : "") + ": " + record.right + " of " + record.total + " correct. " +
     (record.right === record.total
-      ? "Try another case before you move this skill out of review."
-      : "Revisit the lesson before trying the case again.");
+      ? "Compare your reasoning on the other case."
+      : "Revisit the lesson before trying the other case.");
+}
+
+function praxisFreshComparison(record) {
+  return ["A","B"].flatMap(variant => {
+    const score = record?.cases?.[variant];
+    return score ? ["Case " + variant + " · " + score.right + " of " + score.total + " correct."] : [];
+  }).join(" ");
 }
 
 function praxis5205FreshPlanLink(topic) {
@@ -280,18 +1174,18 @@ function praxis5205FreshPlanLink(topic) {
     <p class="meta">${html(praxis5205FreshScore(record))}</p></div>`;
 }
 
-function praxis5205FreshCheckPage(section, topic) {
+function praxis5205FreshCheckPage(section, topic, alternate = false) {
   const [id, title] = topic;
-  const [scenario, ...questions] = praxis5205FreshCases[id];
+  const [scenario, ...questions] = (alternate ? praxis5205AlternateFreshCases : praxis5205FreshCases)[id];
   const lesson = praxis5205TopicPath(section, id);
   const last = literacyTopicRecord("praxis-5205", id).freshCheck;
   return `<article class="narrow">
     <a class="breadcrumb" href="#${html(lesson)}">Back to ${html(title)}</a>
     ${intro("Fresh Check for " + title, "Apply the lesson to a new classroom case. Answer both questions before checking your reasoning.")}
     <section class="lesson">
-      <h2>Classroom Case</h2>
+      <h2>Classroom Case ${alternate ? "B" : "A"}</h2>
       <p>${html(scenario)}</p>
-      <form data-praxis-fresh-check="${html(id)}" class="concept-check">
+      <form data-praxis-fresh-check="${html(id)}" data-fresh-variant="${alternate ? "B" : "A"}" class="concept-check">
         ${questions.map(([prompt], index) => `<fieldset>
           <legend>${index + 1}. ${html(prompt)}</legend>
           ${shuffled([1, 2, 3]).map(choice => `<p><label>
@@ -304,10 +1198,12 @@ function praxis5205FreshCheckPage(section, topic) {
         <h2 id="praxis-fresh-result-heading" tabindex="-1">Fresh Check Result</h2>
         <p data-praxis-fresh-score role="status">${html(praxis5205FreshScore(last))}</p>
         <ol data-praxis-fresh-feedback class="refs" hidden></ol>
-        <p class="meta">This two-question case is one sample of your understanding. Repeating it can help you review the reasoning.</p>
+        <p data-fresh-comparison>${html(praxisFreshComparison(last))}</p>
+        <p class="meta">Use the other case to check the same skill with a different learner and evidence.</p>
       </section>
     </section>
     <nav class="actions subsection" aria-label="Fresh Check navigation">
+      ${button(alternate ? "Try Case A" : "Try Alternate Case B", lesson + "/fresh-check" + (alternate ? "" : "/alternate"), true)}
       ${button("Review the Lesson", lesson)}
       ${button("Open My Study Plan", praxisReadingRoute + "/progress")}
     </nav>
@@ -319,11 +1215,15 @@ document.addEventListener("submit", event => {
   if (!form) return;
   event.preventDefault();
   const id = form.dataset.praxisFreshCheck;
-  const [, ...questions] = praxis5205FreshCases[id];
+  const variant = form.dataset.freshVariant;
+  const [, ...questions] = (variant === "B" ? praxis5205AlternateFreshCases : praxis5205FreshCases)[id];
   const answers = new FormData(form);
   const choices = questions.map((_, index) => Number(answers.get("fresh-" + index)));
   if (choices.some(choice => ![1, 2, 3].includes(choice))) return;
-  const record = { right: choices.filter(choice => choice === 1).length, total: questions.length };
+  const result = { right: choices.filter(choice => choice === 1).length, total: questions.length };
+  const last = literacyTopicRecord("praxis-5205", id).freshCheck;
+  const record = {...result, variant, cases: {...last?.cases, [variant]: result}};
+  if (last && !last.variant && variant === "B") record.cases.A = {right:last.right,total:last.total};
   saveLiteracyTopic("praxis-5205", id, { freshCheck: record });
   const section = form.parentElement;
   const feedback = section.querySelector("[data-praxis-fresh-feedback]");
@@ -335,5 +1235,6 @@ document.addEventListener("submit", event => {
   </li>`).join("");
   feedback.hidden = false;
   section.querySelector("[data-praxis-fresh-score]").textContent = praxis5205FreshScore(record);
+  section.querySelector("[data-fresh-comparison]").textContent = praxisFreshComparison(record);
   section.querySelector("#praxis-fresh-result-heading").focus();
 });
