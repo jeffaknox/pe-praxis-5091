@@ -194,6 +194,7 @@ function nes109Guide(exam) {
   return `<a class="breadcrumb" href="#${earlyChildhoodRoute}">Integrated Early Childhood PK–3</a>
     ${intro("109 · Early Childhood Education Subtest II Study Guide", exam.format + " Tennessee qualifying score " + exam.score + ".")}
     <section class="panel subsection"><h2>Exam Content</h2>
+      <p>${button("View the Framework Coverage Map", nes109Route + "/coverage")}</p>
       ${exam.domains.map(([title, weight], index) => `<h3>${html(title)} · ${weight}</h3>
         <ul class="refs">${nes109Competencies.slice(index ? 4 : 0,index ? undefined : 4).map(([code, name]) => {
           const label = html(code + " · " + name);
@@ -327,6 +328,7 @@ function earlyChildhoodPage(detail,category,id) {
   if (!detail) return earlyChildhoodEndorsement();
   if (detail === "exam-choice" && !category) return earlyChildhoodExamChoice();
   if (!category && Object.hasOwn(earlyChildhoodExams, detail)) return earlyChildhoodGuide(detail);
+  if (detail === "nes-109" && category === "coverage" && !id) return nes109CoveragePage();
   if (detail === "nes-109" && !id && category?.startsWith("competency-")) {
     const code = category.slice("competency-".length);
     return nes109Lessons(code).length ? nes109CompetencyPage(code) : notFound();
@@ -343,6 +345,7 @@ function earlyChildhoodPage(detail,category,id) {
 }
 
 function earlyChildhoodTitle(detail,category,id) {
+  if (detail === "nes-109" && category === "coverage" && !id) return "NES 109 Framework Coverage";
   if (detail === "nes-109" && !id && category?.startsWith("competency-")) {
     const code = category.slice("competency-".length);
     const competency = nes109Competencies.find(([number]) => number === code);

@@ -42,6 +42,7 @@ function buildSiteSearchIndex() {
     scopes.set(id,exam.name);
     add(earlyChildhoodRoute + "/" + id, exam.name + " " + exam.title + " Study Guide",id,exam.code);
   }
+  add(nes109Route + "/coverage", "NES 109 Framework Coverage", "nes-109", "109", "coverage study skills");
   for (const [code,title] of nes109Competencies) {
     if (nes109Lessons(code).length) add(nes109Route + "/competency-" + code,title,"nes-109",code);
   }
