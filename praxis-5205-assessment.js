@@ -66,8 +66,8 @@ const readingAssessments = {
   "praxis-5005-full-exam": {
     guide:praxis5005Guide, route:"full-exam", title:"Praxis 5005 Full-Length Practice Exam",
     description:"Practice 55 selected-response questions in 60 minutes. Allow roughly one minute per question and reserve time to review flagged items.",
-    pacing:"Open Scientific Calculator from the exam toolbar as needed. The timer keeps running while you use it. The official ETS calculator may use different controls.",
-    minutes:60,items:praxis5005Full,written:[]
+    pacing:"Use the supplied graphs, tables, and simulated investigation records to answer the questions that refer to them. Open the data disclosure below a graph to read its plotted values. Open Scientific Calculator from the exam toolbar as needed. The timer keeps running while you use it. The official ETS calculator may use different controls.",
+    minutes:60, optionRevision:1, evidenceForm:true, items:withFullExamEvidence("praxis-5005",praxis5005Full), written:[]
   },
   "praxis-5004-diagnostic": {
     guide:praxis5004Guide, route:"diagnostic", title:"Praxis 5004 Diagnostic",
@@ -90,8 +90,8 @@ const readingAssessments = {
   "praxis-5003-full-exam": {
     guide: praxis5003Guide, route: "full-exam", title: "Praxis 5003 Full-Length Practice Exam",
     description: "Answer 50 original questions in 65 minutes. The category counts are 20, 15, and 15.",
-    pacing: "Practice with single selection, exact-set multiple selection, and numeric entry. The timer continues away from this page. The practice calculator uses typed expressions and has its own controls.",
-    minutes: 65, items: praxis5003Full, written: []
+    pacing: "Practice with single selection, exact-set multiple selection, and numeric entry. Some questions use fictional student work, graphs, or original data tables. Open the data disclosure below a graph to read its plotted values. The timer continues away from this page. The practice calculator uses typed expressions and has its own controls.",
+    minutes: 65, optionRevision: 1, evidenceForm: true, items: withFullExamEvidence("praxis-5003", praxis5003Full), written: []
   },
   "praxis-5002-diagnostic": {
     guide: praxis5002Guide,
@@ -209,8 +209,9 @@ function readingAssessmentPage(kind, activity) {
 }
 
 function readingAssessmentItems(kind, attempt) {
-  const { items, optionRevision } = readingAssessments[kind];
+  const { items, optionRevision, evidenceForm } = readingAssessments[kind];
   if (!attempt || !optionRevision || attempt.optionRevision === optionRevision) return items;
+  if (evidenceForm) return items.map(item => item.previous || item);
   return items.map(({ previous, ...item }) => previous ? { ...item, ...previous } : item);
 }
 

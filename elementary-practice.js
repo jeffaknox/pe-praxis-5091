@@ -20,7 +20,7 @@ function literacyPracticeRight(item, selected) {
 
 function literacyAssessmentPracticeKey(kind, index, revision) {
   const config = readingAssessments[kind];
-  const versioned = revision && config.route === "diagnostic" && config.items[index].previous;
+  const versioned = revision && (config.route === "diagnostic" || config.evidenceForm) && config.items[index].previous;
   return "exam:" + kind + ":" + index + (versioned ? ":revision-" + revision : "");
 }
 
@@ -90,8 +90,9 @@ function literacyPracticePool(exam) {
     }
   }
   for (const kind of [diagnostic, full].filter(Boolean)) {
-    readingAssessmentItems(kind).forEach((item, index) => {
-      const key = literacyAssessmentPracticeKey(kind, index, readingAssessments[kind].optionRevision);
+    const config = readingAssessments[kind];
+    const addAssessmentItem = (item, index, revision) => {
+      const key = literacyAssessmentPracticeKey(kind, index, revision);
       const wrong = item.correct && item.options.map((_, option) => option).filter(option => !item.correct.includes(option));
       const selections = wrong ? [
         item.correct,
@@ -103,17 +104,19 @@ function literacyPracticePool(exam) {
         (kind === diagnostic ? literacyDiagnosticTopics[kind] : fullExamLiteracyTopics[exam])?.[index] : undefined);
       const topic = literacyTopicByExam[exam].get(topicCode);
       const explanations = kind === full && item.numeric === undefined ? selections.map((selected, option) => {
-        const reviewModel = { kind, attempt: { optionRevision: readingAssessments[kind].optionRevision } };
+        const reviewModel = { kind, attempt: { optionRevision: revision } };
         const feedback = fullExamFeedback(reviewModel, { ...item, number: index + 1, selected, right: option === 0 });
         return feedback.map(({ label, text }) => [label, text].filter(Boolean).join(". ")).join(" ") || item.explanation;
       }) : item.correct ? undefined : item.explanations;
-      const practiceItem = {
+      add(key, {
         ...item, options, explanations, numericFullExam: kind === full && item.numeric !== undefined ? kind : undefined,
         answer: 0, assessment: true, topic: topicCode, path: item.path || topic?.path || guide.route + "/" + item.section
-      };
-      add(key, practiceItem);
-      if (key !== literacyAssessmentPracticeKey(kind, index)) {
-        add(literacyAssessmentPracticeKey(kind, index), { ...practiceItem, ...item.previous });
+      });
+    };
+    readingAssessmentItems(kind).forEach((item, index) => {
+      addAssessmentItem(item, index, config.optionRevision);
+      if (literacyAssessmentPracticeKey(kind, index, config.optionRevision) !== literacyAssessmentPracticeKey(kind, index)) {
+        addAssessmentItem(config.evidenceForm ? item.previous : { ...item, ...item.previous }, index);
       }
     });
   }

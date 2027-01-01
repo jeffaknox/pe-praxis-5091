@@ -423,7 +423,7 @@ function fullExamOutcomes(model) {
   return readingAssessmentItemResults(model.kind,model.attempt).map(item=>{
     const topic=literacyTopicByExam[exam].get(item.topic||fullExamLiteracyTopics[exam]?.[item.number-1]);
     const section=model.config.guide.sections.find(section=>section.id===item.section);
-    return {...item, path:item.path||topic?.path||model.config.guide.route+"/"+item.section, skill:topic?.title||item.skill||section?.title||"Study Lessons"};
+    return {...item, path:item.path||topic?.path||model.config.guide.route+"/"+item.section, skill:(item.path && item.skill)||topic?.title||item.skill||section?.title||"Study Lessons"};
   });
 }
 
@@ -449,12 +449,12 @@ function fullExamFeedback(model,item) {
       label:"Incorrect selection · "+item.options[index],text:notes?.[index] || item.explanations?.[index]
     }));
     const omitted=item.correct.filter(index=>!item.selected.includes(index)).map(index=>({
-      label:"Correct option left out · "+item.options[index],text:notes?.[index]
+      label:"Correct option left out · "+item.options[index],text:notes?.[index] || (item.previous && item.explanations?.[index])
     }));
     return [...extra,...omitted];
   }
   if (item.numeric !== undefined) {
-    const matches = Object.entries(praxis5003NumericMistakes[item.id] || {})
+    const matches = Object.entries(item.numericMistakes || praxis5003NumericMistakes[item.id] || {})
       .find(([value]) => praxis5003NumericCorrect(item.selected, Number(value)));
     return [{text:matches?.[1] || notes?.[0] || "Work through the calculation below and check the requested units or form."}];
   }

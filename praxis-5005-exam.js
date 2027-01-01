@@ -3,11 +3,11 @@
 function praxis5005StudyItems(report) {
   return readingAssessmentItemResults(praxis5005FullKind, report)
     .filter(item => !item.right)
-    .map(({number, selected}) => ({ number, selected }));
+    .map(({number, selected}) => ({ number, selected, optionRevision: report.optionRevision }));
 }
 
 function praxis5005PersonalStudyGuide(missed) {
-  const items = readingAssessmentItems(praxis5005FullKind);
+  const items = readingAssessmentItems(praxis5005FullKind, { optionRevision: missed[0]?.optionRevision });
   const byLesson = new Map();
   for (const result of missed) {
     const item = items[result.number - 1];
@@ -28,7 +28,7 @@ function praxis5005PersonalStudyGuide(missed) {
         <p class="meta">${wrong} incorrect · ${results.length - wrong} unanswered</p>
         <p>${html(lesson.concept)}</p>
         <ul>${results.map(({number, selected, item}) => `<li>Question ${number}. ${html(
-          selected == null ? item.explanation : item.explanations[selected] + " " + item.explanation
+          selected == null ? item.explanation : [item.explanations?.[selected], item.explanation].filter(Boolean).join(" ")
         )}</li>`).join("")}</ul>
         <p><a href="#${path}">Study ${html(lesson.title)} and take the lesson quiz</a></p>
       </li>`;
