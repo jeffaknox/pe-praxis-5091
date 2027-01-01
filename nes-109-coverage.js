@@ -55,13 +55,13 @@ const nes109CoverageRows = {
   "0006": [
     ["Connect the social studies disciplines","nes109-social-studies-concepts","Compare geographic, economic, historical, civic, and cultural questions about a community."],
     ["Interpret social studies sources and tools","nes109-social-studies-source-inquiry","Use a map, image, timeline, or interview to answer a source-dependent question."],
-    ["Teach social studies through inquiry","nes109-teach-social-inquiry","Plan a developmentally appropriate investigation using observable evidence and relevant vocabulary."],
-    ["Integrate social studies into everyday routines","nes109-social-studies-across-routines","Plan a connected classroom investigation with a meaningful social studies question."],
+    ["Teach social studies through inquiry",["nes109-social-studies-source-inquiry","nes109-identity-and-community"],"Plan a developmentally appropriate investigation using observable evidence and relevant vocabulary."],
+    ["Integrate social studies into everyday routines",["nes109-identity-and-community","nes109-integrated-social-stem"],"Plan a connected classroom investigation with a meaningful social studies question."],
     ["Foster identity, diversity, and respect","nes109-identity-and-community","Compare classroom approaches to belonging and recognize stereotypes and overgeneralizations."],
-    ["Teach foundational science concepts","nes109-science-concepts","Interpret evidence in life, physical, and Earth and space science. Build focused lessons for each area."],
+    ["Teach foundational science concepts",["nes109-life-science","nes109-physical-science","nes109-earth-space-science"],"Interpret evidence in life, physical, and Earth and space science."],
     ["Teach technology and engineering design","nes109-engineering-design","Define a problem, test a model, and select a revision based on evidence and constraints."],
     ["Use science practices and tools","nes109-science-investigation","Choose observations, measures, comparisons, and tools that fit an investigable question."],
-    ["Teach through developmentally appropriate science","nes109-teach-science-inquiry","Use a child’s prediction and evidence record to plan a next investigation."],
+    ["Teach through developmentally appropriate science",["nes109-science-investigation","nes109-integrated-social-stem"],"Use a child’s prediction and evidence record to plan a next investigation."],
     ["Integrate social studies and STEM","nes109-integrated-social-stem","Design a cross-curricular investigation with distinct social and scientific evidence."],
   ],
   "0007": [

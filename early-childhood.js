@@ -306,10 +306,10 @@ function earlyChildhoodLessonPage(lesson) {
     <section class="panel"><h2>What You Need to Learn</h2><p>${html(lesson.target)}</p>
       ${lesson.sections.map(([heading,copy])=>'<h3>'+html(heading)+'</h3><p>'+html(copy)+'</p>').join("")}
       ${lesson.image ? `<figure class="early-reading-exhibit"><img src="./${html(lesson.image[0])}" alt="${html(lesson.image[1])}" loading="lazy"><figcaption>${html(lesson.image[2])}</figcaption></figure>` : ""}
-      <h3>Worked Example</h3>${earlyChildhoodReadingExhibit(lesson.workedText)}${earlyChildhoodBarExhibit(lesson.workedVisual)}${earlyChildhoodTableExhibit(lesson.workedTable)}<p>${html(lesson.worked)}</p>
+      <h3>Worked Example</h3>${lesson.workedDiagram?.() || ""}${earlyChildhoodReadingExhibit(lesson.workedText)}${earlyChildhoodBarExhibit(lesson.workedVisual)}${earlyChildhoodTableExhibit(lesson.workedTable)}<p>${html(lesson.worked)}</p>
     </section>
     <section class="panel subsection"><h2>Recognize and Reteach</h2><p>${html(lesson.contrast)}</p></section>
-    ${lesson.mathLab ? nes114RenderLab(...lesson.mathLab) : earlyChildhoodLab(lesson)}
+    ${lesson.interactiveLab || lesson.mathLab ? nes114RenderLab(...(lesson.interactiveLab || lesson.mathLab)) : earlyChildhoodLab(lesson)}
     ${lesson.exam === praxis5025Exam ? praxis5025ExtraModels(lesson.id) : ""}
     <section class="panel subsection"><h2>Try It</h2>${earlyChildhoodReadingExhibit(lesson.taskText)}${earlyChildhoodBarExhibit(lesson.taskVisual)}<p>${html(lesson.task)}</p>
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.solution)}</p></details>
