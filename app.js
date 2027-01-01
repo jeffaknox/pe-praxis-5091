@@ -1142,7 +1142,8 @@ function render() {
   }
   const nesReadingAssessmentKey = "nes-890-" + topic;
   const nesReadingAssessment = nesReadingPage && Object.hasOwn(readingAssessments, nesReadingAssessmentKey) ? readingAssessments[nesReadingAssessmentKey] : null;
-  const directoryPage = page === "licensure" || Boolean(state);
+  const nes109FreshCheck = page === "diagnostic-check" && id === nes109Exam;
+  const directoryPage = page === "licensure" || Boolean(state) || nes109FreshCheck;
   const peEndorsementPage = Boolean(endorsement?.study);
   const sharedPage = peEndorsementPage || ["exams", "register", "account", "main"].includes(page);
   const nesPage = page === "nes";
@@ -1200,7 +1201,7 @@ function render() {
     if (a.dataset.nav === navPage) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
     if (a.dataset.nav === "account") {
-      const context = literacyExam || (earlyChildhood && detail === nes109Exam ? nes109Exam : null) || (nes113Page ? nes113Exam : null) || (endorsement?.slug === "elementary-education" ? "elementary" :
+      const context = literacyExam || (nes109FreshCheck || earlyChildhood && detail === nes109Exam ? nes109Exam : null) || (nes113Page ? nes113Exam : null) || (endorsement?.slug === "elementary-education" ? "elementary" :
         peEndorsementPage || page === "exams" || page === "register" ? "physical-education" :
         nesPage ? "nes-516" : !directoryPage ? "praxis-5091" : "");
       a.href = page === "account" ? "#" + route : "#account" + (context ? "/" + context : "");
