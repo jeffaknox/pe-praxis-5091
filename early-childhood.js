@@ -309,7 +309,7 @@ function earlyChildhoodLessonPage(lesson) {
       <h3>Worked Example</h3>${earlyChildhoodReadingExhibit(lesson.workedText)}${earlyChildhoodBarExhibit(lesson.workedVisual)}${earlyChildhoodTableExhibit(lesson.workedTable)}<p>${html(lesson.worked)}</p>
     </section>
     <section class="panel subsection"><h2>Recognize and Reteach</h2><p>${html(lesson.contrast)}</p></section>
-    ${earlyChildhoodLab(lesson)}
+    ${lesson.mathLab ? nes114RenderLab(...lesson.mathLab) : earlyChildhoodLab(lesson)}
     ${lesson.exam === praxis5025Exam ? praxis5025ExtraModels(lesson.id) : ""}
     <section class="panel subsection"><h2>Try It</h2>${earlyChildhoodReadingExhibit(lesson.taskText)}${earlyChildhoodBarExhibit(lesson.taskVisual)}<p>${html(lesson.task)}</p>
       <details class="literacy-reveal"><summary>Check Your Reasoning</summary><p>${html(lesson.solution)}</p></details>

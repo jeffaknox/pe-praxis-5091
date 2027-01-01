@@ -43,14 +43,14 @@ const nes109CoverageRows = {
     ["Build from home languages in writing","nes109-multilingual-writing","Use a family story or familiar language resource to support written composition and access."],
   ],
   "0005": [
-    ["Teach core early-math concepts","nes109-early-math-concepts","Model number and operations, early algebra, geometry, measurement, data, and chance with concrete examples. Split into focused lessons during development."],
-    ["Recognize mathematical development and variation","nes109-math-development","Use observations to identify developmental strategies, difficulties, and extensions."],
-    ["Develop numeracy, math language, and confidence","nes109-early-numeracy","Design counting, sorting, sequencing, pattern, and spatial tasks from play routines."],
-    ["Choose materials and accessible technology","nes109-math-representations","Connect objects or virtual tools to pictures and symbols without supplying the answer."],
+    ["Teach core early-math concepts",["nes109-early-numeracy","nes109-early-operations","nes109-early-patterns","nes109-early-geometry","nes109-early-measurement","nes109-early-data","nes109-early-probability"],"Build and explain models for number, operations, early algebra, geometry, measurement, data, and chance."],
+    ["Recognize mathematical development and variation","nes109-assess-math-thinking","Use observations to identify developmental strategies, difficulties, and extensions."],
+    ["Develop numeracy, math language, and confidence",["nes109-early-numeracy","nes109-early-patterns","nes109-early-geometry"],"Design counting, sorting, sequencing, pattern, and spatial tasks from play routines."],
+    ["Choose materials and accessible technology",["nes109-early-operations","nes109-early-measurement","nes109-assess-math-thinking"],"Connect objects or virtual tools to pictures and symbols without supplying the answer."],
     ["Assess current thinking and sequence instruction","nes109-assess-math-thinking","Interpret a child’s work sample and select the next attainable mathematical challenge."],
-    ["Build on children’s interests","nes109-math-through-play","Extend a child-led routine into a purposeful mathematical investigation."],
-    ["Use mathematical practices","nes109-mathematical-practices","Choose prompts that elicit reasoning, modeling, strategy comparison, and precision."],
-    ["Integrate math into everyday learning","nes109-math-across-routines","Design an authentic cross-curricular routine with observable mathematical evidence."],
+    ["Build on children’s interests","nes109-assess-math-thinking","Extend a child-led routine into a purposeful mathematical investigation."],
+    ["Use mathematical practices","nes109-assess-math-thinking","Choose prompts that elicit reasoning, modeling, strategy comparison, and precision."],
+    ["Integrate math into everyday learning",["nes109-assess-math-thinking","nes109-early-data"],"Design an authentic cross-curricular routine with observable mathematical evidence."],
   ],
   "0006": [
     ["Connect the social studies disciplines","nes109-social-studies-concepts","Compare geographic, economic, historical, civic, and cultural questions about a community."],
@@ -88,11 +88,13 @@ function nes109CoveragePage() {
           <table>
             <caption>Competency ${code} Lesson and Practice Map</caption>
             <thead><tr><th scope="col">Skill</th><th scope="col">Lesson</th><th scope="col">What to Practice</th></tr></thead>
-            <tbody>${nes109CoverageRows[code].map(([skill, lessonId, evidence]) => {
-              const lesson = lessons.get(lessonId);
-              return `<tr><th scope="row">${html(skill)}</th><td>${lesson
-                ? `<a href="#${earlyChildhoodLessonRoute(lesson)}">${html(lesson.title)}</a>`
-                : "Planned"}</td><td>${html(evidence)}</td></tr>`;
+            <tbody>${nes109CoverageRows[code].map(([skill, lessonIds, evidence]) => {
+              const available = [lessonIds].flat().map(id => lessons.get(id)).filter(Boolean);
+              const links = available.map(lesson => `<a href="#${earlyChildhoodLessonRoute(lesson)}">${html(lesson.title)}</a>`);
+              const cell = links.length > 1
+                ? `<ul>${links.map(link => `<li>${link}</li>`).join("")}</ul>`
+                : links[0] || "Planned";
+              return `<tr><th scope="row">${html(skill)}</th><td>${cell}</td><td>${html(evidence)}</td></tr>`;
             }).join("")}</tbody>
           </table>
         </div>
