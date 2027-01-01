@@ -411,7 +411,8 @@ function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your N
     return { code, title, missed, total: items.length };
   }).filter(item => item.total).sort((a, b) => b.missed / b.total - a.missed / a.total);
   return '<div class="narrow"><a class="breadcrumb" href="#nes">NES Physical Education</a>' +
-    intro(heading, correct + ' of ' + outcomes.length + ' correct. Use the results to plan your review.') +
+    (diagnostic ? examResultsIntro : intro)(heading, correct + ' of ' + outcomes.length + ' correct. Use the results to plan your review.') +
+    (diagnostic ? diagnosticReviewActions() : '') +
     '<section class="lesson"><h2>Results by domain</h2><ul class="refs">' +
     nesDomains.map(domain => {
       const codes = new Set(nesCompetencies.filter(([, id]) => id === domain.id).map(([code]) => code));
@@ -423,7 +424,7 @@ function nesCheckpointResults(responses, bank = nesCheckpoint, heading = "Your N
     review.map(({ code, title, missed, total }) => '<li>' + html(title) + ' · ' +
       (total - missed) + ' of ' + total + ' correct' +
       (missed ? ' · <a href="#nes/competency/' + code + '">Study competency ' + code + '</a>' : '') +
-      '</li>').join("") + '</ul></section>') + '<section class="lesson subsection"><h2>Review your answers</h2><ol class="refs">' +
+      '</li>').join("") + '</ul></section>') + '<section class="lesson subsection"><h2 id="diagnostic-answer-review">Review your answers</h2><ol class="refs">' +
     outcomes.map(({ item: [, prompt, choices, explanation], choice }, index) =>
       '<li class="subsection">' + html(prompt) + '<p>Your answer: ' + (choice < 0 ? 'Skipped.' : sentence(choices[choice])) +
       '</p><p>' + (choice === 0 ? 'Correct.' : (choice < 0 ? '' : 'Incorrect. ') + 'Correct answer: ' + sentence(choices[0])) +

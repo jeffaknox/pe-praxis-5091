@@ -961,10 +961,10 @@ function quizPage() {
   const correct = item.choices[0];
   const showFeedback = reviewed && !quiz.deferred;
   return '<div class="narrow"><section class="lesson"><div class="quizbar"><span>' + html(quiz.title) +
-    '</span><span>Question ' + (quiz.index + 1) + ' of ' + quiz.questions.length +
-    '</span>' + (quiz.deadline ? '<span id="clock" aria-label="Time remaining"></span>' : '') + '</div>' +
+    '</span><h2 data-exam-start-heading tabindex="-1" aria-describedby="pe-question-prompt">Question ' + (quiz.index + 1) + ' of ' + quiz.questions.length +
+    '</h2>' + (quiz.deadline ? '<span id="clock" aria-label="Time remaining"></span>' : '') + '</div>' +
     '<progress max="' + quiz.questions.length + '" value="' + answered + '" aria-label="Questions answered"></progress>' +
-    '<form id="answer-form"><fieldset style="border:0;padding:0;margin:0;min-width:0"><legend class="question">' + html(item.prompt) + '</legend>' +
+    '<form id="answer-form"><fieldset style="border:0;padding:0;margin:0;min-width:0"><legend class="question" id="pe-question-prompt">' + html(item.prompt) + '</legend>' +
     item.options.map((option, index) => {
       const status = showFeedback && option === correct ? " correct" : showFeedback && option === response ? " missed" : "";
       return '<label class="choice' + status + '"><input type="radio" name="choice" value="' + index +
@@ -978,7 +978,7 @@ function quizPage() {
       (quiz.flags[quiz.index] ? 'Flagged for review' : 'Flag for review') + '</button>' +
       (quiz.index < quiz.questions.length - 1 ? '<button class="button primary" type="button" data-jump="' +
         (quiz.index + 1) + '">Next question</button>' : '') +
-      '<button type="button" class="button" data-finish>Submit assessment</button></div>' + reviewNav(answered) :
+      '<button type="button" class="button" data-finish>Submit assessment</button></div>' + examAnnouncement() + reviewNav(answered) :
     '<div class="actions">' + (reviewed ? '<button type="button" class="button primary" data-next>' +
       (quiz.index + 1 === quiz.questions.length ? 'See results' : 'Next question') + '</button>' :
       '<button class="button primary" type="submit">' + (quiz.deferred ? (quiz.index + 1 === quiz.questions.length ? 'Finish practice' : 'Next question') : 'Check answer') +
@@ -997,7 +997,7 @@ function jump(index) {
   quiz.index = index;
   saveSession();
   render();
-  main.focus();
+  (main.querySelector("[data-exam-start-heading]") ?? main).focus();
 }
 function advance() {
   if (quiz.index + 1 >= quiz.questions.length) {
@@ -1066,15 +1066,18 @@ function resultPage(report = results || saved.lastAssessmentResult) {
     return '<li>' + html(category.short) + ': ' + subset.filter(item => item.correct).length + ' of ' + subset.length +
       ' correct · <a href="#study/' + category.id + '">Review lessons</a></li>';
   }).join("");
-  return '<div class="narrow">' + intro(report.title + " results", (report.timedOut ? "Time expired. " : "") + report.right +
+  const diagnostic = report.mode === "diagnostic" || report.title.toLowerCase().includes("diagnostic");
+  const overview = diagnostic ? examResultsIntro : intro;
+  return '<div class="narrow">' + overview(report.title + " results", (report.timedOut ? "Time expired. " : "") + report.right +
     " of " + report.total + " correct. Review the explanations and revisit any topics you missed.") +
+    (diagnostic ? diagnosticReviewActions() : "") +
     '<section class="panel"><h2>Results by category</h2><ul class="refs">' + sections +
     '</ul><div class="actions">' + button("Open my study plan", "plan", true) + button("More practice", "practice") + '</div></section>' +
-    (report.mode === "diagnostic" || report.title.toLowerCase().includes("diagnostic") ?
+    (diagnostic ?
       diagnosticResultsBySection(praxisPeDiagnosticSummary(report)) +
       diagnosticNextSteps("praxis-5091", praxisPeDiagnosticSummary(report)) +
       individualDiagnosticPlan("praxis-5091", praxisPeDiagnosticSummary(report)) : '') +
-    '<section class="panel subsection"><h2>Question review</h2><ol class="quiz-results">' +
+    '<section class="panel subsection"><h2 id="diagnostic-answer-review">Question review</h2><ol class="quiz-results">' +
     report.items.map(item => '<li><p class="result-prompt">' + html(item.prompt) + '</p><p>' + (item.correct ? 'Correct' : item.response == null ? 'Skipped' : 'Incorrect') +
       ' · Your answer: ' + html(item.response || 'Unanswered') + '</p><p>Correct answer: ' +
       sentence(item.choices[0]) + ' ' + html(item.explanation) + '</p><a href="#' + topicRoute(topicById.get(item.lesson)) +
@@ -1355,7 +1358,7 @@ main.addEventListener("click", event => {
       persist();
       render();
       window.scrollTo(0, 0);
-      main.focus({ preventScroll: true });
+      (main.querySelector("[data-exam-start-heading]") ?? main).focus({ preventScroll: true });
     }
     return;
   }
@@ -1421,6 +1424,9 @@ main.addEventListener("click", event => {
     saveSession();
     render();
     main.querySelector("[data-flag]")?.focus();
+    const status = main.querySelector("[data-exam-announcement]");
+    const message = "Question " + (quiz.index + 1) + (quiz.flags[quiz.index] ? " flagged." : " flag removed.");
+    if (status) requestAnimationFrame(() => { status.textContent = message; });
   }
   if (trigger.hasAttribute("data-finish") && quiz) {
     const remaining = quiz.questions.length - quiz.answers.filter(value => typeof value === "string").length;
@@ -1516,8 +1522,9 @@ document.querySelector(".skip").addEventListener("click", event => {
 window.addEventListener("hashchange", () => {
   render();
   window.scrollTo(0, 0);
-  main.focus({ preventScroll: true });
-  focusElementaryTopic();
+  const examHeading = main.querySelector("[data-exam-result-heading], [data-exam-start-heading], #reading-exam-item");
+  (examHeading ?? main).focus({ preventScroll: true });
+  if (!examHeading) focusElementaryTopic();
 });
 render();
 focusElementaryTopic();

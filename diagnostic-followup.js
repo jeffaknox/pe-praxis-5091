@@ -119,6 +119,21 @@ function diagnosticFreshCheckStatus(exam, topic) {
   return record ? '<p class="meta">Latest fresh check: ' + record.right + ' of ' + record.total + ' correct.</p>' : "";
 }
 
+function diagnosticReviewActions() {
+  return '<nav class="actions subsection" aria-label="Diagnostic results actions">' +
+    '<button type="button" class="button primary" data-diagnostic-jump="next">Open Recommended Study</button>' +
+    '<button type="button" class="button" data-diagnostic-jump="answers">Review Your Answers</button></nav>';
+}
+
+document.addEventListener("click", event => {
+  const control = event.target.closest("[data-diagnostic-jump]");
+  if (!control) return;
+  const destination = main.querySelector(control.dataset.diagnosticJump === "next" ?
+    "#diagnostic-next-title" : "#diagnostic-answer-review");
+  if (destination?.tagName === "DETAILS") destination.open = true;
+  examJumpTo(destination?.tagName === "DETAILS" ? destination.querySelector("summary") : destination);
+});
+
 function diagnosticNextSteps(exam, summary) {
   const focus = new Map();
   for (const section of summary.sections) for (const topic of section.focus) {

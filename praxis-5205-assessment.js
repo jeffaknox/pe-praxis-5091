@@ -320,7 +320,9 @@ function readingAssessmentJumpState(run, index, itemCount) {
 function updateReadingAssessmentProgress(active) {
   const { holder, kind, state } = active;
   const index = state.run.index;
-  holder.querySelector("[data-reading-progress]").textContent = readingAssessmentProgressLabel(state.run, kind);
+  const progress = holder.querySelector("[data-reading-progress]");
+  const labelText = readingAssessmentProgressLabel(state.run, kind);
+  if (progress.textContent !== labelText) progress.textContent = labelText;
   const jump = holder.querySelector('.reading-jump[data-reading-index="' + index + '"]');
   if (!jump) return;
   const { answered, label } = readingAssessmentJumpState(state.run, index, state.run.order.length);
@@ -357,16 +359,16 @@ function readingAssessmentSession(kind, run) {
       <a class="breadcrumb" href="#${readingAssessmentPath(kind)}">Assessment overview</a>
       <div class="page-intro"><h1>${config.title}</h1></div>
       <div class="quizbar">
-        <span data-reading-progress>${readingAssessmentProgressLabel(run, kind)}</span>
+        <span data-reading-progress aria-live="polite" aria-atomic="true">${readingAssessmentProgressLabel(run, kind)}</span>
         ${run.deadline ? '<span id="praxis-reading-clock" aria-label="Time remaining"></span>' : ""}
       </div>
       ${question && config.guide === praxis5003Guide ? praxis5003Calculator() : ""}
       ${question && config.guide === praxis5005Guide ? `<div class="actions subsection">${praxis5005CalculatorButton()}</div>` : ""}
       <section class="lesson" aria-labelledby="reading-exam-item">
         ${question ? `
-          <h2 id="reading-exam-item" tabindex="-1">Question ${run.index + 1} of ${items.length}</h2>
+          <h2 id="reading-exam-item" tabindex="-1" aria-describedby="reading-exam-prompt">Question ${run.index + 1} of ${items.length}</h2>
           <fieldset class="literacy-question reading-exam-choices">
-            <legend>${html(question.prompt)}</legend>
+            <legend id="reading-exam-prompt">${html(question.prompt)}</legend>
             ${question.exhibit?.() ?? ""}
             ${question.numeric !== undefined ? `<label for="reading-numeric">Your Numeric Answer</label>
               <input id="reading-numeric" type="text" maxlength="40" autocomplete="off" spellcheck="false" value="${html(selected ?? "")}" data-reading-numeric aria-describedby="reading-numeric-help">
@@ -383,8 +385,8 @@ function readingAssessmentSession(kind, run) {
           ${config.guide.responseDirections ? `<p class="literacy-note">${html(config.guide.responseDirections)}</p>` : ""}
           <label class="reading-draft-label" for="reading-exam-draft">Your response</label>
           <textarea id="reading-exam-draft" data-reading-draft="${writtenIndex}" rows="12" maxlength="16000">${html(run.responses[writtenIndex] || "")}</textarea>` : `
-          <h2 id="reading-exam-item" tabindex="-1">Review and Submit</h2>
-          <p>${items.length - count.answered} ${config.guide === praxis5003Guide ? "" : "selected-response "}${writing.length ? "and " + (writing.length - count.written) + " written " : ""}items unanswered.</p>
+          <h2 id="reading-exam-item" tabindex="-1" aria-describedby="reading-review-count">Review and Submit</h2>
+          <p id="reading-review-count">${items.length - count.answered} unanswered ${config.guide === praxis5003Guide ? "questions" : "selected-response questions"}${writing.length ? " and " + (writing.length - count.written) + " unanswered written responses" : ""}.</p>
           ${marked.length ? `<p>Flagged for review: ${marked.sort((a, b) => a - b).map(index => index < items.length ? "Question " + (index + 1) : "Written response " + (index - items.length + 1)).join(", ")}.</p>` : ""}
           <p>Submitting ends this attempt and reveals the answers and explanations${writing.length ? ", along with the writing rubrics" : ""}.</p>`}
         <div class="actions">
@@ -392,9 +394,10 @@ function readingAssessmentSession(kind, run) {
           ${atReview
             ? '<button type="button" class="button primary" data-reading-submit>Submit assessment</button>'
             : `<button type="button" class="button primary" data-reading-index="${run.index + 1}">${run.index + 1 === total ? "Review and submit" : "Next"}</button>
-              <button type="button" class="button" data-reading-flag aria-pressed="${Boolean(run.flags[run.index])}">Flag for review</button>
+              <button type="button" class="button" data-reading-flag aria-pressed="${Boolean(run.flags[run.index])}">Flag for Review</button>
               ${question ? '<button type="button" class="button" data-reading-clear>Clear answer</button>' : ""}`}
         </div>
+        ${examAnnouncement()}
       </section>
       <details class="panel subsection reading-exam-navigation" ${atReview ? "open" : ""}>
         <summary>Jump to a question${writing.length ? " or written response" : ""}</summary>
@@ -449,6 +452,11 @@ function nesReadingRevisionPicker(index, report) {
     </label>`;
 }
 
+function readingAssessmentExamTitle(exam, title) {
+  const name = literacyStudyRoutes[exam]?.name;
+  return name ? name + " " + title : title;
+}
+
 function readingAssessmentResults(kind, report) {
   const config = readingAssessments[kind];
   const diagnostic = config.route === "diagnostic";
@@ -466,9 +474,10 @@ function readingAssessmentResults(kind, report) {
   return `
     <div class="narrow${model?" science-exam":""}" data-reading-report="${kind}" ${model?`data-full-kind="${kind}" data-full-review="${fullExamIdentity(model,true)}"`:""}>
       <a class="breadcrumb" href="#${config.guide.route}">${config.guide.title}</a>
-      ${intro(model ? model.names+" "+title : title, model ? fullExamTotals(model,outcomes) : (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide || config.guide === praxis5004Guide || config.guide === praxis5005Guide ?
+      ${examResultsIntro(model ? model.names+" "+title : readingAssessmentExamTitle(exam, title), model ? fullExamTotals(model,outcomes) : (report.timedOut ? "Time expired. " : "") + right + " of " + results.length + (config.guide === praxis5003Guide || config.guide === praxis5004Guide || config.guide === praxis5005Guide ?
         " questions correct. " + (answered - right) + " incorrect. " : " selected-response questions correct. " + (answered - right) + " incorrect. ") +
         (results.length - answered) + " skipped.")}
+      ${model ? fullExamReviewActions(model) : diagnosticReviewActions()}
       ${config.guide === praxis5003Guide ? '<p class="meta">Each practice question counts as one point. Multiple selections must match the full correct set. Numeric entry accepts equivalent numbers. Unanswered questions receive no point and are shown separately.</p>' : ""}
       ${diagnostic ? diagnosticResultsBySection(summary) + diagnosticNextSteps(exam, summary) +
         '<div data-reading-diagnostic-plan>' + individualDiagnosticPlan(exam, summary) + '</div>' : `
@@ -524,7 +533,7 @@ function readingAssessmentResults(kind, report) {
         }).join("")}
         <p class="literacy-note">${link(config.guide.writingGuide, config.guide.writingGuideLabel)}</p>
       </section>` : ""}
-      ${model ? fullExamSelectedReview(model,outcomes)+fullExamIssueOverview(kind)+fullExamDialog() : `<details class="panel subsection reading-review">
+      ${model ? fullExamSelectedReview(model,outcomes)+fullExamIssueOverview(kind)+examAnnouncement()+fullExamDialog() : `<details class="panel subsection reading-review" id="diagnostic-answer-review">
         <summary>Review all ${results.length} answers</summary>
         <ol class="quiz-results">
           ${results.map(item => `<li>${html(item.prompt)}
@@ -589,20 +598,35 @@ document.addEventListener("click", event => {
     location.hash = readingAssessmentPath(kind) + "/results";
     return;
   }
-  if (control.hasAttribute("data-reading-index")) run.index = Number(control.dataset.readingIndex);
-  if (control.hasAttribute("data-reading-flag")) run.flags[run.index] = !run.flags[run.index];
-  if (control.hasAttribute("data-reading-clear")) delete run.answers[run.index];
-  saveReadingAssessmentState(kind, state);
   if (control.hasAttribute("data-reading-index")) {
+    run.index = Number(control.dataset.readingIndex);
+    saveReadingAssessmentState(kind, state);
     redrawReadingAssessmentItem();
-  } else {
-    const navigation = active.holder.querySelector(".reading-exam-navigation");
-    const open = navigation?.open;
-    render();
-    const updated = document.querySelector(".reading-exam-navigation");
-    if (updated) updated.open = Boolean(open);
-    document.querySelector(control.hasAttribute("data-reading-flag") ? "[data-reading-flag]" : "[data-reading-clear]")?.focus();
+    return;
   }
+  const { holder } = active;
+  const label = run.index < run.order.length ? "Question " + (run.index + 1) : "Written response " + (run.index - run.order.length + 1);
+  let announcement;
+  if (control.hasAttribute("data-reading-flag")) {
+    const flagged = !run.flags[run.index];
+    run.flags[run.index] = flagged;
+    control.setAttribute("aria-pressed", String(flagged));
+    announcement = label + (flagged ? " flagged." : " flag removed.");
+  } else {
+    delete run.answers[run.index];
+    holder.querySelectorAll("[data-reading-answer]:checked").forEach(field => { field.checked = false; });
+    const numeric = holder.querySelector("[data-reading-numeric]");
+    if (numeric) { numeric.value = ""; numeric.removeAttribute("aria-invalid"); }
+    announcement = "Answer cleared for " + label + ".";
+  }
+  saveReadingAssessmentState(kind, state);
+  updateReadingAssessmentProgress(active);
+  const jump = holder.querySelector('.reading-jump[data-reading-index="' + run.index + '"]');
+  if (jump) {
+    const base = run.index < run.order.length ? run.index + 1 : "W" + (run.index - run.order.length + 1);
+    jump.textContent = base + (run.flags[run.index] ? " ⚑" : "");
+  }
+  holder.querySelector("[data-exam-announcement]").textContent = announcement;
 });
 
 document.addEventListener("input", event => {

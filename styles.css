@@ -1083,3 +1083,18 @@ dfn {font-style:normal;font-weight:700}
 .praxis-classroom-example dt { font-weight: 700; color: var(--green); }
 .praxis-classroom-example dd { margin: .15rem 0 .65rem; }
 .praxis-classroom-example dd:last-child { margin-bottom: 0; }
+
+.exam-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#full-exam-question-list, #full-exam-review-heading, #full-study-guide-heading,
+[data-full-flagged] h2, [data-exam-result-heading] { scroll-margin-top: 8rem; }
+button[data-full-jump][hidden] { display: none; }
+.quizbar [data-exam-start-heading] { margin: 0; font-size: 1rem; }

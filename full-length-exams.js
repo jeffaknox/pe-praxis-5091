@@ -55,10 +55,59 @@ function fullExamCount(model) {
     " · "+Object.values(model.flags).filter(Boolean).length+" flagged";
 }
 
+function fullExamFlagText(flagged, review) {
+  return flagged ? "Flagged · Edit Note" : review ? "Report a Question Issue" : "Flag for Review";
+}
+
 function fullExamFlag(model,index,review=false) {
   const flagged=Boolean(model.flags[index]);
-  return `<button type="button" class="button science-exam-flag" data-full-flag="${index}" aria-pressed="${flagged}">
-    ${flagged?"⚑ Flagged · Edit Note":review?"Report a Question Issue":"Flag for Review"}</button>`;
+  const label=fullExamFlagText(flagged,review);
+  return `<button type="button" class="button science-exam-flag" data-full-flag="${index}" aria-pressed="${flagged}"
+    aria-label="${label} · ${fullExamLabel(model,index)}">${flagged?"⚑ ":""}${label}</button>`;
+}
+
+const fullExamDialogOpeners = new WeakMap();
+
+function fullExamOpenDialog(dialog, opener, target) {
+  fullExamDialogOpeners.set(dialog, opener);
+  dialog.showModal();
+  target.focus();
+}
+
+document.addEventListener("close", event => {
+  const opener = fullExamDialogOpeners.get(event.target);
+  if (!opener) return;
+  fullExamDialogOpeners.delete(event.target);
+  if (opener.isConnected) opener.focus({preventScroll:true});
+}, true);
+
+function examAnnouncement(message = "") {
+  return `<p class="exam-announcement" role="status" aria-atomic="true" data-exam-announcement>${html(message)}</p>`;
+}
+
+function examJumpTo(heading) {
+  if (!heading) return;
+  if (heading.tagName !== "SUMMARY") heading.tabIndex=-1;
+  heading.focus({preventScroll:true});
+  heading.scrollIntoView({block:"start"});
+}
+
+function examResultsIntro(title, description) {
+  return `<div class="page-intro">
+    <h1 data-exam-result-heading tabindex="-1" aria-describedby="exam-results-summary">${html(title)}</h1>
+    <p id="exam-results-summary">${html(description)}</p>
+  </div>`;
+}
+
+function fullExamSubmitDialog() {
+  return `<dialog class="panel science-exam-dialog" data-full-submit-dialog aria-labelledby="full-submit-title" aria-describedby="full-submit-summary">
+    <h2 id="full-submit-title">Submit Your Exam?</h2>
+    <p id="full-submit-summary"></p>
+    <div class="actions">
+      <button type="button" class="button" data-full-submit-cancel>Keep Reviewing</button>
+      <button type="button" class="button primary" data-full-submit-confirm>Submit and View Results</button>
+    </div>
+  </dialog>`;
 }
 
 function fullExamDialog() {
@@ -111,15 +160,15 @@ function fullExamSession(kind,attempt) {
       ${kind === praxis5005FullKind ? praxis5005CalculatorButton() : ""}
       <button type="button" class="button primary" data-full-submit>Submit Exam</button>
     </div>
-    <nav class="panel subsection" aria-label="Exam questions"><h2>Jump to a Question</h2>
+    <nav class="panel subsection" aria-label="Exam questions"><h2 id="full-exam-question-list" data-exam-start-heading tabindex="-1">Jump to a Question</h2>
       <ol class="reading-jump-list">${Array.from({length:total},(_,index)=>`<li><button type="button"
         class="button reading-jump${fullExamQuestionAnswered(model,index)?" reading-answered":""}" data-full-jump="${index}"
-        aria-label="${fullExamNavigationLabel(model,index)}">${index<model.items.length?index+1:"W"+(index-model.items.length+1)}${model.flags[index]?" ⚑":""}</button></li>`).join("")}</ol>
+        aria-controls="full-exam-heading-${index}" aria-label="${fullExamNavigationLabel(model,index)}">${index<model.items.length?index+1:"W"+(index-model.items.length+1)}${model.flags[index]?" ⚑":""}</button></li>`).join("")}</ol>
     </nav>
     ${kind === "praxis-5003-full-exam" ? praxis5003Calculator() : ""}
     ${model.items.map((item,index)=>`<section class="lesson subsection science-exam-item" aria-labelledby="full-exam-heading-${index}">
-      <div class="science-exam-item-title"><h2 id="full-exam-heading-${index}" tabindex="-1">${fullExamLabel(model,index)}</h2>${fullExamFlag(model,index)}</div>
-      <fieldset class="literacy-question reading-exam-choices"><legend>${html(item.prompt)}</legend>${item.exhibit?.()??""}
+      <div class="science-exam-item-title"><h2 id="full-exam-heading-${index}" tabindex="-1" aria-describedby="full-exam-prompt-${index}">${fullExamLabel(model,index)}</h2>${fullExamFlag(model,index)}</div>
+      <fieldset class="literacy-question reading-exam-choices"><legend id="full-exam-prompt-${index}">${html(item.prompt)}</legend>${item.exhibit?.()??""}
         ${fullExamOptions(model,item,index)}</fieldset>
       <div class="actions"><button type="button" class="button" data-full-clear="${index}">Clear Answer</button>
       <button type="button" class="button" data-full-jump="top">Question List</button></div></section>`).join("")}
@@ -134,7 +183,7 @@ function fullExamSession(kind,attempt) {
         <button type="button" class="button" data-full-jump="top">Question List</button></section>`;
     }).join("")}
     <div class="actions"><button type="button" class="button primary" data-full-submit>Submit Exam</button></div>
-    ${fullExamDialog()}</article>`;
+    ${examAnnouncement()}${fullExamDialog()}${fullExamSubmitDialog()}</article>`;
 }
 
 function fullExamActive(control) {
@@ -155,7 +204,7 @@ function fullExamUpdate(active,index) {
   const {model,holder,reviewing}=active;
   model.save();
   const count=holder.querySelector("[data-full-count]");
-  if (count) count.textContent=fullExamCount(model);
+  if (count && count.textContent!==fullExamCount(model)) count.textContent=fullExamCount(model);
   const nav=holder.querySelector(`[data-full-jump="${index}"]`);
   if (nav && !reviewing) {
     nav.classList.toggle("reading-answered",fullExamQuestionAnswered(model,index));
@@ -164,12 +213,17 @@ function fullExamUpdate(active,index) {
   }
   const flag=holder.querySelector(`[data-full-flag="${index}"]`);
   if (flag) {
-    flag.setAttribute("aria-pressed",String(Boolean(model.flags[index])));
-    flag.textContent=model.flags[index]?"⚑ Flagged · Edit Note":reviewing?"Report a Question Issue":"Flag for Review";
+    const flagged=Boolean(model.flags[index]);
+    const label=fullExamFlagText(flagged,reviewing);
+    flag.setAttribute("aria-pressed",String(flagged));
+    flag.setAttribute("aria-label",label+" · "+fullExamLabel(model,index));
+    flag.textContent=(flagged?"⚑ ":"")+label;
   }
   if (reviewing) {
     const list=holder.querySelector("[data-full-flagged]");
     if (list) list.innerHTML=fullExamFlaggedLinks(model);
+    const shortcut=holder.querySelector('[data-full-jump="flagged"]');
+    if (shortcut) shortcut.hidden=!Object.values(model.flags).some(Boolean);
   }
 }
 
@@ -270,25 +324,37 @@ document.addEventListener("click",async event=>{
     } catch { status.textContent="Clipboard access was unavailable. Open a question to copy its note."; }
     return;
   }
-  const control=event.target.closest("[data-full-jump],[data-full-submit],[data-full-clear],[data-full-flag],[data-full-close],[data-full-unflag],[data-full-send],[data-full-copy]");
+  const control=event.target.closest("[data-full-jump],[data-full-submit],[data-full-submit-confirm],[data-full-submit-cancel],[data-full-clear],[data-full-flag],[data-full-close],[data-full-unflag],[data-full-send],[data-full-copy]");
   if (!control) return;
   const active=fullExamActive(control);
   if (!active) return;
   const {model,holder,reviewing}=active;
   if (control.hasAttribute("data-full-jump")) {
     const target=control.dataset.fullJump;
-    const heading=holder.querySelector(target==="top"?"nav h2":"#full-exam-heading-"+target);
-    if (heading) {
-      heading.tabIndex=-1;
-      heading.focus({preventScroll:true});
-      heading.scrollIntoView({block:"start"});
-    }
+    const anchors={top:"#full-exam-question-list",study:"#full-study-guide-heading",
+      flagged:"[data-full-flagged] h2",answers:"#full-exam-review-heading"};
+    const heading=Object.hasOwn(anchors,target)?anchors[target]:"#full-exam-heading-"+Number(target);
+    examJumpTo(holder.querySelector(heading));
     return;
   }
   if (control.hasAttribute("data-full-submit")) {
     const remaining=model.items.filter((_,i)=>!fullExamQuestionAnswered(model,i)).length+
       model.written.filter((_,i)=>!fullExamQuestionAnswered(model,model.items.length+i)).length;
-    if (window.confirm(remaining?`Submit with ${remaining} unanswered ${remaining===1?"item":"items"}?`:"Submit the exam and reveal the answers?")) model.submit();
+    const dialog=holder.querySelector("[data-full-submit-dialog]");
+    dialog.querySelector("#full-submit-summary").textContent=remaining ?
+      `You have ${remaining} unanswered ${remaining===1?"item":"items"}. You can keep reviewing or submit to see your results.` :
+      "All items have answers. Submitting ends the attempt and shows your results.";
+    fullExamOpenDialog(dialog,control,dialog.querySelector("[data-full-submit-cancel]"));
+    return;
+  }
+  if (control.hasAttribute("data-full-submit-cancel")) {
+    control.closest("dialog").close();
+    return;
+  }
+  if (control.hasAttribute("data-full-submit-confirm")) {
+    fullExamDialogOpeners.delete(control.closest("dialog"));
+    control.closest("dialog").close();
+    model.submit();
     return;
   }
   if (control.hasAttribute("data-full-clear")) {
@@ -299,20 +365,19 @@ document.addEventListener("click",async event=>{
     const numeric=holder.querySelector(`[data-full-numeric="${index}"]`);
     if (numeric) { numeric.value=""; numeric.removeAttribute("aria-invalid"); }
     fullExamUpdate(active,index);
+    holder.querySelector("[data-exam-announcement]").textContent="Answer cleared for "+fullExamLabel(model,index)+".";
     return;
   }
   const dialog=holder.querySelector("[data-full-dialog]");
   if (control.hasAttribute("data-full-flag")) {
     const index=Number(control.dataset.fullFlag);
-    fullExamSetFlag(model,index,true);
-    fullExamUpdate(active,index);
     dialog.dataset.index=index;
+    holder.querySelector("[data-exam-announcement]").textContent="";
     dialog.querySelector("h2").textContent="Flag for Review · "+fullExamLabel(model,index);
     const note=fullExamNotes(model)[index];
     dialog.querySelector("textarea").value=note?.text||"";
     dialog.querySelector("[data-full-note-status]").textContent=note?.sent?"Report received by the site.":"";
-    dialog.showModal();
-    dialog.querySelector("textarea").focus();
+    fullExamOpenDialog(dialog,control,dialog.querySelector("textarea"));
   } else if (control.hasAttribute("data-full-close")) {
     dialog.close();
   } else if (control.hasAttribute("data-full-unflag")) {
@@ -320,6 +385,7 @@ document.addEventListener("click",async event=>{
     fullExamSetFlag(model,index,false);
     fullExamUpdate(active,index);
     dialog.close();
+    holder.querySelector("[data-exam-announcement]").textContent="Flag removed for "+fullExamLabel(model,index)+".";
   } else if (control.hasAttribute("data-full-send")) {
     await fullExamSend(active,dialog,control);
   } else {
@@ -340,8 +406,10 @@ document.addEventListener("submit",event=>{
   const active=fullExamActive(form);
   if (!active) return;
   const dialog=form.closest("dialog");
-  fullExamRecordNote(active,dialog);
+  const note=fullExamRecordNote(active,dialog);
   dialog.close();
+  active.holder.querySelector("[data-exam-announcement]").textContent=
+    fullExamLabel(active.model,Number(dialog.dataset.index))+" flagged."+ (note?" Note saved.":"");
 });
 document.addEventListener("change",event=>{
   const field=event.target.closest("[data-full-answer]");
@@ -491,7 +559,7 @@ function fullExamStudyGuide(model,outcomes) {
 }
 
 function fullExamSelectedReview(model,outcomes) {
-  return `<section class="lesson subsection"><h2>Review Every Answer</h2>
+  return `<section class="lesson subsection"><h2 id="full-exam-review-heading">Review Every Answer</h2>
     ${outcomes.map((item,index)=>{
       const status=item.right?"Correct":item.selected==null?"Unanswered":"Incorrect";
       const feedback=fullExamFeedback(model,item);
@@ -517,6 +585,14 @@ function fullExamTotals(model,outcomes) {
     (outcomes.length-correct-wrong)+" unanswered"+(model.written.length?" · Written responses are self-scored":"");
 }
 
+function fullExamReviewActions(model) {
+  return `<nav class="actions subsection" aria-label="Results actions">
+    <button type="button" class="button primary" data-full-jump="study">Open Recommended Study</button>
+    <button type="button" class="button" data-full-jump="flagged" ${Object.values(model.flags).some(Boolean)?"":"hidden"}>Review Flagged Questions</button>
+    <button type="button" class="button" data-full-jump="answers">Review Every Answer</button>
+  </nav>`;
+}
+
 function fullPhysicalExamResults(kind,report) {
   const model=fullExamModel(kind,report,true);
   const outcomes=fullExamOutcomes(model);
@@ -524,12 +600,13 @@ function fullPhysicalExamResults(kind,report) {
     nesDomains.map(domain=>[domain.title,item=>nesCompetencies.some(([code,id])=>item.code===code&&domain.id===id)]);
   return `<article class="narrow science-exam" data-full-kind="${kind}" data-full-review="${fullExamIdentity(model,true)}">
     <a class="breadcrumb" href="#${model.overview}">Assessment Overview</a>
-    ${intro(model.names+" Full-Length Practice Exam Results",fullExamTotals(model,outcomes))}
+    ${examResultsIntro(model.names+" Full-Length Practice Exam Results",fullExamTotals(model,outcomes))}
+    ${fullExamReviewActions(model)}
     <section class="panel"><h2>Results by Category</h2><ul class="refs">${groups.map(([label,matches])=>{
       const subset=outcomes.filter(matches);
       return `<li>${html(label)} · ${subset.filter(item=>item.right).length} of ${subset.length} correct</li>`;
     }).join("")}</ul></section>
     <nav class="subsection" data-full-flagged aria-label="Flagged exam questions">${fullExamFlaggedLinks(model)}</nav>
     ${fullExamStudyGuide(model,outcomes)}${fullExamSelectedReview(model,outcomes)}
-    ${fullExamIssueOverview(kind)}${button("Assessment Overview",model.overview)}${fullExamDialog()}</article>`;
+    ${fullExamIssueOverview(kind)}${button("Assessment Overview",model.overview)}${examAnnouncement()}${fullExamDialog()}</article>`;
 }

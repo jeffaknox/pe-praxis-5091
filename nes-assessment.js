@@ -102,9 +102,9 @@ function nesAssessmentPage(mode) {
   return '<div class="narrow"><a class="breadcrumb" href="#nes/practice">NES Practice</a>' +
     intro(config.title, 'Question ' + (index + 1) + ' of ' + session.order.length + ' · ' +
       Object.keys(session.answers).length + ' answered') +
-    '<section class="lesson concept-check">' +
+    '<section class="lesson concept-check"><h2 data-exam-start-heading tabindex="-1" aria-describedby="nes-assessment-prompt">Question ' + (index + 1) + ' of ' + config.count + '</h2>' +
     (session.deadline ? '<p id="nes-clock" class="meta"></p>' : '') +
-    '<form id="nes-assessment-answer"><fieldset><legend>' + html(prompt) + '</legend>' +
+    '<form id="nes-assessment-answer"><fieldset><legend id="nes-assessment-prompt">' + html(prompt) + '</legend>' +
     session.choices[index].map(choice => '<label class="choice' +
       (showFeedback && choice === 0 ? ' correct' : showFeedback && choice === picked ? ' missed' : '') +
       '"><input type="radio" name="answer" required value="' + choice + '"' +
